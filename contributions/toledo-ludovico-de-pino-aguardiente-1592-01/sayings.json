@@ -1,0 +1,3202 @@
+{
+ "schema": 1,
+ "batch": "toledo-ludovico-de-pino-aguardiente-1592-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-ludovico-de-pino-aguardiente-1592-01/report.md"
+ ],
+ "notes": "The file of Ludovico de Pino, 1592 to 1598, taken apart text by text: covers, a memorial, an order, three statements, the judgement of two theologians, the petition of the prosecutor and the order of 1598.",
+ "texts": [
+  {
+   "key": "cubiertas-del-archivo",
+   "passages": [
+    "T-2f70a23cc082",
+    "T-4023363d5892",
+    "T-fe25c581c8c9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two later folders. They keep the offence, the name and the origin.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the covers of the archive"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "blasphemy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Blasfemia"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the kingdom of naples"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Toledo. Blasfemia. Pino, Ludovico de"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Pino (Ludovico de) napolitano 1592"
+    }
+   ]
+  },
+  {
+   "key": "portada-1592",
+   "passages": [
+    "T-1b26ceac91d4",
+    "T-025a03ef7428",
+    "T-c7b5fde04841",
+    "T-4ac42546bf92",
+    "T-c6f116995cb6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the time gives the words in short, and another surname.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the cover of 1592"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "three witnesses"
+      }
+     ],
+     "words": "q(ue) dixo riñendo"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      }
+     ],
+     "words": "llebe el diablo la missa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "italy"
+    },
+    {
+     "key": "s2",
+     "relation": "is called",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "said it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "in a quarrel"
+    },
+    {
+     "key": "s4",
+     "relation": "is taken by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the mass",
+     "object": "the devil"
+    },
+    {
+     "key": "s5",
+     "relation": "wants to turn",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "lutheran",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "lutherano"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Contra Ludovico pinzo ytaliano"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Llamese"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(ue) dixo riñendo"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "llebe el diablo la missa"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "quiero bolber me lutherano mientras pago lo q(ue) debo"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Why the surname is «pinzo» here and «pino» in the witnesses",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "peticion-del-fiscal-8-abril-1592",
+   "passages": [
+    "T-8b271ac2ecdb",
+    "T-77aa16ca9f38",
+    "T-4f37325e2df9",
+    "T-cca6efdeb869",
+    "T-ed242a0aa554",
+    "T-d9ba33424403"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The prosecutor asks for the arrest. He repeats no words and gives no reasons.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "licenciado Sotocameno, prosecutor",
+       "id": "P-f40ffca5ae9e"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor de Zárate, inquisitor",
+       "id": "P-6700ab0f7589"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "naples"
+    },
+    {
+     "key": "s2",
+     "relation": "is staying in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "madrid"
+    },
+    {
+     "key": "s3",
+     "relation": "is arrested",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is brought to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the prison of toledo"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "contra ludobico de pino / napolita no"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "residente en madrid"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "pido el susodicho sea preso y traydo A las carçeles"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "traydo A las carçeles"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What was answered to him",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "memorial-de-gabriel-fernandez-27-febrero-1592",
+   "passages": [
+    "T-d2c0aa2c2ef9",
+    "T-b7672eebbfda",
+    "T-924edc0794a0",
+    "T-f01e228c3ce1",
+    "T-5964617698b0",
+    "T-2a0a550b9c62",
+    "T-7516dd4f2b74"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "His partner denounces him, in a Spanish full of Italian. He does not say that they had quarrelled over money.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Gabriel Fernández",
+       "id": "P-a11e00e1cce5"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      }
+     ],
+     "words": "Ludovigo vais oir missa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "q(ue) lo degiassen star",
+     "answers": "w1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the kingdom of naples"
+    },
+    {
+     "key": "s2",
+     "relation": "had gone to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Mariano Bonaiuto and Gabriel Fernández",
+     "subject_ids": [
+      "P-c9f070ad1484",
+      "P-a11e00e1cce5"
+     ],
+     "object": "mass"
+    },
+    {
+     "key": "s3",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "mass"
+    },
+    {
+     "key": "s4",
+     "relation": "blasphemes",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "blastimador"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "lives",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "as a christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "cristianamente",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "to clear his conscience"
+    },
+    {
+     "key": "s7",
+     "relation": "order",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the edicts of the holy office",
+     "object": "that such things be told",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "relation": "had",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the other two",
+     "object": "the tools for making brandy in that house"
+    },
+    {
+     "key": "s9",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "mass"
+    },
+    {
+     "key": "s10",
+     "relation": "is let",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "alone"
+    },
+    {
+     "key": "s11",
+     "relation": "wants to hear or see",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "mass"
+    },
+    {
+     "key": "s12",
+     "relation": "wants to turn",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "lutheran",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "lutera no"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "has paid",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "his debts"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ludovigo di pino natural del Regnio di Napoles"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "avian idos a oir mi ssa Mariano buena iudo y Gabriel fernandes"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "tiene por ordinario Ludovigo di no oir missa"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es un grandissimo blastimador"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "q(ue) no vive cristianamente"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por el scrupulo q(ue) ago de mi conciencia"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por confor marme por lo q(ue) mandan los edittos del s(an)to off(ici)o"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "donde tenian los estrumentos di sacar agua ardiente"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "Ludovigo vais oir missa"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "q(ue) lo degiassen star"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no cheria oir missa ni verla"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "q(ue) si cheria volver lutera no"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no aia pagados las deudas q(ue) deve"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He leaves out his own quarrel over money, and tells of it only when he is asked",
+     "why_en": "The memorial speaks of debts and not of the partnership; on 5 March he tells it (img 11)",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "orden-27-febrero-1592",
+   "passages": [
+    "T-cbc43e7580e8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Written at the head of the memorial. It does not say who orders.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever gave the order of 27 february"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "examines",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de Mendoza, inquisitor",
+     "subject_ids": [
+      "P-8b203273a46a"
+     ],
+     "object": "him who gives the memorial and the others"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "que don ju(an) de mendoza inq(uisid)or de sevilla examine al q(ue) da este memorial"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who gives the order",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-gabriel-fernandez-5-marzo-1592",
+   "passages": [
+    "T-580e5bfe8cae",
+    "T-a9962e053288",
+    "T-3219599fbb87",
+    "T-f33043522c28",
+    "T-425bd3142a3b",
+    "T-3df7c85b802a",
+    "T-bc893727e245",
+    "T-ffd76ef9fd20",
+    "T-cbd2bd785e34",
+    "T-1baeb79c6e67",
+    "T-16af38a45b42",
+    "T-57c73630c6a1",
+    "T-1fc7bfb581a8",
+    "T-85a9d04270fe"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He comes of his own will. He tells the words twice, for he does not know which they were.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Baltasar de Jos[…], notary",
+       "id": "P-2bb16d796203"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gabriel Fernández",
+       "id": "P-a11e00e1cce5"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "Dixo que lo que save y passa",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      }
+     ],
+     "words": "que fuese A oyr misa que tañian"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "lleve El diablo. la misa",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "his confessor"
+      },
+      {
+       "role": "addressee",
+       "who": "Gabriel Fernández",
+       "id": "P-a11e00e1cce5"
+      }
+     ],
+     "words": "averselo mandado su confesor"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "of his own will"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "27 years old"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "married"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s5",
+     "relation": "lodges behind",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Mariano Bonaiuto",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "the hospital of the italians"
+    },
+    {
+     "key": "s6",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "naples"
+    },
+    {
+     "key": "s7",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the calle de hortaleza, behind the red de san luis"
+    },
+    {
+     "key": "s8",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the other two",
+     "object": "him to guard the house"
+    },
+    {
+     "key": "s9",
+     "relation": "distils brandy with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "Gabriel Fernández",
+     "object_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "sacar Aguardiente"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "angry"
+    },
+    {
+     "key": "s11",
+     "relation": "wanted",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "a load of the brandy"
+    },
+    {
+     "key": "s12",
+     "relation": "would give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "it before he paid the costs"
+    },
+    {
+     "key": "s13",
+     "relation": "prays or carries",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "a rosary"
+    },
+    {
+     "key": "s14",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "ludovico de pino",
+     "object_ids": [
+      "P-03895d57d667"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "to clear his conscience"
+    },
+    {
+     "key": "s16",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "mass"
+    },
+    {
+     "key": "s17",
+     "relation": "is taken by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the mass",
+     "object": "the devil"
+    },
+    {
+     "key": "s18",
+     "relation": "wants to turn",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "lutheran",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "luterano"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "it to the inquisition",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "paresçio de su voluntad"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ser de hedad de Veynte e siete a(ñ)os"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "A donde esta casado"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "fuele encargado secreto"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "mariano bono ayudo çeçiliano que posa de tras del ospital"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ludubico de pino napolitano"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "bive de tras de la rred de san luis en la calle de hortaleza",
+     "claim": "H-fe202567e310"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "dexaron en guarda de la casa Al d(ic)ho ludubico de pino"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "el d(ic)ho luduvico Avian hecho con pañia de sacar Aguardiente"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "luduvico pino estava enojado"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "queria El d(ic)ho luduvico Una carga"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no se la quiso dar hasta que le pagase"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no le vido Reçar. ni encomendarse A dios ni hazer cosas de cristiano. ni tener Rosario."
+    },
+    {
+     "key": "c14",
+     "saying": "w1",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "no lo dize por odio ni enemistad"
+    },
+    {
+     "key": "c15",
+     "saying": "w1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "por descargo de su conçiençia"
+    },
+    {
+     "key": "c16",
+     "saying": "w2",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "que fuese A oyr misa que tañian"
+    },
+    {
+     "key": "c17",
+     "saying": "w3",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "lleve El diablo. la misa"
+    },
+    {
+     "key": "c18",
+     "saying": "w3",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "quiero bolverme luterano Asta pagar mys"
+    },
+    {
+     "key": "c19",
+     "saying": "w4",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "averselo mandado su confesor"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "To turn Lutheran is said here as a way out of the reach of those he owes",
+     "why_en": "«Asta pagar mys deudas»: nobody asks him what he meant",
+     "sure": 1
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The town where he is married is not read, and the name of his city only in part",
+     "mark": "illegible"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-mariano-bonaiuto-6-marzo-1592",
+   "passages": [
+    "T-113222061344",
+    "T-1978d0c27a98",
+    "T-c4ac7830107d",
+    "T-9d6692e61b70",
+    "T-587f51ec8c73",
+    "T-a3ddae7a5f26",
+    "T-f7d7b908bb5e",
+    "T-e958f7a33c6b",
+    "T-3b00f4cc0793",
+    "T-83bf9bbf6628",
+    "T-93b35ae8d19d",
+    "T-030f0fb8a018",
+    "T-73ff9f06e249",
+    "T-c00ba303d27d",
+    "T-0f6980f4d8cc",
+    "T-361a9ff0b627"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The one who told him to go to mass. He gives the quarrel the other way round.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Baltasar de Jos[…], notary",
+       "id": "P-2bb16d796203"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "si save o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "dixo que no lo save",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "dixo que lo que save es que la o tava",
+     "obtained": "examination"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      }
+     ],
+     "words": "que fuese A oyr misa que Repicavan"
+    },
+    {
+     "key": "w5",
+     "inside": "w3",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "lleve El diablo la misa",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      }
+     ],
+     "words": "rreprehen diendole este",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w3",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "haçeos Santo Agora",
+     "answers": "w6"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "que otra cosa A visto hazer o dezir"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "dixo que no le a visto hazer ni dezir otra cosa",
+     "obtained": "examination",
+     "answers": "w8"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "si le a visto blasfemar de dios"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "dixo que si no. es Aquella vez",
+     "obtained": "examination",
+     "answers": "w10"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Mariano Bonaiuto",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "italy"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Mariano Bonaiuto",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "21 years old"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Mariano Bonaiuto",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Mariano Bonaiuto",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "why he is called"
+    },
+    {
+     "key": "s5",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "patia, in sicily"
+    },
+    {
+     "key": "s6",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "a farmer",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "labrador"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the kingdom of naples"
+    },
+    {
+     "key": "s8",
+     "relation": "sells",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "brandy in madrid"
+    },
+    {
+     "key": "s9",
+     "relation": "had a dispute with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "Gabriel Fernández",
+     "object_ids": [
+      "P-a11e00e1cce5"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "distils brandy with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "Gabriel Fernández",
+     "object_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "sacasen En conpania Aguardiente"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "would give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Gabriel Fernández",
+     "subject_ids": [
+      "P-a11e00e1cce5"
+     ],
+     "object": "him the money that he asked for"
+    },
+    {
+     "key": "s12",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "angry"
+    },
+    {
+     "key": "s13",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "mass"
+    },
+    {
+     "key": "s14",
+     "relation": "is taken by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the mass",
+     "object": "the devil"
+    },
+    {
+     "key": "s15",
+     "relation": "wants to turn",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "lutheran",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "luterano"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "those words",
+     "object": "to be said"
+    },
+    {
+     "key": "s17",
+     "relation": "makes himself",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Mariano Bonaiuto",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "a saint now",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "Santo"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "did or said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "anything else to be told"
+    },
+    {
+     "key": "s19",
+     "relation": "prays or carries",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "a rosary"
+    },
+    {
+     "key": "s20",
+     "relation": "blasphemes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "blasfemar"
+      }
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "swore by",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the life of god"
+    },
+    {
+     "key": "s22",
+     "relation": "swears by",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the blood of god"
+    },
+    {
+     "key": "s23",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "other blasphemies"
+    },
+    {
+     "key": "s24",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Mariano Bonaiuto",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "ludovico de pino",
+     "object_ids": [
+      "P-03895d57d667"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "mariano bonayuda. y taliano"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de hedad de Veynte e Un años"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "fuele encargado Secreto"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si save o presume la causa"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "dixo que no lo save"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "graviel fernandez çeçiliano de la çiudad de patia"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Un labrador que se llama estevan sanchez"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "ytaliano del rreyno de napoles"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "que bende Aguar diente En esta Villa"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Sobre çierta diferençia"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "echo Asiento que sacasen En conpania Aguardiente"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no Avia querido dalle çierto dinero que le pedia"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "estava Eno jado El d(ic)ho luduvico pino"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "que fuese A oyr misa que Repicavan"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "lleve El diablo la misa"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "me quiero hazer luterano"
+    },
+    {
+     "key": "c17",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "rreprehen diendole este"
+    },
+    {
+     "key": "c18",
+     "saying": "w7",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "haçeos Santo Agora"
+    },
+    {
+     "key": "c19",
+     "saying": "w8",
+     "statement": "s18",
+     "stance": "questions",
+     "words": "que otra cosa A visto hazer o dezir"
+    },
+    {
+     "key": "c20",
+     "saying": "w9",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "no le a visto hazer ni dezir otra cosa"
+    },
+    {
+     "key": "c21",
+     "saying": "w9",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "nunca le a visto con Un rrosario en las manos"
+    },
+    {
+     "key": "c22",
+     "saying": "w10",
+     "statement": "s20",
+     "stance": "questions",
+     "words": "si le a visto blasfemar de dios"
+    },
+    {
+     "key": "c23",
+     "saying": "w11",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "le vio Jurar por vida de dios"
+    },
+    {
+     "key": "c24",
+     "saying": "w11",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "otras muchas vezes le a visto dezir e Jurar por la Sangre de dios"
+    },
+    {
+     "key": "c25",
+     "saying": "w11",
+     "statement": "s23",
+     "stance": "denies",
+     "words": "no le a visto dezir otras blasfemias"
+    },
+    {
+     "key": "c26",
+     "saying": "w11",
+     "statement": "s24",
+     "stance": "denies",
+     "words": "no lo dize por odio ni enemistad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w3",
+     "says_en": "«haçeos Santo Agora» throws back at him that he was no better before",
+     "why_en": "It answers a scolding; the witness does not explain it",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w6",
+     "answer": "w7",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w8",
+     "answer": "w9",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w10",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-esteban-sanchez-6-marzo-1592",
+   "passages": [
+    "T-f98e31f7d608",
+    "T-48b39d60f20e",
+    "T-989527d3e112",
+    "T-44eb21730e29",
+    "T-7960dc1b4223",
+    "T-8d9533049612",
+    "T-4b161022f954",
+    "T-dba4232f357c",
+    "T-914b26b22abf",
+    "T-af228bcbaa6a",
+    "T-72b189147006",
+    "T-8f5290c06a70"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The hired man, who came for his wages. He understood only what was said in Castilian.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Baltasar de Jos[…], notary",
+       "id": "P-2bb16d796203"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      },
+      {
+       "role": "addressee",
+       "who": "Esteban Sánchez",
+       "id": "P-89c783d85322"
+      }
+     ],
+     "words": "si save o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Esteban Sánchez",
+       "id": "P-89c783d85322"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "dixo que en tiende que es llamado",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Esteban Sánchez",
+       "id": "P-89c783d85322"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "dixo que lo que save e passa es que la bispera",
+     "obtained": "examination"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      },
+      {
+       "role": "addressee",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      }
+     ],
+     "words": "Acaba no Riñays. yos A misa"
+    },
+    {
+     "key": "w5",
+     "inside": "w3",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ludovico de pino",
+       "id": "P-03895d57d667"
+      },
+      {
+       "role": "addressee",
+       "who": "Mariano Bonaiuto",
+       "id": "P-c9f070ad1484"
+      }
+     ],
+     "words": "yd os con El diablo. bos y la misa",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Esteban Sánchez",
+       "id": "P-89c783d85322"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "lo qual dezia por los suso d(ic)hos",
+     "obtained": "examination"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      },
+      {
+       "role": "addressee",
+       "who": "Esteban Sánchez",
+       "id": "P-89c783d85322"
+      }
+     ],
+     "words": "si oyo o vio dezir Al d(ic)ho ludubico otra cosa"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Esteban Sánchez",
+       "id": "P-89c783d85322"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "dixo que no le vio dezir ni hazer otra cosa",
+     "obtained": "examination",
+     "answers": "w7"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Esteban Sánchez",
+       "id": "P-89c783d85322"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mendoza, inquisitor",
+       "id": "P-8b203273a46a"
+      }
+     ],
+     "words": "que no lo dize por odio",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "valdemoro"
+    },
+    {
+     "key": "s2",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "a labourer",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "travajador"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "30 years old"
+    },
+    {
+     "key": "s4",
+     "relation": "can",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "write"
+    },
+    {
+     "key": "s5",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s6",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "why he is called"
+    },
+    {
+     "key": "s7",
+     "relation": "heard",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "certain words of ludovico"
+    },
+    {
+     "key": "s8",
+     "relation": "was hired",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "to split wood for the brandy"
+    },
+    {
+     "key": "s9",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "his day wage"
+    },
+    {
+     "key": "s10",
+     "relation": "quarrelled with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the other two"
+    },
+    {
+     "key": "s11",
+     "relation": "understood",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "the quarrel"
+    },
+    {
+     "key": "s12",
+     "relation": "spoke in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino and Gabriel Fernández and Mariano Bonaiuto",
+     "subject_ids": [
+      "P-03895d57d667",
+      "P-a11e00e1cce5",
+      "P-c9f070ad1484"
+     ],
+     "object": "italian"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "ludovico de pino and Gabriel Fernández and Mariano Bonaiuto",
+     "subject_ids": [
+      "P-03895d57d667",
+      "P-a11e00e1cce5",
+      "P-c9f070ad1484"
+     ],
+     "object": "foreigners",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "estranxeros"
+      }
+     ],
+     "object_group": "LEG.FOREIGNER"
+    },
+    {
+     "key": "s14",
+     "relation": "quarrels",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "norm": "banned"
+    },
+    {
+     "key": "s15",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "mass"
+    },
+    {
+     "key": "s16",
+     "relation": "go to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Mariano Bonaiuto and the mass",
+     "subject_ids": [
+      "P-c9f070ad1484"
+     ],
+     "object": "the devil"
+    },
+    {
+     "key": "s17",
+     "relation": "wants to turn",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "lutheran",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "luterano"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Gabriel Fernández and Mariano Bonaiuto",
+     "subject_ids": [
+      "P-a11e00e1cce5",
+      "P-c9f070ad1484"
+     ],
+     "object": "base people",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "rruyn"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "spoke of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the two of them"
+    },
+    {
+     "key": "s20",
+     "relation": "went out by",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "object": "the door"
+    },
+    {
+     "key": "s21",
+     "relation": "blasphemes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ],
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "blasfemase",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "ludovico de pino",
+     "object_ids": [
+      "P-03895d57d667"
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Esteban Sánchez",
+     "subject_ids": [
+      "P-89c783d85322"
+     ],
+     "object": "to clear his conscience"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estevan sanchez v(e)z(in)o de la Villa de Valdemoro",
+     "claim": "H-f5ff4b601c87"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "su offiçio es travajador"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de hedad de treynta años"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "por no saver escrevir"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "fuele encargado secreto"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "si save o presume la causa"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "çiertas palabras que oyo A ludubico de pino"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Alquilaron A este para. partir leña para Sacar El aguardiente"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "que le pagasen su Jornal"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "enpeço A rreñir con Ellos"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no lo en tendio"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "hablavan en ytaliano"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "hablavan en ytaliano que heran estranxeros",
+     "claim": "H-1dd35375a582"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "no Riñays"
+    },
+    {
+     "key": "c15",
+     "saying": "w4",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "yos A misa"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "yd os con El diablo. bos y la misa"
+    },
+    {
+     "key": "c17",
+     "saying": "w5",
+     "statement": "s17",
+     "stance": "conditional",
+     "words": "mas Valdria bolverme luterano"
+    },
+    {
+     "key": "c18",
+     "saying": "w5",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "tan rruyn gente"
+    },
+    {
+     "key": "c19",
+     "saying": "w6",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "lo qual dezia por los suso d(ic)hos"
+    },
+    {
+     "key": "c20",
+     "saying": "w6",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "Se salio por la puerta"
+    },
+    {
+     "key": "c21",
+     "saying": "w7",
+     "statement": "s21",
+     "stance": "questions",
+     "words": "que blasfemase de dios e de sus santos"
+    },
+    {
+     "key": "c22",
+     "saying": "w8",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "no le vio dezir ni hazer otra cosa"
+    },
+    {
+     "key": "c23",
+     "saying": "w9",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "no lo dize por odio ni enemistad"
+    },
+    {
+     "key": "c24",
+     "saying": "w9",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "por descargo de su conçiençia"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w3",
+     "says_en": "He puts the anger on the men and not on the mass",
+     "why_en": "«lo qual dezia por los suso d(ic)hos Al paresçer deste»",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "calificacion-20-marzo-1592",
+   "passages": [
+    "T-e630ff2e618d",
+    "T-cf34c063efa0",
+    "T-1af9af718ca1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two words of judgement, and no reasons.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fray Alonso de Ledesma",
+       "id": "P-260c30b50cd9"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Alonso de Ledesma",
+       "id": "P-260c30b50cd9"
+      },
+      {
+       "role": "speaker",
+       "who": "doctor Francisco de Espinosa",
+       "id": "P-349e551b208b"
+      }
+     ],
+     "words": "Blasphemia heretical"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what he said",
+     "object": "heretical blasphemy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Blasphemia heretical"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Blasphemia heretical"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What in the words is heretical",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "orden-15-enero-1598",
+   "passages": [
+    "T-f4bedec5cc5a",
+    "T-20c8823dbe13"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Six years later. The last thing in the file.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Josepe Pantoja, secretary",
+       "id": "P-e74aa3400bf8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Álava, inquisitor",
+       "id": "P-cb8d337c874e"
+      },
+      {
+       "role": "speaker",
+       "who": "Mesía de Lasarte, inquisitor",
+       "id": "P-010eea71a03b"
+      },
+      {
+       "role": "speaker",
+       "who": "Antonio Morejón y Quiroga, inquisitor",
+       "id": "P-4359947dd8b8"
+      }
+     ],
+     "words": "mandaron q(ue) el d(ic)ho ludovico sea llamado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is tried",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "ludovico de pino",
+     "subject_ids": [
+      "P-03895d57d667"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "were seen",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the statements against him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "q(ue) el d(ic)ho ludovico sea llamado"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "se haga con el su proçesso"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aviendo visto la testificaç(i)on"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Why six years went by",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "Whether he was found",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-f920d5285512",
+   "speaker": "whoever wrote the covers of the archive",
+   "name_es": "Quien escribió las cubiertas del archivo",
+   "name_en": "Whoever wrote the covers of the archive",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "whoever wrote the cover of 1592",
+   "name_es": "Quien escribió la portada en 1592",
+   "name_en": "Whoever wrote the cover in 1592",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "whoever gave the order of 27 february",
+   "name_es": "Quien mandó examinar a los testigos",
+   "name_en": "Whoever ordered the witnesses to be examined",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "ludovico de pino",
+   "name_es": "Ludovico de Pino, que vende aguardiente",
+   "name_en": "Ludovico de Pino, who sells brandy",
+   "stands": "own",
+   "year": 1592,
+   "through_es": "según sus compañeros y un jornalero",
+   "through_en": "as told by his partners and a labourer"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Gabriel Fernández",
+   "name_es": "Gabriel Fernández, que saca aguardiente",
+   "name_en": "Gabriel Fernández, who distils brandy",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Mariano Bonaiuto",
+   "name_es": "Mariano Bonaiuto, siciliano",
+   "name_en": "Mariano Bonaiuto, Sicilian",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Esteban Sánchez",
+   "name_es": "Esteban Sánchez, trabajador",
+   "name_en": "Esteban Sánchez, labourer",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Baltasar de Jos[…], notary",
+   "name_es": "Baltasar de Jos […], notario",
+   "name_en": "Baltasar de Jos […], notary",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Juan de Mendoza, inquisitor",
+   "name_es": "El inquisidor Juan de Mendoza",
+   "name_en": "The inquisitor Juan de Mendoza",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "licenciado Sotocameno, prosecutor",
+   "name_es": "El fiscal Sotocameno",
+   "name_en": "The prosecutor Sotocameno",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Josepe Pantoja, secretary",
+   "name_es": "Josepe Pantoja, secretario",
+   "name_en": "Josepe Pantoja, secretary",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "fray Alonso de Ledesma",
+   "name_es": "Fray Alonso de Ledesma",
+   "name_en": "Fray Alonso de Ledesma",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "fray Alonso de Ledesma; doctor Francisco de Espinosa",
+   "name_es": "Fray Alonso de Ledesma y el doctor Espinosa",
+   "name_en": "Fray Alonso de Ledesma and doctor Espinosa",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Álava, inquisitor; Mesía de Lasarte, inquisitor; Antonio Morejón y Quiroga, inquisitor",
+   "name_es": "Los inquisidores de Toledo en 1598",
+   "name_en": "The inquisitors of Toledo in 1598",
+   "stands": "other",
+   "year": 1592
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "three witnesses",
+   "name_es": "Los tres testigos, según la portada",
+   "name_en": "The three witnesses, according to the cover",
+   "stands": "other",
+   "year": 1592,
+   "through_es": "según la portada",
+   "through_en": "as told by the cover"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "his confessor",
+   "name_es": "El confesor de Gabriel Fernández",
+   "name_en": "The confessor of Gabriel Fernández",
+   "stands": "other",
+   "year": 1592,
+   "through_es": "según Gabriel Fernández",
+   "through_en": "as told by Gabriel Fernández"
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-f920d5285512",
+   "speaker": "ludovico de pino",
+   "id": "P-03895d57d667",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Gabriel Fernández",
+   "id": "P-a11e00e1cce5",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Mariano Bonaiuto",
+   "id": "P-c9f070ad1484",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Esteban Sánchez",
+   "id": "P-89c783d85322",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Baltasar de Jos[…], notary",
+   "id": "P-2bb16d796203",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Juan de Mendoza, inquisitor",
+   "id": "P-8b203273a46a",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "licenciado Sotocameno, prosecutor",
+   "id": "P-f40ffca5ae9e",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Josepe Pantoja, secretary",
+   "id": "P-e74aa3400bf8",
+   "how": "is"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "fray Alonso de Ledesma",
+   "id": "P-260c30b50cd9",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-f920d5285512",
+   "speaker": "whoever wrote the covers of the archive",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "whoever wrote the cover of 1592",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "whoever gave the order of 27 february",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "ludovico de pino",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Gabriel Fernández",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Mariano Bonaiuto",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Esteban Sánchez",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Baltasar de Jos[…], notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Juan de Mendoza, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "licenciado Sotocameno, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Josepe Pantoja, secretary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "fray Alonso de Ledesma",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "fray Alonso de Ledesma; doctor Francisco de Espinosa",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "Álava, inquisitor; Mesía de Lasarte, inquisitor; Antonio Morejón y Quiroga, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "three witnesses",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-f920d5285512",
+   "speaker": "his confessor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}

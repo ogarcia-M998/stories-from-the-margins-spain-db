@@ -1,0 +1,8749 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-de-portillo-molinero-1548-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-de-portillo-molinero-1548-01/report.md"
+ ],
+ "notes": "The trial of Juan de Portillo, Toledo 1548, taken apart text by text: covers, four statements and their confirmation, the order of arrest, three hearings, the accusation, the guardian, the plea, the witnesses read to him with his answers, the vote, the sentence and the lashes.",
+ "texts": [
+  {
+   "key": "cubiertas-del-archivo",
+   "passages": [
+    "T-f88b19a2dd3c",
+    "T-e921d92931e6",
+    "T-664a96da6c88"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two later covers. They keep the offence and the name.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the covers of the archive"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "blasphemy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Blasfemia"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Toledo. Blasfemia. Portillo, Juan de"
+    }
+   ]
+  },
+  {
+   "key": "portada-1548",
+   "passages": [
+    "T-9a7cc812aebd",
+    "T-47e0b9cdc7e6",
+    "T-3d6d1463d283",
+    "T-babedbcf5e1f",
+    "T-6c8a2fdad509",
+    "T-662ffed527dc",
+    "T-7c52787d033e",
+    "T-b2275e85f4a7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the time calls him a slave. He denies it in his first hearing.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the cover of 1548"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a slave",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauo"
+      }
+     ],
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "mulato",
+     "object_group": "ORI.MULATO"
+    },
+    {
+     "key": "s3",
+     "relation": "committed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "heresy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Heregia"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "portillo, near valladolid"
+    },
+    {
+     "key": "s5",
+     "relation": "is staying in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "toledo"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "penanced",
+     "object_group": "REL.PENANCED"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "not quite 24 years old"
+    },
+    {
+     "key": "s8",
+     "relation": "is the lawyer of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Diego Rodríguez, lawyer",
+     "subject_ids": [
+      "P-e6024ef03124"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is the guardian of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "bachiller Cabello, alcaide",
+     "subject_ids": [
+      "P-d9b40ee346c8"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Juan de portillo esclauo mulato",
+     "claim": "H-47af3922b992"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Juan de portillo esclauo mulato",
+     "claim": "H-ae3cef340388"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "+ Heregia. proçeso contra Juan de portillo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "natural de portillo Junto a Valla dolid"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "estante e(n) toledo"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "pen(itencia)do En 29 de Julio",
+     "claim": "H-9a2168dde0e0"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "es de edad de xxiiij(o) años no com plidos",
+     "claim": "H-1725873244c3"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "letrado. El doctor di(eg)o R(odrigue)s"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "curador b(achille)r cabello"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Why it calls him a slave",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "lista-de-testigos-1548",
+   "passages": [
+    "T-14d747bbc8da"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The four witnesses, all confirmed.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the cover of 1548"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "confirmed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Hernando Navarro, steward and Diego Ruiz and Juan Ximénez, master of the mill and Bartolomé de Guadalupe",
+     "subject_ids": [
+      "P-134b608f3b0c",
+      "P-0a7cfb72c0a2",
+      "P-99b35341bfad",
+      "P-d4ebb68d6309"
+     ],
+     "object": "what they said"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "R(atifica)do i her(nan)do navarro casero de corralrrubio"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-hernando-navarro-14-abril-1548",
+   "passages": [
+    "T-045bf6c4381e",
+    "T-8cc31b911b03",
+    "T-07dda8c99ac9",
+    "T-d5859a3c3dc1",
+    "T-3e7319791ea6",
+    "T-4d21a42259c3",
+    "T-acb15754ed03",
+    "T-0a3a5001071a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The steward of the friars denounces him, without being called.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) anteyer Jueves por la mañana",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "all who were there"
+      }
+     ],
+     "words": "estaba contando el d(ic)ho Juan ximenes como yva la proçision"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "all who were there"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "le dixeron Jh(esu)s eso dezis"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "all who were there"
+      }
+     ],
+     "words": "q(ue) pensava q(ue) era otra cosa",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      }
+     ],
+     "words": "Juan ximenes dixo a este t(estig)o como abia d(ic)ho"
+    },
+    {
+     "key": "w6",
+     "inside": "w5",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) se confesase por q(ue) no a confesado"
+    },
+    {
+     "key": "w7",
+     "inside": "w5",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      }
+     ],
+     "words": "q(ue) el se confesari(a) a donde q(ui)siese q(ue) no le abien de hazer xpiano por fuerça",
+     "answers": "w6"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) el d(ic)ho Juan de portillo es vn gran d(e) borracho"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      }
+     ],
+     "words": "q(ue) ora era e si estava en su Juizio e seso natural"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) era el Jueves por la mañana antes de las siete oras",
+     "obtained": "examination",
+     "answers": "w9"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      }
+     ],
+     "words": "preguntado de odio"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se le tiene",
+     "obtained": "examination",
+     "answers": "w11"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the steward of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ],
+     "object": "corralrubio"
+    },
+    {
+     "key": "s2",
+     "relation": "belongs to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "corralrubio",
+     "object": "the friars of La Sisla",
+     "object_ids": [
+      "C-af521003bf47"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was called",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ],
+     "object": "27 years old"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s6",
+     "relation": "goes about in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "toledo"
+    },
+    {
+     "key": "s7",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "carajo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "were aghast at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "all who were there",
+     "object": "it"
+    },
+    {
+     "key": "s9",
+     "relation": "go in procession with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "saint anne and the virgin"
+    },
+    {
+     "key": "s10",
+     "relation": "carry",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "the virgin in front on the way back"
+    },
+    {
+     "key": "s11",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "saint anne",
+     "object": "the Virgin"
+    },
+    {
+     "key": "s12",
+     "relation": "thought",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "that it was something else"
+    },
+    {
+     "key": "s13",
+     "relation": "has confessed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "that lent"
+    },
+    {
+     "key": "s14",
+     "relation": "confesses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "will confess",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "where he likes"
+    },
+    {
+     "key": "s16",
+     "relation": "is made",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a christian by force",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xpiano",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a drinker",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "in his senses that morning"
+    },
+    {
+     "key": "s19",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "drunk when he said it",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "had eaten or drunk",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "gets drunk",
+     "kind": "like",
+     "holds": "often",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "at night",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho"
+      }
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hernando navarro casero de corralrrubio"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es de los frayles de la sisla"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "q(ue) vino sin ser llamado"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de hedad de veynte e siete años"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "q(ue) se lla ma Juan portillo q(ue) es loro",
+     "claim": "H-ac4e4443f158"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "q(ue) anda por esta çibdad"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "dixo esa hodo e la calo el carajo hasta los cojones"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "todos se espantaron de oyrselo"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "como yva la proçision de santo domingo a n(uest)ra señora del enzina"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "q(ue) trayan a su hija santa maria delante"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "n(uest)ra señora santa maria su hija"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "eso dezis"
+    },
+    {
+     "key": "c13",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "pensava q(ue) era otra cosa"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "q(ue) no abia d(ic)ho tal cosa"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "por q(ue) no a confesado esta quaresma"
+    },
+    {
+     "key": "c16",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "q(ue) se confesase"
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "q(ue) el se confesari(a) a donde q(ui)siese"
+    },
+    {
+     "key": "c18",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "q(ue) no le abien de hazer xpiano por fuerça"
+    },
+    {
+     "key": "c19",
+     "saying": "w8",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "es vn gran d(e) borracho"
+    },
+    {
+     "key": "c20",
+     "saying": "w9",
+     "statement": "s18",
+     "stance": "questions",
+     "words": "si estava en su Juizio e seso natural"
+    },
+    {
+     "key": "c21",
+     "saying": "w10",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "q(ue) no estava borracho"
+    },
+    {
+     "key": "c22",
+     "saying": "w10",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "en su seso e Juizio natural"
+    },
+    {
+     "key": "c23",
+     "saying": "w10",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no avie almorzado ny bebido"
+    },
+    {
+     "key": "c24",
+     "saying": "w10",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "quando esta borracho es a la noche"
+    },
+    {
+     "key": "c25",
+     "saying": "w11",
+     "statement": "s22",
+     "stance": "questions",
+     "words": "preguntado de odio"
+    },
+    {
+     "key": "c26",
+     "saying": "w12",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "no se le tiene"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He speaks of a man who works and lodges near him, not of a slave with an owner",
+     "why_en": "«anda por esta çibdad e el d(ic)ho di(eg)o rruys sabe adonde se llega»",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w6",
+     "answer": "w7",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w10",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "ratificaciones-2-mayo-1548",
+   "passages": [
+    "T-ceb27cb4ca08",
+    "T-a01e725b86de",
+    "T-4b41d0ab5e0e",
+    "T-037c86b47e64",
+    "T-a8ae8952cdd3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The four confirm their words before two priests. Nothing is changed.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "asi leydo el d(ic)ho her(nan)do navarro dixo q(ue) es verdad",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bartolomé de Guadalupe",
+       "id": "P-d4ebb68d6309"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "asi leydo dixo q(ue) es verdad q(ue) este t(estig)o dixo el d(ic)ho",
+     "obtained": "examination"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Ruiz",
+       "id": "P-0a7cfb72c0a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "asi leydo el d(ic)ho di(eg)o rruys dixo q(ue) es verdad",
+     "obtained": "examination"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "asi leydo el d(ic)ho Juan ximenes dixo q(ue) es verdad",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "spoke against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ],
+     "object": "juan de portillo, and it is true"
+    },
+    {
+     "key": "s2",
+     "relation": "spoke against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Bartolomé de Guadalupe",
+     "subject_ids": [
+      "P-d4ebb68d6309"
+     ],
+     "object": "juan de portillo, and it is true"
+    },
+    {
+     "key": "s3",
+     "relation": "spoke against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "juan de portillo, and it is true"
+    },
+    {
+     "key": "s4",
+     "relation": "spoke against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ],
+     "object": "juan de portillo, and it is true"
+    },
+    {
+     "key": "s5",
+     "relation": "are present as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pedro de Molina, chaplain and Juanes de Abalibide",
+     "subject_ids": [
+      "P-557af4ebb560",
+      "P-d2dc858d583e"
+     ],
+     "object": "honest and religious persons",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honestas"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is at",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juanes de Abalibide",
+     "subject_ids": [
+      "P-d2dc858d583e"
+     ],
+     "object": "the hospital of the misericordia"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "q(ue) es verdad q(ue) este t(estig)o dixo el d(ic)ho"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "q(ue) es verdad q(ue) este t(estig)o dixo el d(ic)ho"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(ue) es verdad q(ue) este t(estig)o dixo el d(ic)ho"
+    },
+    {
+     "key": "c4",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "q(ue) es verdad q(ue) este t(estig)o dixo el d(ic)ho"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "presente[s] por personas honestas e rreligiosas"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Joanes de abalibide q(ue) esta en el ospital de la misericordia"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-diego-ruiz-16-abril-1548",
+   "passages": [
+    "T-78cac9b89e9a",
+    "T-4633f61e9664",
+    "T-9220eef17c3c",
+    "T-ce24dae83bca",
+    "T-61c42483eec4",
+    "T-4b8842042ddf",
+    "T-ff9d28f2adf4",
+    "T-28cf9cd437d6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A young man who works at the mill. He tells also where Juan went afterwards.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Ruiz",
+       "id": "P-0a7cfb72c0a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) el Jueves proximo pasado",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people"
+      }
+     ],
+     "words": "q(ue) dize(n) q(ue) es de portillo"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "all who were there"
+      }
+     ],
+     "words": "el d(ic)ho Juan ximenes dixo q(ue) llebaban en la d(ic)ha proçesion"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "all who were there"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) era mal d(ic)ho"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "all who were there"
+      }
+     ],
+     "words": "q(ue) es lo q(ue) dixe no dixe nada",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Ruiz",
+       "id": "P-0a7cfb72c0a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "e dixo q(ue) el d(ic)ho Juan de portillo es vn honbre rrehe cho"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "dize q(ue) a veynte e tres o quatro años"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Ruiz",
+       "id": "P-0a7cfb72c0a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "yten dixo q(ue) el d(ic)ho Juan de portillo esta por con fesar este año"
+    },
+    {
+     "key": "w9",
+     "inside": "w8",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "the others"
+      }
+     ],
+     "words": "si le abien de hazer xpiano por"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "Diego Ruiz",
+       "id": "P-0a7cfb72c0a2"
+      }
+     ],
+     "words": "preg(unta)do de odio"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Ruiz",
+       "id": "P-0a7cfb72c0a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se le tiene",
+     "obtained": "examination",
+     "answers": "w10"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "alcabón"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "23 years old"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "unmarried"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s6",
+     "relation": "lodges at",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "an eating-house in the mesón del lino"
+    },
+    {
+     "key": "s7",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "carajo"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "rebuked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "all who were there",
+     "object": "him"
+    },
+    {
+     "key": "s9",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "drunk when he said it",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "was sent away from",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the house that night",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "despidieron"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "works at",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "san bernardo, digging",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "cavar"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "portillo, near valladolid"
+    },
+    {
+     "key": "s13",
+     "relation": "go in procession with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "saint anne and the virgin"
+    },
+    {
+     "key": "s14",
+     "relation": "carry",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "the virgin in front on the way back"
+    },
+    {
+     "key": "s15",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the words",
+     "object": "ill said"
+    },
+    {
+     "key": "s16",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "anything"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "sturdy"
+    },
+    {
+     "key": "s18",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "23 or 24 years old"
+    },
+    {
+     "key": "s19",
+     "relation": "has confessed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "that lent"
+    },
+    {
+     "key": "s20",
+     "relation": "scolded",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the others",
+     "object": "him for it"
+    },
+    {
+     "key": "s21",
+     "relation": "is made",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a christian by force",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xpiano"
+      }
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "di(eg)o Ruys vezino de alcabon",
+     "claim": "H-35065f2c89b9"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de hedad de veynte e tres años"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es moço por casar"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "fuele encar gado el secreto"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Juan de portillo q(ue) es loro",
+     "claim": "H-9a0a32230f93"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "se llega en vn bodegon al meson del lino"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "dixo a esa hodo yo e le calo el carajo hasta los cojones"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "se lo repre hendieron todos"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no estava borracho por q(ue) no abien almorzado"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "aquella noche le despidieron de la d(ic)ha casa"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "agora esta en san bernaldo e anda a cavar"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "q(ue) dize(n) q(ue) es de portillo a çerca de vall(adol)id"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "llebaban en la d(ic)ha proçesion los de santo domingo a señora s(an)ta ana"
+    },
+    {
+     "key": "c14",
+     "saying": "w3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "a la buelta trayan a n(uest)ra señora delante"
+    },
+    {
+     "key": "c15",
+     "saying": "w4",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "q(ue) era mal d(ic)ho"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no dixe nada"
+    },
+    {
+     "key": "c17",
+     "saying": "w5",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "q(ue) estava borracho"
+    },
+    {
+     "key": "c18",
+     "saying": "w6",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "es vn honbre rrehe cho"
+    },
+    {
+     "key": "c19",
+     "saying": "w7",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "q(ue) a veynte e tres o quatro años",
+     "claim": "H-04d9ca201697"
+    },
+    {
+     "key": "c20",
+     "saying": "w8",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "esta por con fesar este año"
+    },
+    {
+     "key": "c21",
+     "saying": "w8",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "se lo rretrayan"
+    },
+    {
+     "key": "c22",
+     "saying": "w9",
+     "statement": "s21",
+     "stance": "questions",
+     "words": "si le abien de hazer xpiano por"
+    },
+    {
+     "key": "c23",
+     "saying": "w10",
+     "statement": "s22",
+     "stance": "questions",
+     "words": "preg(unta)do de odio"
+    },
+    {
+     "key": "c24",
+     "saying": "w11",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "no se le tiene"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w10",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-juan-ximenez-16-abril-1548",
+   "passages": [
+    "T-1569a656cf11",
+    "T-41cbdf1279a3",
+    "T-070472566b13",
+    "T-b32cbc11eb16",
+    "T-5163d731c30a",
+    "T-09f696c94568"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The master of the mill, who was telling of the procession. His version of the words is not that of the others.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) estando en el d(ic)ho molino de azeyte",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) dezia q(ue) era de portillo"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "le dixo q(ue) no era de çufri r"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      },
+      {
+       "role": "addressee",
+       "who": "all who were there"
+      }
+     ],
+     "words": "maravillome como no nos hun dimos aqui"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      }
+     ],
+     "words": "q(ue) dixe"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "el d(ic)ho hernando le dixo lo q(ue) avie d(ic)ho",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Hernando Navarro, steward",
+       "id": "P-134b608f3b0c"
+      }
+     ],
+     "words": "mentis",
+     "answers": "w6"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "vna noche le dixo este t(estig)o"
+    },
+    {
+     "key": "w9",
+     "inside": "w8",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) por q(ue) no confesaba"
+    },
+    {
+     "key": "w10",
+     "inside": "w8",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      }
+     ],
+     "words": "q(ue) no se avia de co(n)fesar con frayles de la casa",
+     "answers": "w9"
+    },
+    {
+     "key": "w11",
+     "inside": "w8",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) se fuese a san bernaldo o a toledo a confesar",
+     "answers": "w10"
+    },
+    {
+     "key": "w12",
+     "inside": "w8",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      }
+     ],
+     "words": "q(ue) q(ue) se les dava a ellos de su alma",
+     "answers": "w11"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "yten dixo q(ue) quando dixo las palabras"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      }
+     ],
+     "words": "preg(unta)do de odio"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se le tiene",
+     "obtained": "examination",
+     "answers": "w14"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ],
+     "object": "santo domingo"
+    },
+    {
+     "key": "s2",
+     "relation": "works at",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ],
+     "object": "an oil mill in corralrubio"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ],
+     "object": "56 years old"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s6",
+     "relation": "go in procession with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "saint anne and the virgin"
+    },
+    {
+     "key": "s7",
+     "relation": "carry",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "the virgin in front on the way back"
+    },
+    {
+     "key": "s8",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "carajo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "portillo"
+    },
+    {
+     "key": "s10",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "such words",
+     "object": "to be borne"
+    },
+    {
+     "key": "s11",
+     "relation": "wonders",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ],
+     "object": "that the ground did not swallow them"
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ],
+     "object": "lying",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "mentis"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "spoke to him about",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ],
+     "object": "confession, one night"
+    },
+    {
+     "key": "s14",
+     "relation": "has confessed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "that lent"
+    },
+    {
+     "key": "s15",
+     "relation": "can confess with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "some friars who are there",
+     "norm": "can"
+    },
+    {
+     "key": "s16",
+     "relation": "will confess with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the friars of the house"
+    },
+    {
+     "key": "s17",
+     "relation": "goes to confess at",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "san bernardo or toledo"
+    },
+    {
+     "key": "s18",
+     "relation": "care for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the friars",
+     "object": "his soul"
+    },
+    {
+     "key": "s19",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "drunk when he said it",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "had eaten",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "some migas"
+    },
+    {
+     "key": "s21",
+     "relation": "had had breakfast",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Ximénez, master of the mill",
+     "subject_ids": [
+      "P-99b35341bfad"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Juan ximenes vezino de santo domingo",
+     "claim": "H-effa2e23a1f9"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "q(ue) trabaja en vn molino de azeyte en corralrrubio"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de hedad de çinq(uen)ta e seys años"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "fuele e(n) cargado el secreto"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Juan de portillo loro",
+     "claim": "H-952b8dce2cfc"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "yban en pro çesion a ocho dias de mayo"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "a la buelta veni(a) delante n(uest)ra señora"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "dixo mas metale el carajo hasta los cojones e q(ue) lo dixo por n(uest)ra señora"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "q(ue) era de portillo"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no era de çufri r"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "maravillome como no nos hun dimos aqui"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "q(ue) dixe"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "le dixo lo q(ue) avie d(ic)ho"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "mentis"
+    },
+    {
+     "key": "c15",
+     "saying": "w7",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "mentis"
+    },
+    {
+     "key": "c16",
+     "saying": "w8",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "vna noche le dixo este t(estig)o q(ue) por q(ue) no confesaba"
+    },
+    {
+     "key": "c17",
+     "saying": "w9",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "por q(ue) no confesaba"
+    },
+    {
+     "key": "c18",
+     "saying": "w9",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "alli estaban vnos frayles q(ue) podia confesar con ellos"
+    },
+    {
+     "key": "c19",
+     "saying": "w10",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no se avia de co(n)fesar con frayles de la casa"
+    },
+    {
+     "key": "c20",
+     "saying": "w11",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "q(ue) se fuese a san bernaldo o a toledo a confesar"
+    },
+    {
+     "key": "c21",
+     "saying": "w12",
+     "statement": "s18",
+     "stance": "questions",
+     "words": "q(ue) q(ue) se les dava a ellos de su alma"
+    },
+    {
+     "key": "c22",
+     "saying": "w13",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "a la sazon no estava borracho"
+    },
+    {
+     "key": "c23",
+     "saying": "w13",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "cree q(ue) el d(ic)ho portillo avia comido vnas migas"
+    },
+    {
+     "key": "c24",
+     "saying": "w13",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "este t(estig)o no se avia desayunado"
+    },
+    {
+     "key": "c25",
+     "saying": "w14",
+     "statement": "s22",
+     "stance": "questions",
+     "words": "preg(unta)do de odio"
+    },
+    {
+     "key": "c26",
+     "saying": "w15",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "no se le tiene"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He will not have the friars for judges of his soul, when they are already masters of his work",
+     "why_en": "He says so himself on 3 May: «por q(ue) eran sus amos» (img 29)",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w6",
+     "answer": "w7",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w10",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w10",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w14",
+     "answer": "w15",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-bartolome-de-guadalupe-16-abril-1548",
+   "passages": [
+    "T-04c834c08a17",
+    "T-dcff23823077",
+    "T-c3c24f6faaf3",
+    "T-c0b0c0ab5074",
+    "T-b9b77fa9bfc6",
+    "T-902248be5450"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The boy who draws the water. He tells how Juan looks, and why he was sent away.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Alonso de León, notary",
+       "id": "P-ebc6efba3504"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bartolomé de Guadalupe",
+       "id": "P-d4ebb68d6309"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) hera este t(estig)o de hedad de xvij años",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "addressee",
+       "who": "all who were there"
+      }
+     ],
+     "words": "el d(ic)ho Juan ximenez conto alli"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "all who were there"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "le reprehendiero(n) dello diziendole q(ue) hera"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "all who were there"
+      }
+     ],
+     "words": "dezia q(ue) estaba borracho",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bartolomé de Guadalupe",
+       "id": "P-d4ebb68d6309"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) este t(estig)o libre y en buen sentido vido q(ue) andava",
+     "obtained": "examination"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bartolomé de Guadalupe",
+       "id": "P-d4ebb68d6309"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) las palabras torpes e suzias",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Bartolomé de Guadalupe",
+     "subject_ids": [
+      "P-d4ebb68d6309"
+     ],
+     "object": "the friars of La Sisla",
+     "object_ids": [
+      "C-af521003bf47"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Bartolomé de Guadalupe",
+     "subject_ids": [
+      "P-d4ebb68d6309"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Bartolomé de Guadalupe",
+     "subject_ids": [
+      "P-d4ebb68d6309"
+     ],
+     "object": "17 years old"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sturdy young man with a black beard"
+    },
+    {
+     "key": "s6",
+     "relation": "ground",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the olives",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "molia"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "Juan Ximénez, master of the mill",
+     "object_ids": [
+      "P-99b35341bfad"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "carajo"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "go in procession with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "saint anne and the virgin"
+    },
+    {
+     "key": "s10",
+     "relation": "carry",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the people of Alcabón and Santo Domingo",
+     "object": "the virgin in front on the way back"
+    },
+    {
+     "key": "s11",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the words",
+     "object": "ill said"
+    },
+    {
+     "key": "s12",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "drunk when he said it",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "what he had said"
+    },
+    {
+     "key": "s14",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "in his senses that morning"
+    },
+    {
+     "key": "s15",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "lying drunk on the ground the night before",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "barracho"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "had been to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "toledo, to shoe a mule"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "often",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a drinker",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "enbo rrachar"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the words of the virgin"
+    },
+    {
+     "key": "s19",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the words",
+     "object": "coarse and dirty",
+     "ideas": [
+      {
+       "idea": "dirty",
+       "word": "suzias"
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "is a groom of",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the friars of san bernardo",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "moço de espuelas"
+      }
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "was sent away from",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "corralrubio",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "despidi ero(n)"
+      }
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "quarrelled with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a friar"
+    },
+    {
+     "key": "s23",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Bartolomé de Guadalupe",
+     "subject_ids": [
+      "P-d4ebb68d6309"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "moço de los frayles de la sisla q(ue) sirve en el molino"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "tenga secreto deste su d(ic)ho"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de hedad de xvij años",
+     "claim": "H-03916ad2c73e"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "vn honbre loro q(ue) se llama Jua(n) de portillo",
+     "claim": "H-113623f53eef"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "es vn mançebo bar bi prieto rehecho"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "el qual molia el azeytuna"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "diego Ruiz v(ecin)o de alcabon q(ue) sirve al d(ic)ho Ju(an) ximenez"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "a essa hodo yo y le calo el carajo hasta los cojones"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "avia(n) hecho vna proçesyon a n(uest)ra s(eñor)a del enzina"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "a la venida e buelta traya(n) a n(uest)ra s(eñor)a delante"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "mal d(ic)ho"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "dezia q(ue) estaba borracho"
+    },
+    {
+     "key": "c13",
+     "saying": "w4",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no sabia lo q(ue) se avia d(ic)ho"
+    },
+    {
+     "key": "c14",
+     "saying": "w5",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "libre y en buen sentido vido q(ue) andava"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "le bido caydo en el suelo barracho"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "avia ydo de aca de toledo de he rrar un macho"
+    },
+    {
+     "key": "c17",
+     "saying": "w5",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "es honbre q(ue) se suele enbo rrachar"
+    },
+    {
+     "key": "c18",
+     "saying": "w6",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "las dixo por n(uest)ra s(eñor)a la v(ir)gen s(an)ta maria"
+    },
+    {
+     "key": "c19",
+     "saying": "w6",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "las palabras torpes e suzias"
+    },
+    {
+     "key": "c20",
+     "saying": "w6",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "sirve de moço de espuelas"
+    },
+    {
+     "key": "c21",
+     "saying": "w6",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "le despidi ero(n) de corralrruvio"
+    },
+    {
+     "key": "c22",
+     "saying": "w6",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "por q(ue) Riño con vn frayle"
+    },
+    {
+     "key": "c23",
+     "saying": "w6",
+     "statement": "s23",
+     "stance": "denies",
+     "words": "no le tiene enemistad"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "orden-de-prision-16-abril-1548",
+   "passages": [
+    "T-66a60bc699b1",
+    "T-71062e9778da",
+    "T-62f90d446ba7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The order of arrest. It calls him a freed slave, and gives no reason.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Cristóbal Maldonado, messenger",
+       "id": "P-8f12e3b151be"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "que dize q(ue) es de portillo Junto a vall(adol)id"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is arrested",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a freed slave",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "horro"
+      }
+     ],
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "relation": "has worked at",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the oil mill of corralrubio"
+    },
+    {
+     "key": "s4",
+     "relation": "is at",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "san bernardo"
+    },
+    {
+     "key": "s5",
+     "relation": "is taken",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "even in a church or a monastery",
+     "norm": "may"
+    },
+    {
+     "key": "s6",
+     "relation": "are seized",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "his goods"
+    },
+    {
+     "key": "s7",
+     "relation": "hands over",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "whoever keeps the goods",
+     "object": "them without leave",
+     "norm": "banned"
+    },
+    {
+     "key": "s8",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "portillo, near valladolid"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "q(ue) prendais el cuerpo de Juan de portillo"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Juan de portillo esclavo horro",
+     "claim": "H-7b7a9000a03b"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ha trabajado hasta [a]hora en el molino de azeite"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "E ahora esta en san bernaldo"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "aunque sea en igl(es)ia o moneste(ri)o"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "le secrestad sus bienes qualesquier q(ue) sean"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "no acudan con ellos a persona alguna sin n(uest)ra liç(enci)a"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "que dize q(ue) es de portillo Junto a vall(adol)id"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What he is arrested for",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "primera-audiencia-17-abril-1548",
+   "passages": [
+    "T-250e5658a5c9",
+    "T-bd50dfb2e7a6",
+    "T-c3a222bf2caa",
+    "T-f32e4f1de41e",
+    "T-c6e1399032c5",
+    "T-cef1571ddb80",
+    "T-bcf6366e2f73",
+    "T-aa980a6df524",
+    "T-073fd8cf070c",
+    "T-a1b46df34efd",
+    "T-7d5aba2b2525",
+    "T-a26df5477e59",
+    "T-00ba7bdf712c",
+    "T-3c8428270bc7",
+    "T-cdb227285819",
+    "T-e96707c81b4d",
+    "T-c656223a2d86"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He tells who he is. This is where he denies having been a slave.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) se llama Juan de portillo",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) es de hedad de veynte e quatro años",
+     "obtained": "examination"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "preguntado si sus padres si eran xpianos viejos"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) su padre era labrador xpiano viejo",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "si sabe o presume la cabsa"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no lo sabe ni lo puede sentir",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "fuele d(ic)ho q(ue) a este santo ofiçio se traen p(re)sas las personas"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) vn moço de los frayles de la sisla",
+     "obtained": "examination"
+    },
+    {
+     "key": "w9",
+     "inside": "w8",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Borox",
+       "id": "P-101d7dc86367"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "le dixo a este declarante q(ue) avia d(ic)ho"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) diga q(ue) es lo q(ue) el d(ic)ho borox le dixo"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se lo declaro",
+     "obtained": "examination",
+     "answers": "w10"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) de aqui a mañana piense"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "brought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cristóbal Maldonado, messenger",
+     "subject_ids": [
+      "P-8f12e3b151be"
+     ],
+     "object": "him in that day"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "portillo, near valladolid"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a slave",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabo",
+       "against": false
+      }
+     ],
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "free",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "horro"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Francisco Manso, his father",
+     "subject_ids": [
+      "P-7faf4074a970"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Francisco Manso, his father",
+     "subject_ids": [
+      "P-7faf4074a970"
+     ],
+     "object": "a farmer"
+    },
+    {
+     "key": "s8",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Mari Mansa, his mother",
+     "subject_ids": [
+      "P-911818c67d62"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Mari Mansa, his mother",
+     "subject_ids": [
+      "P-911818c67d62"
+     ],
+     "object": "lora",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Mari Mansa, his mother",
+     "subject_ids": [
+      "P-911818c67d62"
+     ],
+     "object": "a slave",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclaba",
+       "against": false
+      }
+     ],
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s11",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco Manso, his father and Mari Mansa, his mother",
+     "subject_ids": [
+      "P-7faf4074a970",
+      "P-911818c67d62"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "24, on the next saint john years old"
+    },
+    {
+     "key": "s13",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco Manso, his father and Mari Mansa, his mother",
+     "subject_ids": [
+      "P-7faf4074a970",
+      "P-911818c67d62"
+     ],
+     "object": "old christians",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "xpianos viejos"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Francisco Manso, his father and Mari Mansa, his mother",
+     "subject_ids": [
+      "P-7faf4074a970",
+      "P-911818c67d62"
+     ],
+     "object": "of a stock of jews",
+     "object_group": "REL.CONVERSO"
+    },
+    {
+     "key": "s15",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Francisco Manso, his father and Mari Mansa, his mother",
+     "subject_ids": [
+      "P-7faf4074a970",
+      "P-911818c67d62"
+     ],
+     "object": "of a stock of moors",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Francisco Manso, his father",
+     "subject_ids": [
+      "P-7faf4074a970"
+     ],
+     "object": "an old christian",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "xpiano viejo"
+      }
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Mari Mansa, his mother",
+     "subject_ids": [
+      "P-911818c67d62"
+     ],
+     "object": "of a stock of moors",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s18",
+     "relation": "comes from",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Mari Mansa, his mother",
+     "subject_ids": [
+      "P-911818c67d62"
+     ],
+     "object": "a stock of slaves",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclabos"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "crosses himself",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the hail mary"
+    },
+    {
+     "key": "s21",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the creed well"
+    },
+    {
+     "key": "s22",
+     "relation": "makes mistakes in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the our father, the creed and the salve"
+    },
+    {
+     "key": "s23",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "why he is called"
+    },
+    {
+     "key": "s24",
+     "relation": "are arrested by the holy office when",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "people",
+     "object": "there is information against them"
+    },
+    {
+     "key": "s25",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s26",
+     "relation": "is treated",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "with mercy"
+    },
+    {
+     "key": "s27",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Borox",
+     "subject_ids": [
+      "P-101d7dc86367"
+     ],
+     "object": "the friars of La Sisla",
+     "object_ids": [
+      "C-af521003bf47"
+     ]
+    },
+    {
+     "key": "s28",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "something against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "contra n(uest)ra señora"
+      }
+     ]
+    },
+    {
+     "key": "s29",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Borox",
+     "subject_ids": [
+      "P-101d7dc86367"
+     ],
+     "object": "him what it was"
+    },
+    {
+     "key": "s30",
+     "relation": "thinks about",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "what he said"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "traxo oy p(re)so xp(ist)oval maldonado"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de portillo quatro leguas de vall(adol)id"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "avn q(ue) esta loro",
+     "claim": "H-da0157e25896"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no a sido esclabo",
+     "claim": "H-9745becb7737"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sino horro"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "es hijo de fr(ancis)co manso",
+     "claim": "H-c37c385d58fe"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "era labrador"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "su madre se llamaba mari mansa",
+     "claim": "H-b7b31d69ec6b"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "q(ue) era lora",
+     "claim": "H-20ac9fca57b7"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no fue esclaba",
+     "claim": "H-2af9dc4991b5"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "defuntos",
+     "claim": "H-9308d8f9b9f9"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "veynte e quatro años e los conplira por san Juan",
+     "claim": "H-8173d65fa699"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "questions",
+     "words": "si eran xpianos viejos"
+    },
+    {
+     "key": "c14",
+     "saying": "w3",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "de casta de Judios"
+    },
+    {
+     "key": "c15",
+     "saying": "w3",
+     "statement": "s15",
+     "stance": "questions",
+     "words": "de casta de Judios o de moros"
+    },
+    {
+     "key": "c16",
+     "saying": "w4",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "su padre era labrador xpiano viejo"
+    },
+    {
+     "key": "c17",
+     "saying": "w4",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "su madre veni(a) de casta de moros",
+     "claim": "H-c38667291459"
+    },
+    {
+     "key": "c18",
+     "saying": "w4",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "de casta de moros e esclabos"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "signose e santiguose"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "dixo el ave m(ari)a"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "q(ue) el credo no le sabe bien"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "herro hartas cosas e herro parte de la salve"
+    },
+    {
+     "key": "c23",
+     "saying": "w5",
+     "statement": "s23",
+     "stance": "questions",
+     "words": "si sabe o presume la cabsa"
+    },
+    {
+     "key": "c24",
+     "saying": "w6",
+     "statement": "s23",
+     "stance": "denies",
+     "words": "no lo sabe ni lo puede sentir"
+    },
+    {
+     "key": "c25",
+     "saying": "w7",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "se traen p(re)sas las personas por q(ue) ay ynformaçion"
+    },
+    {
+     "key": "c26",
+     "saying": "w7",
+     "statement": "s25",
+     "stance": "calls_for",
+     "words": "q(ue) el piense bien en lo q(ue) oviere hecho o d(ic)ho"
+    },
+    {
+     "key": "c27",
+     "saying": "w7",
+     "statement": "s26",
+     "stance": "conditional",
+     "words": "avra lugar de se vsar con el de misericordia"
+    },
+    {
+     "key": "c28",
+     "saying": "w8",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "vn moço de los frayles de la sisla"
+    },
+    {
+     "key": "c29",
+     "saying": "w9",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "avia d(ic)ho este declar(ant)e çierta cosa contra n(uest)ra señora"
+    },
+    {
+     "key": "c30",
+     "saying": "w10",
+     "statement": "s29",
+     "stance": "questions",
+     "words": "q(ue) es lo q(ue) el d(ic)ho borox le dixo"
+    },
+    {
+     "key": "c31",
+     "saying": "w11",
+     "statement": "s29",
+     "stance": "denies",
+     "words": "no se lo declaro"
+    },
+    {
+     "key": "c32",
+     "saying": "w12",
+     "statement": "s30",
+     "stance": "calls_for",
+     "words": "piense q(ue) es lo q(ue) dixo"
+    },
+    {
+     "key": "c33",
+     "saying": "w12",
+     "statement": "s26",
+     "stance": "conditional",
+     "words": "avra lugar de se vsar con el de piedad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w8",
+     "says_en": "He knows more than he says a moment before: he has been told of words against the Virgin",
+     "why_en": "«no lo sabe ni lo puede sentir» (img 14), and after the warning he names Borox (img 15)",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "The «avn q(ue)» shows what a loro was taken for: he has to say that the colour does not make him a slave",
+     "why_en": "avn q(ue) esta loro no a sido esclabo sino horro",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Which forebears of his mother were slaves, and whose",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w10",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "audiencia-26-abril-1548",
+   "passages": [
+    "T-b401e4d2e485",
+    "T-3baf8dcc212d",
+    "T-8466b4370efa",
+    "T-debb9de3ddd3",
+    "T-aba1b30b175a",
+    "T-55d433f5a848"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He pleads forgetfulness and drink.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "vea sy se a acordado de dezir e confesar alguna cosa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se a podido acordar de cosa ninguna",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) no es buena escusa dezir q(ue) se enborra chaba",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) si tiene dezir lo q(ue) nunca dixo",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se acuerda"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "fue amonestado q(ue) todabia piense"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "having said it"
+    },
+    {
+     "key": "s2",
+     "relation": "got drunk",
+     "kind": "like",
+     "holds": "often",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "every day",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "enborrachaba"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "drink",
+     "object": "a good excuse"
+    },
+    {
+     "key": "s4",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s5",
+     "relation": "must say",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "what he never said",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "sy se a acordado"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no se a podido acordar de cosa ninguna"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cada dia se enborrachaba este declar(ant)e"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no es buena escusa"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "q(ue) la diga por q(ue) asi conbiene"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "si tiene dezir lo q(ue) nunca dixo"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "lo q(ue) nunca dixo"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "dixo q(ue) no se acuerda"
+    },
+    {
+     "key": "c9",
+     "saying": "w6",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "piense en dezir la verdad"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "audiencia-27-abril-1548",
+   "passages": [
+    "T-9823df8a15c5",
+    "T-02c3411eee13",
+    "T-b7eccbc9a9c7",
+    "T-7290bee6fb0d",
+    "T-0f2ec33540b7",
+    "T-aca53ff83665",
+    "T-076ac863eab6",
+    "T-652300da1032",
+    "T-260e833fbdf8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The inquisitor says the words to him one by one.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "si se a acordado de confesar alguna cosa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se acuerda q(ue) le lean la acusaçion",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "si sabe q(ue) alguna persona hablando de señora santa ana"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se acuerda de tal cosa",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "preguntado si lo a d(ic)ho este declar(ant)e"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no lo a d(ic)ho",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "fuele d(ic)ho q(ue) en este santo ofiçio ay ynformaçion",
+     "answers": "w6"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) en verdad q(ue) no se acuerda",
+     "answers": "w7"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "having said it"
+    },
+    {
+     "key": "s2",
+     "relation": "hears",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the accusation"
+    },
+    {
+     "key": "s3",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "somebody",
+     "object": "those words"
+    },
+    {
+     "key": "s4",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin"
+    },
+    {
+     "key": "s5",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s6",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "out of his senses"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si se a acordado"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "dixo q(ue) no se acuerda"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "q(ue) le lean la acusaçion"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "dixese a esa hago yo tal cosa"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no se acuerda de tal cosa"
+    },
+    {
+     "key": "c6",
+     "saying": "w5",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si lo a d(ic)ho este declar(ant)e"
+    },
+    {
+     "key": "c7",
+     "saying": "w6",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "q(ue) no lo a d(ic)ho"
+    },
+    {
+     "key": "c8",
+     "saying": "w7",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "este declar(ant)e dixo las d(ic)has palabras"
+    },
+    {
+     "key": "c9",
+     "saying": "w7",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "q(ue) diga la verdad"
+    },
+    {
+     "key": "c10",
+     "saying": "w8",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no se acuerda de dezir tal cosa como esa"
+    },
+    {
+     "key": "c11",
+     "saying": "w8",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "si lo dixo q(ue) no debiera de star en su seso"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w6",
+     "answer": "w7",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "acusacion-del-fiscal-27-abril-1548",
+   "passages": [
+    "T-fe2fa9a733f0",
+    "T-38a8454748f4",
+    "T-b4701f461c26",
+    "T-b47cda15b306",
+    "T-5202ae95b7a8",
+    "T-28ed66eccb97",
+    "T-df274181f349",
+    "T-ca0b7c490bca",
+    "T-2a1a740c7eb2",
+    "T-e32b3073cbbc",
+    "T-a60320379258",
+    "T-96b6f271bba9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The prosecutor turns a coarse word into a denial of the faith.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro Ortiz, prosecutor",
+       "id": "P-162f66532d13"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a slave",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclauo"
+      }
+     ],
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "mulato",
+     "object_group": "ORI.MULATO"
+    },
+    {
+     "key": "s4",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "portillo"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "an heretic",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "hereje"
+      }
+     ],
+     "object_group": "REL.HERETIC"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "suspect of heresy",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "sospechoso"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "enjoyed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the privileges of catholics"
+    },
+    {
+     "key": "s8",
+     "relation": "believes in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the virginity of our lady"
+    },
+    {
+     "key": "s9",
+     "relation": "thinks that",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "our lady was a carnal woman"
+    },
+    {
+     "key": "s10",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "desverguença"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "hides",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "other crimes"
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a perjurer",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "p(er)Jurado"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "believes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "like an infidel, that an oath does not bind",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Infiel"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "all his goods"
+    },
+    {
+     "key": "s15",
+     "relation": "is handed to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the secular arm"
+    },
+    {
+     "key": "s16",
+     "relation": "are barred from",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "his descendants",
+     "object": "offices and benefices"
+    },
+    {
+     "key": "s17",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the whole truth"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ju(an) de portillo esclauo loro mulato"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esclauo loro mulato"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esclauo loro mulato"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "natural de portillo"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por hereje apostata de n(uest)ra s(an)ta fe catholica"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "a lo menos muy sospechoso de ello"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "gozando de los p(ri)uilegios libertades y exempçiones q(ue) los catholicos"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no creyendo s(er) vir gen ante del parto y en el parto y despues del parto"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "pensando q(ue) era muger corrupta y carnal"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "dixo con gran desverguença y desacato de n(uest)ra s(eñor)a a esa hodo yo"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "calla y encubre sabia y maliçiosa mente"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "se a p(er)Jurado en Juyzio"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "creyendo como Infiel q(ue) no liga ni obliga su guarda"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "todos sus bienes hazienda"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "Re laxandole la p(er)sona a la Justiçia o braço seglar"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "su posteridad y desçendençia ser priva da e ynhabilitada"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "nifieste la v(er)dad e yntinçion que tubo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "A joke about a procession is read as a doctrine on the virginity of Mary",
+     "why_en": "«no creyendo s(er) vir gen ante del parto»: no witness said that he spoke of it",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "respuesta-y-curador-27-abril-1548",
+   "passages": [
+    "T-8105ed43356d",
+    "T-796c24400c8f",
+    "T-7941f2580f5f",
+    "T-936445ade528",
+    "T-bd7dc005b9ed",
+    "T-59e3ccf8a3b6",
+    "T-dd0c3ad52756",
+    "T-190ecfbe502f",
+    "T-6d0b92ff7bad",
+    "T-5bad72793afb",
+    "T-b3b6cb57d8a3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He denies. He is given a lawyer and a guardian, because he is under twenty-five.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) no se acuerda aver d(ic)ho tales pala bras",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "dixo q(ue) pues esta negativo q(ue) tiene ne çesidad de letrado"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no conosçe letrado ninguno",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "dixo q(ue) por quando dize q(ue) es mayor de catorze años"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "nombro por su curador a b(achille)r cabe llo",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "bachiller Cabello, alcaide",
+       "id": "P-d9b40ee346c8"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "prometio q(ue) des te ofiçio de curador"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "having said it"
+    },
+    {
+     "key": "s2",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin"
+    },
+    {
+     "key": "s3",
+     "relation": "needs",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a lawyer"
+    },
+    {
+     "key": "s4",
+     "relation": "names",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a lawyer"
+    },
+    {
+     "key": "s5",
+     "relation": "knows",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "any lawyer"
+    },
+    {
+     "key": "s6",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Diego Rodríguez, lawyer",
+     "subject_ids": [
+      "P-e6024ef03124"
+     ],
+     "object": "the next day"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "over fourteen and under twenty-five"
+    },
+    {
+     "key": "s8",
+     "relation": "needs",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a guardian"
+    },
+    {
+     "key": "s9",
+     "relation": "is the guardian of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "bachiller Cabello, alcaide",
+     "subject_ids": [
+      "P-d9b40ee346c8"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "will help",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "bachiller Cabello, alcaide",
+     "subject_ids": [
+      "P-d9b40ee346c8"
+     ],
+     "object": "him in the case, with a lawyer"
+    },
+    {
+     "key": "s11",
+     "relation": "will leave",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "bachiller Cabello, alcaide",
+     "subject_ids": [
+      "P-d9b40ee346c8"
+     ],
+     "object": "him undefended"
+    },
+    {
+     "key": "s12",
+     "relation": "stands surety for",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Diego Carranca",
+     "subject_ids": [
+      "P-0ef62aba0b1e"
+     ],
+     "object": "bachiller Cabello, alcaide",
+     "object_ids": [
+      "P-d9b40ee346c8"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "bachiller Cabello, alcaide",
+     "subject_ids": [
+      "P-d9b40ee346c8"
+     ],
+     "object": "alcaide of the perpetual prison"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no se acuerda aver d(ic)ho tales pala bras"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "nego la d(ic)ha acusaçion"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tiene ne çesidad de letrado"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "q(ue) le nombre"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no conosçe letrado ninguno"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "mando llamar al dotor di(eg)o R(odrigue)s para mañana"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "mayor de catorze años e menor de veynte e çinco"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "tiene neçesidad de ser proveydo de vn curador"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "nombro por su curador a b(achille)r cabe llo"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le ayudara en esta cabsa con consejo de letrado"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no le dexara yndefenso"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "dio por su fiador a di(eg)o carranca"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "all(ca)ide de la carçel perpetua",
+     "claim": "H-bd98bf9aff67"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The guardian who is to defend him is one of the gaolers of the same court",
+     "why_en": "«b(achille)r cabe llo all(ca)ide de la carçel perpetua q(ue) presente esta»: he names the one who is standing there",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "contestacion-y-prueba-abril-1548",
+   "passages": [
+    "T-b2757c629c09",
+    "T-4fdfae6b43d7",
+    "T-b217beadafc8",
+    "T-9820b759fcac",
+    "T-2f433516d466"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He denies again, now with his lawyer, and professes the faith. The case goes to proof.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) negaba e ne go lo contenido e(n) la d(ic)ha acusaçion"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Ortiz, prosecutor",
+       "id": "P-162f66532d13"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) negando todo lo per Judiçial"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) debia de resçibir e res çibia a amas las d(ic)has partes"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin"
+    },
+    {
+     "key": "s2",
+     "relation": "believes",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "what the church holds",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "madre santa yglesia"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "believes in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the virginity of our lady"
+    },
+    {
+     "key": "s4",
+     "relation": "is declared",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "free of the accusation"
+    },
+    {
+     "key": "s5",
+     "relation": "is received to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case",
+     "object": "proof"
+    },
+    {
+     "key": "s6",
+     "relation": "are heard again and confirmed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the witnesses"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the term of proof",
+     "object": "nine days"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "negaba e ne go lo contenido e(n) la d(ic)ha acusaçion"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "q(ue) el a creydo e cree lo q(ue) cree e tiene la madre santa yglesia"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la virginidad de n(uest)ra señora como vno de los articulos prinçipales"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "pidio ser dado por libre"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "pidio ser resçibido a la prueba neçesaria"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "mande llamar e examinar los contestes e rratificallos"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "res çibia a amas las d(ic)has partes conjuntamente a la prueba"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "con ter(mi)no de nueve dias"
+    }
+   ]
+  },
+  {
+   "key": "publicacion-de-testigos-3-mayo-1548",
+   "passages": [
+    "T-2895ac80e9d8",
+    "T-f6e3ef4cae85",
+    "T-bb3302d729d0",
+    "T-5fc95f3d28f6",
+    "T-07c92cb74a39",
+    "T-befb92b0b417",
+    "T-d04fdf0e55fa",
+    "T-93ac4f049c0e",
+    "T-33128a694190",
+    "T-e23df0fe4da3",
+    "T-8766ec90ca7b",
+    "T-f60c0b0a127f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The witnesses are read to him without names, places or days.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "witness 1, unnamed"
+      }
+     ],
+     "words": "vn t(estig)o Jurado en forma de d(e)r(ech)o"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) pensava q(ue) era otra cosa"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) el se confesaria adonde quisiese"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "witness 2, unnamed"
+      }
+     ],
+     "words": "ii otro t(estig)o Jurado"
+    },
+    {
+     "key": "w5",
+     "inside": "w4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) es lo q(ue) dixe no dixe nada"
+    },
+    {
+     "key": "w6",
+     "inside": "w4",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "si le avien de hazer xpiano por fuerça"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "witness 3, unnamed"
+      }
+     ],
+     "words": "iii otro t(estig)o Jurado e rratificado"
+    },
+    {
+     "key": "w8",
+     "inside": "w7",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "el d(ic)ho Juan de portillo dixo mentis"
+    },
+    {
+     "key": "w9",
+     "inside": "w7",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) q(ue) se les dava a ellos de su alma"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "witness 4, unnamed"
+      }
+     ],
+     "words": "iiij(o) otro t(estig)o Jurado e rratificado"
+    },
+    {
+     "key": "w11",
+     "inside": "w10",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "dezia q(ue) esta ba borracho"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "loro",
+     "object_group": "ORI.LORO"
+    },
+    {
+     "key": "s2",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "carajo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "drunk when he said it",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "were aghast at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "all who were there",
+     "object": "it"
+    },
+    {
+     "key": "s5",
+     "relation": "has confessed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "that lent"
+    },
+    {
+     "key": "s6",
+     "relation": "is made",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a christian by force",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xpiano",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "anything"
+    },
+    {
+     "key": "s8",
+     "relation": "had eaten",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "some migas"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "like",
+     "holds": "once",
+     "subject": "a certain person",
+     "object": "lying",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "mentis"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "care for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the friars",
+     "object": "his soul"
+    },
+    {
+     "key": "s11",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "in his senses that morning"
+    },
+    {
+     "key": "s12",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "drunk the night before",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the words of the virgin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vn Juan de portillo loro"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dixo el d(ic)ho Juan de portillo esa hodo"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no estaba borracho sino en su seso"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se espanta ron de oyrselo"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no avie confesado la quaresma p(ro)xima pasada"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "q(ue) no avie d(ic)ho tal cosa"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "q(ue) no le avien de hazer xpiano por fuerça"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Juan de portillo q(ue) es loro",
+     "claim": "H-9a0a32230f93"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dixo a esa hodo yo y le calo el carajo"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no estava borracho el d(ic)ho Juan de portillo"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "esta por confesar este año"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no dixe nada"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(ue) estava borracho"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "si le avien de hazer xpiano por fuerça"
+    },
+    {
+     "key": "c15",
+     "saying": "w7",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vn Juan de portillo loro"
+    },
+    {
+     "key": "c16",
+     "saying": "w7",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dixo mas metalle el carajo hasta los cojones"
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "a la sazon no estaba borracho"
+    },
+    {
+     "key": "c18",
+     "saying": "w7",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "cree q(ue) el d(ic)ho portillo avia comido vnas migas"
+    },
+    {
+     "key": "c19",
+     "saying": "w8",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "dixo mentis"
+    },
+    {
+     "key": "c20",
+     "saying": "w9",
+     "statement": "s10",
+     "stance": "questions",
+     "words": "q(ue) q(ue) se les dava a ellos de su alma"
+    },
+    {
+     "key": "c21",
+     "saying": "w10",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vn honbre loro q(ue) se llama Juan de portillo",
+     "claim": "H-113623f53eef"
+    },
+    {
+     "key": "c22",
+     "saying": "w10",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a esa hodo yo e le calo el carajo"
+    },
+    {
+     "key": "c23",
+     "saying": "w10",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "libre e en buen sentido andava"
+    },
+    {
+     "key": "c24",
+     "saying": "w10",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la noche antes avia estado borracho"
+    },
+    {
+     "key": "c25",
+     "saying": "w10",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "las dixo por n(uest)ra señora la virge(n) santa maria"
+    },
+    {
+     "key": "c26",
+     "saying": "w11",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dezia q(ue) esta ba borracho"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He could not be told of the quarrel with a friar, nor of the lodging: the tribunal left them out",
+     "why_en": "Bartolomé de Guadalupe tells of the quarrel (img 11), and the publication does not (img 28)",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "respuestas-a-los-testigos-3-mayo-1548",
+   "passages": [
+    "T-4c6d281be4ab",
+    "T-a195381e95eb",
+    "T-4a18695690b6",
+    "T-723d7692d8be",
+    "T-24837ed69f8e",
+    "T-1debc5c142d4",
+    "T-1a963619c9aa",
+    "T-bb0d2f32945c",
+    "T-c3f85f9f2ea4",
+    "T-023194353d50"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He answers head by head. He owns to what is no blasphemy.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "siendole leydo dixo q(ue) no se acuerda",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "la quaresma proxima pasada no co(n)feso este declar(ant)e",
+     "obtained": "examination"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) a esos t(estig)os q(ue) los desecha",
+     "obtained": "examination"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) no se a con fesado hasta bolver a su lugar",
+     "obtained": "examination"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) desecha a esos t(estig)os e la guarda e a hernando",
+     "obtained": "examination"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "es verdad q(ue) este declar(ant)e dixo",
+     "obtained": "examination"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "no a comido migas en corralrrubio",
+     "obtained": "examination"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "no dira q(ue) lo dixo",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "having said it"
+    },
+    {
+     "key": "s2",
+     "relation": "has confessed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "that lent"
+    },
+    {
+     "key": "s3",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the witnesses",
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "has confessed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "since, before going back to his village"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Hernando Navarro, steward",
+     "subject_ids": [
+      "P-134b608f3b0c"
+     ],
+     "object": "a witness that he accepts"
+    },
+    {
+     "key": "s6",
+     "relation": "will confess with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the friars of the house"
+    },
+    {
+     "key": "s7",
+     "relation": "are the masters of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the friars of La Sisla",
+     "subject_ids": [
+      "C-af521003bf47"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s6",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s8",
+     "relation": "had eaten",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "some migas"
+    },
+    {
+     "key": "s9",
+     "relation": "will say",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "that he said it"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "q(ue) no se acuerda e si lo dixo q(ue) no se le puede acordar"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "la quaresma proxima pasada no co(n)feso"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le querian mal"
+    },
+    {
+     "key": "c4",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no se a con fesado hasta bolver a su lugar"
+    },
+    {
+     "key": "c5",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "desecha a esos t(estig)os e la guarda e a hernando"
+    },
+    {
+     "key": "c6",
+     "saying": "w6",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no queria confesar con los frayles de la sisla"
+    },
+    {
+     "key": "c7",
+     "saying": "w6",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por q(ue) eran sus amos"
+    },
+    {
+     "key": "c8",
+     "saying": "w6",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no queria confesar con los frayles de la sisla por q(ue) eran sus amos"
+    },
+    {
+     "key": "c9",
+     "saying": "w7",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no a comido migas en corralrrubio"
+    },
+    {
+     "key": "c10",
+     "saying": "w8",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no dira q(ue) lo dixo"
+    },
+    {
+     "key": "c11",
+     "saying": "w8",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "si lo dixo no se puede acordar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "«amos» is said here of an employer, not of an owner: he has denied being a slave",
+     "why_en": "He could leave, and was sent away and owed wages (img 8, 29)",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What was struck out after «avn q(ue) le valga çien»",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "letrado-y-tachas-3-mayo-1548",
+   "passages": [
+    "T-a83c833cf52c",
+    "T-d82ad525e8b6",
+    "T-46ce131513e7",
+    "T-7e902225bfcd",
+    "T-31341eafa227"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "His own lawyer tells him to confess. He will not, and gives his reasons against the witnesses.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Rodríguez, lawyer",
+       "id": "P-e6024ef03124"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) co(n)fiese la verdad e demande a dios perdon"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Diego Rodríguez, lawyer",
+       "id": "P-e6024ef03124"
+      }
+     ],
+     "words": "dixo q(ue) no se acuerda aver d(ic)ho tal cosa",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Diego Rodríguez, lawyer",
+       "id": "P-e6024ef03124"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "q(ue) mirase a q(ue) t(estig)os q(ue)ria tachar",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) tacha a Juan ximenes maestro del molino",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "w4",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Ximénez, master of the mill",
+       "id": "P-99b35341bfad"
+      },
+      {
+       "role": "speaker",
+       "who": "Diego Ruiz",
+       "id": "P-0a7cfb72c0a2"
+      },
+      {
+       "role": "speaker",
+       "who": "Juan Moreno",
+       "id": "P-f16224d1bb10"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Damián",
+       "id": "P-b1e96bae3a75"
+      }
+     ],
+     "words": "dezian a fray damian q(ue) no le p(a)gase"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "dixo q(ue) se afir ma en lo q(ue) tiene d(ic)ho"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s2",
+     "relation": "asks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "god for pardon and the judges for a penance"
+    },
+    {
+     "key": "s3",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "having said it"
+    },
+    {
+     "key": "s4",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "reasons to reject the witnesses"
+    },
+    {
+     "key": "s5",
+     "relation": "hates",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Ximénez, master of the mill and Diego Ruiz and Juan Moreno",
+     "subject_ids": [
+      "P-99b35341bfad",
+      "P-0a7cfb72c0a2",
+      "P-f16224d1bb10"
+     ],
+     "object": "juan de portillo",
+     "object_ids": [
+      "P-0922d0b3b1d1"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "would not let",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Ximénez, master of the mill and Diego Ruiz and Juan Moreno",
+     "subject_ids": [
+      "P-99b35341bfad",
+      "P-0a7cfb72c0a2",
+      "P-f16224d1bb10"
+     ],
+     "object": "him leave the mill"
+    },
+    {
+     "key": "s7",
+     "relation": "wanted to leave",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the mill"
+    },
+    {
+     "key": "s8",
+     "relation": "is a nephew of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Diego Ruiz",
+     "subject_ids": [
+      "P-0a7cfb72c0a2"
+     ],
+     "object": "Juan Ximénez, master of the mill",
+     "object_ids": [
+      "P-99b35341bfad"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "are heard",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Borox and Hernando Navarro, steward",
+     "subject_ids": [
+      "P-101d7dc86367",
+      "P-134b608f3b0c"
+     ],
+     "object": "in his favour"
+    },
+    {
+     "key": "s10",
+     "relation": "needs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the term of proof"
+    },
+    {
+     "key": "s11",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "fray Damián",
+     "subject_ids": [
+      "P-b1e96bae3a75"
+     ],
+     "object": "him",
+     "norm": "banned"
+    },
+    {
+     "key": "s12",
+     "relation": "stands by",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "what he has said"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "q(ue) co(n)fiese la verdad"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "demande a dios perdon e a sus m(ercede)s peniten çia"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no se acuerda aver d(ic)ho tal cosa"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "les pusiese tachas conclu yentes"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le querian mal"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "no le dexaban yr"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "se q(ue)ria yr del molino"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "di(eg)o su sobrino"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "nombra por t(estig)os a borox e a h(ernan)do"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "Renunçiaba el termino probatorio"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "q(ue) no le p(a)gase"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "se afir ma en lo q(ue) tiene d(ic)ho"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w4",
+     "what_en": "Whether Borox and Hernando were heard for him",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "voto-4-mayo-1548",
+   "passages": [
+    "T-429b444887bd",
+    "T-33381f224fad",
+    "T-6ce48cb612fb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "All six vote the same. They order that the words be hushed.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "speaker",
+       "who": "Blas Ortiz, vicar general",
+       "id": "P-3e2c1e81d92b"
+      },
+      {
+       "role": "speaker",
+       "who": "fray Diego de Alcántara",
+       "id": "P-07cbfe42deac"
+      },
+      {
+       "role": "speaker",
+       "who": "fray Tomás de Pedroche",
+       "id": "P-e5ba7f4db61d"
+      },
+      {
+       "role": "speaker",
+       "who": "Francisco Gutiérrez, jurist",
+       "id": "P-4896a639f0df"
+      },
+      {
+       "role": "speaker",
+       "who": "Juan de Segovia, jurist",
+       "id": "P-a905a598294f"
+      }
+     ],
+     "words": "dixeron q(ue) su voto e paresçer es"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licenciado Valtodano, inquisitor",
+       "id": "P-a7ae5e166414"
+      }
+     ],
+     "words": "se co(n)formo co(n) lo q(ue) esta votado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "stands at the auto with",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a gag, a rope and a coroza"
+    },
+    {
+     "key": "s2",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "two hundred lashes"
+    },
+    {
+     "key": "s3",
+     "relation": "is banished from",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "toledo and its district, for five years",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "desterrado"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is told",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the blasphemy",
+     "object": "in the sentence",
+     "norm": "banned"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the blasphemy",
+     "object": "most ugly"
+    },
+    {
+     "key": "s6",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a sexual blasphemy against the virgin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "blasfemia"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "agrees with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "licenciado Valtodano, inquisitor",
+     "subject_ids": [
+      "P-a7ae5e166414"
+     ],
+     "object": "the vote"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "salga al cada halso el dia del abto con los otros penitentes con vna mordaza en la lengua e vna soga a la garganta e vna coroça e(n) la cabeça"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "se le den dozientos açotes"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "sea desterrado desta çibdad e distrito"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "q(ue) no se declare la blasfemia"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "vna blasfemia feysima e desacatada"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "desacatada q(ue) dixo contra n(uest)ra señora"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "se co(n)formo co(n) lo q(ue) esta votado"
+    }
+   ]
+  },
+  {
+   "key": "orden-de-secreto-5-mayo-1548",
+   "passages": [
+    "T-9acd7c2a9cb1",
+    "T-b0440bc2d76a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He waits twelve weeks for the auto, in the perpetual prison.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      }
+     ],
+     "words": "so pena de çient açotes le mando"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s2",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a hundred lashes"
+    },
+    {
+     "key": "s3",
+     "relation": "is handed to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "Alonso de Mingan[…], alcaide",
+     "object_ids": [
+      "P-8400cbe13539"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "q(ue) tenga secreto de todo quanto a pasado"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "so pena de çient açotes"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "fue entregado a a(lons)o demingan"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-29-julio-1548",
+   "passages": [
+    "T-127f0fb763c9",
+    "T-0f243061366f",
+    "T-0e9c867910e1",
+    "T-f76a2370a768",
+    "T-5117a6ef632e",
+    "T-82fb769862a3",
+    "T-df7ce278ea13",
+    "T-9a4072db4c5f",
+    "T-e0f2d329f16d",
+    "T-df6f64fe8dea",
+    "T-0193658d76c1",
+    "T-8ae0e31a8dc8",
+    "T-20532540a147"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Read at the auto de fe. It speaks of his Moorish descent, and not of slavery.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Ortiz, prosecutor",
+       "id": "P-162f66532d13"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "el dicho promotor Acuso ante nos"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de portillo",
+       "id": "P-0922d0b3b1d1"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "Respondio e dixo q(ue) no se acordava"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ],
+     "words": "Dada y pronunçiada fue la d(ic)ha s(ente)n(ci)a"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "portillo"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "of a stock of moors on his mother’s side",
+     "object_group": "REL.MORISCO"
+    },
+    {
+     "key": "s3",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "ugly and disrespectful words against the virginity of mary",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "desacatadas"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the intention of the prosecutor",
+     "object": "proved"
+    },
+    {
+     "key": "s5",
+     "relation": "uses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "mercy with him"
+    },
+    {
+     "key": "s6",
+     "relation": "stands at the auto with",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a gag, a rope and a coroza"
+    },
+    {
+     "key": "s7",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "two hundred lashes"
+    },
+    {
+     "key": "s8",
+     "relation": "is banished from",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "toledo and its district, for five years",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "desterramos"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the lashes",
+     "object": "a punishment for him and an example to others"
+    },
+    {
+     "key": "s10",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "double the penalty"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "suspect of heresy",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "sospechoso"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "having said it"
+    },
+    {
+     "key": "s13",
+     "relation": "stood on",
+     "kind": "like",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "a scaffold in zocodover"
+    },
+    {
+     "key": "s14",
+     "relation": "were present",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "many other people"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "natural de la villa de portillo"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el qual es de casta E linaje de moros por parte de su madre",
+     "claim": "H-bd9ca8fc46eb"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "las pala bras que el suso dicho preferio fueron tan desacatadas"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Fallamos la intençio(n) del d(ic)ho promotor fiscal estar bastante mente provada"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "quiriendo vsar con el de la piedad E misericordia"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "salga en el presente aucto en cuerpo sin çinto e sin bonete. / descalço de pies e piernas con vna coroça en la cabeça E vna soga al pescueço y çeñida al cuerpo / y vna mordaza en la lengua"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "le sean dados dozientos açotes publicamente"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "le desterramos desta çiudad de toledo y de todo el distrito desta inq(uisici)on. por espaçio y tienpo de çinco Años"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "porque a el sea castigo / y a otros exen plo"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "conditional",
+     "words": "se le doblara la pena"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "como herege a lo menos mui sospechoso dello"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no se acordava Aver dicho tales palabras"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "en otro cadahalso estava el d(ic)ho Ju(an) de portillo"
+    },
+    {
+     "key": "c14",
+     "saying": "w3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "otras muchas p(er)sonas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He is condemned as a blasphemer, and heresy is neither declared nor cleared",
+     "why_en": "The accusation asked to have him declared a heretic; the sentence punishes the words, and asks for no abjuration",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What the words were: the sentence says that it does not tell them",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "azotes-30-julio-1548",
+   "passages": [
+    "T-142b5310450a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The lashes, the day after.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Alonso de León, notary",
+       "id": "P-ebc6efba3504"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan de portillo",
+     "subject_ids": [
+      "P-0922d0b3b1d1"
+     ],
+     "object": "two hundred lashes"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se executo la s(ente)n(ci)a en lo q(ue) toca a los açotes"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "whoever wrote the covers of the archive",
+   "name_es": "Quien escribió las cubiertas del archivo",
+   "name_en": "Whoever wrote the covers of the archive",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "whoever wrote the cover of 1548",
+   "name_es": "Quien escribió la portada en 1548",
+   "name_en": "Whoever wrote the cover in 1548",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "juan de portillo",
+   "name_es": "Juan de Portillo, loro, que muele aceituna",
+   "name_en": "Juan de Portillo, loro, who grinds olives",
+   "stands": "own",
+   "year": 1548,
+   "through_es": "según los testigos y el notario",
+   "through_en": "as told by the witnesses and the notary"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso Pérez, inquisitor",
+   "name_es": "El inquisidor Alonso Pérez",
+   "name_en": "The inquisitor Alonso Pérez",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "licenciado Valtodano, inquisitor",
+   "name_es": "El inquisidor Valtodano",
+   "name_en": "The inquisitor Valtodano",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Agustín Yllán, notary",
+   "name_es": "Agustín Yllán, notario",
+   "name_en": "Agustín Yllán, notary",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso de León, notary",
+   "name_es": "Alonso de León, notario",
+   "name_en": "Alonso de León, notary",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Pedro Ortiz, prosecutor",
+   "name_es": "El fiscal Pedro Ortiz",
+   "name_en": "The prosecutor Pedro Ortiz",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Diego Rodríguez, lawyer",
+   "name_es": "Diego Rodríguez, letrado de Juan de Portillo",
+   "name_en": "Diego Rodríguez, lawyer of Juan de Portillo",
+   "stands": "for_them",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "bachiller Cabello, alcaide",
+   "name_es": "El bachiller Cabello, curador y alcaide",
+   "name_en": "Bachelor Cabello, guardian and gaoler",
+   "stands": "for_them",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso Pérez, inquisitor; Blas Ortiz, vicar general; fray Diego de Alcántara; fray Tomás de Pedroche; Francisco Gutiérrez, jurist; Juan de Segovia, jurist",
+   "name_es": "El inquisidor, el vicario general, dos dominicos y dos juristas que votan",
+   "name_en": "The inquisitor, the vicar general, two Dominicans and two jurists who vote",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Hernando Navarro, steward",
+   "name_es": "Hernando Navarro, casero",
+   "name_en": "Hernando Navarro, steward",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Diego Ruiz",
+   "name_es": "Diego Ruiz, que trabaja en el molino",
+   "name_en": "Diego Ruiz, who works at the mill",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Juan Ximénez, master of the mill",
+   "name_es": "Juan Ximénez, maestro del molino",
+   "name_en": "Juan Ximénez, master of the mill",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Bartolomé de Guadalupe",
+   "name_es": "Bartolomé de Guadalupe, mozo de los frailes",
+   "name_en": "Bartolomé de Guadalupe, a boy of the friars",
+   "stands": "other",
+   "year": 1548
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Borox",
+   "name_es": "Borox, mozo de los frailes",
+   "name_en": "Borox, a boy of the friars",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según Juan de Portillo",
+   "through_en": "as told by Juan de Portillo"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "all who were there",
+   "name_es": "Los que estaban en el molino",
+   "name_en": "Those who were at the mill",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según los testigos",
+   "through_en": "as told by the witnesses"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "people",
+   "name_es": "Gente, sin nombre",
+   "name_en": "People, not named",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según Diego Ruiz",
+   "through_en": "as told by Diego Ruiz"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Juan Ximénez, master of the mill; Diego Ruiz; Juan Moreno",
+   "name_es": "Juan Ximénez, Diego Ruiz y Juan Moreno",
+   "name_en": "Juan Ximénez, Diego Ruiz and Juan Moreno",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según Juan de Portillo",
+   "through_en": "as told by Juan de Portillo"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 1, unnamed",
+   "name_es": "El primer testigo, sin nombre",
+   "name_en": "The first witness, unnamed",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según la publicación de la Inquisición",
+   "through_en": "as published by the Inquisition"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 2, unnamed",
+   "name_es": "El segundo testigo, sin nombre",
+   "name_en": "The second witness, unnamed",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según la publicación de la Inquisición",
+   "through_en": "as published by the Inquisition"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 3, unnamed",
+   "name_es": "El tercer testigo, sin nombre",
+   "name_en": "The third witness, unnamed",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según la publicación de la Inquisición",
+   "through_en": "as published by the Inquisition"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 4, unnamed",
+   "name_es": "El cuarto testigo, sin nombre",
+   "name_en": "The fourth witness, unnamed",
+   "stands": "other",
+   "year": 1548,
+   "through_es": "según la publicación de la Inquisición",
+   "through_en": "as published by the Inquisition"
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "the Inquisition of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "juan de portillo",
+   "id": "P-0922d0b3b1d1",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso Pérez, inquisitor",
+   "id": "P-ff6fc95daa33",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "licenciado Valtodano, inquisitor",
+   "id": "P-a7ae5e166414",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Agustín Yllán, notary",
+   "id": "P-9bb63ba72255",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso de León, notary",
+   "id": "P-ebc6efba3504",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Pedro Ortiz, prosecutor",
+   "id": "P-162f66532d13",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Diego Rodríguez, lawyer",
+   "id": "P-e6024ef03124",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "bachiller Cabello, alcaide",
+   "id": "P-d9b40ee346c8",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Hernando Navarro, steward",
+   "id": "P-134b608f3b0c",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Diego Ruiz",
+   "id": "P-0a7cfb72c0a2",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Juan Ximénez, master of the mill",
+   "id": "P-99b35341bfad",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Bartolomé de Guadalupe",
+   "id": "P-d4ebb68d6309",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Borox",
+   "id": "P-101d7dc86367",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 1, unnamed",
+   "id": "P-134b608f3b0c",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 2, unnamed",
+   "id": "P-0a7cfb72c0a2",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 3, unnamed",
+   "id": "P-99b35341bfad",
+   "how": "is"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 4, unnamed",
+   "id": "P-d4ebb68d6309",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "whoever wrote the covers of the archive",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "whoever wrote the cover of 1548",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "juan de portillo",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso Pérez, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "licenciado Valtodano, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Agustín Yllán, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso de León, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Pedro Ortiz, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Diego Rodríguez, lawyer",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "bachiller Cabello, alcaide",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Alonso Pérez, inquisitor; Blas Ortiz, vicar general; fray Diego de Alcántara; fray Tomás de Pedroche; Francisco Gutiérrez, jurist; Juan de Segovia, jurist",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Hernando Navarro, steward",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Diego Ruiz",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Juan Ximénez, master of the mill",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Bartolomé de Guadalupe",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Borox",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "all who were there",
+   "sex": "not_stated",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "people",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "Juan Ximénez, master of the mill; Diego Ruiz; Juan Moreno",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 1, unnamed",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 2, unnamed",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 3, unnamed",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-0741c71b9441",
+   "speaker": "witness 4, unnamed",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  }
+ ]
+}

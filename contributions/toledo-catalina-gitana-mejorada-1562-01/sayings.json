@@ -1,0 +1,5252 @@
+{
+ "schema": 1,
+ "batch": "toledo-catalina-gitana-mejorada-1562-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-catalina-gitana-mejorada-1562-01/report.md"
+ ],
+ "notes": "The trial of Catalina, gitana, Mejorada and Toledo, October 1562, taken apart text by text: covers, the complaint, the two tailors, the prison in the house of the constable, the bill of the journey, her family, her story of the night, the charge, the defence, the vote and the sentence.",
+ "texts": [
+  {
+   "key": "catalina-gitana-cubiertas-archivo",
+   "passages": [
+    "T-f6b17f3b09f7",
+    "T-2cd813d226fe",
+    "T-f2bf237c9d34"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The two later covers of the archive.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the later archive, on the covers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "gitana",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "andalusia"
+    },
+    {
+     "key": "s3",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "blasphemy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Blasfemia"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "gitana nat(ura)l de Andalucia"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "nat(ura)l de Andalucia"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Blasfemia"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-cubierta-1562",
+   "passages": [
+    "T-c5f9c8bd3491",
+    "T-1242e791d64e",
+    "T-41439f1ef779",
+    "T-1c4ada725392",
+    "T-f15317f0084d",
+    "T-6ab79fc910e5",
+    "T-78121de54da5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the time, with the steps of the case.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo, on the cover"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "gitana",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "andalusia"
+    },
+    {
+     "key": "s3",
+     "relation": "was put in prison",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "on 14 october 1562"
+    },
+    {
+     "key": "s4",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "penanced",
+     "object_group": "REL.PENANCED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Catalina gitana",
+     "claim": "H-3fa9fd2a951c"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural del Andaluzia"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "presa en 14 de ot(ubr)e 1562"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Examinada confiesa"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Pen(itencia)da en 20 de 8bre 1562",
+     "claim": "H-1c25591751a4"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-cubierta-nota-estrangero",
+   "passages": [
+    "T-d4b8b5d594bf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "One word of a later hand, alone at the top left of the cover, in the masculine. It does not say of whom.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "a later hand, on the cover of 1562"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "somebody not named",
+     "object": "foreigner",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "Estrangero"
+      }
+     ],
+     "object_group": "LEG.FOREIGNER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Estrangero"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "It may be a note for the filing of the papers, and not a word about Catalina",
+     "why_en": "The word is masculine, and the title below calls her a native of Andalusia",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-querella-10-octubre",
+   "passages": [
+    "T-967d4cdd8c9c",
+    "T-1195c673026c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The complaint of the familiar. He was not on the threshing floors, and does not say who told him.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Alberto de Cobeña, familiar",
+       "id": "P-68ee08a6c3a5"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "the people of the town"
+      }
+     ],
+     "words": "a Renegado de dios n(uest)ro señor la noche pasada"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "gitana vieja",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a bad christian, with little fear of god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "mala xpiana"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "despises",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "justice"
+    },
+    {
+     "key": "s4",
+     "relation": "caused",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "great scandal, shouting",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "grande escandalo"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "deserves",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a grave punishment"
+    },
+    {
+     "key": "s6",
+     "relation": "is put",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "in prison and in irons"
+    },
+    {
+     "key": "s7",
+     "relation": "complains",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "out of malice"
+    },
+    {
+     "key": "s8",
+     "relation": "complains",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "for his oath and office, as a good familiar"
+    },
+    {
+     "key": "s9",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Renegado de dios"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "are pulled down and broken",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the crosses"
+    },
+    {
+     "key": "s11",
+     "relation": "are broken into, and their altars fouled",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the hermitages"
+    },
+    {
+     "key": "s12",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the christians",
+     "object": "worse than moorish dogs"
+    },
+    {
+     "key": "s13",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the moors",
+     "object": "better than the christians",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "mejores"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "would rather be",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "among moors in barbary"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vna gitana vieja"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "como mala xpiana con poco temor de dios"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con menospreçio de la just(ici)a"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "grandes vozes publicamente dando grande escandalo"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "es dina de ser gravemente castigada"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "la mande prender y poner en prisiones"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no doy esta querella de maliçia"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "como buen familiar doliendome"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "a Renegado de dios n(uest)ro señor"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "a de deRibar y hazer pedaços"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "sagradas de çeRajar y cagarse en los altares"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "xpianos peores que perros moros"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "que mejores son los moros que nosotros"
+    },
+    {
+     "key": "c14",
+     "saying": "w1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "mas que Ria estar en Ververia con los moros"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who told him the words",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-peticion-de-carcel",
+   "passages": [
+    "T-8f7d6adde1a8",
+    "T-c1a53eb57517",
+    "T-e87855eebb15"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He asks that she be well guarded. The alcalde takes witnesses.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Alberto de Cobeña, familiar",
+       "id": "P-68ee08a6c3a5"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      },
+      {
+       "role": "addressee",
+       "who": "Alberto de Cobeña, familiar",
+       "id": "P-68ee08a6c3a5"
+      }
+     ],
+     "words": "questa presto de hazer justiçia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is held",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a prisoner"
+    },
+    {
+     "key": "s2",
+     "relation": "is kept",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "well guarded"
+    },
+    {
+     "key": "s3",
+     "relation": "will do",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Mersuero, alcalde of Mejorada",
+     "subject_ids": [
+      "P-54f6ecbfed20"
+     ],
+     "object": "justice"
+    },
+    {
+     "key": "s4",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "witnesses"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "questa presa en la carçel publica"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "aprisionada y tenida a buen recabdo"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "questa presto de hazer justiçia"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "que de ynfor maçion"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-testigo-francisco-del-valle",
+   "passages": [
+    "T-ce48a6df0cda",
+    "T-7826791ec787",
+    "T-3fca5c56ccd3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The witness who tells most. He spoke with her on the threshing floors, before dawn.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Juan de Daganzo, clerk",
+       "id": "P-4d9ca8e65c89"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco del Valle, tailor",
+       "id": "P-faca1cc376d6"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      }
+     ],
+     "words": "oyeron ruydo de gitanos y se lebantaron pensando que eran muchos",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco del Valle, tailor",
+       "id": "P-faca1cc376d6"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "que hazes ay"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco del Valle, tailor",
+       "id": "P-faca1cc376d6"
+      }
+     ],
+     "words": "ydos con todos los diablos que soys todos los deste lugar vnos perros moros",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Francisco del Valle, tailor",
+       "id": "P-faca1cc376d6"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "le dixo que callase"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco del Valle, tailor",
+       "id": "P-faca1cc376d6"
+      }
+     ],
+     "words": "que tengo de callar Reniego de dios y de su corona y de sus espinas cagadas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco del Valle, tailor",
+     "subject_ids": [
+      "P-faca1cc376d6"
+     ],
+     "object": "about 30 years old"
+    },
+    {
+     "key": "s2",
+     "relation": "works as",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Francisco del Valle, tailor",
+     "subject_ids": [
+      "P-faca1cc376d6"
+     ],
+     "object": "a tailor in the town"
+    },
+    {
+     "key": "s3",
+     "relation": "made",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "gitanos",
+     "object": "a noise before dawn"
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "alone on the threshing floors, shouting"
+    },
+    {
+     "key": "s5",
+     "relation": "had",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Francisco del Valle, tailor",
+     "subject_ids": [
+      "P-faca1cc376d6"
+     ],
+     "object": "her arrested in the morning"
+    },
+    {
+     "key": "s6",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Renegar de dios"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Francisco del Valle, tailor",
+     "subject_ids": [
+      "P-faca1cc376d6"
+     ],
+     "object": "scandalised"
+    },
+    {
+     "key": "s8",
+     "relation": "is the one who",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the woman in prison",
+     "object": "said it"
+    },
+    {
+     "key": "s9",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "something there"
+    },
+    {
+     "key": "s10",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the people of the town",
+     "object": "moorish dogs",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "perros moros"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "go away",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the tailors",
+     "object": "with all the devils"
+    },
+    {
+     "key": "s12",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "silent"
+    },
+    {
+     "key": "s13",
+     "relation": "has to keep",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "silent"
+    },
+    {
+     "key": "s14",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Reniego de dios"
+      }
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the crown and the thorns of god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "espinas cagadas"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "will break",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the first cross she meets"
+    },
+    {
+     "key": "s17",
+     "relation": "will break into",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the first hermitage and foul its altar"
+    },
+    {
+     "key": "s18",
+     "relation": "would rather be",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "among moors of barbary than among the people of this town"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tre ynta años poco mas o m(en)os",
+     "claim": "H-458128bae158"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "son sastres y trabajan de pres(en)te en esta villa"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "oyeron ruydo de gitanos"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "estaba sola en las heras dando bozes"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "a la mañana la hizo prender por la just(ici)a"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "otra vez e otra vez despues aca a Renegar de dios"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "este t(estig)o esta muy escandaliz ado"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "questa mysma gitana la que esta presa la que lo dixo"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "que hazes ay"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "soys todos los deste lugar vnos perros moros"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "ydos con todos los diablos"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "le dixo que callase"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "que tengo de callar"
+    },
+    {
+     "key": "c14",
+     "saying": "w5",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "Reniego de dios"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "de su corona y de sus espinas cagadas"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "la avia de derribar en el suelo y hazerla pedaços"
+    },
+    {
+     "key": "c17",
+     "saying": "w5",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "a la primera hermita que topase que la avia de çeRajar"
+    },
+    {
+     "key": "c18",
+     "saying": "w5",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "mas queria estar entre moros de berveria"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-testigo-miguel-sacristan",
+   "passages": [
+    "T-1005a8ca2d5c",
+    "T-ee58f5a445a3",
+    "T-a92509422493"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "His companion. He stood farther off, and heard less.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Juan de Daganzo, clerk",
+       "id": "P-4d9ca8e65c89"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Miguel Sacristán, tailor",
+       "id": "P-a0623ed414c3"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      }
+     ],
+     "words": "esto oyo por que este t(estig)o no se allego tan a ella",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "Miguel Sacristán, tailor",
+       "id": "P-a0623ed414c3"
+      }
+     ],
+     "words": "diziendo Reniego de dios"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Miguel Sacristán, tailor",
+       "id": "P-a0623ed414c3"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      }
+     ],
+     "words": "es la mysma jitana questa presa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Miguel Sacristán, tailor",
+     "subject_ids": [
+      "P-a0623ed414c3"
+     ],
+     "object": "21 years old"
+    },
+    {
+     "key": "s2",
+     "relation": "slept in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "the two tailors",
+     "object": "the house of Martín del Valle"
+    },
+    {
+     "key": "s3",
+     "relation": "shouted",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "gitanos",
+     "object": "before dawn"
+    },
+    {
+     "key": "s4",
+     "relation": "were",
+     "kind": "tied",
+     "holds": "once",
+     "subject": "other gitanos",
+     "object": "there"
+    },
+    {
+     "key": "s5",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Miguel Sacristán, tailor",
+     "subject_ids": [
+      "P-a0623ed414c3"
+     ],
+     "object": "as near to her as his companion"
+    },
+    {
+     "key": "s6",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "alone on the threshing floors, shouting"
+    },
+    {
+     "key": "s7",
+     "relation": "heard",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Miguel Sacristán, tailor",
+     "subject_ids": [
+      "P-a0623ed414c3"
+     ],
+     "object": "only that"
+    },
+    {
+     "key": "s8",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Reniego de dios"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the people of the town",
+     "object": "worse than the moors of barbary"
+    },
+    {
+     "key": "s10",
+     "relation": "would rather be",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "among moors in barbary"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "an old woman"
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "jitana",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s13",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "heresies, with little fear of god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "herezias"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Miguel Sacristán, tailor",
+     "subject_ids": [
+      "P-a0623ed414c3"
+     ],
+     "object": "greatly scandalised"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de hedad de veynte y vn años",
+     "claim": "H-8b1200fda864"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "posaron esta noche en casa de myn del balle"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dar bozes a gitanos"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no avia mas de sola la d(ic)ha gitana"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no se allego tan a ella como su conpañero"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "estaba la gitana en las heras sola dando bozes"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "esto oyo"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "diziendo Reniego de dios"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "los deste pueblo de mejorada peores que los moros de berveria"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "mas queria estar en tierra de moros"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "es vna vieja presa en la carçel"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la mysma jitana questa presa"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "poco temor de dios y herezias que dezia"
+    },
+    {
+     "key": "c14",
+     "saying": "w3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "se escan da lizo grande mente"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-prision-en-casa-del-alguacil",
+   "passages": [
+    "T-0730d09240dc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The alcalde hands her to the constable, in his house.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Juan de Daganzo, clerk",
+       "id": "P-4d9ca8e65c89"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Mesa, constable",
+       "id": "P-e8097f9013c6"
+      }
+     ],
+     "words": "le m(an)do la tenga presa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is held",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a prisoner"
+    },
+    {
+     "key": "s2",
+     "relation": "is punished",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Juan de Mesa, constable",
+     "subject_ids": [
+      "P-e8097f9013c6"
+     ],
+     "object": "if he does not guard her well"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "la tenga presa a la d(ic)ha gitana con prisiones"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "so pena que sera castigado"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-guarda-de-noche-y-remision",
+   "passages": [
+    "T-1f4814c5b71f",
+    "T-353a44e4ca7b",
+    "T-91fdadca2f35"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The fear of the constable, the two guards, and why nobody took her statement. Read only in part.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Juan de Daganzo, clerk",
+       "id": "P-4d9ca8e65c89"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Mesa, constable",
+       "id": "P-e8097f9013c6"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      }
+     ],
+     "words": "se te me que de noche no se la saquen gitanos"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Mersuero, alcalde of Mejorada",
+       "id": "P-54f6ecbfed20"
+      }
+     ],
+     "words": "que no diria v(er)dad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is held",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "with shackles and a chain"
+    },
+    {
+     "key": "s2",
+     "relation": "fears that",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de Mesa, constable",
+     "subject_ids": [
+      "P-e8097f9013c6"
+     ],
+     "object": "gitanos will take her out by force"
+    },
+    {
+     "key": "s3",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Mersuero, alcalde of Mejorada",
+     "subject_ids": [
+      "P-54f6ecbfed20"
+     ],
+     "object": "two men to help him"
+    },
+    {
+     "key": "s4",
+     "relation": "guarded",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "two men",
+     "object": "her for two nights"
+    },
+    {
+     "key": "s5",
+     "relation": "was taken",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "her statement"
+    },
+    {
+     "key": "s6",
+     "relation": "were taken to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the papers",
+     "object": "doctor Majuelo of Alcalá"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "all that is written",
+     "object": "true"
+    },
+    {
+     "key": "s8",
+     "relation": "knows how to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Mersuero, alcalde of Mejorada",
+     "subject_ids": [
+      "P-54f6ecbfed20"
+     ],
+     "object": "sign"
+    },
+    {
+     "key": "s9",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Juan de Daganzo, clerk",
+     "subject_ids": [
+      "P-4d9ca8e65c89"
+     ],
+     "object": "for his work"
+    },
+    {
+     "key": "s10",
+     "relation": "will tell",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the truth",
+     "ideas": [
+      {
+       "idea": "trustworthy",
+       "word": "v(er)dad",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tiene presa la d(ic)ha gitana con grillos y cadena"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se te me que de noche no se la saquen gitanos"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "pro vea de dos honbres que le ayuden"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la guardaron dos noches"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "su confi sion de la gitana no se tomo"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "llebada la ynformaçion al s(eñ)or dotor majuelo de alcala"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "todo lo demas es çierto y v(er)dad"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "el s(eñ)or al(ca)l(de) no supo firmar"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "suplica el es(criban)o a v(uest)ras m(erced)es de su trabajo"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no diria v(er)dad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "They expect gitanos to come for their own",
+     "why_en": "The constable fears a rescue by force, though nobody has seen another gitano",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Where the gitanos were whom the constable feared",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-ingreso-14-octubre",
+   "passages": [
+    "T-2db0727f22e9",
+    "T-4b31d40c5188",
+    "T-2f0b5e82efd5",
+    "T-0375568b953e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Toledo receives her with the papers.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "mandaron q(ue) la d(ic)ha gitana se meta en las carçeres"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is put",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "in the prisons of the inquisition"
+    },
+    {
+     "key": "s2",
+     "relation": "is made",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "her trial"
+    },
+    {
+     "key": "s3",
+     "relation": "was brought by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "Alberto de Cobeña"
+    },
+    {
+     "key": "s4",
+     "relation": "put",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Gaspar Martínez, gaoler",
+     "subject_ids": [
+      "P-145ab4dfd175"
+     ],
+     "object": "her in the prison"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "mandaron q(ue) la d(ic)ha gitana se meta en las carçeres"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "se haga su proçesso"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por alberto de cobeña"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "asi la metio gaspar m(art)in(e)z alcayde"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-cuenta-del-viaje",
+   "passages": [
+    "T-57e5a8f8406c",
+    "T-2dff6d7f41d4",
+    "T-46186f163f0f",
+    "T-a7345e3d0a10",
+    "T-1a4f0e5edd79",
+    "T-ead677756b7b",
+    "T-40c78283eb42"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The bill of the familiar for the journey, and what he was given.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Alberto de Cobeña, familiar",
+       "id": "P-68ee08a6c3a5"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco López",
+       "id": "P-2af95bc9c193"
+      }
+     ],
+     "words": "mando se le den dos ducados por todo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "brought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "a gitana from mejorada to toledo"
+    },
+    {
+     "key": "s2",
+     "relation": "ordered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the commissary of alcalá",
+     "object": "it"
+    },
+    {
+     "key": "s3",
+     "relation": "lasts",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the journey",
+     "object": "four days, there and back"
+    },
+    {
+     "key": "s4",
+     "relation": "cost",
+     "kind": "like",
+     "holds": "once",
+     "subject": "the man and the beast",
+     "object": "14 reales"
+    },
+    {
+     "key": "s5",
+     "relation": "spent",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "a real and a half with the prisoner"
+    },
+    {
+     "key": "s6",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "a labourer at home two reales a day"
+    },
+    {
+     "key": "s7",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "for his work"
+    },
+    {
+     "key": "s8",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Alberto de Cobeña, familiar",
+     "subject_ids": [
+      "P-68ee08a6c3a5"
+     ],
+     "object": "two ducats for everything"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tru ximos a vna gitana de la villa de mejorada"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por ma(n)dado del comisario de alcala de henares"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "so(n) quatro dias"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "catorze Reales"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Real y medio q(ue) gaste co(n) la presa"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "vn peo(n) a mi costa por dos Reales cada dia"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "de mi trabajo lo q(ue) v(uestra) m(erce)d ma(n)dare"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "se le den dos ducados por todo"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-audiencia-14-octubre-padres-y-tios",
+   "passages": [
+    "T-e4394105d80c",
+    "T-bdcc17d54ecd",
+    "T-819957af4996",
+    "T-df30a968785c",
+    "T-be2ba4e4a0a8",
+    "T-9b2047e33acc",
+    "T-b70fbb6e0161",
+    "T-c3c609c2c2b9",
+    "T-0cd34903eb82",
+    "T-229b6c10c209",
+    "T-53cc7cb22d04",
+    "T-c4c9841d695c",
+    "T-b4b2178ee31b",
+    "T-a744811468b4",
+    "T-b97cd9da2a4a",
+    "T-7a49f3263522",
+    "T-85abefe34bf8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Her first hearing: who she is, her parents and her uncles.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Julián de Alpuche, secretary",
+       "id": "P-903e58468c78"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "que no es casada ni tiene vezindad en ning(un)a p(ar)te",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "llevava vna quadrilla de gitanos",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "catalina"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "married"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a vecindad anywhere"
+    },
+    {
+     "key": "s4",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "andalusia"
+    },
+    {
+     "key": "s5",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "in what place she was born"
+    },
+    {
+     "key": "s6",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "her age"
+    },
+    {
+     "key": "s7",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Francisco, her father",
+     "subject_ids": [
+      "P-79075c524ab6"
+     ],
+     "object": "catalina",
+     "object_ids": [
+      "P-d7aabf64ee4c"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Francisco, her father",
+     "subject_ids": [
+      "P-79075c524ab6"
+     ],
+     "object": "nothing but walk the world",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "andar por el mundo"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juana, her mother",
+     "subject_ids": [
+      "P-fd5487471296"
+     ],
+     "object": "catalina",
+     "object_ids": [
+      "P-d7aabf64ee4c"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "went about",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Juana, her mother",
+     "subject_ids": [
+      "P-fd5487471296"
+     ],
+     "object": "in the company of gitanos"
+    },
+    {
+     "key": "s11",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "who her grandparents were"
+    },
+    {
+     "key": "s12",
+     "relation": "led",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Francisco, her uncle",
+     "subject_ids": [
+      "P-d1e515f9e192"
+     ],
+     "object": "a band of gitanos"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the band of her uncle Francisco",
+     "object": "gitanos",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s14",
+     "relation": "was killed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Francisco, her uncle",
+     "subject_ids": [
+      "P-d1e515f9e192"
+     ],
+     "object": "in la mancha, over a small thing"
+    },
+    {
+     "key": "s15",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan, her uncle",
+     "subject_ids": [
+      "P-cfee5db43003"
+     ],
+     "object": "a farmer with property in úbeda and baeza"
+    },
+    {
+     "key": "s16",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the names of the other uncles"
+    },
+    {
+     "key": "s17",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "her uncles by her father",
+     "object": "seventeen men"
+    },
+    {
+     "key": "s18",
+     "relation": "is in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María, wife of Francisco",
+     "subject_ids": [
+      "P-92bbd63dc68d"
+     ],
+     "object": "jaén and baeza"
+    },
+    {
+     "key": "s19",
+     "relation": "is married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Angelina, her aunt",
+     "subject_ids": [
+      "P-c281e6f72ba1"
+     ],
+     "object": "a farmer, in jódar"
+    },
+    {
+     "key": "s20",
+     "relation": "have",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "her mother's brothers",
+     "object": "many names"
+    },
+    {
+     "key": "s21",
+     "relation": "can get right",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "their names"
+    },
+    {
+     "key": "s22",
+     "relation": "looks",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "sixty years old"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cat(alin)a que no es casada"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "que no es casada"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "ni tiene vezindad en ning(un)a p(ar)te"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "nasçio en el andaluzia",
+     "claim": "H-ff388a3e503c"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no sabe en q(ue) lugar"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no sa be q(ue) años ha"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "fran(cis)co def(unt)o",
+     "claim": "H-95532ca358f2"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "no entendia en ning(un)a cosa sino en andar por el mundo"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "juana / def(unt)a",
+     "claim": "H-889198a8e5ca"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "andava en compañya de gitanos"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no lo sabe quye(n) hera ni como se llamaro(n)"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "llevava vna quadrilla de gitanos"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "vna quadrilla de gitanos"
+    },
+    {
+     "key": "c14",
+     "saying": "w2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "le mataro(n) en la mancha por vna poca cosa"
+    },
+    {
+     "key": "c15",
+     "saying": "w2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "t(ien)e alli hazienda q(ue) es labrador"
+    },
+    {
+     "key": "c16",
+     "saying": "w2",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no se acuerda de los no(m)bres de los otros"
+    },
+    {
+     "key": "c17",
+     "saying": "w2",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "son diez y siete por todos varones"
+    },
+    {
+     "key": "c18",
+     "saying": "w2",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "maria muger de fran(cis)co en jaen y en baeça"
+    },
+    {
+     "key": "c19",
+     "saying": "w2",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "casada en xodar con vn labrador"
+    },
+    {
+     "key": "c20",
+     "saying": "w2",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "se llama(n) de muchos nombres"
+    },
+    {
+     "key": "c21",
+     "saying": "w2",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "no los puede açertar"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "paresçio por su aspecto de sesenta años",
+     "claim": "H-fbebba9c1f0c"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "Her father lived on the road, and she says it as the only thing that he did",
+     "why_en": "«no entendia en ning(un)a cosa sino en andar por el mundo»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Whether her father and her mother were gitanos themselves",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-audiencia-14-octubre-hermanos-e-hijos",
+   "passages": [
+    "T-5b7d58884567",
+    "T-139e01bce389",
+    "T-e1b5e143b0eb",
+    "T-5d7391578aaa",
+    "T-fe02481c38a5",
+    "T-2a435343de10",
+    "T-c213030a0bf0",
+    "T-9206c6e7954f",
+    "T-c4eafef9aa79",
+    "T-be5adb563a82",
+    "T-8ec12cc2dc4c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Her brothers, her sisters, her husband and her children.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Julián de Alpuche, secretary",
+       "id": "P-903e58468c78"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "viçente q(ue) esta casado en valençia q(ue) es labrador",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "dixo q(ue) fue casada",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Vicente, her brother",
+     "subject_ids": [
+      "P-249c70575c65"
+     ],
+     "object": "a farmer, married in valencia"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "another brother"
+    },
+    {
+     "key": "s3",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "his name"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "seventeen sisters"
+    },
+    {
+     "key": "s5",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "all her sisters but one",
+     "object": "married"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "one of her sisters",
+     "subject_ids": [
+      "P-2adc75155ecb"
+     ],
+     "object": "captive",
+     "object_group": "LEG.CAPTIVE"
+    },
+    {
+     "key": "s7",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "married"
+    },
+    {
+     "key": "s8",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the name of her husband"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "her husband",
+     "subject_ids": [
+      "P-116a8045bd0d"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s10",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Francisco, her son",
+     "subject_ids": [
+      "P-09013593c9ad"
+     ],
+     "object": "the flock of a lord in andalusia"
+    },
+    {
+     "key": "s11",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "another son of hers",
+     "subject_ids": [
+      "P-dfdc3f565188"
+     ],
+     "object": "rams with his brother"
+    },
+    {
+     "key": "s12",
+     "relation": "is married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Catalina, her daughter",
+     "subject_ids": [
+      "P-0dc17138e9aa"
+     ],
+     "object": "a shoemaker"
+    },
+    {
+     "key": "s13",
+     "relation": "is married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Leonor, her daughter",
+     "subject_ids": [
+      "P-33965c7a8ce5"
+     ],
+     "object": "a weaver, near baeza and úbeda"
+    },
+    {
+     "key": "s14",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "more children"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "viçente q(ue) esta casado en valençia q(ue) es labrador"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "q(ue) otro t(ien)e"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no se acuerda de su n(ombr)e"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "t(ien)e diez y siete her(ma)nas"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "estan todas casadas"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "exçepto vna que esta captiva",
+     "claim": "H-1c59efaf5e19"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "fue casada"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no se acuerda del nombre de su marido"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "q(ue) es def(unt)o",
+     "claim": "H-77165b7281c0"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "fran(cis)co que guarda ganado en el andaluzia"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "ambos guarda(n) los carneros"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "cat(alin)a casada con vno de aca de la t(ie)rra çapat(er)o"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "leonor casada co(n) vn texedor çerca de baeça y vbeda"
+    },
+    {
+     "key": "c14",
+     "saying": "w2",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "no se acuerda de mas hijos"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Who holds the sister captive, and where",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-generacion-y-fe-16-octubre",
+   "passages": [
+    "T-241781de7ad6",
+    "T-f5f12a9b444c",
+    "T-6c520eeac05d",
+    "T-e08a596d5ffd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "They ask of what generation she is. She answers with Jesus Christ.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "que declare de que g(e)n(er)acion es esta y los d(ic)hos sus padres"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "q(ue) de xpianos de ihuxpo ihs.",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "le fue hecha instançia sobre si eran xpianos viejos"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "no le a tocado a ella ni a ning(un)o de su linage",
+     "obtained": "examination"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "es xpiana baptizada y confirmada",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "some generation"
+    },
+    {
+     "key": "s2",
+     "relation": "comes from",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "christians of jesus christ",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xpianos de ihuxpo"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "were",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "her parents and grandparents",
+     "object": "old christians"
+    },
+    {
+     "key": "s4",
+     "relation": "touched",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "her or anybody of her lineage"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a christian, baptised and confirmed",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xpiana"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "confesses and takes communion",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "when the church orders it"
+    },
+    {
+     "key": "s7",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "more prayers"
+    },
+    {
+     "key": "s8",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "cross herself"
+    },
+    {
+     "key": "s9",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "part of the ave maría"
+    },
+    {
+     "key": "s10",
+     "relation": "could be drawn",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "anything else",
+     "object": "from her"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "declare de que g(e)n(er)acion es esta"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "q(ue) de xpianos de ihuxpo ihs."
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "si eran xpianos viejos"
+    },
+    {
+     "key": "c4",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no le a tocado a ella ni a ning(un)o de su linage la Inq(uisici)on"
+    },
+    {
+     "key": "c5",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "es xpiana baptizada y confirmada"
+    },
+    {
+     "key": "c6",
+     "saying": "w5",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "con fiesa y comulga quando lo manda la ygl(es)ia"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no sabie mas"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no se supo signar"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "sino parte del ave m(ari)a"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no se le pudo sacar otra cosa"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether she understood what they meant by old christians, or did not want to answer",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-su-relato-16-octubre",
+   "passages": [
+    "T-7225db6cd277"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Her own story of that night: rain, cold, the hospital, the stones. Nobody asks anybody else about it.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "si sabe / o sospecha la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "venia muy fatigada del agua y frio",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "dixo que renegava de dios"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows or suspects",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "why she is a prisoner"
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "very tired from the rain and the cold",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "muy fatigada"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the name of the place"
+    },
+    {
+     "key": "s4",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the hospital",
+     "object": "her in"
+    },
+    {
+     "key": "s5",
+     "relation": "had to go out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "to the fields"
+    },
+    {
+     "key": "s6",
+     "relation": "chased and stoned",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "some lads",
+     "object": "her, until she lost her wits",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vellacos"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "in her right mind"
+    },
+    {
+     "key": "s8",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "it once only"
+    },
+    {
+     "key": "s9",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "anything else"
+    },
+    {
+     "key": "s10",
+     "relation": "repented",
+     "kind": "like",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "at once"
+    },
+    {
+     "key": "s11",
+     "relation": "was held",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "three nights in the town"
+    },
+    {
+     "key": "s12",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "renegava de dios"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "will break",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the first cross she meets"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si sabe / o sospecha la causa"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "venia muy fatigada del agua y frio"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "vn lugar que no sabe como se llama"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "fue al hospital no la quisieron acoger"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "se ovo de salir al campo"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "vnos moços vellacos fueron a la perseguir y molestar y le tiravan con piedras"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "la sacaron de su seso y en tendimi(ent)o"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "lo qual di xo vna sola vez"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no dixo / otra cosa"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "luego se arepintio"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "la tuvieron alla presa tres noches"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "dixo que renegava de dios"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "la primera cruz que topase la avia de hazer pedaços"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "For her the words came from the hurt, and not from what she believes",
+     "why_en": "She puts the anger and the cold just before the words, and repentance just after",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-de-la-boca-y-del-corazon-16-octubre",
+   "passages": [
+    "T-c632770a9556",
+    "T-ed61f79da58b",
+    "T-6efdf0a161ae"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Whether she had done it before, and whether she meant it.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "nunca otra vez a d(ic)ho alguna blas femia",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "si derrenego en su entendimi(ent)o de dios"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "es v(er)dad q(ue) ella lo dixo",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "bien y v(er)daderam(en)te cree en dios.",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "any other blasphemy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "blas femia",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "was flogged",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "in jaén, for a theft",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurto"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was punished",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "for blasphemy"
+    },
+    {
+     "key": "s4",
+     "relation": "renounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "god in her mind too"
+    },
+    {
+     "key": "s5",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "it from the heart"
+    },
+    {
+     "key": "s6",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "it with her mouth"
+    },
+    {
+     "key": "s7",
+     "relation": "exclaims",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "jesus, jesus"
+    },
+    {
+     "key": "s8",
+     "relation": "believes truly",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "in god",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "cree en dios"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "nunca otra vez a d(ic)ho alguna blas femia"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en jaen la açotaron por vn hurto"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "por blasphemia nunca a sido castigada"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si derrenego en su entendimi(ent)o de dios"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "si lo dixo de coraçon"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "es v(er)dad q(ue) ella lo dixo"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "dixo ihs ihs como por exclamaçion"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "bien y v(er)daderam(en)te cree en dios."
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-cargo-16-octubre",
+   "passages": [
+    "T-096335fb7904",
+    "T-af37917eec39",
+    "T-4b2a05016d97"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The charge, made by the inquisitor himself. The thorns, the hermitage and the altar are added in the margin.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "av(er) d(ic)ho q(ue) renegava de dios y q(ue) avia de quebrar las cruzes"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "si quiere letrad(o)"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "si amigo / si s(eñ)or. bien esta",
+     "obtained": "examination",
+     "answers": "w2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "renegava de dios"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "will break",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the first cross she meets"
+    },
+    {
+     "key": "s3",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the crown and the thorns of god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "espinas caga das"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "will break into",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the first hermitage and foul its altar"
+    },
+    {
+     "key": "s5",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the charge in three days"
+    },
+    {
+     "key": "s6",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a lawyer"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "av(er) d(ic)ho q(ue) renegava de dios"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "avia de quebrar las cruzes"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de sus espinas caga das"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "avia de des çerrajar vna her mita"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "dentro de terçero dia alegue"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "si quiere letrad(o)"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "si amigo / si s(eñ)or. bien esta"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-defensa-16-octubre",
+   "passages": [
+    "T-e7cd54c3c095",
+    "T-29f9124c1c4f",
+    "T-21ed5015406b",
+    "T-6581c51f47a4",
+    "T-92d35b6c9477",
+    "T-08f255987a39"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The lawyer comes, and she answers the charge with his advice.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "vea si dixo lo demas"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "no dixo mas de lo q(ue) t(ien)e d(ic)ho",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Segovia, lawyer",
+       "id": "P-cabbbc5d132a"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ],
+     "words": "le aconsejo que dixese v(er)dad"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Segovia, lawyer",
+       "id": "P-cabbbc5d132a"
+      }
+     ],
+     "words": "dixo q(ue) la tenia d(ic)ha"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Segovia, lawyer",
+       "id": "P-cabbbc5d132a"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "las blasphemias que dixo las dixo provocada"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "res çebia la causa a prueva"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the rest of the charge"
+    },
+    {
+     "key": "s2",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "more than she has confessed"
+    },
+    {
+     "key": "s3",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s4",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s5",
+     "relation": "said it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "because she was provoked"
+    },
+    {
+     "key": "s6",
+     "relation": "had slept",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a whole night in the frost"
+    },
+    {
+     "key": "s7",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "frozen and out of her senses",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "elada y sin sentido"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "treats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "her with mercy"
+    },
+    {
+     "key": "s9",
+     "relation": "gives up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "every defence"
+    },
+    {
+     "key": "s10",
+     "relation": "goes to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case",
+     "object": "proof"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "vea si dixo lo demas"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no dixo mas de lo q(ue) t(ien)e d(ic)ho"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "le aconsejo que dixese v(er)dad"
+    },
+    {
+     "key": "c4",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dixo q(ue) la tenia d(ic)ha"
+    },
+    {
+     "key": "c5",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "las blasphemias que dixo las dixo provocada"
+    },
+    {
+     "key": "c6",
+     "saying": "w5",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "aviendo dormido toda vna noche al yelo"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "estando elada y sin sentido"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "pide ser piadosam(en)te pen(itencia)da"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "renunçia todas defensas"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "res çebia la causa a prueva"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-publicacion-16-octubre",
+   "passages": [
+    "T-00356e5fd815",
+    "T-9ec2fec2a13a",
+    "T-4accda9b0e53",
+    "T-50f90b15a9f3",
+    "T-8b4646ef450d",
+    "T-2a3dc4c175fd",
+    "T-d851d51efa9c",
+    "T-561558269574"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The two witnesses are read to her without their names.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "ella dixo lo q(ue) t(ien)e confesado y no lo demas",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "dize lo q(ue) d(ic)ho t(ien)e",
+     "obtained": "examination"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Segovia, lawyer",
+       "id": "P-cabbbc5d132a"
+      },
+      {
+       "role": "addressee",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      }
+     ],
+     "words": "es solo y sin gular"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "what she has confessed"
+    },
+    {
+     "key": "s2",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the rest that the first witness tells"
+    },
+    {
+     "key": "s3",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Miguel Sacristán, tailor",
+     "subject_ids": [
+      "P-a0623ed414c3"
+     ],
+     "object": "the same as she does"
+    },
+    {
+     "key": "s4",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the witness who tells more",
+     "object": "one alone"
+    },
+    {
+     "key": "s6",
+     "relation": "treats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "her with mercy"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ella dixo lo q(ue) t(ien)e confesado"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "y no lo demas q(ue) el t(estig)o dize"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dize lo q(ue) d(ic)ho t(ien)e"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "ella t(ien)e d(ic)ha la v(er)dad"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "es solo y sin gular"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "pide piadosa mi(sericordi)a"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "She does not know who the second witness is",
+     "why_en": "The witnesses are read «en la forma acostumbrada», and the names are left out: «taçitis taçendis»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-voto-17-octubre",
+   "passages": [
+    "T-b22e0d4904db",
+    "T-298581acceba",
+    "T-69f54814d75d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The vote.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Coscojales, don Francisco Silíceo and the four advisers"
+      }
+     ],
+     "words": "se le den a esta rea çient açotes"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a hundred lashes through the streets"
+    },
+    {
+     "key": "s2",
+     "relation": "wears",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a gag on her tongue"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "like",
+     "holds": "once",
+     "subject": "the votes",
+     "object": "all of one mind"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "se le den a esta rea çient açotes"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "con vna mordaza a la lengua"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "todos vnanimes y conformes"
+    }
+   ]
+  },
+  {
+   "key": "catalina-gitana-sentencia-20-octubre",
+   "passages": [
+    "T-a02e3963172f",
+    "T-a7730ff2f434",
+    "T-50f7cb77bc7e",
+    "T-217d1427e819",
+    "T-1675181f2070",
+    "T-e2de65590fd4",
+    "T-471130397b8a",
+    "T-5d3459986487",
+    "T-03c72a7e92d3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The sentence, read and carried out on the same day. She says nothing.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "licentiate Martín de Coscojales, inquisitor",
+       "id": "P-4d77bbe56fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "catalina",
+       "id": "P-d7aabf64ee4c"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Bautista Yllán, secretary",
+       "id": "P-83e9089db714"
+      }
+     ],
+     "words": "y no dixo nada"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "gitana",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a hundred lashes through the streets"
+    },
+    {
+     "key": "s3",
+     "relation": "makes known",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a crier",
+     "object": "her crime",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "delicto"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "wears",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "a gag on her tongue"
+    },
+    {
+     "key": "s5",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "catalina",
+     "subject_ids": [
+      "P-d7aabf64ee4c"
+     ],
+     "object": "anything to the sentence"
+    },
+    {
+     "key": "s6",
+     "relation": "is carried out",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the sentence"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la d(ic)ha catalina gitana",
+     "claim": "H-3fa9fd2a951c"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le sean dados çient açotes por las calles publicas desta çib dad"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "con boz de pregonero que ma nifieste su delicto"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "con vna mordaça"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "y no dixo nada"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "se executo luego la d(ic)ha s(e)n(tenci)a de açotes por las calles"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "the later archive, on the covers",
+   "name_es": "El archivo, en las cubiertas posteriores",
+   "name_en": "The archive, on the later covers",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "the clerk of the Inquisition of Toledo, on the cover",
+   "name_es": "El notario de la Inquisición, en la cubierta",
+   "name_en": "The clerk of the Inquisition, on the cover",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "a later hand, on the cover of 1562",
+   "name_es": "Una mano posterior, en la cubierta de 1562",
+   "name_en": "A later hand, on the cover of 1562",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "catalina",
+   "name_es": "Catalina, gitana",
+   "name_en": "Catalina, gitana",
+   "stands": "own",
+   "year": 1562,
+   "through_es": "por mano de los escribanos, y contada por los testigos",
+   "through_en": "through the clerks, and told by the witnesses"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Alberto de Cobeña, familiar",
+   "name_es": "Alberto de Cobeña, familiar de la Inquisición",
+   "name_en": "Alberto de Cobeña, familiar of the Inquisition",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan Mersuero, alcalde of Mejorada",
+   "name_es": "Juan Mersuero, alcalde de Mejorada",
+   "name_en": "Juan Mersuero, alcalde of Mejorada",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Francisco del Valle, tailor",
+   "name_es": "Francisco del Valle, sastre de Loeches",
+   "name_en": "Francisco del Valle, tailor of Loeches",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Miguel Sacristán, tailor",
+   "name_es": "Miguel Sacristán, sastre de Loeches",
+   "name_en": "Miguel Sacristán, tailor of Loeches",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan de Daganzo, clerk",
+   "name_es": "Juan de Daganzo, escribano de Mejorada",
+   "name_en": "Juan de Daganzo, clerk of Mejorada",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan de Mesa, constable",
+   "name_es": "Juan de Mesa, alguacil de Mejorada",
+   "name_en": "Juan de Mesa, constable of Mejorada",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "licentiate Martín de Coscojales, inquisitor",
+   "name_es": "El licenciado Martín de Coscojales, inquisidor",
+   "name_en": "Licentiate Martín de Coscojales, inquisitor",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Bautista Yllán, secretary",
+   "name_es": "Bautista Yllán, secretario",
+   "name_en": "Bautista Yllán, secretary",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Julián de Alpuche, secretary",
+   "name_es": "Julián de Alpuche, secretario",
+   "name_en": "Julián de Alpuche, secretary",
+   "stands": "other",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "doctor Segovia, lawyer",
+   "name_es": "El doctor Segovia, letrado de Catalina",
+   "name_en": "Doctor Segovia, lawyer of Catalina",
+   "stands": "for_them",
+   "year": 1562
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "licentiate Coscojales, don Francisco Silíceo and the four advisers",
+   "name_es": "El licenciado Coscojales, don Francisco Silíceo y los cuatro consultores que votan",
+   "name_en": "Licentiate Coscojales, don Francisco Silíceo and the four advisers who vote",
+   "stands": "other",
+   "year": 1562
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "catalina",
+   "id": "P-d7aabf64ee4c",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Alberto de Cobeña, familiar",
+   "id": "P-68ee08a6c3a5",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan Mersuero, alcalde of Mejorada",
+   "id": "P-54f6ecbfed20",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Francisco del Valle, tailor",
+   "id": "P-faca1cc376d6",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Miguel Sacristán, tailor",
+   "id": "P-a0623ed414c3",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan de Daganzo, clerk",
+   "id": "P-4d9ca8e65c89",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan de Mesa, constable",
+   "id": "P-e8097f9013c6",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "licentiate Martín de Coscojales, inquisitor",
+   "id": "P-4d77bbe56fb7",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Bautista Yllán, secretary",
+   "id": "P-83e9089db714",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Julián de Alpuche, secretary",
+   "id": "P-903e58468c78",
+   "how": "is"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "doctor Segovia, lawyer",
+   "id": "P-cabbbc5d132a",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "the later archive, on the covers",
+   "sex": "not_stated",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "the clerk of the Inquisition of Toledo, on the cover",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "a later hand, on the cover of 1562",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "catalina",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Alberto de Cobeña, familiar",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan Mersuero, alcalde of Mejorada",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Francisco del Valle, tailor",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Miguel Sacristán, tailor",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan de Daganzo, clerk",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Juan de Mesa, constable",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "licentiate Martín de Coscojales, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Bautista Yllán, secretary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "Julián de Alpuche, secretary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "doctor Segovia, lawyer",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-f6d186ad679d",
+   "speaker": "licentiate Coscojales, don Francisco Silíceo and the four advisers",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}

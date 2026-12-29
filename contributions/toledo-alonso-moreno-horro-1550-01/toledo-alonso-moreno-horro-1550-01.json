@@ -1,0 +1,2081 @@
+{
+ "schema": 3,
+ "batch": "toledo-alonso-moreno-horro-1550-01",
+ "study": "enslaved",
+ "created_on": "2026-12-29",
+ "created_by": "claude-opus-5-6",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-alonso-moreno-horro-1550-01/report.md"
+ ],
+ "notes": "Proceso de 1550 leído entero en la imagen, 12 imágenes. Alonso Moreno, esclavo horro de unos cuarenta años, vivía con el canónigo Diego de Guzmán en Toledo. El 7 de diciembre un muchacho dijo a su mujer, Catalina Hernández, que mentía sobre el pan que vendía. Alonso, enojado, renegó de la fe de Dios. Tres días después lo contó al inquisidor Alonso Pérez y pidió penitencia. El día 11 lo mandaron oír una misa de pie, con una vela.",
+ "sources": {
+  "p": {
+   "id": "F-db4bcce007d9",
+   "shelfmark": "AHN, Inquisición, 46, Exp.24c",
+   "title": "Proceso de fe de Alonso Moreno",
+   "type": "case_file",
+   "date": "1550",
+   "method": "image",
+   "pares_id": "4408197",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4408197",
+   "note": "Leído entero en la imagen. Son una declaración, la sentencia y el papel del cura que da fe de la penitencia. Las demás hojas están en blanco."
+  }
+ },
+ "persons": {
+  "cat": {
+   "name": "Catalina Hernández, labradora, mujer de Alonso Moreno",
+   "sex": "female",
+   "level": "connected",
+   "spellings": [
+    "catalina hernandes"
+   ],
+   "summary_es": "Labradora, mujer de Alonso Moreno, esclavo horro. El 7 de diciembre de 1550 llevaba pan para vender, cerca del monasterio de Santa Ana de Toledo, y un muchacho le dijo que mentía."
+  },
+  "com": {
+   "descriptor": "[Mujer que quiere comprar pan a Catalina Hernández, Toledo 1550]",
+   "sex": "female",
+   "level": "background",
+   "summary_es": "Mujer que quiso comprar pan a Catalina Hernández el 7 de diciembre de 1550, en Toledo."
+  },
+  "moc": {
+   "descriptor": "[Muchacho que dice a Catalina Hernández que miente, Toledo 1550]",
+   "sex": "male",
+   "level": "background",
+   "summary_es": "Muchacho que dijo a Catalina Hernández que mentía sobre su pan, el 7 de diciembre de 1550, en Toledo."
+  },
+  "var": {
+   "name": "Alonso de Vargas, cura de Santo Tomé de Toledo",
+   "sex": "male",
+   "level": "background",
+   "spellings": [
+    "A(lons)o de vargas"
+   ],
+   "summary_es": "Cura de Santo Tomé de Toledo. En diciembre de 1550, o poco después, certificó que Alonso Moreno había cumplido la penitencia.",
+   "note": "El papel abrevia el nombre: «A(lons)o»."
+  }
+ },
+ "collectives": {
+  "sto": {
+   "description_es": "Parroquia de Santo Tomé, en Toledo",
+   "type": "other",
+   "date": "1550",
+   "source": "p",
+   "page": "img 7",
+   "note": "El papel dice «la yglesia de señor santo thome». La certifica su cura.",
+   "place": "Toledo"
+  }
+ },
+ "events": {
+  "ren": {
+   "title_es": "Un muchacho dice a Catalina Hernández que miente sobre su pan, y Alonso Moreno, enojado, reniega de la fe de Dios",
+   "type": "EVERYDAY",
+   "date": "1550-12-07",
+   "reality": "alleged",
+   "level": "main",
+   "description_es": "Es domingo. Alonso va con su mujer junto al monasterio de Santa Ana. Ella lleva unos panes, y una mujer se los quiere comprar. Un muchacho pregunta de dónde es el pan. Catalina contesta que de Las Covachuelas, y él le dice que miente. Alonso dice que reniega de la fe de Dios si el muchacho no se lo paga.",
+   "source": "p",
+   "page": "img 5",
+   "place": "Toledo",
+   "place_role": "happened",
+   "quote": "q(ue) Re negaba de la fee de dios syno se lo abie de pagar el d(ic)ho mochacho por q(ue) maltrato a su muger",
+   "date_as_written": "el domingo proximo p(a)sado syete dias deste p(re)sente mes",
+   "place_words": "baxo del monesterio de santana",
+   "date_basis": "stated",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "offences": [
+    "blasphemy"
+   ],
+   "note": "Solo lo cuenta él. No consta si alguien lo había denunciado."
+  },
+  "dec": {
+   "title_es": "Alonso Moreno, esclavo horro, cuenta su blasfemia al inquisidor de Toledo y pide penitencia",
+   "type": "PROSECUTION",
+   "date": "1550-12-10",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Lo llaman a la audiencia. Él cuenta la riña por el pan y lo que dijo, y pide penitencia con misericordia. No consta ningún otro testigo.",
+   "source": "p",
+   "page": "img 5",
+   "place": "Toledo",
+   "place_role": "happened",
+   "quote": "de todo pide penitençia con misericordia",
+   "subtype": "audiencia",
+   "date_basis": "stated",
+   "offences": [
+    "blasphemy"
+   ]
+  },
+  "sen": {
+   "title_es": "La Inquisición de Toledo manda a Alonso Moreno oír una misa de pie, con una vela encendida",
+   "type": "PROSECUTION",
+   "date": "1550-12-11",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Tiene que pagar una misa rezada de Nuestra Señora y oírla en cuerpo y de pie, sin sentarse ni arrodillarse. Al acabar ha de dar la vela al clérigo. Le avisan de que otra vez lo castigarán con todo rigor. Él está delante y lo consiente.",
+   "source": "p",
+   "page": "img 5",
+   "place": "Toledo",
+   "place_role": "decided",
+   "quote": "haga dezir vna misa rezada e la oyga devotamente estando en cuerpo e en pie con vna vela de çera ençendida en la mano",
+   "subtype": "sentencia",
+   "date_basis": "stated",
+   "offences": [
+    "blasphemy"
+   ],
+   "impacts": [
+    {
+     "domain": "worship",
+     "direction": "undetermined",
+     "mechanism": "punish",
+     "agent": "La Inquisición de Toledo",
+     "agent_kind": "inquisition",
+     "basis": "text",
+     "quote": "haga dezir vna misa rezada e la oyga devotamente estando en cuerpo e en pie con vna vela de çera ençendida en la mano"
+    }
+   ]
+  },
+  "mis": {
+   "title_es": "Alonso Moreno cumple la penitencia en la iglesia de Santo Tomé de Toledo",
+   "type": "PROSECUTION",
+   "date": "1550-12-11~",
+   "reality": "established",
+   "level": "main",
+   "description_es": "Está toda la misa en cuerpo, sin caperuza y con una candela en la mano. Lo certifica el cura, Alonso de Vargas. La sentencia pedía una misa rezada, y el cura dice que fue cantada.",
+   "source": "p",
+   "page": "img 7",
+   "place": "Toledo",
+   "place_role": "happened",
+   "quote": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome en cuerpo y sin caperuça",
+   "subtype": "cumplimiento de la penitencia",
+   "date_basis": "from_other_facts",
+   "offences": [
+    "blasphemy"
+   ],
+   "place_words": "la yglesia de señor santo thome",
+   "impacts": [
+    {
+     "domain": "honour",
+     "direction": "worsens",
+     "mechanism": "punish",
+     "agent": "La Inquisición de Toledo",
+     "agent_kind": "inquisition",
+     "basis": "text",
+     "quote": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome en cuerpo y sin caperuça"
+    }
+   ],
+   "note": "El papel del cura no tiene fecha. La misa fue el día de la sentencia o después."
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "age",
+   "source": "p",
+   "page": "img 5",
+   "value": "Unos 40",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "ser de hedad de quarenta años poco mas / o menos",
+   "date_said": "1550-12-10",
+   "key": "k0"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "called",
+   "source": "p",
+   "page": "img 5",
+   "value": "Alonso Moreno",
+   "term": "alonso moreno",
+   "note": "Da «moreno» como nombre suyo. Nadie en el papel lo usa para hablar de su color.",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "q(ue) se llama alonso moreno",
+   "date_said": "1550-12-10",
+   "key": "k1"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "group",
+   "source": "p",
+   "page": "img 5",
+   "value": "LEG.FREED",
+   "term": "esclabo horro",
+   "stance": "affirms",
+   "key": "g1",
+   "date": "1550-12-10",
+   "note": "Horro quiere decir libre: había sido esclavo y ya no lo era. El papel no dice de quién fue ni cuándo lo libraron.",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "vn esclabo horro q(ue) bibe con el canonigo di(eg)o de gus man",
+   "date_said": "1550-12-10"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "group",
+   "source": "p",
+   "page": "img 3",
+   "value": "REL.PENANCED",
+   "term": "pen(itencia)do",
+   "stance": "affirms",
+   "key": "g2",
+   "date": "1550-12-11",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "quote": "pen(itencia)do En 11 de diciembre 1550",
+   "date_said": "1550-12-11"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "marital_status",
+   "source": "p",
+   "page": "img 5",
+   "value": "Casado con Catalina Hernández",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "catalina hernandes labradora muger des te t(estig)o",
+   "date_said": "1550-12-10",
+   "key": "k4"
+  },
+  {
+   "subject": "cat",
+   "predicate": "spouse_of",
+   "source": "p",
+   "page": "img 5",
+   "object": "P-cede87fbf3b0",
+   "basis": "written",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "catalina hernandes labradora muger des te t(estig)o",
+   "date_said": "1550-12-10",
+   "key": "k5"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "occupation",
+   "source": "p",
+   "page": "img 5",
+   "value": "Criado del canónigo Diego de Guzmán",
+   "term": "criado",
+   "place": "Toledo",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "Contra alonso moreno criado de di(eg)o de gusman canonigo",
+   "date_said": "1550-12-10",
+   "key": "k6"
+  },
+  {
+   "subject": "P-85f8f9c998c6",
+   "predicate": "employer_of",
+   "source": "p",
+   "page": "img 5",
+   "object": "P-cede87fbf3b0",
+   "basis": "written",
+   "note": "El papel dice criado. El catálogo dice «esclavo y criado». No consta que Diego de Guzmán fuera su dueño antes.",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "Contra alonso moreno criado de di(eg)o de gusman canonigo",
+   "date_said": "1550-12-10",
+   "key": "k7"
+  },
+  {
+   "subject": "P-85f8f9c998c6",
+   "predicate": "employer_of",
+   "source": "p",
+   "page": "img 3",
+   "object": "P-cede87fbf3b0",
+   "basis": "written",
+   "note": "La portada escribe «di(eg)o de agustina».",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "quote": "Alonso moreno criado de di(eg)o de agustina canonigo",
+   "date_said": "1550-12-11",
+   "key": "k8"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "lives_with",
+   "source": "p",
+   "page": "img 5",
+   "object": "P-85f8f9c998c6",
+   "basis": "written",
+   "note": "«Vivir con» puede querer decir también servir en su casa.",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "vn esclabo horro q(ue) bibe con el canonigo di(eg)o de gus man",
+   "date_said": "1550-12-10"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "resides_in",
+   "source": "p",
+   "page": "img 5",
+   "value": "Toledo",
+   "place_words": "bibe con el canonigo",
+   "interpretation_confidence": 80,
+   "note": "No dice la calle ni si su mujer vivía allí.",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "vn esclabo horro q(ue) bibe con el canonigo di(eg)o de gus man",
+   "date_said": "1550-12-10",
+   "key": "k10"
+  },
+  {
+   "subject": "P-85f8f9c998c6",
+   "predicate": "occupation",
+   "source": "p",
+   "page": "img 5",
+   "value": "Canónigo",
+   "term": "canonigo",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "Contra alonso moreno criado de di(eg)o de gusman canonigo",
+   "date_said": "1550-12-10",
+   "key": "k11"
+  },
+  {
+   "subject": "P-85f8f9c998c6",
+   "predicate": "called",
+   "source": "p",
+   "page": "img 3",
+   "value": "Diego de Agustina",
+   "term": "di(eg)o de agustina",
+   "note": "Está solo en la portada. Dentro es «gusman» dos veces. Parece un error de quien copió el nombre.",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "quote": "Alonso moreno criado de di(eg)o de agustina canonigo",
+   "date_said": "1550-12-11",
+   "key": "k12"
+  },
+  {
+   "subject": "cat",
+   "predicate": "occupation",
+   "source": "p",
+   "page": "img 5",
+   "value": "Labradora",
+   "term": "labradora",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "catalina hernandes labradora muger des te t(estig)o",
+   "date_said": "1550-12-10",
+   "key": "k13"
+  },
+  {
+   "subject": "cat",
+   "predicate": "occupation",
+   "source": "p",
+   "page": "img 5",
+   "value": "Vende pan por la calle",
+   "term": "vender",
+   "place": "Toledo",
+   "date": "1550-12-07",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "su muger deste t(estig)o llevaba vnos panes",
+   "date_said": "1550-12-10",
+   "key": "k14"
+  },
+  {
+   "subject": "cat",
+   "predicate": "property",
+   "source": "p",
+   "page": "img 5",
+   "value": "Unos panes, que vendería",
+   "date": "1550-12-07",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "su muger deste t(estig)o llevaba vnos panes",
+   "date_said": "1550-12-10",
+   "key": "k15"
+  },
+  {
+   "subject": "cat",
+   "predicate": "other",
+   "source": "p",
+   "page": "img 5",
+   "value": "Dijo que su pan era de Las Covachuelas",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "q(ue) hera de las covachuelas",
+   "date_said": "1550-12-10",
+   "key": "k16"
+  },
+  {
+   "subject": "var",
+   "predicate": "member_of",
+   "source": "p",
+   "page": "img 7",
+   "object": "sto",
+   "basis": "written",
+   "value": "Cura",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "quote": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome",
+   "date_said": "1550-12-11~",
+   "key": "k17"
+  },
+  {
+   "subject": "var",
+   "predicate": "occupation",
+   "source": "p",
+   "page": "img 7",
+   "value": "Cura de Santo Tomé",
+   "term": "cura",
+   "place": "Toledo",
+   "date": "1550-12-11~",
+   "speaker": "self",
+   "speaker_id": "var",
+   "modality": "recorded",
+   "quote": "A(lons)o de vargas cura",
+   "date_said": "1550-12-11~",
+   "key": "k18"
+  },
+  {
+   "subject": "var",
+   "predicate": "signature",
+   "source": "p",
+   "page": "img 7",
+   "value": "Firma el certificado",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "quote": "A(lons)o de vargas cura",
+   "date_said": "1550-12-11~",
+   "key": "k19"
+  },
+  {
+   "subject": "P-ff6fc95daa33",
+   "predicate": "occupation",
+   "source": "p",
+   "page": "img 5",
+   "value": "Inquisidor de Toledo",
+   "term": "ynq(ui)sidor",
+   "place": "Toledo",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "antel señor doctor alonso peres ynq(ui)sidor",
+   "date_said": "1550-12-10",
+   "key": "k20"
+  },
+  {
+   "subject": "P-ff6fc95daa33",
+   "predicate": "member_of",
+   "source": "p",
+   "page": "img 5",
+   "object": "C-4aff01bc30ba",
+   "basis": "written",
+   "value": "Inquisidor",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "antel señor doctor alonso peres ynq(ui)sidor",
+   "date_said": "1550-12-10",
+   "key": "k21"
+  },
+  {
+   "subject": "P-9bb63ba72255",
+   "predicate": "occupation",
+   "source": "p",
+   "page": "img 5",
+   "value": "Notario del secreto",
+   "term": "notario del secreto",
+   "place": "Toledo",
+   "speaker": "self",
+   "speaker_id": "P-9bb63ba72255",
+   "modality": "recorded",
+   "quote": "fuy p(re)sente yo agustin yllan notario del secreto",
+   "date_said": "1550-12-10",
+   "key": "k22"
+  },
+  {
+   "subject": "moc",
+   "predicate": "tied_to",
+   "source": "p",
+   "page": "img 5",
+   "object": "cat",
+   "basis": "written",
+   "value": "Le dijo que mentía",
+   "tie_kind": "enmity",
+   "speaker": "witness",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "le dixo a su muger deste t(estig)o q(ue) mentia",
+   "date_said": "1550-12-10",
+   "key": "k23"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "was_in",
+   "source": "p",
+   "page": "img 5",
+   "value": "Toledo",
+   "place_words": "baxo del monesterio de santana",
+   "presence": "present",
+   "date": "1550-12-07",
+   "date_basis": "stated",
+   "why": "Iba con su mujer, que llevaba pan",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "estando el domingo proximo p(a)sado syete dias deste p(re)sente mes baxo del monesterio de santana",
+   "date_said": "1550-12-10",
+   "key": "k24"
+  },
+  {
+   "subject": "cat",
+   "predicate": "was_in",
+   "source": "p",
+   "page": "img 5",
+   "value": "Toledo",
+   "place_words": "baxo del monesterio de santana",
+   "presence": "present",
+   "date": "1550-12-07",
+   "date_basis": "stated",
+   "why": "Llevaba pan para vender",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "estando el domingo proximo p(a)sado syete dias deste p(re)sente mes baxo del monesterio de santana",
+   "date_said": "1550-12-10",
+   "key": "k25"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "was_in",
+   "source": "p",
+   "page": "img 7",
+   "value": "Toledo",
+   "place_words": "la yglesia de señor santo thome",
+   "presence": "present",
+   "date": "1550-12-11~",
+   "date_basis": "from_other_facts",
+   "why": "Cumple la penitencia",
+   "speaker": "witness",
+   "speaker_id": "var",
+   "modality": "recorded",
+   "quote": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome en cuerpo y sin caperuça",
+   "date_said": "1550-12-11~",
+   "key": "k26"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "other",
+   "source": "p",
+   "page": "img 5",
+   "value": "Fue a la audiencia porque lo llamaron",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "paresçio syen(do) llamado",
+   "date_said": "1550-12-10",
+   "key": "k27"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "testimony",
+   "source": "p",
+   "page": "img 5",
+   "value": "Cuenta que renegó de la fe de Dios, enojado, porque el muchacho maltrató a su mujer",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "q(ue) Re negaba de la fee de dios syno se lo abie de pagar el d(ic)ho mochacho por q(ue) maltrato a su muger",
+   "date_said": "1550-12-10",
+   "key": "k28"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "testimony",
+   "source": "p",
+   "page": "img 5",
+   "value": "Pide penitencia con misericordia",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "de todo pide penitençia con misericordia",
+   "date_said": "1550-12-10",
+   "key": "k29"
+  },
+  {
+   "subject": "var",
+   "predicate": "testimony",
+   "source": "p",
+   "page": "img 7",
+   "value": "Certifica que Alonso Moreno oyó toda la misa con una candela en la mano",
+   "speaker": "self",
+   "speaker_id": "var",
+   "modality": "alleged",
+   "quote": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome en cuerpo y sin caperuça",
+   "date_said": "1550-12-11~",
+   "key": "k30"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "E-10cfc01a663a",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "blasphemy",
+     "our_words": "renegar de la fe de Dios"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "our_words": "la sentencia habla de su culpa y le da una penitencia"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "spiritual_penance",
+     "state": "ordered",
+     "words": "haga dezir vna misa rezada"
+    },
+    {
+     "kind": "reprimand",
+     "state": "ordered",
+     "our_words": "le avisan de que se guarde de blasfemar"
+    }
+   ],
+   "presence": "present",
+   "speaker": "inquisition",
+   "speaker_id": "C-4aff01bc30ba",
+   "modality": "ruled",
+   "quote": "haga dezir vna misa rezada e la oyga devotamente estando en cuerpo e en pie con vna vela de çera ençendida en la mano",
+   "key": "k31"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "sen",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "blasphemy",
+     "our_words": "renegar de la fe de Dios"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "our_words": "la sentencia habla de su culpa y le da una penitencia"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "spiritual_penance",
+     "state": "ordered",
+     "words": "haga dezir vna misa rezada"
+    },
+    {
+     "kind": "reprimand",
+     "state": "ordered",
+     "our_words": "le avisan de que se guarde de blasfemar"
+    }
+   ],
+   "presence": "present",
+   "speaker": "inquisition",
+   "speaker_id": "C-4aff01bc30ba",
+   "modality": "ruled",
+   "quote": "haga dezir vna misa rezada e la oyga devotamente estando en cuerpo e en pie con vna vela de çera ençendida en la mano",
+   "key": "k32"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 7",
+   "object": "mis",
+   "value": "convicted",
+   "offences": [
+    {
+     "code": "blasphemy",
+     "our_words": "la de la sentencia"
+    }
+   ],
+   "outcomes": [
+    {
+     "code": "convicted",
+     "our_words": "cumple la penitencia de la sentencia"
+    }
+   ],
+   "penalties": [
+    {
+     "kind": "spiritual_penance",
+     "state": "carried_out",
+     "words": "estuvo aqui en la yglesia de señor santo thome"
+    }
+   ],
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "var",
+   "modality": "recorded",
+   "quote": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome en cuerpo y sin caperuça",
+   "key": "k33"
+  },
+  {
+   "subject": "var",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 7",
+   "object": "mis",
+   "value": "signatory",
+   "note": "Certifica la penitencia.",
+   "presence": "present",
+   "speaker": "self",
+   "speaker_id": "var",
+   "modality": "recorded",
+   "quote": "A(lons)o de vargas cura",
+   "key": "k34"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "ren",
+   "value": "author",
+   "presence": "present",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "q(ue) Re negaba de la fee de dios syno se lo abie de pagar el d(ic)ho mochacho por q(ue) maltrato a su muger",
+   "key": "k35"
+  },
+  {
+   "subject": "cat",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "ren",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "insult",
+     "words": "q(ue) mentia"
+    }
+   ],
+   "note": "Es a ella a quien el muchacho llama mentirosa.",
+   "presence": "present",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "le dixo a su muger deste t(estig)o q(ue) mentia",
+   "key": "k36"
+  },
+  {
+   "subject": "moc",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "ren",
+   "value": "mentioned",
+   "note": "Dice a Catalina que miente, y con eso empieza el enojo.",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "le dixo a su muger deste t(estig)o q(ue) mentia",
+   "key": "k37"
+  },
+  {
+   "subject": "com",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "ren",
+   "value": "mentioned",
+   "note": "Quiere comprar el pan.",
+   "presence": "present",
+   "speaker": "witness",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "q(ue) si se los q(ue)ria vender",
+   "key": "k38"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "dec",
+   "value": "accused",
+   "offences": [
+    {
+     "code": "blasphemy",
+     "words": "Re negaba de la fee de dios"
+    }
+   ],
+   "presence": "present",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "q(ue) Re negaba de la fee de dios syno se lo abie de pagar el d(ic)ho mochacho por q(ue) maltrato a su muger",
+   "key": "k39"
+  },
+  {
+   "subject": "P-ff6fc95daa33",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "dec",
+   "value": "judge",
+   "presence": "present",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "antel señor doctor alonso peres ynq(ui)sidor",
+   "key": "k40"
+  },
+  {
+   "subject": "P-9bb63ba72255",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "dec",
+   "value": "clerk",
+   "presence": "present",
+   "speaker": "self",
+   "speaker_id": "P-9bb63ba72255",
+   "modality": "recorded",
+   "quote": "fuy p(re)sente yo agustin yllan notario del secreto",
+   "key": "k41"
+  },
+  {
+   "subject": "cat",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "dec",
+   "value": "mentioned",
+   "presence": "not_there",
+   "speaker": "family",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "catalina hernandes labradora muger des te t(estig)o",
+   "key": "k42"
+  },
+  {
+   "subject": "P-85f8f9c998c6",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "dec",
+   "value": "mentioned",
+   "presence": "not_there",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "vn esclabo horro q(ue) bibe con el canonigo di(eg)o de gus man",
+   "key": "k43"
+  },
+  {
+   "subject": "P-9bb63ba72255",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "sen",
+   "value": "clerk",
+   "presence": "present",
+   "speaker": "self",
+   "speaker_id": "P-9bb63ba72255",
+   "modality": "recorded",
+   "quote": "p(re)sente el d(ic)ho a(lons)o moreno e la consintio fuy p(re)sente yo agustin yllan",
+   "key": "k44"
+  },
+  {
+   "subject": "P-ff6fc95daa33",
+   "predicate": "takes_part_in",
+   "source": "p",
+   "page": "img 5",
+   "object": "sen",
+   "value": "judge",
+   "interpretation_confidence": 80,
+   "note": "La sentencia lleva una rúbrica sin nombre. Él es el único inquisidor que nombra el papel.",
+   "presence": "present",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "e ansy lo pronunçiamos e man damos",
+   "key": "k45"
+  },
+  {
+   "subject": "sen",
+   "predicate": "threatens",
+   "source": "p",
+   "page": "img 5",
+   "value": "Castigo con todo rigor si vuelve a blasfemar",
+   "penalties": [
+    {
+     "kind": "not_stated",
+     "state": "conditional",
+     "words": "castigado por todo Rigor",
+     "condition": "si se averigua que ha dicho otra blasfemia"
+    }
+   ],
+   "object": "P-cede87fbf3b0",
+   "speaker": "inquisition",
+   "speaker_id": "C-4aff01bc30ba",
+   "modality": "ordered",
+   "date_said": "1550-12-11",
+   "quote": "sera castigado por todo Rigor",
+   "key": "k46"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "charged_with",
+   "source": "p",
+   "page": "img 5",
+   "value": "Renegar de la fe de Dios",
+   "offences": [
+    {
+     "code": "blasphemy",
+     "words": "Re negaba de la fee de dios"
+    }
+   ],
+   "date": "1550-12-10",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "q(ue) Re negaba de la fee de dios syno se lo abie de pagar el d(ic)ho mochacho por q(ue) maltrato a su muger",
+   "date_said": "1550-12-10",
+   "key": "k47"
+  },
+  {
+   "subject": "E-10cfc01a663a",
+   "predicate": "at_stake",
+   "source": "p",
+   "page": "img 5",
+   "value": "Pide penitencia con misericordia",
+   "speaker": "self",
+   "speaker_id": "P-cede87fbf3b0",
+   "modality": "alleged",
+   "quote": "de todo pide penitençia con misericordia",
+   "date_said": "1550-12-10",
+   "key": "k48"
+  },
+  {
+   "subject": "E-10cfc01a663a",
+   "predicate": "proof",
+   "source": "p",
+   "page": "img 5",
+   "value": "Lo que él mismo contó. No hay otro testigo en el papel",
+   "codes": [
+    "proof.confession",
+    "proof_result.accepted"
+   ],
+   "object": "P-cede87fbf3b0",
+   "speaker": "inquisition",
+   "speaker_id": "C-4aff01bc30ba",
+   "modality": "recorded",
+   "date_said": "1550-12-11",
+   "quote": "por la culpa q(ue) resulta contra el d(ic)ho a(lons)o moreno",
+   "key": "k49"
+  },
+  {
+   "subject": "E-10cfc01a663a",
+   "predicate": "started_by",
+   "source": "p",
+   "page": "img 5",
+   "value": "unknown",
+   "note": "Lo llamaron. No consta quién había avisado a la Inquisición.",
+   "interpretation_confidence": 60,
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "quote": "paresçio syen(do) llamado",
+   "key": "k50"
+  },
+  {
+   "subject": "P-cede87fbf3b0",
+   "predicate": "other",
+   "source": "p",
+   "page": "img 5",
+   "value": "Estaba delante cuando leyeron la sentencia, y la consintió",
+   "date": "1550-12-11",
+   "speaker": "clerk",
+   "modality": "recorded",
+   "speaker_id": "P-9bb63ba72255",
+   "date_said": "1550-12-11",
+   "quote": "p(re)sente el d(ic)ho a(lons)o moreno e la consintio",
+   "key": "k51"
+  },
+  {
+   "subject": "mis",
+   "predicate": "follows",
+   "source": "p",
+   "page": "img 7",
+   "object": "sen",
+   "basis": "inferred",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "quote": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome en cuerpo y sin caperuça",
+   "date_said": "1550-12-11~"
+  },
+  {
+   "subject": "dec",
+   "predicate": "part_of",
+   "source": "p",
+   "page": "img 5",
+   "object": "E-10cfc01a663a",
+   "basis": "inferred",
+   "note": "Es un paso de la misma causa.",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "date_said": "1550-12-10"
+  },
+  {
+   "subject": "sen",
+   "predicate": "part_of",
+   "source": "p",
+   "page": "img 5",
+   "object": "E-10cfc01a663a",
+   "basis": "inferred",
+   "note": "Es un paso de la misma causa.",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "date_said": "1550-12-10"
+  },
+  {
+   "subject": "mis",
+   "predicate": "part_of",
+   "source": "p",
+   "page": "img 7",
+   "object": "E-10cfc01a663a",
+   "basis": "inferred",
+   "note": "Es un paso de la misma causa.",
+   "speaker": "researcher",
+   "modality": "deduced",
+   "date_said": "1550-12-11~"
+  }
+ ],
+ "passages": [
+  {
+   "key": "p1a",
+   "source": "p",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "position": "cover",
+   "text": "Ministerio de Educación, Cultura y Deporte. Archivo Histórico Nacional. Sección de Inquisición",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "hand": "mano posterior"
+  },
+  {
+   "key": "p1b",
+   "source": "p",
+   "page": "img 1",
+   "image_from": 1,
+   "image_to": 1,
+   "position": "cover",
+   "text": "Toledo. Blasfemia. Moreno, Alonso. Año 1550. Leg. 46 N.º 24c",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "hand": "mano posterior"
+  },
+  {
+   "key": "p2a",
+   "source": "p",
+   "page": "img 2",
+   "image_from": 2,
+   "image_to": 2,
+   "position": "cover",
+   "text": "Ministerio de Cultura. Archivo Histórico Nacional. Sección de Inquisición",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "hand": "mano posterior"
+  },
+  {
+   "key": "p2b",
+   "source": "p",
+   "page": "img 2",
+   "image_from": 2,
+   "image_to": 2,
+   "position": "cover",
+   "text": "Alonso Moreno - Blasfemias. Leg. 46 N.º 24c",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ],
+   "hand": "mano posterior"
+  },
+  {
+   "key": "p3a",
+   "source": "p",
+   "page": "img 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "cover",
+   "text": "Leg. i.o n.o i.o",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p3b",
+   "source": "p",
+   "page": "img 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "cover",
+   "text": "Toledo",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p3c",
+   "source": "p",
+   "page": "img 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "cover",
+   "text": "pen(itencia)do En 11 de diciembre 1550",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p3d",
+   "source": "p",
+   "page": "img 3",
+   "image_from": 3,
+   "image_to": 3,
+   "position": "cover",
+   "text": "Alonso moreno criado de di(eg)o de agustina canonigo",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5a",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "Contra alonso moreno criado de di(eg)o de gusman canonigo",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5b",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "en la çibdad de toledo en la abdiençia de la santa ynq(uisici)on a dies dias del mes de dizienbre de mill e q(uinient)os e çinq(uen)ta años antel señor doctor alonso peres ynq(ui)sidor paresçio syen(do) llamado vn esclabo horro q(ue) bibe con el canonigo di(eg)o de gus man",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5c",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e dixo q(ue) se llama alonso moreno e Juro en forma de d(e)r(ech)o e dixo ser de hedad de quarenta años poco mas / o menos",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5d",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e dixo q(ue) viene a dezir q(ue) estando el domingo proximo p(a)sado syete dias deste p(re)sente mes baxo del monesterio de santana e yendo con este t(estig)o catalina hernandes labradora muger des te t(estig)o topose con vna mug(e)r",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5e",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e su muger deste t(estig)o llevaba vnos panes e la d(ic)ha muger dixo q(ue) si se los q(ue)ria vender e su muger deste t(estig)o dixo q(ue) sy venderia",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5f",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e vino alli vn mochacho e pregunto q(ue) de donde era el pan e su muger deste t(estig)o dixo q(ue) hera de las covachuelas e el d(ic)ho mochacho le dixo a su muger deste t(estig)o q(ue) mentia",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5g",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e este t(estig)o con enojo dixo q(ue) Re negaba de la fee de dios syno se lo abie de pagar el d(ic)ho mochacho por q(ue) maltrato a su muger",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5h",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e q(ue) de todo pide penitençia con misericordia fuy p(re)sente yo agustin yllan notario del secreto",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5i",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "Visto e(tceter)a",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5j",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "fallamos q(ue) por la culpa q(ue) resulta contra el d(ic)ho a(lons)o moreno q(ue) le debemos mandar e mandamos q(ue) haga dezir vna misa rezada e la oyga devotamente estando en cuerpo e en pie con vna vela de çera ençendida en la mano e no se asiente ny finq(ue) de rrodillas syno q(ue) se humille desde q(ue) alçaren el santisimo sacramento hasta aver consumido e acabada la misa ofresca la vela al clerigo q(ue) la dixere",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5k",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e le aperçe bimos q(ue) de aq(ui) adelante se guarde de dezir ning(un)a blasfemia por q(ue) si se averiguare avella d(ic)ho sera castigado por todo Rigor",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5l",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "e la misa sea de n(uest)ra señora e ansy lo pronunçiamos e man damos",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p5m",
+   "source": "p",
+   "page": "img 5",
+   "image_from": 5,
+   "image_to": 5,
+   "position": "body",
+   "text": "pronunçiose en t(oled)o en xj de diz(iembr)e de j U d L años p(re)sente el d(ic)ho a(lons)o moreno e la consintio fuy p(re)sente yo agustin yllan",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p7a",
+   "source": "p",
+   "page": "img 7",
+   "image_from": 7,
+   "image_to": 7,
+   "position": "body",
+   "text": "a(lons)o moreno estuvo aqui en la yglesia de señor santo thome en cuerpo y sin caperuça co(n) vna candela en la ma no toda la misa de n(uest)ra [señora] q(ue) se dixo cantada en la dicha yglesia y asi es verdad",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  },
+  {
+   "key": "p7b",
+   "source": "p",
+   "page": "img 7",
+   "image_from": 7,
+   "image_to": 7,
+   "position": "body",
+   "text": "A(lons)o de vargas cura",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "readings": [
+  {
+   "source": "p",
+   "images_read": "1-12",
+   "copied": "whole",
+   "reader": "ai_model",
+   "read_on": "2026-12-29",
+   "report": "toledo-alonso-moreno-horro-1550-01/report.md",
+   "not_found": "no consta: quiénes eran sus padres, dónde nació, su color, de quién fue esclavo, cuándo y cómo quedó libre, si lo vendieron alguna vez, quién avisó a la Inquisición, ni el día de la misa. No se leen con seguridad «topose», «dies» y «Visto e(tceter)a» (img 5) ni la palabra manchada tras «n(uest)ra» (img 7). Imágenes en blanco: 4, 6 y 8 a 12"
+  }
+ ],
+ "leads": [
+  {
+   "what": "Carta de libertad de Alonso Moreno, quizá ante un escribano de Toledo, antes de diciembre de 1550",
+   "groups": [
+    "LEG.FREED"
+   ],
+   "date": "..1550-12-10",
+   "place": "Toledo",
+   "seen_in": "AHN, Inquisición, 46, Exp.24c, img 5",
+   "note": "No se ha buscado. Diría quién fue su dueño y de dónde venía."
+  },
+  {
+   "what": "Matrimonio de Alonso Moreno y Catalina Hernández en los libros parroquiales de Toledo",
+   "groups": [
+    "LEG.FREED"
+   ],
+   "date": "..1550-12-07",
+   "place": "Toledo",
+   "seen_in": "AHN, Inquisición, 46, Exp.24c, img 5",
+   "note": "No se ha buscado. La penitencia fue en Santo Tomé, pero no consta que fuera su parroquia."
+  },
+  {
+   "what": "Actas del cabildo de la catedral de Toledo sobre el canónigo Diego de Guzmán",
+   "groups": [
+    "LEG.FREED"
+   ],
+   "date": "1550",
+   "place": "Toledo",
+   "seen_in": "AHN, Inquisición, 46, Exp.24c, img 5",
+   "note": "No se ha buscado. Diría si es él o si la portada, «di(eg)o de agustina», guarda otro nombre."
+  }
+ ],
+ "novelty": [
+  {
+   "about": "P-cede87fbf3b0",
+   "probability": 65,
+   "scope": "Que era ya libre, que estaba casado con una labradora, y la penitencia que cumplió",
+   "note": "No se ha buscado si está publicado."
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-cede87fbf3b0",
+   "what": "summary_es",
+   "before": "Esclavo del canónigo Diego de Guzmán («Moreno» es apellido, no color). Causa de la Inquisición por blasfemias, 1550. Conocido solo por la ficha del catálogo.",
+   "after": "Esclavo horro, es decir, ya libre, de unos cuarenta años. Vivía en Toledo con el canónigo Diego de Guzmán y era su criado. El catálogo lo llama esclavo del canónigo. «Moreno» es su apellido: él mismo dice que se llama así, y el papel no habla de su color. En diciembre de 1550 renegó de la fe de Dios, enojado con un muchacho que llamó mentirosa a su mujer. La Inquisición lo mandó oír una misa de pie, con una vela.",
+   "cause": "catalogue",
+   "reason": "Antes solo se conocía la línea del catálogo. Se han leído las 12 imágenes del expediente (AHN, Inquisición, 46, Exp.24c; PARES 4408197). El catálogo dice «esclavo y criado del canónigo Diego de Guzmán». El papel dice «vn esclabo horro q(ue) bibe con el canonigo» (img 5): ya era libre."
+  },
+  {
+   "about": "P-cede87fbf3b0",
+   "what": "summary_en",
+   "before": "Slave of the canon Diego de Guzmán (“Moreno” is a surname, not a colour). Inquisition case for blasphemies, 1550. Known only from the catalogue card.",
+   "after": "A freed slave of about forty. He lived in Toledo with the canon Diego de Guzmán and was his servant. The catalogue calls him the canon’s slave. “Moreno” is his surname: he himself says that this is his name, and the paper does not speak of his colour. In December 1550 he renounced the faith of God, angry with a boy who had called his wife a liar. The Inquisition ordered him to hear a mass standing, with a candle.",
+   "cause": "catalogue",
+   "reason": "Antes solo se conocía la línea del catálogo. Se han leído las 12 imágenes del expediente (AHN, Inquisición, 46, Exp.24c; PARES 4408197). El catálogo dice «esclavo y criado del canónigo Diego de Guzmán». El papel dice «vn esclabo horro q(ue) bibe con el canonigo» (img 5): ya era libre."
+  },
+  {
+   "about": "P-cede87fbf3b0",
+   "what": "life_story_es",
+   "after": "Alonso Moreno había sido esclavo. En 1550 ya era libre, tenía unos cuarenta años y vivía en Toledo con el canónigo Diego de Guzmán, de quien era criado. No se sabe de quién fue esclavo, dónde nació ni quiénes eran sus padres. Estaba casado con Catalina Hernández, labradora.\n\nEl domingo 7 de diciembre iban los dos junto al monasterio de Santa Ana. Catalina llevaba unos panes, y una mujer se los quiso comprar. Un muchacho preguntó de dónde era el pan. Ella dijo que de Las Covachuelas, y él le dijo que mentía. Alonso se enojó y dijo que renegaba de la fe de Dios si el muchacho no se lo pagaba.\n\nLa Inquisición lo llamó tres días después. Él lo contó y pidió penitencia con misericordia. Al día siguiente lo mandaron pagar una misa de Nuestra Señora y oírla de pie, con una vela encendida, sin sentarse ni arrodillarse. Si volvía a blasfemar, lo castigarían con todo rigor.\n\nCumplió la penitencia en la iglesia de Santo Tomé, sin caperuza y con la candela en la mano. El cura, Alonso de Vargas, lo dejó escrito.",
+   "cause": "omitted_context",
+   "reason": "Antes solo se conocía la línea del catálogo. Se han leído las 12 imágenes del expediente (AHN, Inquisición, 46, Exp.24c; PARES 4408197)."
+  },
+  {
+   "about": "P-85f8f9c998c6",
+   "what": "summary_es",
+   "before": "Dueño de Alonso Moreno según el catálogo.",
+   "after": "Canónigo. En diciembre de 1550 Alonso Moreno, esclavo horro, vivía con él en Toledo y era su criado. El catálogo lo da por dueño de Alonso Moreno, pero el papel no lo dice.",
+   "cause": "catalogue",
+   "reason": "Antes solo se conocía la línea del catálogo. Se han leído las 12 imágenes del expediente (AHN, Inquisición, 46, Exp.24c; PARES 4408197). El catálogo dice «esclavo y criado del canónigo Diego de Guzmán». El papel dice «vn esclabo horro q(ue) bibe con el canonigo» (img 5): ya era libre."
+  },
+  {
+   "about": "P-85f8f9c998c6",
+   "what": "summary_en",
+   "before": "Owner of Alonso Moreno according to the catalogue.",
+   "after": "Canon. In December 1550 Alonso Moreno, a freed slave, lived with him in Toledo and was his servant. The catalogue makes him the owner of Alonso Moreno, but the paper does not say so.",
+   "cause": "catalogue",
+   "reason": "Antes solo se conocía la línea del catálogo. Se han leído las 12 imágenes del expediente (AHN, Inquisición, 46, Exp.24c; PARES 4408197). El catálogo dice «esclavo y criado del canónigo Diego de Guzmán». El papel dice «vn esclabo horro q(ue) bibe con el canonigo» (img 5): ya era libre."
+  },
+  {
+   "about": "E-10cfc01a663a",
+   "what": "description_es",
+   "before": "Esclavo del canónigo Diego de Guzmán («Moreno» es apellido, no color). Dato de la ficha del catálogo; el expediente no se ha leído y no consta el resultado.",
+   "after": "Alonso Moreno, criado del canónigo Diego de Guzmán, cuenta el 10 de diciembre de 1550 que tres días antes renegó de la fe de Dios, enojado con un muchacho. El catálogo lo llama esclavo del canónigo, y el papel dice que era esclavo horro, ya libre. «Moreno» es apellido, no color. El día 11 lo mandan oír una misa de pie con una vela, y la oye en la iglesia de Santo Tomé.",
+   "cause": "catalogue",
+   "reason": "Antes solo se conocía la línea del catálogo. Se han leído las 12 imágenes del expediente (AHN, Inquisición, 46, Exp.24c; PARES 4408197)."
+  },
+  {
+   "about": "E-10cfc01a663a",
+   "what": "date",
+   "before": "1550",
+   "after": "1550-12-10..1550-12-11",
+   "cause": "omitted_context",
+   "reason": "Antes solo se conocía la línea del catálogo. Se han leído las 12 imágenes del expediente (AHN, Inquisición, 46, Exp.24c; PARES 4408197). La declaración es del 10 de diciembre, y la sentencia del 11."
+  }
+ ],
+ "group_bases": [
+  {
+   "claim": "g2",
+   "source": "p",
+   "page": "img 3",
+   "group": "REL.PENANCED",
+   "group_named": "pen(itencia)do",
+   "basis": "other",
+   "words": "pen(itencia)do En 11 de diciembre 1550",
+   "told": "in_the_name",
+   "use": "defines",
+   "speaker": "clerk",
+   "speaker_name": "Quien escribió la portada",
+   "sure": 2,
+   "note": "El nombre dice que recibió una penitencia."
+  },
+  {
+   "claim": "g1",
+   "source": "p",
+   "page": "img 5",
+   "group": "LEG.FREED",
+   "group_named": "esclabo horro",
+   "basis": "legal_status",
+   "words": "vn esclabo horro",
+   "told": "in_the_name",
+   "use": "defines",
+   "speaker": "clerk",
+   "speaker_name": "El notario Agustín Yllán",
+   "sure": 3,
+   "note": "El nombre dice lo que fue, esclavo, y lo que es, libre."
+  }
+ ],
+ "basis_readings": [
+  {
+   "claim": "g1",
+   "source": "p",
+   "group": "LEG.FREED",
+   "group_named": "esclabo horro",
+   "result": "said",
+   "words_seen": "whole_document"
+  },
+  {
+   "claim": "g2",
+   "source": "p",
+   "group": "REL.PENANCED",
+   "group_named": "pen(itencia)do",
+   "result": "said",
+   "words_seen": "whole_document"
+  }
+ ],
+ "group_attributes": [],
+ "rules_invoked": [],
+ "institution_powers": [
+  {
+   "institution": "C-4aff01bc30ba",
+   "power": "question",
+   "stance": "has",
+   "over": "Un esclavo horro, criado de un canónigo",
+   "date": "1550",
+   "source": "p",
+   "page": "img 5",
+   "words": "paresçio syen(do) llamado",
+   "sure": 3
+  },
+  {
+   "institution": "C-4aff01bc30ba",
+   "power": "judge",
+   "stance": "has",
+   "over": "Unas palabras dichas en la calle",
+   "date": "1550",
+   "source": "p",
+   "page": "img 5",
+   "words": "por la culpa q(ue) resulta contra el d(ic)ho a(lons)o moreno",
+   "sure": 3
+  }
+ ],
+ "institution_acts": [
+  {
+   "event": "dec",
+   "institution": "C-4aff01bc30ba",
+   "role": "investigated",
+   "basis": "in_the_words",
+   "source": "p",
+   "page": "img 5",
+   "words": "antel señor doctor alonso peres ynq(ui)sidor",
+   "office": "Inquisidor",
+   "person": "P-ff6fc95daa33",
+   "sure": 3
+  },
+  {
+   "event": "sen",
+   "institution": "C-4aff01bc30ba",
+   "role": "decided",
+   "basis": "in_the_words",
+   "source": "p",
+   "page": "img 5",
+   "words": "le debemos mandar e mandamos",
+   "office": "Inquisidor",
+   "person": "P-ff6fc95daa33",
+   "sure": 2
+  }
+ ],
+ "source_makers": [
+  {
+   "source": "p",
+   "institution": "C-4aff01bc30ba",
+   "role": "made",
+   "basis": "in_the_words",
+   "words": "en la abdiençia de la santa ynq(uisici)on",
+   "sure": 3
+  }
+ ],
+ "source_remarks": [
+  {
+   "source": "p",
+   "kind": "note",
+   "value": "El expediente está leído entero en la imagen. Antes solo se conocía la ficha del catálogo",
+   "words": "Contra alonso moreno criado de di(eg)o de gusman canonigo",
+   "reason": "Se leyó el 29 de diciembre de 2026, imágenes 1 a 12."
+  },
+  {
+   "source": "p",
+   "kind": "note",
+   "value": "El catálogo dice «esclavo y criado», y el papel dice «esclabo horro»",
+   "words": "vn esclabo horro q(ue) bibe con el canonigo di(eg)o de gus man",
+   "reason": "El catálogo dejó fuera la palabra «horro». La portada y el encabezamiento dicen «criado»."
+  },
+  {
+   "source": "p",
+   "kind": "note",
+   "value": "El catálogo repite el nombre: «Alonso Alonso Moreno»",
+   "words": "q(ue) se llama alonso moreno",
+   "reason": "En el papel es siempre Alonso Moreno, una sola vez Alonso."
+  },
+  {
+   "source": "p",
+   "kind": "note",
+   "value": "La portada llama al canónigo «di(eg)o de agustina»",
+   "words": "Alonso moreno criado de di(eg)o de agustina canonigo",
+   "reason": "Dentro dice «gusman» dos veces."
+  },
+  {
+   "source": "p",
+   "kind": "note",
+   "value": "La sentencia manda una misa rezada y el cura certifica una misa cantada",
+   "words": "q(ue) se dixo cantada en la dicha yglesia",
+   "reason": "No consta que la Inquisición dijera nada de la diferencia."
+  }
+ ],
+ "institutions": [],
+ "links": [
+  {
+   "claim": "k0",
+   "passage": "p5c",
+   "relation": "supports",
+   "reason": "The words give the age."
+  },
+  {
+   "claim": "k1",
+   "passage": "p5c",
+   "relation": "supports",
+   "reason": "The words describe the person so."
+  },
+  {
+   "claim": "g1",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The speaker gives the person this name."
+  },
+  {
+   "claim": "g2",
+   "passage": "p3c",
+   "relation": "supports",
+   "reason": "The speaker gives the person this name."
+  },
+  {
+   "claim": "k4",
+   "passage": "p5d",
+   "relation": "supports",
+   "reason": "The words say it."
+  },
+  {
+   "claim": "k5",
+   "passage": "p5d",
+   "relation": "supports",
+   "reason": "The words name the husband or the wife."
+  },
+  {
+   "claim": "k6",
+   "passage": "p5a",
+   "relation": "supports",
+   "reason": "The words give the trade, the office or the work."
+  },
+  {
+   "claim": "k7",
+   "passage": "p5a",
+   "relation": "supports",
+   "reason": "The words say who works for whom."
+  },
+  {
+   "claim": "k8",
+   "passage": "p3d",
+   "relation": "supports",
+   "reason": "The words say who works for whom."
+  },
+  {
+   "claim": "k10",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The words say where the person was staying."
+  },
+  {
+   "claim": "k11",
+   "passage": "p5a",
+   "relation": "supports",
+   "reason": "The words give the trade, the office or the work."
+  },
+  {
+   "claim": "k12",
+   "passage": "p3d",
+   "relation": "supports",
+   "reason": "The words describe the person so."
+  },
+  {
+   "claim": "k13",
+   "passage": "p5d",
+   "relation": "supports",
+   "reason": "The words give the trade, the office or the work."
+  },
+  {
+   "claim": "k14",
+   "passage": "p5e",
+   "relation": "supports",
+   "reason": "The words give the trade, the office or the work."
+  },
+  {
+   "claim": "k15",
+   "passage": "p5e",
+   "relation": "supports",
+   "reason": "The words name the sum or the thing."
+  },
+  {
+   "claim": "k16",
+   "passage": "p5f",
+   "relation": "supports",
+   "reason": "The words say it."
+  },
+  {
+   "claim": "k17",
+   "passage": "p7a",
+   "relation": "supports",
+   "reason": "The words give the house or the body to which the person belongs."
+  },
+  {
+   "claim": "k18",
+   "passage": "p7b",
+   "relation": "supports",
+   "reason": "The words give the trade, the office or the work."
+  },
+  {
+   "claim": "k19",
+   "passage": "p7b",
+   "relation": "supports",
+   "reason": "The words say whether the person signs."
+  },
+  {
+   "claim": "k20",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The words give the trade, the office or the work."
+  },
+  {
+   "claim": "k21",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The words give the house or the body to which the person belongs."
+  },
+  {
+   "claim": "k22",
+   "passage": "p5h",
+   "relation": "supports",
+   "reason": "The words give the trade, the office or the work."
+  },
+  {
+   "claim": "k23",
+   "passage": "p5f",
+   "relation": "supports",
+   "reason": "The words give this tie between the two."
+  },
+  {
+   "claim": "k24",
+   "passage": "p5d",
+   "relation": "supports",
+   "reason": "The words say where the person was, or was going."
+  },
+  {
+   "claim": "k25",
+   "passage": "p5d",
+   "relation": "supports",
+   "reason": "The words say where the person was, or was going."
+  },
+  {
+   "claim": "k26",
+   "passage": "p7a",
+   "relation": "supports",
+   "reason": "The words say where the person was, or was going."
+  },
+  {
+   "claim": "k27",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The words say it."
+  },
+  {
+   "claim": "k28",
+   "passage": "p5g",
+   "relation": "supports",
+   "reason": "The words are those of the statement."
+  },
+  {
+   "claim": "k29",
+   "passage": "p5h",
+   "relation": "supports",
+   "reason": "The words are those of the statement."
+  },
+  {
+   "claim": "k30",
+   "passage": "p7a",
+   "relation": "supports",
+   "reason": "The words are those of the statement."
+  },
+  {
+   "claim": "k31",
+   "passage": "p5j",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k32",
+   "passage": "p5j",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k33",
+   "passage": "p7a",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k34",
+   "passage": "p7b",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k35",
+   "passage": "p5g",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k36",
+   "passage": "p5f",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k37",
+   "passage": "p5f",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k38",
+   "passage": "p5e",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k39",
+   "passage": "p5g",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k40",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k41",
+   "passage": "p5h",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k42",
+   "passage": "p5d",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k43",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k44",
+   "passage": "p5m",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k45",
+   "passage": "p5l",
+   "relation": "supports",
+   "reason": "The words name the person and say what they did."
+  },
+  {
+   "claim": "k46",
+   "passage": "p5k",
+   "relation": "supports",
+   "reason": "The words are the threat."
+  },
+  {
+   "claim": "k47",
+   "passage": "p5g",
+   "relation": "supports",
+   "reason": "The words name the charge."
+  },
+  {
+   "claim": "k48",
+   "passage": "p5h",
+   "relation": "supports",
+   "reason": "The words say what is asked for."
+  },
+  {
+   "claim": "k49",
+   "passage": "p5j",
+   "relation": "supports",
+   "reason": "The words name the proof."
+  },
+  {
+   "claim": "k50",
+   "passage": "p5b",
+   "relation": "supports",
+   "reason": "The words say who began it."
+  },
+  {
+   "claim": "k51",
+   "passage": "p5m",
+   "relation": "supports",
+   "reason": "The words say it."
+  }
+ ]
+}
