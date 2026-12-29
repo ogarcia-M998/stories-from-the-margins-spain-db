@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 102 tablas, 1299 campos y 310 uniones. De las tablas, 91 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 103 tablas, 1303 campos y 313 uniones. De las tablas, 92 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -18,7 +18,7 @@ La flecha va de la parte que tiene el campo a la parte a la que lleva. El númer
 
 ```mermaid
 flowchart TB
-  sources["<b>Los documentos y las palabras copiadas de ellos</b><br/>12 tablas"]
+  sources["<b>Los documentos y las palabras copiadas de ellos</b><br/>13 tablas"]
   claims["<b>Lo que dice una fuente: las afirmaciones</b><br/>13 tablas"]
   people["<b>Personas, colectivos y vidas unidas</b><br/>8 tablas"]
   events["<b>Los hechos y lo que hicieron</b><br/>4 tablas"]
@@ -93,11 +93,14 @@ flowchart TB
 
 ### Los documentos y las palabras copiadas de ellos
 
-- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`page_numbers`](data-dictionary.md#page_numbers), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
+- [`sources`](data-dictionary.md#sources), [`source_read_in`](data-dictionary.md#source_read_in), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`page_numbers`](data-dictionary.md#page_numbers), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
 
 ```mermaid
 erDiagram
   searches |o--o{ sources : "found_by"
+  sources ||--o{ source_read_in : "source_id"
+  sources ||--o{ source_read_in : "read_in_source_id"
+  batches ||--o{ source_read_in : "batch"
   sources ||--o{ source_remarks : "source_id"
   sources |o--o{ source_remarks : "other_source_id"
   batches ||--o{ source_remarks : "batch"
@@ -137,6 +140,11 @@ erDiagram
     text reuse "required"
     text credit
     text found_by FK
+  }
+  source_read_in {
+    text source_id PK, FK
+    text read_in_source_id PK, FK
+    text batch FK "not published, required"
   }
   source_remarks {
     text source_id FK "required"
@@ -1852,6 +1860,7 @@ erDiagram
     text text_es PK
     text text_en "required"
     text status "required"
+    text kind PK
   }
   meta {
     text key PK
@@ -2078,7 +2087,7 @@ No se pueden declarar un campo con una lista de identificadores, uno que puede l
 | `life_route_steps.from_person_id` | `persons` |
 | `life_route_steps.to_person_id` | `persons` |
 
-Hay dos uniones más que van por el texto y no por un identificador. Un campo con códigos se une a `vocabulary` por el nombre de la lista y el código. Un texto nuestro en español se une a `translations.text_es` por el propio texto.
+Hay dos uniones más que van por el texto y no por un identificador. Un campo con códigos se une a `vocabulary` por el nombre de la lista y el código. Un texto nuestro en español se une a `translations.text_es` por el propio texto, con `kind` = `ours`, y las palabras citadas de un documento con `kind` = `quotation`.
 
 ## Tablas que se guardan a partir de una vista
 

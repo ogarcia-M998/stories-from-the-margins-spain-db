@@ -1084,6 +1084,8 @@ hunter|cazador|
 no_trade|sin oficio|the source says so"""),
 trade_basis=_v("""rule|regla|by the rules of tools/trades.py, from the wording entered
 reader|lector|a reader decided it"""),
+translation_kind=_v("""ours|nuestro|A text that we wrote, in Spanish
+quotation|cita|Words of a document or of a work, in the language in which they stand there"""),
 text_status=_v("""machine|máquina|translated by an AI model and not reviewed
 reviewed|revisada|a person has read it beside the original"""),
 stop_meaning=_v("""origin|de donde se dice que es|

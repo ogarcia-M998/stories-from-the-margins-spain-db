@@ -675,6 +675,21 @@ def english_from_the_translations_fills_only_what_is_empty_and_only_the_very_tex
     assert L['Tejedora de Granada.']==('A weaver from Granada.','machine') and L['Hijo de Inés.']==('Son of Inés.','reviewed') and L['Juez de Toledo.']==(None,None),L
     assert q("select title_en,translation_status from events where title_es='Proceso de Inés'")==[('Trial of Inés','machine')]
 @test
+def the_english_of_a_quotation_is_never_taken_for_a_text_of_ours():
+    reset(); build(); again(lambda d:(d['persons']['ines'].update(summary_es='Tejedora.'),d['persons']['judge'].update(summary_es='Vino a Sevilla')))
+    put('data/translations/one.json',[dict(es='Tejedora.',en='Weaver in Sevilla.')]); put('data/translations/quotes-one.json',[dict(es='Vino a Sevilla',en='Came to Sevilla'),dict(es='Tejedora.',en='A weaving woman.')]); build()
+    assert q('select text_es,kind,text_en from translations order by 1,2')==[('Tejedora.','ours','Weaver in Seville.'),('Tejedora.','quotation','A weaving woman.'),('Vino a Sevilla','quotation','Came to Sevilla')],q('select * from translations')
+    assert dict(q('select summary_es,summary_en from persons where summary_es<>"x"'))=={'Tejedora.':'Weaver in Seville.','Vino a Sevilla':None}
+    r,_=export(); assert not r.returncode,r.stderr[-400:]
+@test
+def a_document_known_through_a_study_says_which():
+    import validate as VA
+    reset(); build(); again(lambda d:(d['sources'].update(st=dict(title='A study',type='article',method='study')),next(o for k,o in d['sources'].items() if k!='st').update(read_in=['st']))); build()
+    assert q("select s.title from source_read_in r join sources s on s.id=r.read_in_source_id")==[('A study',)] and len(q('select 1 from source_read_in'))==1
+    d=dict(schema=3,batch='x',study='none',created_on='2026-12-29',created_by='t',reports=['t/r.md'],sources=dict(a=dict(shelfmark='AHN, 1',type='letter',method='study'),b=dict(title='B',type='article',method='study')))
+    E=lambda **x:(d['sources']['a'].update(x),VA.validate(d))[1]
+    assert any('does not say which' in x for x in E()[1]); assert not any('read_in' in x for L in E(read_in=['b']) for x in L); assert any('another source' in x for x in E(read_in=['a'])[0]); assert any('is no source' in x for x in E(read_in=['zz'])[0])
+@test
 def our_english_says_places_as_the_map_does_and_leaves_names_and_quotations():
     import place_names as PN
     for a,b in(('Born in Sevilla, he went to Roma.','Born in Seville, he went to Rome.'),('Juana de Aragón lived in Aragón.','Juana de Aragón lived in Aragon.'),('The Audiencia de Sevilla wrote «in Sevilla».','The Audiencia de Sevilla wrote «in Sevilla».'),('The Spanish word for Roma people','The Spanish word for Roma people')): assert PN.names(a)==b,(PN.names(a),b)

@@ -155,7 +155,7 @@ def compute(batches,today,known_ledger,public,av):
         if x['type']=='withdraw':
             for i in x.get('targets') or []: gone[i]=x
     # --- read the blocks
-    records,evs,cols,srcs,raw,remarks={}, {}, {}, {}, DD(list), []; corr,nov,disc,leads,readings,given,links_,checks_,objs,prim,sea_,ruls,gbas,gcon,gatt,brea,plnm,plrl,inst,irel,ipow,iact,smak=[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]; REP={}; KEYS={}; left=DD(list)
+    records,evs,cols,srcs,raw,remarks={}, {}, {}, {}, DD(list), []; corr,nov,disc,leads,readings,given,links_,checks_,objs,prim,sea_,ruls,gbas,gcon,gatt,brea,plnm,plrl,inst,irel,ipow,iact,smak=[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[],[]; REP={}; KEYS={}; left=DD(list); rdin={}
     for l in names_:
         d=batches[l]; F=d.get('sources') or {}; ref=ST_.refs(d); src=ST_.sources(d); inf=d['reports']; REP[l]=inf; out=wb.get(l)
         for z in('sources',)+tuple(IDS.values()):
@@ -168,6 +168,7 @@ def compute(batches,today,known_ledger,public,av):
             for k,o in F.items():
                 q=srcs.setdefault(o['id'],dict(id=o['id'],_rows=[])); q['_rows'].append((l,o))
                 if o.get('note'): remarks.append(dict(source_id=o['id'],kind='note',value=o['note'],batch=l))
+                for y in o.get('read_in') or []: rdin[o['id'],src(y)]=l
                 if o.get('copy_of'): remarks.append(dict(source_id=o['id'],kind='copy',other_source_id=src(o['copy_of']),batch=l))
         for z,T in(('persons',records),('events',evs),('collectives',cols)):
             for k,o in (d.get(z) or {}).items():
@@ -210,6 +211,8 @@ def compute(batches,today,known_ledger,public,av):
     halt()
     for f in files('data/objections'): objs+=read_json(f)
     # --- sources
+    for i,y in rdin:
+        if y not in srcs or y==i: stop(f'{rdin[i,y]}: read_in of the source {i} names {y}, which is no other source of the database')
     for i,q in srcs.items():
         R=q.pop('_rows'); ks=DD(list); [ks[source_key(o)].append(l) for l,o in R]
         if len(ks)>1: stop(f'source {i} has different references: '+'; '.join(f'"{k}" in {", ".join(sorted(set(v))[:3])}' for k,v in sorted(ks.items()))+'. Correct them all with tools/correct.py')
@@ -741,11 +744,13 @@ def compute(batches,today,known_ledger,public,av):
             by_='reader' if h['value'] in said else 'rule'; cs=said[h['value']] if h['value'] in said else TR.trades(h['value']); trd+=[dict(claim_id=h['id'],code=x,basis=by_) for x in cs]
             if not cs and h['value'] not in said: unk[h['value']]+=1
     if unk: av.append(['trades_without_a_code',len(unk),sorted(unk)[:400]])
-    tra={}
+    tra={}   # the English of a text of ours by the text, and that of the words of a document by (text, 'quotation')
     for f in files('data/translations'):
+        kind_='quotation' if os.path.basename(f).startswith('quotes-') else 'ours'
         for x in read_json(f):
-            if x['es'] in tra and tra[x['es']]['text_en']!=x['en'] and tra[x['es']]['status']==x.get('status','machine'): stop(f'data/translations: two English texts for "{x["es"][:60]}"')
-            if x['es'] not in tra or x.get('status')=='reviewed': tra[x['es']]=dict(text_es=x['es'],text_en=x['en'],status=x.get('status','machine'))
+            k_=x['es'] if kind_=='ours' else (x['es'],kind_)
+            if k_ in tra and tra[k_]['text_en']!=x['en'] and tra[k_]['status']==x.get('status','machine'): stop(f'data/translations: two English texts for "{x["es"][:60]}"')
+            if k_ not in tra or x.get('status')=='reviewed': tra[k_]=dict(text_es=x['es'],text_en=x['en'],status=x.get('status','machine'),kind=kind_)
     # an English text of ours that no batch gives comes from data/translations, by the very Spanish text; when the Spanish changes, its old English no longer applies
     def in_english(L,status,*F):
         for o in L:
@@ -822,7 +827,7 @@ def compute(batches,today,known_ledger,public,av):
      persons=pers,**ARG,**WORK,**SAY,**PASS,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
      versions=[dict(o,id=i,entity_id=emap[i],speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in evs.items()]+[dict(o,id=i,entity_id=cmap[i],title_es=o['description_es'],description_es=None,speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in cols.items()],
      event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,collectives=col2,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
-     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,support_gaps=gaps,
+     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,source_read_in=[dict(source_id=i,read_in_source_id=y,batch=l) for (i,y),l in rdin.items()],primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,support_gaps=gaps,
      withdrawn=[dict(id=i,kind='reading' if i[1]!='-' else left[i][0][0] if left.get(i) else {'P':'person','E':'event','C':'collective','H':'claim','F':'source','T':'passage'}[i[0]],reason=x['reason'],by_decision=x['id'],withdrawn_on=x['decided_on']) for i,x in gone.items()]+[dict(id=i,kind='passage',code=x['code'],reason=x['reason'],text=disk[0][i]['text'],withdrawn_on=x['withdrawn_on']) for i,x in wd.items() if i not in gone],
      groups=[dict(g,code=k) for k,g in V.GROUPS.items()],vocabulary=[dict(vocabulary=v,code=c,label_en=x[0],label_es=x[1],definition_en=x[2],family=V.FAMILY.get(v,{}).get(c)) for v,L_ in V.VOCAB.items() for c,x in L_.items()],places=pl['places'],place_wordings=[dict(wording=k,n=n,place_id=geo(k),confidence=entry(k).get('confidence'),reason=entry(k).get('reason') or (pl.get('not_located') or {}).get(k)) for k,n in lit.items()],
      corrections=corr,novelty=nov,discarded=disc,searches=sea,leads=leads,hypotheses=hyp,hypothesis_evidence=hev,objections=objs,batches=[{k:v for k,v in batches[l].items() if k in('batch','study','created_on','created_by','model','reports','notes')} for l in names_],
@@ -830,7 +835,7 @@ def compute(batches,today,known_ledger,public,av):
     for t,L in ROWS.items():   # our own English says places as the map does ("Seville"); the words of documents and the lists of codes stay as they are
         for k in [c['name'] for c in D.TABLES[t]['columns'] if c['name'].endswith('_en') and c['name']!='words_en' and t not in('places','groups','vocabulary')]:
             for f in L:
-                if f.get(k): f[k]=PN.names(f[k])
+                if f.get(k) and f.get('kind')!='quotation': f[k]=PN.names(f[k])
     ROWS['page_numbers']=PG.rows(ROWS)
     srt=lambda t:lambda f:json.dumps([f.get(c['name']) for c in D.TABLES[t]['columns']],ensure_ascii=False,default=str)
     ROWS={t:sorted(L,key=srt(t)) if t not in('vocabulary','groups') else L for t,L in ROWS.items()}   # the same data give the same file

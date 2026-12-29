@@ -181,6 +181,7 @@ Every table and every join is drawn in the diagram. These have not been named ye
 - `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier of a person to the one in use.
 - `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one, and `place_wordings` every name that the claims give to a place, with how many times, where we put it and why we could not when we could not.
 - `page_numbers` says what the number in `page` counts: the page printed on the paper, the order of the page inside the file, an image or a leaf. The *Gaceta de Madrid* is entered in both ways, and there "4" may be the fourth page of a file that holds the printed pages 532 to 537. The names of those files give the printed pages, so the program works out one number from the other, and `in_file` opens the page: the link of the document and `#page=4`. Where nothing says which it is, `counts` is `page`. It joins every other table by `source_id` and `page`.
+- `source_read_in` names the study in which we read of a document that we have not opened ourselves. The claims then rest on the document, with `method` = `study`.
 - `primary_sources` names the document behind a study or a catalogue entry that we read instead of it. It is a reference, not a reading. `source_remarks` holds what somebody says about a document: that it is forged, misdated or a copy.
 - `corrections` keeps every error found in the data, with the value before, the value after and the reason.
 - `saying_roles` says who takes part in a saying, and how. `stance_records` joins a stance to what another table already keeps of it: an argument, a passage of a work or an event.
@@ -286,7 +287,7 @@ What is published is made by `tools/export_public.py`, from a list of tables and
 
 ## Languages
 
-Tables, fields and codes are in English. Summaries, stories and event titles are written in Spanish, in fields ending in `_es`. Titles, summaries and life stories have a field ending in `_en`. Every other Spanish text (trades, dress, property, testimony, our words) finds its English in the table `translations`, by the Spanish text itself. They have been filled since release 6.0.88, by machine translation (`status`), and `v_untranslated` counts what is missing. Quotations stay in the language of the source. Labels for codes are in both languages. Their longer definitions are only in English, except those of the groups, which are in both.
+Tables, fields and codes are in English. Summaries, stories and event titles are written in Spanish, in fields ending in `_es`. Titles, summaries and life stories have a field ending in `_en`. Every other Spanish text (trades, dress, property, testimony, our words) finds its English in the table `translations`, by the Spanish text itself. They have been filled since release 6.0.88, by machine translation (`status`), and `v_untranslated` counts what is missing. Quotations stay in the language of the source. Their English, where there is any, is in the same table with `kind` = `quotation`, and is never a text of the document: show it beside the words, and say that it is ours. Labels for codes are in both languages. Their longer definitions are only in English, except those of the groups, which are in both.
 
 ## What the database does not hold
 
@@ -315,7 +316,7 @@ Some fields exist and are empty in this build, because the papers were read befo
 - Use the public copy, not `generated/`. `marginalia-public.sqlite` has the views, the example queries that run on it and `DICTIONARY.md`. Its identifiers are the same as here.
 - **A profile**: `persons`, `claims` and `stops`, all by the identifier of the person. **Its route on the map, followed through time**: `stops` in the order of `position`, with dates and coordinates, and `route_steps` for the lines, only where `draw = 1`.
 - **An event**: `events`, `event_impacts` and `measures`. **The timeline**: `events.date_from` and `date_to`, never a single invented day. Beside it, `searches`: how much was read.
-- **Spanish and English**: titles, summaries and life stories have `_es` and `_en`. For any other Spanish text of ours, look it up in `translations`. Labels of all codes and definitions of the groups are in both. Quotations stay in their language. Where there is no English yet, show the Spanish, marked as Spanish.
+- **Spanish and English**: titles, summaries and life stories have `_es` and `_en`. For any other Spanish text of ours, look it up in `translations`, with `kind` = `ours`. Labels of all codes and definitions of the groups are in both. Quotations stay in their language. Where there is no English yet, show the Spanish, marked as Spanish.
 - **Trades**: `claim_trades` sorts about 1,500 wordings into 38 kinds, by rules of ours. Show the wording of the source beside the kind.
 - **Names**: `names` says of each spelling which paper writes it, and `source_basis` how we know. Where it says `not_recorded`, say so.
 - Show who speaks beside every name. A surname never shows that somebody belonged to a group.
