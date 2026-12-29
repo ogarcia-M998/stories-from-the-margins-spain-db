@@ -10,7 +10,7 @@
   python3 tools/find.py codes [list]                    the codes that may be written, and what they mean
   python3 tools/find.py gaps                            what is missing or half done
 The first time, it unpacks the database of data/ into .cache/."""
-import json,sys,os,sqlite3,re
+import json,sys,os,sqlite3,re,functools
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import norm,norm_shelfmark,JOINED_PLACES
 import packed
@@ -46,9 +46,15 @@ def person_rows(name,exact=False):
         for r in q('SELECT person_id,wording FROM names'):
             if r['person_id'] not in seen and r['person_id'] in P and set(w)<=set(loose(r['wording'])): seen.add(r['person_id']); out.append(P[r['person_id']])
     return a+out
+@functools.lru_cache(None)
+def shelves():
+    """{shelfmark as it is compared: the documents that have it}. Made once: a check asks for every source of a batch"""
+    m={}
+    for r in q('SELECT * FROM sources WHERE shelfmark IS NOT NULL'): m.setdefault(norm_shelfmark(r['shelfmark']),[]).append(r)
+    return m
 def source_rows(s,exact=False):
     k=norm_shelfmark(s); w=norm(s).split()
-    if exact: return [r for r in q('SELECT * FROM sources WHERE shelfmark IS NOT NULL') if norm_shelfmark(r['shelfmark'])==k and re.search(r'\d',s)]
+    if exact: return shelves().get(k,[]) if re.search(r'\d',s) else []
     return [r for r in q('SELECT * FROM sources') if k and k in norm_shelfmark(r['shelfmark']) or w and all(x in norm(f"{r['shelfmark'] or ''} {r['title'] or ''} {r['id']}") for x in w)]
 def years(a,b): a,b=(a or '')[:4],(b or '')[:4]; return a if a==b else f'{a or "?"}-{b or "?"}'
 def line_person(r): return f"{r['id']}  {r['label']}  [{years(r['active_from'],r['active_to'])}]  {cut(r['summary_es'])}"
