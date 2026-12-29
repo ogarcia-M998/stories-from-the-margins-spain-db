@@ -1,0 +1,5729 @@
+{
+ "schema": 1,
+ "batch": "literatura-el-jornalero-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-el-jornalero-01/report.md"
+ ],
+ "notes": "El jornalero, taken apart: who says what of whom, and whether they affirm it.",
+ "texts": [
+  {
+   "key": "the-day-labourer",
+   "work_passages": [
+    "WP-4cb378dc8fd9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The title.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "names",
+     "kind": "called",
+     "holds": "once",
+     "subject": "the title",
+     "object": "a day labourer",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "relation": "is adapted",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the play",
+     "object": "for the Spanish stage"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "EL JORNALERO",
+     "same_as": [
+      "PO-2281e760d850"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ARREGLADA A LA ESCENA ESPAÑOLA"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "from which play it is adapted",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "you-left-the-factory-yourself",
+   "work_passages": [
+    "WP-573e19e2ee09"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Why he has no work.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "es cierto lo que tu amigo Antolin me ha contado?"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antolín",
+       "id": "CH-a6ad56de63b5"
+      },
+      {
+       "role": "addressee",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      }
+     ],
+     "words": "tú mismo te has despedido de la fábrica"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "work",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "the factory himself",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tienes trabajo",
+     "same_as": [
+      "PO-04f47c422dee"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tú mismo te has despedido de la fábrica",
+     "same_as": [
+      "PO-04f47c422dee"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "es porque tú mismo te has despedido de la fábrica",
+     "same_as": [
+      "PO-04f47c422dee"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "es cierto lo que tu amigo Antolin me ha contado?"
+    }
+   ]
+  },
+  {
+   "key": "working-by-day-and-by-night",
+   "work_passages": [
+    "WP-ed50fb5264c3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Who brings in the money.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "Para trabajar de dia y de noche"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "llenos de trampas: no tenemos un cuarto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "work",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "María and Carmen",
+     "subject_ids": [
+      "CH-4059a7cbe6e8",
+      "CH-cc3dbda8dccb"
+     ],
+     "object": "by day and by night",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "trabajar",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "prefers",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "to be without a post",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "sin colocacion",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "the household",
+     "object": "full of debts"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "the household",
+     "object": "a penny",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "no tenemos un cuarto",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "cares",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "about any of it",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "a man without a heart",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "sin corazon",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Para trabajar de dia y de noche"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "mi señor hermano prefiere estar sin colocacion"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "llenos de trampas",
+     "same_as": [
+      "PO-bdbfb27c58fa"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no tenemos un cuarto",
+     "same_as": [
+      "PO-bdbfb27c58fa"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "todo le es indiferente á ese hombre",
+     "same_as": [
+      "PO-dc1bf732934e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ese hombre sin corazon",
+     "same_as": [
+      "PO-dc1bf732934e"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "She says «mi señor hermano» in irony: he lives like a lord on their work",
+     "why_en": "«Señor hermano» and «prefiere»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-man-without-occupation",
+   "work_passages": [
+    "WP-5ce99e41e3ed"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The tavern.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "se me resiste ver á un hombre sin ocupacion"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      }
+     ],
+     "words": "Esa es mi suerte"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "without occupation",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "sin ocupacion",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "rest",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "María and Carmen",
+     "subject_ids": [
+      "CH-4059a7cbe6e8",
+      "CH-cc3dbda8dccb"
+     ],
+     "object": "for one moment"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "goes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "into the tavern when he goes out",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s4",
+     "relation": "gets drunk",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "and then cannot be borne",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "se emborracha",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "this",
+     "object": "her lot"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un hombre sin ocupacion",
+     "same_as": [
+      "PO-78be4b416d6e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "nosotras no descansamos ni un instante",
+     "same_as": [
+      "PO-78be4b416d6e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mientras que nosotras no descansamos",
+     "same_as": [
+      "PO-78be4b416d6e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cuando tu señor marido sale, se mete en la taberna"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "cuando se emborracha, entonces, María, mi hermano es insoportable",
+     "same_as": [
+      "PO-57581396180e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Esa es mi suerte"
+    }
+   ]
+  },
+  {
+   "key": "the-best-day-labourer",
+   "work_passages": [
+    "WP-4a77a4b230d1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What he was when he married.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "era un jóven laborioso, honrado, el mejor jornalero de la fábrica"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "hard-working",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "laborioso",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "honest",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrado",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "the best day labourer of the factory",
+     "object_group": "OCC.DAY_LABOURER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "era un jóven laborioso",
+     "same_as": [
+      "PO-07878b604929"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "honrado",
+     "same_as": [
+      "PO-07878b604929"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el mejor jornalero de la fábrica de D. Sebastian",
+     "same_as": [
+      "PO-07878b604929"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The good day labourer is the one who works and is honest, and his worth is told by comparison with the rest",
+     "why_en": "«El mejor jornalero de la fábrica»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "an-excellent-day-labourer",
+   "work_passages": [
+    "WP-d5a67e6f04e8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Marriage and men.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antolín",
+       "id": "CH-a6ad56de63b5"
+      },
+      {
+       "role": "addressee",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      }
+     ],
+     "words": "yo no me emborracharé"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      },
+      {
+       "role": "addressee",
+       "who": "Antolín",
+       "id": "CH-a6ad56de63b5"
+      }
+     ],
+     "words": "Mi hermano tambien era un escelente jornalero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will get drunk",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antolín",
+     "subject_ids": [
+      "CH-a6ad56de63b5"
+     ],
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "emborracharé",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Antolín",
+     "subject_ids": [
+      "CH-a6ad56de63b5"
+     ],
+     "object": "very hard-working",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "trabajador",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "an excellent day labourer",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s4",
+     "relation": "changes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "marriage",
+     "object": "men"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "yo no me emborracharé"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Soy muy trabajador"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Mi hermano tambien era un escelente jornalero",
+     "same_as": [
+      "PO-b468564c2913"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en cuanto á los hombres, los cambia"
+    }
+   ]
+  },
+  {
+   "key": "he-drinks-to-forget",
+   "work_passages": [
+    "WP-138f83f44ff9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A rule about workers.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antolín",
+       "id": "CH-a6ad56de63b5"
+      },
+      {
+       "role": "addressee",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      }
+     ],
+     "words": "si él bebe, es por olvidar las penas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "leaves",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a worker with a good post",
+     "object": "the factory and gives himself to drink",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "bebida",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "drink",
+     "object": "a vice from birth"
+    },
+    {
+     "key": "s3",
+     "relation": "drinks",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "bebe",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "to forget his sorrows",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "cuando un trabajador bien colocado, deja la fábrica y el trabajo, y se entrega á la bebida",
+     "same_as": [
+      "PO-44b5e69db2ce"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "como no sea un vicio de nacimiento"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "si él bebe",
+     "same_as": [
+      "PO-67235a2c4d9d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es por olvidar las penas",
+     "same_as": [
+      "PO-67235a2c4d9d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "es por olvidar las penas",
+     "same_as": [
+      "PO-67235a2c4d9d"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He gives two causes for a worker's drinking, birth and sorrow, and puts sorrow first",
+     "why_en": "«Como no sea un vicio de nacimiento»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "the-other-sweetheart",
+   "work_passages": [
+    "WP-0c9decfc106b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Adriana.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antolín",
+       "id": "CH-a6ad56de63b5"
+      },
+      {
+       "role": "addressee",
+       "who": "Carmen",
+       "id": "CH-cc3dbda8dccb"
+      }
+     ],
+     "words": "Fernando tenia otra novia... se llamaba... Adriana"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people"
+      }
+     ],
+     "words": "aun se asegura que ha muerto de pesadumbre"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "another sweetheart before he married, Adriana"
+    },
+    {
+     "key": "s2",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "her"
+    },
+    {
+     "key": "s3",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Adriana",
+     "subject_ids": [
+      "CH-58bbe002f853"
+     ],
+     "object": "from pillar to post all over Barcelona",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "pobre",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "died",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Adriana",
+     "subject_ids": [
+      "CH-58bbe002f853"
+     ],
+     "object": "of grief"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "antes de casarse, Fernando tenia otra novia... se llamaba... Adriana"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "él la plantó"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la pobre chica anduvo de Herodes á Pilatos, por toda Barcelona",
+     "same_as": [
+      "PO-274c8ddb41da"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "ha muerto de pesadumbre"
+    }
+   ]
+  },
+  {
+   "key": "do-not-interrupt-a-day-labourer",
+   "work_passages": [
+    "WP-2a2136aa7973"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The employer's praise.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "No es bueno interrumpir á un jornalero en su trabajo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "interrupt",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "somebody",
+     "object": "a day labourer at his work",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "very hard-working",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "laborioso",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "María the best worker he ever had as a husband"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "No es bueno interrumpir á un jornalero en su trabajo",
+     "same_as": [
+      "PO-38164d17d73c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Fernando sobre todo, que es tan laborioso",
+     "same_as": [
+      "PO-93781740eef5"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "te he dado por esposo el mejor operario que yo he tenido"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The employer disposes of the marriage of his goddaughter and of his worker",
+     "why_en": "«Te he dado por esposo»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "fit-for-the-happiness-of-a-day-labourer",
+   "work_passages": [
+    "WP-344d259d894d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Who marries whom.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "tú eras mas á propósito para hacer la felicidad de un jornalero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "could have given",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "her a more brilliant marriage, with his nephew"
+    },
+    {
+     "key": "s2",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "his nephew",
+     "object": "a very different upbringing, fond of luxury and show"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "fitter to make a day labourer happy",
+     "object_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pude haberte proporcionado un casamiento mas brillante"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "él habia recibido una educacion muy distinta, aficionado al lujo y á la ostentacion"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tú eras mas á propósito para hacer la felicidad de un jornalero",
+     "same_as": [
+      "PO-5e17066cd3ed"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Pero él habia recibido una educacion muy distinta"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Upbringing draws the line between the nephew of the owner and those who may marry a day labourer",
+     "why_en": "«Educacion muy distinta»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "their-business-in-the-tavern",
+   "work_passages": [
+    "WP-0df0f42a9f93"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A lie with a custom inside.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      }
+     ],
+     "words": "los jornaleros hablan de sus negocios en la taberna"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "mar, seb"
+      }
+     ],
+     "words": "un vaso... y veinte y cuatro"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a friend",
+     "object": "to give him some work"
+    },
+    {
+     "key": "s2",
+     "relation": "talk",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "day labourers",
+     "object": "about their business in the tavern",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s3",
+     "relation": "is used",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "to drinking",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "beber",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "harmed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "one glass",
+     "object": "him"
+    },
+    {
+     "key": "s5",
+     "relation": "drank",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "one glass and twenty-four more",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s5",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Un amigo, que vino á buscarle hace un momento, pues, para confiarle cierto trabajo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "los jornaleros hablan de sus negocios en la taberna",
+     "same_as": [
+      "PO-bbb670fc4e05"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Fernando, como no acostumbra á beber",
+     "same_as": [
+      "PO-c45b8a0d757c"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "con un solo vaso de vino es suficiente para que le haya hecho daño"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Un vaso... sí... y nada mas... un vaso... y veinte y cuatro"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "un vaso... y veinte y cuatro"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "She can use the tavern as an excuse because the employer takes the custom for known",
+     "why_en": "«Y V. sabe»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "partner-in-the-factory",
+   "work_passages": [
+    "WP-0efe56a1b049"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "From worker to partner.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      }
+     ],
+     "words": "V. que es tan rico!"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "mar, fer, car"
+      }
+     ],
+     "words": "he pensado asociarme con Fernando"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "Qué felicidad!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "very rich",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "rico",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "tires",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "growing wine",
+     "object": "him"
+    },
+    {
+     "key": "s3",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "to set up another cloth factory"
+    },
+    {
+     "key": "s4",
+     "relation": "will take",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "Fernando as a partner"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "active, intelligent and hard-working",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "inteligente",
+       "against": false
+      },
+      {
+       "idea": "worker",
+       "word": "laborioso",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "this",
+     "object": "happiness"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "V. que es tan rico!"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El estado de cosechero me fatiga"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "quiero establecer otra fábrica de tejidos de primera clase"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "he pensado asociarme con Fernando",
+     "same_as": [
+      "PO-23f01e68f17e"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "un hombre activo inteligente y laborioso",
+     "same_as": [
+      "PO-23f01e68f17e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "como necesito á un hombre activo inteligente y laborioso",
+     "same_as": [
+      "PO-23f01e68f17e"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Qué felicidad!"
+    }
+   ]
+  },
+  {
+   "key": "i-know-the-lame-by-their-walk",
+   "work_passages": [
+    "WP-a14097548a0a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A saying.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      }
+     ],
+     "words": "conozco á los cojos en el modo de andar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is wrong",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "something",
+     "object": "in this marriage"
+    },
+    {
+     "key": "s2",
+     "relation": "knows",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "the lame by the way they walk",
+     "object_group": "HEA.DISABILITY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en este matrimonio pasa algo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "conozco á los cojos en el modo de andar",
+     "same_as": [
+      "PO-349074189d17"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "many-poor-children",
+   "work_passages": [
+    "WP-19ed55ce9a0c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Children nobody owns.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      }
+     ],
+     "words": "hay el mundo muchos niños pobres, huérfanos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "muchos envidian lo que otros desprecian"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      }
+     ],
+     "words": "yo habia imaginado que Fernando adoptase"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "Qué singular idea!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "many children",
+     "object": "poor and orphans",
+     "subject_group": "POV.ORPHAN",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobres",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "dare",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "their parents",
+     "object": "to own them",
+     "object_group": "POV.ORPHAN"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "these children",
+     "object": "alone and forsaken",
+     "subject_group": "POV.ORPHAN",
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "desamparados",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "envy",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "many",
+     "object": "what others despise",
+     "object_group": "POV.ORPHAN",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "desprecian",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "adopt",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "one"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "adopting",
+     "object": "an odd idea"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "muchos niños pobres, huérfanos",
+     "same_as": [
+      "PO-dba1d98214e7"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "los padres no se atreven á reconocer",
+     "same_as": [
+      "PO-dba1d98214e7"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se encuentran solos, desamparados",
+     "same_as": [
+      "PO-dba1d98214e7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "muchos envidian lo que otros desprecian",
+     "same_as": [
+      "PO-be61b6368a42"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "yo habia imaginado que Fernando adoptase"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Qué singular idea!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Shame, and not death, leaves these children without parents",
+     "why_en": "«No se atreven á reconocer»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nothing-here-is-yours",
+   "work_passages": [
+    "WP-daf011e0e293"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The husband and the furniture.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "Bebo y beberé mientras tenga dinero"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "Demasiado sabes lo que nos cuesta"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "Aquí no hay nada tuyo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "drinks",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "and will drink while he has money",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "Bebo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "what money costs them"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "anything here"
+    },
+    {
+     "key": "s4",
+     "relation": "belongs",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "everything",
+     "object": "to him"
+    },
+    {
+     "key": "s5",
+     "relation": "speak",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "a word to him"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "a wife",
+     "object": "too much of a burden"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Bebo y beberé mientras tenga dinero",
+     "same_as": [
+      "PO-8a873e178042"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Demasiado sabes lo que nos cuesta"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Tú aquí no tienes nada, nada absolutamente"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Todo me pertenece"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "no tienes que decirme una palabra"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "una mujer ya es demasiada carga",
+     "same_as": [
+      "PO-e9a261f681ae"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Por consiguiente, no tienes que decirme una palabra"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He claims as the master what her sewing has paid for",
+     "why_en": "«No tenemos un cuarto», «trabajo noche y dia» (pp. 7 and 33)",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-treasure-of-honesty",
+   "work_passages": [
+    "WP-485b419bcc90"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What people think of a worker who drinks.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "Habrás creido que el repentino cambio de mi vida, es hijo del estravío de los vicios"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "es hijo del estravío de los vicios"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "brought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "his vices",
+     "object": "the change in his life"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "any feeling, even that of humanity",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s3",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "the first step in the career of crime",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "crímen",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "a treasure of honesty in his soul",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honradez",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "understood",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "it"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el repentino cambio de mi vida, es hijo del estravío de los vicios",
+     "same_as": [
+      "PO-03ca0b7bab67"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no tengo ni el de la humanidad"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "doy el primer paso en la carrera del crímen"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "pero te engañas"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tengo un tesoro de honradez en el alma",
+     "same_as": [
+      "PO-6b4b57f2aa1f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "tú no has sabido comprender ni apreciar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He knows the road that others see for him: from drink to crime",
+     "why_en": "«El primer paso en la carrera del crímen»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "i-need-to-corrupt-myself",
+   "work_passages": [
+    "WP-bf2291d67e9d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Drink as a means.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "necesito desmoralizarme"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "spends",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "his life in gaming houses and in the tavern",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "relation": "needs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "to lose his morals"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "dull",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "bad examples",
+     "object": "the feelings of the soul"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Si paso la vida en los garitos y en la taberna",
+     "same_as": [
+      "PO-18e8adc5c0e9"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "necesito desmoralizarme",
+     "same_as": [
+      "PO-18e8adc5c0e9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "es porque necesito desmoralizarme",
+     "same_as": [
+      "PO-18e8adc5c0e9"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "embotar la sensibilidad del alma con los malos ejemplos"
+    }
+   ]
+  },
+  {
+   "key": "so-that-misery-does-not-take-us",
+   "work_passages": [
+    "WP-57fe94065d8f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Her work and his refusal.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "trabajo noche y dia para que la miseria no se apodere de nosotros"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "works",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "night and day",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "trabajo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "take hold",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "misery",
+     "object": "of them"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "suffers",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "all kinds of want without complaint"
+    },
+    {
+     "key": "s4",
+     "relation": "gives up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "work of his own will",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "renuncias al trabajo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "trabajo noche y dia",
+     "same_as": [
+      "PO-84a9f993d5a4"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "para que la miseria no se apodere de nosotros",
+     "same_as": [
+      "PO-84a9f993d5a4"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "para que la miseria no se apodere de nosotros",
+     "same_as": [
+      "PO-84a9f993d5a4"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sufro, sin quejarme, toda clase de privaciones"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tú voluntariamente renuncias al trabajo",
+     "same_as": [
+      "PO-5a8f3f77cf84"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "mientras que tú voluntariamente renuncias al trabajo"
+    }
+   ]
+  },
+  {
+   "key": "raising-his-hand",
+   "work_passages": [
+    "WP-4a92fe96a79d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A threat.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "Habla la verdad sin rodeos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "tell",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s2",
+     "relation": "raises",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "his hand"
+    },
+    {
+     "key": "s3",
+     "relation": "falls",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "to her knees"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Habla la verdad sin rodeos"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Levantando la mano"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Cayendo de rodillas"
+    }
+   ]
+  },
+  {
+   "key": "a-wretch-like-you",
+   "work_passages": [
+    "WP-96604ef155bb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The employer sets him right.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "colocar en la senda del deber á un miserable como tú"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "Hace un mes que te despediste para seguir el desenfreno de tus vicios"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will put",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "him on the path of duty"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "a wretch",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "miserable",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "the factory a month ago",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s4",
+     "relation": "follows",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "his vices without restraint",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "vicios",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "relation": "has paid",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Don Sebastián",
+     "subject_ids": [
+      "CH-6f760ba5e5c5"
+     ],
+     "object": "all his debts"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "este mismo hombre tiene toda la energía necesaria para colocar en la senda del deber",
+     "same_as": [
+      "PO-0c0048766da8"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un miserable como tú",
+     "same_as": [
+      "PO-0c0048766da8"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Hace un mes que te despediste",
+     "same_as": [
+      "PO-c1c7fa305a2a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "seguir el desenfreno de tus vicios",
+     "same_as": [
+      "PO-c1c7fa305a2a"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "para seguir el desenfreno de tus vicios",
+     "same_as": [
+      "PO-c1c7fa305a2a"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "acabo de pagar todas tus deudas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "The debts paid give him the right to scold",
+     "why_en": "He names the payment as the reason why the other cannot deny it",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-hand-against-a-weak-woman",
+   "work_passages": [
+    "WP-323735665764"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Coward.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "ser tan cobarde que se atreva á levantar la mano sobre una débil mujer"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "infame! Anda; eres un ingrato"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is given",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "to drink",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "bebida",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "a coward",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "cobarde",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "raises",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "his hand against a weak woman",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "infamous",
+     "subject_group": "OCC.DAY_LABOURER",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "infame",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "ungrateful",
+     "subject_group": "OCC.DAY_LABOURER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un hombre como tú, entregado á la bebida",
+     "same_as": [
+      "PO-482d75656398"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ser tan cobarde",
+     "same_as": [
+      "PO-482d75656398"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se atreva á levantar la mano sobre una débil mujer"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "infame!",
+     "same_as": [
+      "PO-981283fb56b5"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "eres un ingrato",
+     "same_as": [
+      "PO-981283fb56b5"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The blow is laid to drink, and not to the right he claims over her",
+     "why_en": "«Solo un hombre como tú, entregado á la bebida»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-pasiega-told-me",
+   "work_passages": [
+    "WP-dedba7ec2f91"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The house in the calle de Escudellers.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      }
+     ],
+     "words": "allí una pasiega me dijo"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La pasiega",
+       "id": "CH-ef3206d00451"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "la señora que acababa de salir era...\nD. SEB. Qué?\nFERN. La madre del niño"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "went into",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "the house that she had left, to ask for an address"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "the mother of the child in the cradle"
+    },
+    {
+     "key": "s3",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the pasiega",
+     "subject_ids": [
+      "CH-ef3206d00451"
+     ],
+     "object": "him that the lady was the mother",
+     "subject_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "penetré en la que acababa de dejar, con motivo de pedir unas señas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "La madre del niño que mostró en la cuna"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "allí una pasiega me dijo, que la señora que acababa de salir era",
+     "same_as": [
+      "PO-f1a5d81fc82d"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The word alone tells the audience that a child is being reared for pay",
+     "why_en": "Nobody explains what a pasiega does there",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "the-proof-of-her-infamy",
+   "work_passages": [
+    "WP-f8a72f673b60"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A false charge.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      }
+     ],
+     "words": "todo lo emplea en alimentar la prueba de su infamia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "spends",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "all that she earns and has on feeding the child"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the son of Adriana and Fernando",
+     "subject_ids": [
+      "CH-ea6d98588279"
+     ],
+     "object": "the proof of her infamy",
+     "subject_group": "POV.ORPHAN"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "infamous",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "infamia",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "sold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "even her earrings"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Cuanto gana, cuanto posee... todo lo emplea en alimentar"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la prueba de su infamia",
+     "same_as": [
+      "PO-e9cb20752d17"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "su infamia",
+     "same_as": [
+      "PO-be1b735deca9"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "habia vendido hasta los pendientes"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "A child is made into the evidence of his mother's fault",
+     "why_en": "He never calls him a child in this line",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "the-letter-of-adriana",
+   "work_passages": [
+    "WP-f65e41c2840e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "From the deathbed.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "Esa desgraciada Adriana"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Adriana",
+       "id": "CH-58bbe002f853"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "Fernando, no lo desampares"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Adriana",
+     "subject_ids": [
+      "CH-58bbe002f853"
+     ],
+     "object": "wretched",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "desgraciada",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "hid",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Adriana",
+     "subject_ids": [
+      "CH-58bbe002f853"
+     ],
+     "object": "the birth of the child from him"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the son of Adriana and Fernando",
+     "subject_ids": [
+      "CH-ea6d98588279"
+     ],
+     "object": "his son",
+     "subject_group": "POV.ORPHAN"
+    },
+    {
+     "key": "s4",
+     "relation": "forsake",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Fernando",
+     "subject_ids": [
+      "CH-8427a6fbd675"
+     ],
+     "object": "him",
+     "object_group": "POV.ORPHAN",
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "desampares",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "forgives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Adriana",
+     "subject_ids": [
+      "CH-58bbe002f853"
+     ],
+     "object": "him"
+    },
+    {
+     "key": "s6",
+     "relation": "serve",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "him as a mother",
+     "object_group": "POV.ORPHAN"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Esa desgraciada Adriana",
+     "same_as": [
+      "PO-99d394258063"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El niño cuyo nacimiento te he ocultado siempre"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es tu hijo",
+     "same_as": [
+      "PO-4e1bb9b702cd"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "no lo desampares",
+     "same_as": [
+      "PO-4e1bb9b702cd"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "te perdono"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "le sirva de madre"
+    }
+   ]
+  },
+  {
+   "key": "the-poor-motherless-child",
+   "work_passages": [
+    "WP-9dbd281180c4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The father owns his son.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "Tu has recogido á mi hijo... Perdon, perdon, María!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      },
+      {
+       "role": "addressee",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      }
+     ],
+     "words": "me propuse servir ocultamente al pobre huerfano de madre"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Fernando",
+       "id": "CH-8427a6fbd675"
+      },
+      {
+       "role": "addressee",
+       "who": "María",
+       "id": "CH-4059a7cbe6e8"
+      }
+     ],
+     "words": "desde este momento vuelve la ventura á nuestra casa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has taken in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "his son",
+     "object_group": "POV.ORPHAN"
+    },
+    {
+     "key": "s2",
+     "relation": "forgive",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "him"
+    },
+    {
+     "key": "s3",
+     "relation": "would disturb",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "showing him the letter",
+     "object": "their happiness"
+    },
+    {
+     "key": "s4",
+     "relation": "set out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María",
+     "subject_ids": [
+      "CH-4059a7cbe6e8"
+     ],
+     "object": "to serve the child in secret",
+     "object_group": "POV.ORPHAN"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the son of Adriana and Fernando",
+     "subject_ids": [
+      "CH-ea6d98588279"
+     ],
+     "object": "a poor motherless orphan",
+     "subject_group": "POV.ORPHAN",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "pobre",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "relation": "comes back",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "good fortune",
+     "object": "to their house"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Tu has recogido á mi hijo",
+     "same_as": [
+      "PO-0c25aa729996"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Perdon, perdon, María!"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Enseñarte esa carta era turbar nuestra felicidad"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "me propuse servir ocultamente al pobre huerfano de madre",
+     "same_as": [
+      "PO-05750f27677f"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "pobre huerfano de madre",
+     "same_as": [
+      "PO-05750f27677f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Enseñarte esa carta era turbar nuestra felicidad, y me propuse servir ocultamente"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "desde este momento vuelve la ventura á nuestra casa"
+    }
+   ]
+  },
+  {
+   "key": "peace-between-us",
+   "work_passages": [
+    "WP-3e3e19b6b301"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The last words.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Don Sebastián",
+       "id": "CH-6f760ba5e5c5"
+      },
+      {
+       "role": "addressee",
+       "who": "fer, mar, car, ant"
+      }
+     ],
+     "words": "todo será paz y ventura entre nosotros"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will talk",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "they",
+     "object": "about the new factory"
+    },
+    {
+     "key": "s2",
+     "relation": "will be",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "everything",
+     "object": "peace and good fortune among them"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hablaremos de nuestros proyectos de la nueva fábrica"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "todo será paz y ventura entre nosotros",
+     "same_as": [
+      "PO-0b0f430b6e6a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The owner and the workers end as one family, with the owner as the father",
+     "why_en": "«Hijos mios», «entre nosotros»",
+     "sure": 2
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "the narrator",
+   "name_es": "El narrador",
+   "name_en": "The narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Carmen",
+   "name_es": "Carmen",
+   "name_en": "Carmen",
+   "stands": "other"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Antolín",
+   "name_es": "Antolín",
+   "name_en": "Antolín",
+   "stands": "other"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "María",
+   "name_es": "María",
+   "name_en": "María",
+   "stands": "other"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "people",
+   "name_es": "La gente",
+   "name_en": "People",
+   "stands": "other"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Don Sebastián",
+   "name_es": "Don Sebastián",
+   "name_en": "Don Sebastián",
+   "stands": "other"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Fernando",
+   "name_es": "Fernando",
+   "name_en": "Fernando",
+   "stands": "own"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "La pasiega",
+   "name_es": "La pasiega",
+   "name_en": "The pasiega",
+   "stands": "own"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Adriana",
+   "name_es": "Adriana",
+   "name_en": "Adriana",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Carmen",
+   "id": "CH-cc3dbda8dccb",
+   "how": "is"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Antolín",
+   "id": "CH-a6ad56de63b5",
+   "how": "is"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "María",
+   "id": "CH-4059a7cbe6e8",
+   "how": "is"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Don Sebastián",
+   "id": "CH-6f760ba5e5c5",
+   "how": "is"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Fernando",
+   "id": "CH-8427a6fbd675",
+   "how": "is"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "La pasiega",
+   "id": "CH-ef3206d00451",
+   "how": "is"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Adriana",
+   "id": "CH-58bbe002f853",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-8427a6fbd675",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "jornalero",
+    "living": "el mejor jornalero de la fábrica"
+   },
+   "why_en": "He works in a cloth factory. In the play he has left it a month before, and he goes back at the end"
+  },
+  {
+   "character": "CH-4059a7cbe6e8",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "un jornalero",
+    "living": "trabajo noche y dia"
+   },
+   "why_en": "She sews at home for a warehouse"
+  },
+  {
+   "character": "CH-cc3dbda8dccb",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "mi señor hermano",
+    "living": "nosotras no descansamos ni un instante"
+   },
+   "why_en": "She sews at home with María"
+  },
+  {
+   "character": "CH-a6ad56de63b5",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "rank": "Soy muy trabajador",
+    "living": "Yo no me despediré del almacen"
+   },
+   "why_en": "He works for a master in a warehouse, and what he does there is not told"
+  },
+  {
+   "character": "CH-6f760ba5e5c5",
+   "rank": "commoner",
+   "living": "property",
+   "words": {
+    "living": "V. que es tan rico"
+   },
+   "why_en": "He has left his factory and lives as a landowner who grows wine"
+  },
+  {
+   "character": "CH-58bbe002f853",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "Neither her rank nor her living is told"
+  },
+  {
+   "character": "CH-ea6d98588279",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "He is reared for pay in the house of the pasiega. Until the end he is taken for the son of another man. Then his father, a factory worker, owns him",
+   "end": {
+    "rank": "commoner",
+    "living": "not_stated"
+   }
+  },
+  {
+   "character": "CH-ef3206d00451",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "rank": "una pasiega"
+   },
+   "why_en": "She brings up a child for pay"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "the narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "people",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-8427a6fbd675",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "CH-4059a7cbe6e8",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-cc3dbda8dccb",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-a6ad56de63b5",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-6f760ba5e5c5",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-58bbe002f853",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-ea6d98588279",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "well",
+   "why_en": "He is called a proof of infamy, and the play shows that he is innocent of it."
+  },
+  {
+   "record": "CH-ef3206d00451",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-2281e760d850",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-2281e760d850",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-04f47c422dee",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-04f47c422dee",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-bdbfb27c58fa",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-bdbfb27c58fa",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-dc1bf732934e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-dc1bf732934e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-78be4b416d6e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-78be4b416d6e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-57581396180e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-57581396180e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-07878b604929",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-07878b604929",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b468564c2913",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b468564c2913",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "These words praise. The reproach comes in the words that follow."
+  },
+  {
+   "record": "PO-44b5e69db2ce",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "He is himself a worker with a post, and speaks of workers."
+  },
+  {
+   "record": "PO-44b5e69db2ce",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-67235a2c4d9d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-67235a2c4d9d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-274c8ddb41da",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He tells of somebody of the same city whom he knew of."
+  },
+  {
+   "record": "PO-274c8ddb41da",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-38164d17d73c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-38164d17d73c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-93781740eef5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-93781740eef5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5e17066cd3ed",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-5e17066cd3ed",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-bbb670fc4e05",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-bbb670fc4e05",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c45b8a0d757c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c45b8a0d757c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-23f01e68f17e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-23f01e68f17e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-349074189d17",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-349074189d17",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-dba1d98214e7",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-dba1d98214e7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-be61b6368a42",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-be61b6368a42",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "It names both the envy and the contempt of others, and takes no side."
+  },
+  {
+   "record": "PO-8a873e178042",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-8a873e178042",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e9a261f681ae",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e9a261f681ae",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-03ca0b7bab67",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-03ca0b7bab67",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6b4b57f2aa1f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6b4b57f2aa1f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-18e8adc5c0e9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-18e8adc5c0e9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-84a9f993d5a4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-84a9f993d5a4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5a8f3f77cf84",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-5a8f3f77cf84",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0c0048766da8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0c0048766da8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c1c7fa305a2a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c1c7fa305a2a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-482d75656398",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-482d75656398",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-981283fb56b5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-981283fb56b5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f1a5d81fc82d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f1a5d81fc82d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e9cb20752d17",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e9cb20752d17",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-be1b735deca9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-be1b735deca9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-99d394258063",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-99d394258063",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "She pities her as somebody wronged: Fernando had left her."
+  },
+  {
+   "record": "PO-4e1bb9b702cd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "She is the mother of a small child, and disposes of him."
+  },
+  {
+   "record": "PO-4e1bb9b702cd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-05750f27677f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "She has the care of the child, and disposes where he lives."
+  },
+  {
+   "record": "PO-05750f27677f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "She speaks with pity to explain why she helped him."
+  },
+  {
+   "record": "PO-0c25aa729996",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He is the father of a small child."
+  },
+  {
+   "record": "PO-0c25aa729996",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "He owns as his son the child whom he had called a proof of infamy."
+  },
+  {
+   "record": "PO-0b0f430b6e6a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "He says «nosotros» and counts himself among them."
+  },
+  {
+   "record": "PO-0b0f430b6e6a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "It is a good wish for all of them."
+  },
+  {
+   "record": "SC-54805bc9c22d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-54805bc9c22d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d7475649c9af",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-d7475649c9af",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a9ade885b821",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-a9ade885b821",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8fe5e22729a9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-8fe5e22729a9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8abfb61f73fc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-8abfb61f73fc",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-76ec86843aff",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-76ec86843aff",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-80be6d4f1114",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "self",
+   "settled": "self",
+   "why_en": "He is himself a worker with a post, and speaks of workers."
+  },
+  {
+   "record": "SC-80be6d4f1114",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-6e47f8736678",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-6e47f8736678",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The excuse comes in the next words."
+  },
+  {
+   "record": "SC-85ba8819a2c6",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-85ba8819a2c6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5659616f136e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-5659616f136e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-94aa586b4bf9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-94aa586b4bf9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-67a0219cbe54",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-67a0219cbe54",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "These words only name them. The pity comes in the next ones."
+  },
+  {
+   "record": "SC-47c3c6566004",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-47c3c6566004",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-d245799e0b6d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-d245799e0b6d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-732b03ff30fd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-732b03ff30fd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-953eaabf4d94",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-953eaabf4d94",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6cf08e09033b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-6cf08e09033b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2ec0d51d3ec7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-2ec0d51d3ec7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-71134cb1572f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-71134cb1572f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-40d384062229",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-40d384062229",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-bfecb8dbcd93",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-bfecb8dbcd93",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a1b95a117aa4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-a1b95a117aa4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ff5c171df533",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-ff5c171df533",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "It is a plea to him, and neither praises nor blames him."
+  },
+  {
+   "record": "SC-21e60fda142b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "She has the care of the child, and disposes where he lives."
+  },
+  {
+   "record": "SC-21e60fda142b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "She speaks with pity to explain why she helped him."
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-ff5c171df533",
+   "words": "no lo desampares",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-cf00eebceae8",
+   "words": "no tienes trabajo",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-5cbcfd9a85f4",
+   "words": "tú mismo te has despedido de la fábrica",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-cb3211d81888",
+   "words": "es cierto lo que tu amigo Antolin me ha contado?",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-54805bc9c22d",
+   "words": "mi señor hermano prefiere estar sin colocacion",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-bfc53bd831f4",
+   "words": "todo le es indiferente á ese hombre",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-d7475649c9af",
+   "words": "ese hombre sin corazon",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-a9ade885b821",
+   "words": "un hombre sin ocupacion",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-4b171218f8bb",
+   "words": "cuando tu señor marido sale, se mete en la taberna",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-8fe5e22729a9",
+   "words": "cuando se emborracha, entonces, María, mi hermano es insoportable",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-8abfb61f73fc",
+   "words": "era un jóven laborioso",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-76ec86843aff",
+   "words": "honrado",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-80be6d4f1114",
+   "words": "cuando un trabajador bien colocado, deja la fábrica y el trabajo, y se entrega á la bebida",
+   "group": "OCC.DAY_LABOURER",
+   "about": "group"
+  },
+  {
+   "record": "SC-6e47f8736678",
+   "words": "si él bebe",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-9b85e420529c",
+   "words": "es por olvidar las penas",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-85ba8819a2c6",
+   "words": "Fernando sobre todo, que es tan laborioso",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-ef1182bcb477",
+   "words": "los jornaleros hablan de sus negocios en la taberna",
+   "group": "OCC.DAY_LABOURER",
+   "about": "group"
+  },
+  {
+   "record": "SC-5659616f136e",
+   "words": "Fernando, como no acostumbra á beber",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-a51eefcc3c14",
+   "words": "Un vaso... sí... y nada mas... un vaso... y veinte y cuatro",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-94aa586b4bf9",
+   "words": "un hombre activo inteligente y laborioso",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-67a0219cbe54",
+   "words": "muchos niños pobres, huérfanos",
+   "group": "POV.ORPHAN",
+   "about": "group"
+  },
+  {
+   "record": "SC-47c3c6566004",
+   "words": "se encuentran solos, desamparados",
+   "group": "POV.ORPHAN",
+   "about": "group"
+  },
+  {
+   "record": "SC-d245799e0b6d",
+   "words": "Bebo y beberé mientras tenga dinero",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-cbf10c4d2439",
+   "words": "no tengo ni el de la humanidad",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-732b03ff30fd",
+   "words": "doy el primer paso en la carrera del crímen",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-953eaabf4d94",
+   "words": "tengo un tesoro de honradez en el alma",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-8baf65de3986",
+   "words": "Si paso la vida en los garitos y en la taberna",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-6cf08e09033b",
+   "words": "tú voluntariamente renuncias al trabajo",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-2ec0d51d3ec7",
+   "words": "un miserable como tú",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-ff6fbfcfd0ba",
+   "words": "Hace un mes que te despediste",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-71134cb1572f",
+   "words": "seguir el desenfreno de tus vicios",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-40d384062229",
+   "words": "un hombre como tú, entregado á la bebida",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-bfecb8dbcd93",
+   "words": "ser tan cobarde",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-4c56d0829d45",
+   "words": "se atreva á levantar la mano sobre una débil mujer",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-a1b95a117aa4",
+   "words": "infame!",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-215708d24e7a",
+   "words": "eres un ingrato",
+   "group": "OCC.DAY_LABOURER",
+   "about": "person"
+  },
+  {
+   "record": "SC-b4fbf056ab76",
+   "words": "allí una pasiega me dijo, que la señora que acababa de salir era",
+   "group": "COM.PASIEGO",
+   "about": "person"
+  },
+  {
+   "record": "SC-fa6ea0be0959",
+   "words": "la prueba de su infamia",
+   "group": "POV.ORPHAN",
+   "about": "person"
+  },
+  {
+   "record": "SC-a20c4ccb5802",
+   "words": "es tu hijo",
+   "group": "POV.ORPHAN",
+   "about": "person"
+  },
+  {
+   "record": "SC-21e60fda142b",
+   "words": "pobre huerfano de madre",
+   "group": "POV.ORPHAN",
+   "about": "person"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-bdbfb27c58fa",
+   "words": "no tenemos un cuarto",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-dc1bf732934e",
+   "words": "sin corazon",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-78be4b416d6e",
+   "words": "sin ocupacion",
+   "idea": "idle"
+  },
+  {
+   "record": "PO-57581396180e",
+   "words": "se emborracha",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-07878b604929",
+   "words": "laborioso",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-07878b604929",
+   "words": "honrado",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-44b5e69db2ce",
+   "words": "se entrega á la bebida",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-67235a2c4d9d",
+   "words": "bebe",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-274c8ddb41da",
+   "words": "pobre chica",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-93781740eef5",
+   "words": "tan laborioso",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-c45b8a0d757c",
+   "words": "no acostumbra á beber",
+   "idea": "drunk",
+   "against": true
+  },
+  {
+   "record": "PO-23f01e68f17e",
+   "words": "inteligente",
+   "idea": "clever"
+  },
+  {
+   "record": "PO-23f01e68f17e",
+   "words": "laborioso",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-dba1d98214e7",
+   "words": "pobres",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-dba1d98214e7",
+   "words": "solos, desamparados",
+   "idea": "unprotected"
+  },
+  {
+   "record": "PO-be61b6368a42",
+   "words": "desprecian",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-8a873e178042",
+   "words": "Bebo",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-6b4b57f2aa1f",
+   "words": "honradez",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-84a9f993d5a4",
+   "words": "trabajo noche y dia",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-5a8f3f77cf84",
+   "words": "renuncias al trabajo",
+   "idea": "idle"
+  },
+  {
+   "record": "PO-0c0048766da8",
+   "words": "miserable",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-c1c7fa305a2a",
+   "words": "tus vicios",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-482d75656398",
+   "words": "entregado á la bebida",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-482d75656398",
+   "words": "cobarde",
+   "idea": "fearful"
+  },
+  {
+   "record": "PO-981283fb56b5",
+   "words": "infame",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-be1b735deca9",
+   "words": "infamia",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-99d394258063",
+   "words": "desgraciada",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-4e1bb9b702cd",
+   "words": "desampares",
+   "idea": "unprotected"
+  },
+  {
+   "record": "PO-05750f27677f",
+   "words": "pobre",
+   "idea": "wretched"
+  }
+ ],
+ "sides": [
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Fernando",
+   "group": "OCC.DAY_LABOURER",
+   "stands": "own",
+   "why_en": "He is the day labourer of the title"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Fernando",
+   "group": "POV.ORPHAN",
+   "stands": "other",
+   "why_en": "He is the father of the child, and not an orphan"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Fernando",
+   "group": "COM.PASIEGO",
+   "stands": "other",
+   "why_en": "He only repeats what the pasiega told him"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "María",
+   "group": "OCC.DAY_LABOURER",
+   "stands": "other",
+   "why_en": "She is the wife of a day labourer and sews at home"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "María",
+   "group": "POV.ORPHAN",
+   "stands": "other",
+   "why_en": "She brings up the child. Her own father is dead, but nobody calls her an orphan"
+  },
+  {
+   "work": "WK-034935e69bd0",
+   "speaker": "Antolín",
+   "group": "OCC.DAY_LABOURER",
+   "stands": "own",
+   "why_en": "He was a worker of the same factory and works for a master"
+  }
+ ]
+}
