@@ -10231,7 +10231,7 @@
      "saying": "w11",
      "statement": "s32",
      "stance": "denies",
-     "words": "asta la ora pres(en)te auia oydo para que efeçto fuese buena"
+     "words": "ni asta la ora pres(en)te auia oydo para que efeçto fuese buena"
     },
     {
      "key": "c41",
@@ -24528,6 +24528,19 @@
    "sex": "male",
    "rank": "clergy",
    "living": "office"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "stance",
+   "text": "respuestas-a-la-acusacion-septiembre-1644",
+   "record": "c40",
+   "field": "words",
+   "before": "asta la ora pres(en)te auia oydo para que efeçto fuese buena",
+   "after": "ni asta la ora pres(en)te auia oydo para que efeçto fuese buena",
+   "cause": "entry",
+   "reason_es": "Las palabras copiadas empezaban después de «ni», y así parecían afirmar lo que el texto niega. Ahora incluyen la negación.",
+   "on": "2026-12-29"
   }
  ]
 }

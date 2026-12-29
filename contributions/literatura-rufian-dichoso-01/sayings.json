@@ -6860,7 +6860,7 @@
      "saying": "y1",
      "statement": "s4",
      "stance": "denies",
-     "words": "que se enfrascasse\nen admitir de perdidas\nel trato y ganancia infame",
+     "words": "no que se enfrascasse\nen admitir de perdidas\nel trato y ganancia infame",
      "same_as": [
       "PO-3350ff6b461e",
       "PO-c957dfc396f5"
@@ -14043,6 +14043,19 @@
    "words": "Clara y limpia",
    "idea": "dirty",
    "against": true
+  }
+ ],
+ "corrections": [
+  {
+   "table": "stance",
+   "text": "a-ruffian-in-hands-and-tongue",
+   "record": "c4",
+   "field": "words",
+   "before": "que se enfrascasse\nen admitir de perdidas\nel trato y ganancia infame",
+   "after": "no que se enfrascasse\nen admitir de perdidas\nel trato y ganancia infame",
+   "cause": "entry",
+   "reason_es": "Las palabras copiadas empezaban después de «no», y así parecían afirmar lo que el texto niega. Ahora incluyen la negación.",
+   "on": "2026-12-29"
   }
  ]
 }
