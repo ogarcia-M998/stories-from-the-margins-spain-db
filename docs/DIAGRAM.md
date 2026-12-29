@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 101 tables, 1293 fields and 309 joins. 90 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 103 tables, 1303 fields and 313 joins. 92 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -18,7 +18,7 @@ An arrow goes from the part that holds the field to the part that it leads to. T
 
 ```mermaid
 flowchart TB
-  sources["<b>Documents and the words copied from them</b><br/>11 tables"]
+  sources["<b>Documents and the words copied from them</b><br/>13 tables"]
   claims["<b>What a source says: the claims</b><br/>13 tables"]
   people["<b>People, collectives and joined lives</b><br/>8 tables"]
   events["<b>Events and what they did</b><br/>4 tables"]
@@ -93,11 +93,14 @@ flowchart TB
 
 ### Documents and the words copied from them
 
-- [`sources`](data-dictionary.md#sources), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
+- [`sources`](data-dictionary.md#sources), [`source_read_in`](data-dictionary.md#source_read_in), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`page_numbers`](data-dictionary.md#page_numbers), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
 
 ```mermaid
 erDiagram
   searches |o--o{ sources : "found_by"
+  sources ||--o{ source_read_in : "source_id"
+  sources ||--o{ source_read_in : "read_in_source_id"
+  batches ||--o{ source_read_in : "batch"
   sources ||--o{ source_remarks : "source_id"
   sources |o--o{ source_remarks : "other_source_id"
   batches ||--o{ source_remarks : "batch"
@@ -109,6 +112,7 @@ erDiagram
   sources ||--o{ readings : "source_id"
   batches |o--o{ readings : "batch"
   groups |o..o{ searches : "groups"
+  sources ||--o{ page_numbers : "source_id"
   sources ||--o{ passages : "source_id"
   sources |o--o{ passages : "read_in_source_id"
   passages ||--o{ passage_locations : "passage_id"
@@ -136,6 +140,11 @@ erDiagram
     text reuse "required"
     text credit
     text found_by FK
+  }
+  source_read_in {
+    text source_id PK, FK
+    text read_in_source_id PK, FK
+    text batch FK "not published, required"
   }
   source_remarks {
     text source_id FK "required"
@@ -191,6 +200,14 @@ erDiagram
     text limits
     json groups FK "not published"
     text report "not published"
+  }
+  page_numbers {
+    text source_id PK, FK
+    text page PK
+    text counts "required"
+    text how
+    int printed
+    int in_file
   }
   passages {
     text id PK
@@ -1843,6 +1860,7 @@ erDiagram
     text text_es PK
     text text_en "required"
     text status "required"
+    text kind PK
   }
   meta {
     text key PK
@@ -2069,7 +2087,7 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `life_route_steps.from_person_id` | `persons` |
 | `life_route_steps.to_person_id` | `persons` |
 
-Two more joins go by text and not by identifier. A field whose values are codes joins `vocabulary` by the name of the list and the code. A Spanish text of ours joins `translations.text_es` by the text itself.
+Two more joins go by text and not by identifier. A field whose values are codes joins `vocabulary` by the name of the list and the code. A Spanish text of ours joins `translations.text_es` by the text itself, with `kind` = `ours`, and the quoted words of a document with `kind` = `quotation`.
 
 ## Tables saved from a view
 

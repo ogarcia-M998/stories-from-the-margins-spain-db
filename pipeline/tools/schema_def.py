@@ -357,6 +357,10 @@ date_to D | Latest date
 reuse T! #reuse | On what terms its words may be published
 credit T | The credit line the archive or publisher asks for
 found_by T >searches.id | The search that led to it. Empty = nobody noted it
+@source_read_in | The study, edition or other work through which we know a document that we have not read ourselves. source_id is the document, and read_in_source_id is the work that we opened. A document may have several. Without a row, nobody has said it, or we read the document. | pk source_id,read_in_source_id
+source_id T! >sources.id | The document
+read_in_source_id T! >sources.id | The study or other work in which we read of it
+batch T! >batches.batch | Batch
 @source_remarks | What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it. | 
 source_id T! >sources.id | Document
 kind T! #remark | What is said of it
@@ -552,10 +556,11 @@ withdrawn_on T | Date
 claim_id T! >claims.id | Claim of predicate occupation
 code T! #trade | Kind of trade, ours
 basis T! #trade_basis | Who sorted it
-@translations | English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands. What is not here has not been translated: show the Spanish, marked as Spanish. Titles and summaries have their own columns _en, which win. | pk text_es
+@translations | English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands. What is not here has not been translated: show the Spanish, marked as Spanish. Titles and summaries have their own columns _en, which win. | pk text_es,kind
 text_es T! | Text in Spanish, exactly as in the table
 text_en T! | English
 status T! #text_status | Who has read it
+kind T! #translation_kind | Whose words the first column holds: ours, or those of a document, which may be in another language than Spanish. Join by the text and by kind, because the same word may be ours in one place and of a document in another
 @groups | Names that sources apply to people. A name applied, never an essence. | pk code
 code T! | Code. Its first part is in the list group_axis
 name_en T! | Label in English
@@ -713,6 +718,13 @@ institution_id T! >institutions.collective_id | The institution
 field T! #mention_field | In which field
 record_id T! | The claim, or the effect (event_impacts)
 words T | The words that named it. Empty if it was the identifier
+@page_numbers | What each page number counts: the page printed on the paper, the order of the page inside the file, an image, a leaf. The program works it out for every page of every document that any table names, and joins it by source_id and page. It changes no page and nobody enters it. | pk source_id,page
+source_id T! >sources.id | The document
+page T! | The page, as it is written in the other tables
+counts T! #page_counts | What the number counts
+how T #page_how | How we know. Empty if we do not
+printed I | The number printed on the paper, if it is known. The first one if the page names several
+in_file I | The order of that page inside the file, counting from 1, to open it there: the link of the document, and #page= with this number
 @source_makers | Which institution made a paper, asked for it, published it or keeps it. It is not who speaks in it: the writ of a court carries the words of both sides. | -
 source_id T! >sources.id | The paper
 institution_id T >institutions.collective_id | The institution
@@ -1219,7 +1231,7 @@ for l in _T.strip().split('\n'):
             if x[0]=='#': c['vocab']=x[1:]
         TABLES[t]['columns'].append(c)
 LAYERS={1:('Sources','The documents themselves.'),2:('Passages','Words copied from the documents, never altered.'),3:('Statements','What we say that the sources say, each one tied to its source.'),4:('Analysis','What we add: joining, summaries, links, judgements, hypotheses.'),0:('Book-keeping','Lists of codes, places and files.')}
-LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','works','work_editions','work_passages','characters','episodes','portrayals','rules_invoked','place_names','place_relations','institution_relations','institution_powers','institution_acts','source_makers','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups'],3),**dict.fromkeys(['reading_pass','passages_left_out','interpretations','unknowns','institutions','institution_names','institution_mentions','entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','support_gaps','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
+LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','works','work_editions','work_passages','characters','episodes','portrayals','rules_invoked','place_names','place_relations','institution_relations','institution_powers','institution_acts','source_makers','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups'],3),**dict.fromkeys(['reading_pass','passages_left_out','interpretations','unknowns','page_numbers','source_read_in','institutions','institution_names','institution_mentions','entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','support_gaps','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
 SQLTYPE=dict(T='TEXT',I='INTEGER',R='REAL',J='TEXT',B='INTEGER',D='TEXT')
 def create(t,vocab):
     d=TABLES[t]; L=[]
@@ -1356,7 +1368,7 @@ FROM c JOIN stops a ON a.who_id=c.who_id AND a.position=c.ap JOIN stops b ON b.w
 'v_sources':('Each document with how close we have come to it, whether somebody contests it, and what rests on it. A source with no claims was read and gave nothing.',
  "SELECT s.*,CASE WHEN SUM(c.method IN('image','blind_rereading'))>0 THEN 'image' WHEN SUM(c.method IN('htr','ocr'))>0 THEN 'text' WHEN SUM(c.method='study')>0 THEN 'through_study' WHEN COUNT(c.id)>0 THEN 'catalogue_only' END access,(SELECT GROUP_CONCAT(r.kind||COALESCE(' ('||r.speaker||')','')) FROM source_remarks r WHERE r.source_id=s.id AND r.kind IN('forged','altered','misdated','authorship')) contested,(SELECT r.other_source_id FROM source_remarks r WHERE r.source_id=s.id AND r.kind='copy' LIMIT 1) copy_of,COUNT(c.id) claims,(SELECT COUNT(*) FROM passages t WHERE t.source_id=s.id) passages FROM sources s LEFT JOIN claims c ON c.source_id=s.id GROUP BY s.id"),
 'v_untranslated':('Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.',
- "SELECT f.field,COUNT(DISTINCT f.t) n,COUNT(DISTINCT CASE WHEN t.text_es IS NULL AND f.en IS NULL THEN f.t END) without_english FROM (SELECT 'claims.value: '||predicate field,value t,NULL en FROM claims WHERE standing=1 AND value IS NOT NULL AND predicate IN('testimony','other','custom','health','appearance','dress','language','property','sentence','charged_with','condition','gender_reading','marital_status','occupation','called') UNION ALL SELECT 'events.title_es',title_es,title_en FROM events UNION ALL SELECT 'events.description_es',description_es,description_en FROM events UNION ALL SELECT 'collectives.description_es',description_es,description_en FROM collectives UNION ALL SELECT 'persons.summary_es',summary_es,summary_en FROM persons WHERE summary_es IS NOT NULL UNION ALL SELECT 'persons.life_story_es',life_story_es,life_story_en FROM persons WHERE life_story_es IS NOT NULL) f LEFT JOIN translations t ON t.text_es=f.t GROUP BY 1"),
+ "SELECT f.field,COUNT(DISTINCT f.t) n,COUNT(DISTINCT CASE WHEN t.text_es IS NULL AND f.en IS NULL THEN f.t END) without_english FROM (SELECT 'claims.value: '||predicate field,value t,NULL en FROM claims WHERE standing=1 AND value IS NOT NULL AND predicate IN('testimony','other','custom','health','appearance','dress','language','property','sentence','charged_with','condition','gender_reading','marital_status','occupation','called') UNION ALL SELECT 'events.title_es',title_es,title_en FROM events UNION ALL SELECT 'events.description_es',description_es,description_en FROM events UNION ALL SELECT 'collectives.description_es',description_es,description_en FROM collectives UNION ALL SELECT 'persons.summary_es',summary_es,summary_en FROM persons WHERE summary_es IS NOT NULL UNION ALL SELECT 'persons.life_story_es',life_story_es,life_story_en FROM persons WHERE life_story_es IS NOT NULL) f LEFT JOIN translations t ON t.text_es=f.t AND t.kind='ours' GROUP BY 1"),
 'v_joins':('Each joining of records, with its probability and who decided it. For the doubt along a path, use tools/path_doubt.py.',
  "SELECT d.id decision_id,d.type,a.value record_a,b.value record_b,d.probability,d.author,d.decided_on,d.reason FROM decisions d JOIN json_each(d.data,'$.ids') a JOIN json_each(d.data,'$.ids') b ON b.key=a.key+1 WHERE d.in_force=1 AND d.type IN('same_person','same_event','same_collective')"),
 }
