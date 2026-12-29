@@ -99,6 +99,358 @@ Serapio, Blas y Petra, aldeanos. Don Pedro de Hinestrosa, comerciante, que guard
 - La obra francesa. Queda como pista.
 - El manuscrito de la censura, si se conserva. No se buscó.
 
+## Segunda lectura entera, 29 de diciembre de 2026
+
+- **Hecho por:** claude-opus-5-6
+- **Por qué:** la primera lectura miró solo al quinquillero, y sus pasajes no se habían desmontado. Se volvió a leer la obra de principio a fin y se vieron en imagen las páginas de los pasajes nuevos.
+- **Qué se añade:** 34 pasajes, 7 personajes, 4 episodios y 37 retratos en `works.json`. En `sayings.json`, todos los pasajes de la obra desmontados, los de antes y los de ahora: quién habla, qué dice, y si lo afirma, lo niega, lo pide o lo prohíbe ([docs/SAYINGS.es.md](../../docs/SAYINGS.es.md)).
+- **Qué no se toca:** ningún pasaje, retrato ni juicio de antes. Cinco episodios cambian de número de orden, porque los nuevos van entre ellos.
+- **Confianza:** 98 en las palabras copiadas; 98 en quién habla; 80 en los resúmenes y en las lecturas
+
+### Quinquillero no es merchero
+
+**La obra no llama a nadie merchero ni quinqui.** «Quinquillero» es aquí un oficio: vender quincalla, primero con una cesta y después en una tienda. Por eso lleva el código del oficio (OCC.QUINCALLERO) y no el del grupo (COM.MERCHERO). Tampoco se dice que Tomás venga de una familia de quinquilleros: perdió a sus padres de niño (36).
+
+### El oficio como rango
+
+- **Vive de andar.** «Yo vivo de lo que ando» (10). El aldeano le dice que estaría mejor fijo en un sitio, y eso quiere él.
+- **La chaqueta.** Es «el uniforme del trabajo» (11), y con ella «no le llamarán don Fulano» (11).
+- **El dinero lo cambia todo.** El mismo hombre, con la misma ropa, pasa de «Estará borracho» (68) a «hombre de genio» (69) cuando caen los billetes.
+- **La otra palabra.** Eugenia le pregunta si es «un hombre honrado» (19). Luisa cambia «quinquillero» por «hombre honrado» (44). Con esa palabra acaba la obra (95).
+
+### La bailarina
+
+Matilde es baronesa y fue bailarina en un teatro de Cádiz. Lleva el código OCC.PLAYER.
+
+- **No le perdonan su origen** (74). «Una bailarina no puede... La sociedad no transige» (77).
+- **La madre de Ricardo** moriría en la calle antes que «recibir un pedazo de pan de sus manos» (77). Lo cuenta Tomás para convencerla, y la obra no dice si es verdad.
+- **Dos oficios en un insulto.** «Quien empezó como tú debia acabar amando á un quinquillero» (79).
+- **La obra la elogia y la saca de escena.** Tomás la llama «alma generosa» (77), y ella deja a Ricardo.
+
+### Los jorobados
+
+- **Un hombre que hace de mesa.** «Os sirve de mesa un jorobado» (22). Cobra y se ofrece otra vez (23).
+- **Una duquesa.** Tomás la llama «jorobadita con cara de pecado mortal» (75) y «la jorobada» (77).
+- El código es HEA.DISABILITY, que ya se usó para un «corcouado» del Guzmán.
+
+### Avisos de esta lectura
+
+- **Luisa no lleva grupo.** Su madre la dejó en secreto a una mujer del pueblo, y nadie la llama expósita ni inclusera.
+- **Más nombres que no casan.** Al barón de Matilde lo llaman también «marqués» (71). A Felipe lo llaman «Mendaño» en el baile (62).
+- **Las edades.** Tomás dice que tiene 34 años (36), y que adoptó a Luisa cuando tenía 18 (46), hace quince.
+- **«Lopez» y «Ramirez»** van sin tilde en el libro. En las fichas se deja «López», como estaba.
+- **«[...]»** marca un corte dentro de un pasaje. Las acotaciones se copian cuando hacen falta para entender lo que se dice.
+
+## Lo que juzgaron dos lectores en esta segunda pasada
+
+El segundo lector, en el hilo del análisis del discurso, leyó las fichas nuevas sin ver las respuestas del primero. Los dos son el mismo modelo de IA, así que coincidir prueba poco. Las fichas de la primera pasada ya tenían las dos lecturas y no se han tocado.
+
+| Qué se juzga | Coinciden | De |
+| --- | --- | --- |
+| Sexo | 9 | 9 |
+| Rango | 5 | 9 |
+| De qué vive | 8 | 9 |
+| Si cambia a lo largo de la obra | 9 | 9 |
+| Cómo lo trata la obra | 3 | 7 |
+| Qué poder tiene quien habla sobre aquellos de quienes habla | 37 | 37 |
+| Si las palabras hablan a favor o en contra | 29 | 37 |
+| El poder, en las frases sueltas con una idea | 12 | 13 |
+| A favor o en contra, en las frases sueltas con una idea | 12 | 13 |
+
+Las diferencias se resolvieron con las reglas y no por quién leyó primero. En `sayings.json` quedan las dos lecturas de los juicios y la razón de cada una.
+
+- **Papeles pequeños (Pedro, Serapio, la madre de Ricardo).** Se siguió al segundo: la obra no toma partido por ellos.
+- **El jorobado.** Se dejó al primero: la obra lo trae solo para reírse de su joroba. De qué vive se puso como el segundo: cobra por dejar que firmen sobre ella.
+- **La bailarina.** «Una bailarina no puede» y «La sociedad no transige» cuentan lo que piensan otros: no cuentan ni a favor ni en contra. Lo que cuenta el Conde de su pasado va en contra. «Un rasgo que la rehabilita» se dejó mixto, porque concede que había algo que limpiar.
+- **«Pero no le llamarán don Fulano».** Se dejó al primero: va en contra.
+- **Rango de Pedro, el jorobado, Serapio y Blas.** La obra no lo dice. Se puso sin decir.
+
+El segundo lector desmontó además desde cero cuatro textos de cuarenta y cuatro, sacados a suerte. De ahí salió un contraste que faltaba: el buen corazón y la cara en la que no se ve.
+
+### Los episodios nuevos
+
+- **Escriben sobre un jorobado (pp. 22-23).** En la Puerta del Sol no hay mesas para firmar. Un jorobado ofrece su joroba, los señores firman encima y le dan unas monedas.
+- **Quieren que deje la tienda (pp. 26-33).** Pedro le propone alquilar la tienda, y la marquesa le ofrece dinero para que se mude. Tomás no quiere. La marquesa lo deja quedarse cuando le habla de su hija.
+- **Le dice que no es su padre (pp. 41-48).** Tomás se viste de fiesta para declararse. Le dice a Luisa que no es su hija. Ella le confiesa que quiere a Ricardo, y él se quita la ropa nueva y se llama zafio.
+- **A la baronesa no le perdonan su origen (pp. 62-79).** Los invitados murmuran de que fue bailarina. Tomás le cuenta lo que dicen y le pide que deje a Ricardo. Ella lo deja, y Ricardo la insulta.
+
+### Lo que no tiene campo todavía
+
+- **La muestra de la tienda:** «Tomás, encuadernador y quinquillero» (24).
+- **El pregón:** «¡Pañuelos, ligas, cintas, encajes! Ea, muchachas, las que teneis novios, elegid» (10).
+- **El dinero:** quiere ahorrar cincuenta duros para poner tienda (11); 304 acciones que valen un millón (50); da 80.000 reales a Ricardo (53); la dote de Luisa, 50.000 duros (66 y 93).
+- **La fiebre minera** de la Puerta del Sol, con las acciones de la Tempestad y la Inagotable (21-27).
+- **La guerra:** el padre de Luisa se pasó a los carlistas (14). Tomás se dice «liberal, muy liberal» (94).
+- **Juanillo** mantiene a su madre impedida y quiere dinero para librarse del servicio (51).
+- **La ropa:** percal o seda para Luisa (28 y 38).
+- **Un cochero enriquecido** que se sube al pescante por costumbre (27).
+
+### Lo que se leyó y no se copió
+
+El baile de la romería y Felipe (5-9), Magdalena y su hija (12-16), el asesinato (16-18), la venta de acciones (21-25), Tomás y Luisa en la tienda (28-31), Ricardo y los enfermos inventados (33-35), las preguntas de Felipe (35-37), el error del aprendiz (37 y 42-43), la confesión de Luisa (46-48), la fortuna (48-54), Magdalena encuentra a su hija (54-60), las rentas de la baronesa (61-66), la apuesta (72-74), Felipe se hace pasar por el padre (80-88), Luisa y su madre (88-91), y la confesión de Felipe (92-94).
+
+### Los pasajes nuevos, como están en la imagen
+
+**`tq-vive-de-lo-que-anda`**, p. 10, imagen 11
+
+```
+Tomás. Voy de prisa.
+Serapio. ¿Pero cuándo no la tienes?
+Tomás. Qué quieres, yo vivo de lo que ando. El comercio es el movimiento. Y yo soy un comerciante que lleva la tienda á cuestas.
+Serapio. Pues mejor estarias fijo en un sitio.
+Tomás. Esa es mi única ambicion. Tener una tienda fija; pero no en un pueblo...
+```
+
+**`tq-chaqueta`**, p. 11, imagen 12
+
+```
+Serapio. Y luego con el dinero lo adquieren todo...
+Tomás. Menos la educacion. De vez en cuando, sueltan... Por eso yo, aunque llegue á ser rico, no abandonaré nunca la chaqueta. ¿Dónde hay nada mas glorioso para un militar que conservar el uniforme con que ha ganado sus batallas? La chaqueta es el uniforme del trabajo, y yo no pienso dejarla nunca.
+Serapio. Dice bien.
+Blas. Pero no le llamarán don Fulano.
+Tomás. El don que se adquiere con media vara mas de paño, no es el que me satisface. Llegar á ser algo por medio del trabajo, es lo que yo quiero.
+```
+
+**`tq-cajon-de-fosforos`**, pp. 11-12, imagen 12
+
+```
+Tomás. [...] «ese hombre empezó con un cajon de fósforos, y á fuerza de trabajo y economias ha llegado á ser rico; pero un rico que no se avergüenza de su orígen; que da carrera á los niños huérfanos; que socorre á las viudas; que adelanta al que tiene una cesta para que ponga una tienda; que ayuda á todo el mundo: ese á quien saludan todos con cariño, es el tio Tomás el quinquillero.»
+Todos. ¡Bravo!
+```
+
+**`tq-hombre-honrado`**, pp. 18-19, imagen 19
+
+```
+Eugenia. ¿Es usted, Tomás el quinquillero?... [...] ¿Usted es un hombre honrado?
+Tomás. Si; lo que usted me mande...
+Eugenia. Tome usted esta niña... y esta cartera... Me siento morir...
+```
+
+**`tq-pupitre`**, p. 22, imagen 23
+
+```
+Lopez. ¿Pero y la mesa?
+Jorob. Aqui está el pupitre. (Presentando su joroba.)
+Lopez. ¡Buena idea! (Escribiendo sobre el Jorobado.)
+Conde. (Acercándose.) ¡Já, já! Os cojo en flagrante delito. Vosotros tambien metidos á mineros? ¡Calla! Y os sirve de mesa un jorobado.
+```
+
+**`tq-donde-tienen-un-pupitre`**, p. 23, imagen 24
+
+```
+Jorob. (Despidiéndose y tomando unas monedas que le da Lopez.) Muchas gracias, señores; y siempre que les ocurra, ya saben donde tienen un pupitre.
+```
+
+**`tq-instintos`**, p. 24, imagen 25
+
+```
+Matilde. Con el de ver pasar á una jóven florista, de quien está perdidamente enamorado.
+Ramirez. ¿Una jóven del pueblo?
+Lopez. ¿Pues y los instintos?
+Matilde. Una jóven que no tardará en atravesar para dirigirse á aquella tienda. (Señala á la tienda.) La hija de Tomás el quinquillero.
+Lopez. ¡Já, já!
+```
+
+**`tq-pobre-tendero`**, p. 26, imagen 27
+
+```
+Tomás. ¿Un comerciante tan rico como usted necesita hablar á un pobre tendero?
+Pedro. Si, tengo que proponer á usted un negocio.
+```
+
+**`tq-rico-de-corazon`**, p. 27, imagen 28
+
+```
+Pedro. [...] Yo tengo empeño en hacerle rico.
+Tomás. Pues si lo soy. Otros son ricos de dinero; yo soy rico de corazon. Si usted supiera lo dichoso que vivo con mi tienda, no trataria de quitármela. Todas esas gentes que alborotan delante de mi mostrador, ni viven ni sosiegan buscando la riqueza; yo no busco mas que trabajo...
+```
+
+**`tq-que-falta-le-hace`**, p. 32, imagen 33
+
+```
+Tomás. [...] Señora marquesa, usted tiene un gran título, una familia ilustre, un marido poderoso, es usted rica, muy rica, dichosa...
+Magd. ¡Dichosa!
+Tomás. ¿Qué falta le hace á usted la tienda de un pobre quinquillero?
+```
+
+**`tq-la-distancia`**, p. 38, imagen 39
+
+```
+Luisa. [...] Yo no podré nunca poseer el corazon de Ricardo, ni salvar la distancia que separa al médico... de la hija del humilde quinquillero.
+```
+
+**`tq-tenderillo`**, p. 39, imagen 40
+
+```
+Conde. ¿Á quién se atreve usted á poner las manos encima? ¿No sabe que soy el Conde de la Oliva? [...]
+Tomás. Pues por eso le voy á sacudir á usted la aceituna.
+Conde. ¿Á mí? ¡un tenderillo!
+```
+
+**`tq-no-es-un-nacimiento`**, p. 44, imagen 45
+
+```
+Tomás. ¡Bah! ¡Hija de un quinquillero!... No es un nacimiento que se deba desear...
+Luisa. ¡Hija de un hombre honrado! ¿Quién me querrá ahora?... (Con orgullo.)
+```
+
+**`tq-mozo-gastador`**, p. 45, imagen 46
+
+```
+Tomás. Cuando yo te adopté por hija mia, era un mozo gastador que consumia en francachelas cuanto ganaba... [...] Y si hoy me veo hecho un comerciante de la Puerta del Sol con treinta y cuatro mil reales en cartera y la casa puesta; todo te lo debo á tí, todo es obra tuya.
+```
+
+**`tq-tio-zafio`**, p. 48, imagen 49
+
+```
+Tomás. ¡Ah! bárbaro Tomás! ¿conque tú habias pensado que se enamoraria de tí? (Mirándose á un espejo.) Una criatura tan linda... tan fina... enamorarse de un tio zafio... basto... de un quinquillero... Que tienes buen corazon... Pero eso no se lleva en la cara, que es la que miran las muchachas...
+```
+
+**`tq-el-tablado`**, p. 62, imagen 63
+
+```
+Pedro. ¿De modo que la baronesa?...
+Conde. Acaba como empezó... bailando.
+Felipe. Pero es cierto que la baronesa...
+Conde. ¿Consiguió sus primeros triunfos en el tablado de un teatro? Todo el mundo lo sabe.
+```
+
+**`tq-graciosa-lola`**, p. 62, imagen 63
+
+```
+Conde. Ya se conoce, cuando ignora usted que bailando el jaleo, fué como la graciosa Lola inspiró al baron del Piélago la pasion que llegó á convertirla en su esposa. Pues otra pasion es la que le obliga ahora á arruinarse.
+```
+
+**`tq-soy-un-quinquillero`**, pp. 67-68, imagen 68
+
+```
+Tomás. No hay que asustarse. Soy el que ustedes se figuran en cuerpo y alma. Tomás, el tio Tomás el quinquillero.
+Lopez. ¡El quinquillero de la calle del Cofre!
+Matilde. Usted es un... ¡já! ¡já! ¡un quinquillero!
+Tomás. Si, señora... pero tranquilícese usted... la fortuna se ha encargado de hacer de mí lo que se llama un personaje... hoy soy un quinquillero que puede gastar diez mil duros por dia.
+Conde. ¡No puede ser! Estará borracho.
+```
+
+**`tq-humillarme`**, p. 68, imagen 69
+
+```
+Lopez. Se burla de nosotros... Imposible que tenga...
+Conde. Señores, yo creo que debemos hacerle comprender... [...]
+Lopez. Si, que su figura y su presencia...
+Tomás. (¿Qué querrán hacerme? Humillarme? Voy á ver si los hago yo besarme los pies.)
+```
+
+**`tq-maneras-millonarias`**, p. 69, imagen 70
+
+```
+Tomás. (¡Ya me aplauden! Y hace un rato querian irse...) [...]
+Lopez. ¡Es un hombre de genio!...
+Pedro. Y cómo ha mejorado de figura... Qué maneras tan...
+Conde. (Á D. Pedro.) Tan millonarias.
+```
+
+**`tq-sastre`**, p. 70, imagen 71
+
+```
+Matilde. [...] creo que para ser un hombre distinguido solo le falta á usted...
+Tomás. ¿Hablar mejor?
+Matilde. No, cambiar de sastre.
+```
+
+**`tq-la-jota`**, p. 71, imagen 72
+
+```
+Tomás. ¡Pues lo sabe todo el mundo! Y qué bien dicen que bailaba la jota en el teatro del Balon de Cádiz.
+Ricardo. Si... pero era un ángel.
+Tomás. Un ángel que bailaba la jota...
+```
+
+**`tq-su-pasado`**, p. 71, imagen 72
+
+```
+Ricardo. ¿Qué me importa su pasado?
+Tomás. Pues es lo primero que debe mirar todo marido.
+Ricardo. Una mujer que derrocha su fortuna... que representa la odiosa memoria del hombre...
+Tomás. Que la sacó de las tablas. Es una ingratitud y una locura.
+```
+
+**`tq-la-rehabilita`**, p. 71, imagen 72
+
+```
+Ricardo. Un rasgo que la rehabilita... ¿quién habrá que se atreva á hablar de ella cuando despues de tanta abnegacion la mire casada conmigo?
+Tomás. Todo el que la haya conocido antes de casarse.
+```
+
+**`tq-loco-de-atar`**, p. 72, imagen 73
+
+```
+Tomás. Pues todos esos objetos, incluso tu corazon, te los devolveré dentro de una hora.
+Ricardo. ¡Já! ¡já! ¡Loco de atar. Pobre Tomás el quinquillero.
+```
+
+**`tq-castanuelas`**, p. 74, imagen 75
+
+```
+Tomás. Señora, porque no pueden perdonarla á usted su orígen... Sus amigas estan cansadas de verla á usted rica baronesa, y desean abonarse al teatro del Balon...
+Matilde. ¿Al teatro?
+Tomás. Si, porque esperan volverla á ver repicando las castañuelas.
+```
+
+**`tq-jorobadita`**, p. 75, imagen 76
+
+```
+Tomás. La misma que viste y calza. Una jorobadita con cara de pecado mortal era la que llevaba la voz y las demas reian á carcajadas.
+Matilde. ¡Ah! infame... La duquesa de Tovar... siempre me ha odiado de muerte.
+```
+
+**`tq-fondo-de-la-pobreza`**, p. 75, imagen 76
+
+```
+Tomás. Que yo que odio tambien á esas señoronas porque he salido del fondo de la pobreza, me he propuesto que no se diviertan con usted.
+```
+
+**`tq-con-una-bailarina`**, pp. 76-77, imagen 77
+
+```
+Tomás. [...] se quiere casar con una bailarina.»
+Matilde. Con una...
+Tomás. «¡Oh! si tal hiciera, añadia la pobre madre, antes que recibir un pedazo de pan de sus manos me moriria en medio de las calles.»
+```
+
+**`tq-no-transige`**, p. 77, imagen 78
+
+```
+Tomás. [...] por usted, que no tiene ya mas medio de defenderse que la riqueza, renuncie usted...
+Matilde. Si, si, una bailarina no puede...
+Tomás. La sociedad no transige...
+```
+
+**`tq-ruda-corteza`**, p. 78, imagen 79
+
+```
+Matilde. Digo que Tomás es un hombre que bajo su ruda corteza abriga un gran corazon y un alma que admiro.
+Ricardo. ¿De veras?
+```
+
+**`tq-quien-empezo-como-tu`**, p. 79, imagen 80
+
+```
+Ricardo. ¡Oh! ¡Basta! Ya me lo explico todo... ¡Quien empezó como tú debia acabar amando á un quinquillero!...
+```
+
+**`tq-honrado-artesano`**, p. 89, imagen 90
+
+```
+Magd. Si, Luisa, porque ese hombre del pueblo, ese honrado artesano que te ha recogido y educado, cuando te veia crecer tan bella, tan inocente, se miraba en tí con la ternura de un padre; pero poco á poco sintió trasformarse su cariño..
+```
+
+**`tq-ser-un-hombre-honrado`**, p. 95, imagen 96
+
+```
+Tomás. Dios mio, ¿qué he hecho yo para merecer? (Llorando.)
+Magd. Ser un hombre honrado.
+```
+
 ## Texto de máquina, entero
 
 Hecho por archive.org, sin corregir. Sirve para buscar; para citar, vaya a la imagen.

@@ -249,8 +249,11 @@ def harvest(quotes,given,srcs,disk,today):
             x=add(dict(source_id=q['source_id'],text=r[1] or t,languages=[q['language']] if q.get('language') else None,read_from=rf,words_by=words_by(rf,st),words_by_basis='rule',report=r[2],report_hash=r[3]),{}) if r[0]=='ok' else None
             if not x: bad.append(dict(where=q['where'],text=q['text'],why=r[0] if r[0]!='ok' else 'has_our_words',source_id=q['source_id'],page=q['page'])); continue
         good.append((q,t,place))
+    # Short words, such as a signature, stand in many passages of one source. First the passage of the page that the statement cites; when no page
+    # says it, one from the statement's own report; then the shortest. Otherwise a new batch with the same signature draws the statement away
+    def near(x,q): here=bool(q['page'] and q['page'] in paged[x['id']]); return(not here,not here and x.get('report') not in q['reports'],len(x['text']),x['id'])
     for q,t,place in good:
-        x=sorted((x for x in bysrc[q['source_id']] if t in x['text']),key=lambda x:(len(x['text']),x['id']))[0]; put(x['id'],place)
+        x=min((x for x in bysrc[q['source_id']] if t in x['text']),key=lambda x:near(x,q)); put(x['id'],place)
         links.append(dict(q['where'],passage_id=x['id'],relation='supports',words=t,words_en=q.get('en'),page=q['page'],decided_by='rule'))
     last={x['passage_id']:x for x in wb}   # the last decision of a reader prevails over the rule
     live={i:dict(x,**({'words_by':last[i]['words_by'],'words_by_basis':'reader'} if i in last else {})) for i,x in sorted(by.items()) if i not in wd}

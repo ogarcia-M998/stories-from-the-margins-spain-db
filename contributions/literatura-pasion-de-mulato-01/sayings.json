@@ -1,0 +1,7415 @@
+{
+ "schema": 1,
+ "batch": "literatura-pasion-de-mulato-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-pasion-de-mulato-01/report.md"
+ ],
+ "notes": "Pasión de mulato, taken apart: who says what of whom, and whether they affirm it. The judgements by two readers, and four of the thirty-seven texts taken apart twice.",
+ "texts": [
+  {
+   "key": "la-negra-que-mas-me-gusta",
+   "work_passages": [
+    "WP-71f078fc7999"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The play opens with two black servants, and gives one of them broken Spanish.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Facundo",
+       "id": "CH-b85da97fddb9"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita",
+       "id": "CH-207d004573d9"
+      }
+     ],
+     "words": "Tú eres la negra que más me gusta a mí. Tú tener un corazón muy bueno"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita",
+       "id": "CH-207d004573d9"
+      },
+      {
+       "role": "addressee",
+       "who": "Facundo",
+       "id": "CH-b85da97fddb9"
+      }
+     ],
+     "words": "Yo te miro como un hermano"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-207d004573d9"
+     ],
+     "object": "the black woman whom Facundo likes best",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-207d004573d9"
+     ],
+     "object": "a very good heart",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "bueno"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "looks on Facundo",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-207d004573d9"
+     ],
+     "object": "as a brother"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Tú eres la negra que más me gusta a mí",
+     "same_as": [
+      "PO-67c53250dbed"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Tú tener un corazón muy bueno",
+     "same_as": [
+      "PO-67c53250dbed"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Yo te miro como un hermano"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The author makes the man sound less than the others",
+     "why_en": "He says «tú tener» here, and later speaks correct Spanish to the Countess",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "inmoviles-como-estatuas",
+   "work_passages": [
+    "WP-1b123142a95f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A man who shows off his servants.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Los negros de la isla",
+       "id": "CH-baf65f581bce"
+      }
+     ],
+     "words": "Permaneced a la entrada. ¡Inmóviles como estatuas!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "stay at the entrance",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black people of the island",
+     "subject_ids": [
+      "CH-baf65f581bce"
+     ],
+     "object": "as still as statues"
+    },
+    {
+     "key": "s2",
+     "relation": "forget",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the black people of the island",
+     "subject_ids": [
+      "CH-baf65f581bce"
+     ],
+     "object": "that they are in his service"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "servants",
+     "object": "reflections of their masters",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Permaneced a la entrada. ¡Inmóviles como estatuas!",
+     "same_as": [
+      "PO-9d9bdacc862d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "No olvidad que os hallais a mi servicio",
+     "same_as": [
+      "PO-9d9bdacc862d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los criados deben ser reflejos de sus amos",
+     "same_as": [
+      "PO-9d9bdacc862d"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "silent",
+     "told_by": "text",
+     "note_en": "They say nothing in the whole play.",
+     "words": "Permaneced a la entrada"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "His black servants are for show",
+     "why_en": "They come in with flowers, and later with sticks",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "afortunadamente-a-la-colonia",
+   "work_passages": [
+    "WP-1b6976ec389c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Whose deaths are bad news.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Esa terrible epidemia, esa enfermedad desconocida que diezma a los negros de la Isla, no ha llegado afortunadamente a la Colonia"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Ni llegará. Aquí tenemos aseo, higiene y precauciones sanitarias"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is killing",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the epidemic",
+     "object": "the black people of the island",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "has reached",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the epidemic",
+     "object": "the colony"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the colony",
+     "object": "cleanliness, hygiene and sanitary measures"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "diezma a los negros de la Isla",
+     "same_as": [
+      "PO-424b8d0ce61d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no ha llegado afortunadamente a la Colonia",
+     "same_as": [
+      "PO-424b8d0ce61d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Ni llegará"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Aquí tenemos aseo, higiene y precauciones sanitarias",
+     "same_as": [
+      "PO-a469a1dfa32b"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The black people fall ill through their own dirt",
+     "why_en": "He gives cleanliness as the reason why the colony is safe",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "It is luck as long as only black people die",
+     "why_en": "She says «afortunadamente»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "esclavo-que-mi-esposo-emancipo",
+   "work_passages": [
+    "WP-aab0243a55f0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Three ways to name one man in three lines.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Sí, Sebastián el Mulato"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "¡El médico negro! ¡Bah!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Le conozco. Fué esclavo de mi casa a quien mi esposo emancipó"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "Sebastián the Mulatto",
+     "subject_group": "ORI.MULATO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "the black physician",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a slave of her house",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "freed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the husband of the Countess",
+     "object": "Sebastián",
+     "object_group": "LEG.FREED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Sebastián el Mulato",
+     "same_as": [
+      "PO-4633046baf33"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¡El médico negro!",
+     "same_as": [
+      "PO-376a6f16eb32"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Fué esclavo de mi casa",
+     "same_as": [
+      "PO-4998de186dd9"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "a quien mi esposo emancipó",
+     "same_as": [
+      "PO-4998de186dd9"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "un-negro-heroe",
+   "work_passages": [
+    "WP-6475d75332f0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The daughter tells what he did, and the officer hears only his colour.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "Uno de los marinos, un negro que iba a proa, se arrojó al agua. Era Sebastián"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "¡Un negro... héroe!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "threw himself",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "into the water",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "a black man",
+     "object": "a hero",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "brave",
+       "word": "héroe"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Uno de los marinos, un negro que iba a proa, se arrojó al agua"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¡Un negro... héroe!",
+     "same_as": [
+      "PO-96ddc6e0af6e"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The two words do not go together for him",
+     "why_en": "He stops between one and the other",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "por-este-servicio",
+   "work_passages": [
+    "WP-7aed8b089884"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The price of a freedom.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Premié su esfuerzo con un bolso de oro"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "Que ni tocó siquiera"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Por este servicio recobró la libertad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "rewarded his effort",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Countess of Villabarta",
+     "subject_ids": [
+      "CH-ba0c7bdf56ba"
+     ],
+     "object": "with a purse of gold"
+    },
+    {
+     "key": "s2",
+     "relation": "touched",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "the gold"
+    },
+    {
+     "key": "s3",
+     "relation": "regained",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "his freedom",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s4",
+     "relation": "was given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "his freedom",
+     "object": "for this service"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Premié su esfuerzo con un bolso de oro"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Que ni tocó siquiera",
+     "same_as": [
+      "PO-fd8a8a9581dd"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "recobró la libertad",
+     "same_as": [
+      "PO-f09b24fb9c53"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Por este servicio recobró la libertad",
+     "same_as": [
+      "PO-f09b24fb9c53"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Freedom was his before, and was given back to him",
+     "why_en": "The word is «recobró», though he was born a slave",
+     "sure": 1
+    }
+   ]
+  },
+  {
+   "key": "negro-y-desinteresado",
+   "work_passages": [
+    "WP-e1dccc0930cb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "One praises him, the other cannot join the two words.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Parece que el negro es de lo más desinteresado que se conoce"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "¿Negro... y desinteresado?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Sebastián es mulato"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "Lo mismo da"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "as selfless as can be",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "desinteresado"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a black man",
+     "object": "selfless",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "desinteresado"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a mulatto",
+     "subject_group": "ORI.MULATO"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "black and mulatto",
+     "object": "the same"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el negro es de lo más desinteresado que se conoce",
+     "same_as": [
+      "PO-379ad0c30e6e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "¿Negro... y desinteresado?",
+     "same_as": [
+      "PO-192a27a9db55"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Sebastián es mulato",
+     "same_as": [
+      "PO-bfcc4ce0abff"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Lo mismo da",
+     "same_as": [
+      "PO-c3d0f9a92c18"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "She corrects the word, and leaves aside whether a black man can be selfless.",
+     "words": "Sebastián es mulato"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "To be a mulatto is to be more than black",
+     "why_en": "She offers it as an answer to the insult",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "orgullo-de-raza-superior",
+   "work_passages": [
+    "WP-edf99fb0fba8"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The Countess speaks for all those born in the colony.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "Nacida en España, ignoras el rigor de nuestras costumbres"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "Orgullo al fin y como orgullo reprobable"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "América",
+     "subject_ids": [
+      "CH-9179a77974bd"
+     ],
+     "object": "the rigour of the customs there"
+    },
+    {
+     "key": "s2",
+     "relation": "belong to",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "her people",
+     "object": "a superior race"
+    },
+    {
+     "key": "s3",
+     "relation": "carry",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "her people",
+     "object": "that pride in their hearts"
+    },
+    {
+     "key": "s4",
+     "relation": "deserves",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "that pride",
+     "object": "blame"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "ignoras el rigor de nuestras costumbres"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "pertenecer a una raza superior",
+     "same_as": [
+      "PO-ebdb6c5fd9bc"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "El orgullo de pertenecer a una raza superior existe en nuestros corazones",
+     "same_as": [
+      "PO-ebdb6c5fd9bc"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "como orgullo reprobable",
+     "same_as": [
+      "PO-f3bdf2b317ba"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "In Spain people do not think like that",
+     "why_en": "Later, in Madrid, the officer treats him no better",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "se-enamoro-de-un-esclavo",
+   "work_passages": [
+    "WP-296094bfae49"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A story told as an example.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "una joven de la familia francesa de Duval, se enamoró de uno de sus esclavos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "¡Qué horror!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "fell in love",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "a young woman of the Duval family",
+     "object": "with one of her slaves",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s2",
+     "relation": "made her",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "her father",
+     "object": "kneel and beg God for forgiveness"
+    },
+    {
+     "key": "s3",
+     "relation": "dishonoured",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "that fault",
+     "object": "her"
+    },
+    {
+     "key": "s4",
+     "relation": "killed her",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "her father",
+     "object": "with his own sword"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the story",
+     "object": "a horror"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "una joven de la familia francesa de Duval, se enamoró de uno de sus esclavos",
+     "same_as": [
+      "PO-4088fcb7ff98"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la hizo arrodillar, la obligó a pedir perdón a Dios de sus extravíos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aquella falta que la deshonraba",
+     "same_as": [
+      "PO-5cf3cc314b1b"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la atravesó con su propia espada"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aquella falta que la deshonraba y la atravesó con su propia espada",
+     "same_as": [
+      "PO-5cf3cc314b1b"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "¡Qué horror!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The Countess tells it to defend the custom",
+     "why_en": "She has just said that tradition has to be respected",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "what happened to the slave",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "ese-charlatan",
+   "work_passages": [
+    "WP-485b78eb87af"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Better dead than cured by him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      }
+     ],
+     "words": "El médico de los negros se ofreció a curarla y es casi seguro que la hubiese curado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "offered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the physician of the blacks",
+     "object": "to cure his niece"
+    },
+    {
+     "key": "s2",
+     "relation": "would have cured",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the physician of the blacks",
+     "object": "her"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a quack",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "charlatán"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "preferred to die",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "his niece",
+     "object": "rather than owe him her life"
+    },
+    {
+     "key": "s5",
+     "relation": "set",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "his niece",
+     "object": "an admirable example"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El médico de los negros se ofreció a curarla"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es casi seguro que la hubiese curado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ese charlatán",
+     "same_as": [
+      "PO-b69d7270762c"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Prefirió morir a deberle la vida",
+     "same_as": [
+      "PO-60bee1a92292"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "dando un ejemplo admirable"
+    }
+   ],
+   "markers": [
+    {
+     "words": "hubiese",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "casi seguro",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He contradicts himself",
+     "why_en": "He has just said that the man would almost surely have cured her",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c5",
+     "says_en": "He gains by her death",
+     "why_en": "He tells at once that she left him all she had",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "esa-raza-repugnante",
+   "work_passages": [
+    "WP-3221b3e07a9c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Race and nature, one after the other.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "Si llegáramos a igualarnos con esa raza repugnante, ¿a donde iríamos a paparar?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "Por algo la naturaleza nos ha diferenciado. No vayamos contra la naturaleza"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "become equal",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "her people",
+     "object": "to that race",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "that race",
+     "object": "repugnant",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "repugnante"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "has made",
+     "kind": "acts",
+     "holds": "by_nature",
+     "subject": "nature",
+     "object": "the two different"
+    },
+    {
+     "key": "s4",
+     "relation": "go against",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "nature"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "Si llegáramos a igualarnos con esa raza repugnante",
+     "same_as": [
+      "PO-0a7dac639494"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esa raza repugnante",
+     "same_as": [
+      "PO-0a7dac639494"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la naturaleza nos ha diferenciado",
+     "same_as": [
+      "PO-04c9f2f77bb2"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "No vayamos contra la naturaleza"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Por algo la naturaleza nos ha diferenciado. No vayamos contra la naturaleza",
+     "same_as": [
+      "PO-04c9f2f77bb2"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He does not say where they would end up. He says that nature is against it.",
+     "words": "Por algo la naturaleza nos ha diferenciado"
+    }
+   ]
+  },
+  {
+   "key": "hermoso-un-mulato",
+   "work_passages": [
+    "WP-325005555fc1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A black maid says what she sees.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita",
+       "id": "CH-207d004573d9"
+      },
+      {
+       "role": "addressee",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      }
+     ],
+     "words": "logra curar a los que los médicos desahucian"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita",
+       "id": "CH-207d004573d9"
+      }
+     ],
+     "words": "¿Hermoso? ¡Calla, por Dios! ¡Hermoso un mulato!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Margarita",
+       "id": "CH-207d004573d9"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Sí, hermoso. Digo, a mí me lo parece"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "cures",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "those whom the physicians have given up"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "young, kind and handsome",
+     "subject_group": "ORI.MULATO",
+     "ideas": [
+      {
+       "idea": "beautiful",
+       "word": "hermoso"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-207d004573d9"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a mulatto",
+     "object": "handsome",
+     "subject_group": "ORI.MULATO",
+     "ideas": [
+      {
+       "idea": "beautiful",
+       "word": "Hermoso"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "seems handsome",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "to Margarita"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "logra curar a los que los médicos desahucian"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Sebastián es joven, amable y hermoso",
+     "same_as": [
+      "PO-3e7fc9e3bcf9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "¡Calla, por Dios!"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "¡Hermoso un mulato!",
+     "same_as": [
+      "PO-3d0941e78dc4"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Sí, hermoso"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "a mí me lo parece"
+    }
+   ]
+  },
+  {
+   "key": "mi-esclavo-de-otro-tiempo",
+   "work_passages": [
+    "WP-307072327276"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He is free, and she still says «mine».",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "¿Has invitado a mis salones a un mulato? ¿A Sebastián? ¡A mi esclavo de otro tiempo!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "No pude creer que esta acción te disgustara tanto",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "Tranquilizaos, señora Condesa, ese hombre no vendrá"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "invited",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "América",
+     "subject_ids": [
+      "CH-9179a77974bd"
+     ],
+     "object": "a mulatto to her drawing rooms",
+     "object_group": "ORI.MULATO"
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "her slave in another time",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "relation": "expected",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "América",
+     "subject_ids": [
+      "CH-9179a77974bd"
+     ],
+     "object": "her to be so displeased"
+    },
+    {
+     "key": "s4",
+     "relation": "will come",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "talent",
+     "subject_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "talento"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "understands",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "how wretched his condition is",
+     "subject_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "miserable"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¿Has invitado a mis salones a un mulato?",
+     "same_as": [
+      "PO-d572f3838236"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¡A mi esclavo de otro tiempo!",
+     "same_as": [
+      "PO-d572f3838236"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "No pude creer que esta acción te disgustara tanto"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "esta acción"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "ese hombre no vendrá"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Tiene talento",
+     "same_as": [
+      "PO-c3292748095e"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "comprende lo miserable de su condición",
+     "same_as": [
+      "PO-c3292748095e"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "She did it, and did not think that it would matter so much.",
+     "answer": "y2",
+     "words": "No pude creer que esta acción te disgustara tanto"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "A clever freed man is one who keeps away by himself",
+     "why_en": "He gives his talent as the reason why he will not come",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "medios-de-recordarselo",
+   "work_passages": [
+    "WP-3d0a179de3f0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "How a freed man is reminded of what he was.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Tomaos la molestia de arrojar a ese hombre"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "¡Oh! ¡Eso nunca!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "Sé tratar con esa ralea"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "throws out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Braulio de Guimerá",
+     "subject_ids": [
+      "CH-894d360d529e"
+     ],
+     "object": "Sebastián",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "relation": "forgets",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "that he has been a slave in this house",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "relation": "has means",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Braulio de Guimerá",
+     "subject_ids": [
+      "CH-894d360d529e"
+     ],
+     "object": "to remind him of it",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s4",
+     "relation": "knows how to deal",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Braulio de Guimerá",
+     "subject_ids": [
+      "CH-894d360d529e"
+     ],
+     "object": "with that riffraff",
+     "object_group": "LEG.FREED",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "arrojar a ese hombre"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "si se olvida de que ha sido esclavo en esta casa",
+     "same_as": [
+      "PO-ce4cff362f8f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vos teneis medios de recordárselo",
+     "same_as": [
+      "PO-ce4cff362f8f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "si se olvida de que ha sido esclavo en esta casa, vos teneis medios de recordárselo",
+     "same_as": [
+      "PO-ce4cff362f8f"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "¡Eso nunca!"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Sé tratar con esa ralea",
+     "same_as": [
+      "PO-d4c1b85cc262"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He is to be beaten",
+     "why_en": "Guimerá comes back with a thick stick and two men with sticks",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "estas-diferencias-no",
+   "work_passages": [
+    "WP-1d18f230abb5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He says in one line what the play is about.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita",
+       "id": "CH-207d004573d9"
+      }
+     ],
+     "words": "Estas atenciones no las guarda esta gente con el hijo de un esclavo... de otro tiempo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "show",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "these people",
+     "object": "such courtesies to the son of a former slave",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "slavery",
+     "object": "abolished"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "these differences",
+     "object": "abolished"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Estas atenciones no las guarda esta gente con el hijo de un esclavo... de otro tiempo",
+     "same_as": [
+      "PO-b174274e05dd"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "La esclavitud estará abolida",
+     "same_as": [
+      "PO-72df056fd959"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "estas diferencias no",
+     "same_as": [
+      "PO-72df056fd959"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "La esclavitud estará abolida, pero estas diferencias no",
+     "same_as": [
+      "PO-72df056fd959"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The law has changed and people have not",
+     "why_en": "He is about to be thrown out of the house where he was a slave",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "medico-de-los-pobres-y-de-los-esclavos",
+   "work_passages": [
+    "WP-036042ff14c7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He turns the insult into a reason of his own for leaving.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Un enfermo me llama y me espera"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "calls",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "a sick man",
+     "object": "him"
+    },
+    {
+     "key": "s2",
+     "relation": "has failed",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "the physician of the poor and of the slaves",
+     "subject_group": "LEG.FREED",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "abandons",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "them when they call him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Un enfermo me llama y me espera"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "jamás he faltado a la verdad"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Soy el médico de los pobres y de los esclavos",
+     "same_as": [
+      "PO-0832775271ae"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "No sé abandonarlos cuando me reclaman"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "who the slaves are, when slavery is said to be abolished",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "estos-negrazos",
+   "work_passages": [
+    "WP-25611b1604cb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Three people on one man who has just left.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Es un moreno subido, pero así y todo no es mal mozo"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "Apenas me ha visto, ha comprendido mi comisión"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "No es preciso que hagais alardes"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "very dark",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "bad-looking",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "understood",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "what he had come for"
+    },
+    {
+     "key": "s4",
+     "relation": "know",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "these blacks",
+     "object": "how he behaves",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s5",
+     "relation": "boasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Braulio de Guimerá",
+     "subject_ids": [
+      "CH-894d360d529e"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Es un moreno subido",
+     "same_as": [
+      "PO-8f61c39e3388"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no es mal mozo",
+     "same_as": [
+      "PO-8f61c39e3388"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Es un moreno subido, pero así y todo no es mal mozo",
+     "same_as": [
+      "PO-8f61c39e3388"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ha comprendido mi comisión"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Ya saben estos negrazos como las gasto",
+     "same_as": [
+      "PO-c5e6f650b769"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "No es preciso que hagais alardes"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He lies",
+     "why_en": "He did not dare to say it, and Sebastián left of his own accord",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "To be dark counts against being handsome",
+     "why_en": "She says «así y todo»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "entremeterse-con-los-blancos",
+   "work_passages": [
+    "WP-71a7f31f6ec9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He has saved a life twice, and this is what is said.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "Buena ocasión ha tenido para entremeterse con los blancos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "pushes in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "among the whites",
+     "subject_group": "LEG.FREED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "entremeterse con los blancos",
+     "same_as": [
+      "PO-c8d25b4bc848"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el-precio-de-mi-libertad",
+   "work_passages": [
+    "WP-85bba9c6d7c7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "An old man tells how he became free, and is priced again.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tolo",
+       "id": "CH-6703f8e0aaad"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Soy Tolo... un pobre viejo que sirve al señor Sebastián y a quien éste libró de la esclavitud"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tolo",
+       "id": "CH-6703f8e0aaad"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      }
+     ],
+     "words": "Me golpeaba el amo y un día me dejó por muerto"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Braulio de Guimerá",
+       "id": "CH-894d360d529e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      }
+     ],
+     "words": "El criado es digno del amo. No daría por él dos pesetas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tolo",
+     "subject_ids": [
+      "CH-6703f8e0aaad"
+     ],
+     "object": "a poor old man",
+     "subject_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "delivered him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "from slavery",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "relation": "beat him",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "his master",
+     "object": "and left him for dead",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "relation": "treated",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "his wounds"
+    },
+    {
+     "key": "s5",
+     "relation": "paid the master",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "the price that he asked for his freedom",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s6",
+     "relation": "is worthy",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the servant",
+     "object": "of the master",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s7",
+     "relation": "would give",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Braulio de Guimerá",
+     "subject_ids": [
+      "CH-894d360d529e"
+     ],
+     "object": "two pesetas for him",
+     "object_group": "LEG.FREED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un pobre viejo",
+     "same_as": [
+      "PO-358501dd6856"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a quien éste libró de la esclavitud",
+     "same_as": [
+      "PO-358501dd6856"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Me golpeaba el amo y un día me dejó por muerto"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "curó mis heridas"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "entregó al amo el precio que pidió por mi libertad",
+     "same_as": [
+      "PO-5ad505995889"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "El criado es digno del amo",
+     "same_as": [
+      "PO-ae031923eeaa"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "No daría por él dos pesetas",
+     "same_as": [
+      "PO-ae031923eeaa"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "He still sees him as something to be bought",
+     "why_en": "He answers a price with another",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nacio-esclavo-y-se-atreve",
+   "work_passages": [
+    "WP-707de889e258"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Alone, he judges himself with the eyes of the others.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "his dead mother"
+      }
+     ],
+     "words": "este hombre, de negro rostro, que nació esclavo, se atreve a amar a una mujer blanca, a la hija de sus amos!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was born",
+     "kind": "classed",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a slave",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a black face",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "relation": "dares to love",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a white woman, the daughter of his masters"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "his love",
+     "object": "madness and folly"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "que nació esclavo",
+     "same_as": [
+      "PO-effa6180ab34"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de negro rostro",
+     "same_as": [
+      "PO-effa6180ab34"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se atreve a amar a una mujer blanca",
+     "same_as": [
+      "PO-effa6180ab34"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "esto es una locura, una insensatez"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Colour, birth and ownership are three barriers in one",
+     "why_en": "He names the three in a row",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "raza-maldita-que-desprecian",
+   "work_passages": [
+    "WP-300726e1814b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He speaks of the maid and means himself too.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Ella pertenece a esta raza maldita... que los blancos desprecian"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "belongs to",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-207d004573d9"
+     ],
+     "object": "this accursed race",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "cursed",
+       "word": "maldita"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "despise",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the whites",
+     "object": "this race",
+     "object_group": "ORI.NEGRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ella pertenece a esta raza maldita",
+     "same_as": [
+      "PO-d9d202845b1b"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que los blancos desprecian",
+     "same_as": [
+      "PO-d9d202845b1b"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The curse is that they are despised",
+     "why_en": "He puts one right after the other",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "He says «this race» because it is also his",
+     "why_en": "He does not say «that race», as the Countess does",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "tras-la-piel-tostada",
+   "work_passages": [
+    "WP-dec78b58b199"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He turns the comparison round.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Tras la piel tostada laten corazones de fuego, quizás más vehementes, más sinceros que los de la raza privilegiada"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "those of dark skin",
+     "object": "hearts of fire",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "their hearts",
+     "object": "more sincere than those of the privileged race",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "sinceros"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Tras la piel tostada laten corazones de fuego",
+     "same_as": [
+      "PO-0bbc3c17d597"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quizás más vehementes, más sinceros que los de la raza privilegiada",
+     "same_as": [
+      "PO-0bbc3c17d597"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "quizás",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "que-importa-si-se-aman",
+   "work_passages": [
+    "WP-b9745614d414"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What she says of the maid, he takes for himself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      }
+     ],
+     "words": "¿Que ella es de otra raza? ¿Qué importa si se aman?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Margarita",
+     "subject_ids": [
+      "CH-207d004573d9"
+     ],
+     "object": "of another race",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s2",
+     "relation": "matters",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "her race",
+     "object": "if they love each other"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ella es de otra raza",
+     "same_as": [
+      "PO-c21650e38226"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "¿Qué importa si se aman?",
+     "same_as": [
+      "PO-c21650e38226"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "silent",
+     "told_by": "text",
+     "note_en": "He only sighs.",
+     "words": "¿Qué importa si se aman?"
+    }
+   ]
+  },
+  {
+   "key": "una-cadena-que-no-pudo-romper",
+   "work_passages": [
+    "WP-0e98acf63d32"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He tells his own life as an old legend.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "vivía un pobre mulato, que por un especial servicio recobró la libertad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "regained",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "a poor mulatto",
+     "object": "his freedom for a special service",
+     "subject_group": "ORI.MULATO"
+    },
+    {
+     "key": "s2",
+     "relation": "became",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "his cheerful nature",
+     "object": "gloomy and troubled from then on"
+    },
+    {
+     "key": "s3",
+     "relation": "could break",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the mulatto",
+     "object": "one chain",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s3",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un pobre mulato, que por un especial servicio recobró la libertad",
+     "same_as": [
+      "PO-f1321acd3b0e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Su carácter alegre se convirtió desde aquel momento en sombrío y preocupado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "Había una cadena que no pudo romper",
+     "same_as": [
+      "PO-794579b0bcf4"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "recobró la libertad. Su carácter alegre se convirtió desde aquel momento en sombrío y preocupado. Había una cadena que no pudo romper",
+     "same_as": [
+      "PO-f1321acd3b0e",
+      "PO-794579b0bcf4"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "To be free did not make him equal to the woman he loved",
+     "why_en": "The chain is his love for a white woman",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c1",
+     "says_en": "The man of the legend is himself",
+     "why_en": "He then says that the example is repeated today",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "gente-buena-entre-los-negros",
+   "work_passages": [
+    "WP-f04bb2a0e96d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "An old man answers what the whites believe.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tolo",
+       "id": "CH-6703f8e0aaad"
+      },
+      {
+       "role": "addressee",
+       "who": "Margarita",
+       "id": "CH-207d004573d9"
+      }
+     ],
+     "words": "¡Si creerán los blancos que entre los negros no hay gente buena!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "there",
+     "object": "good people among the blacks",
+     "subject_group": "ORI.NEGRO",
+     "amount": "some",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "buena"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "believe",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the whites",
+     "object": "that there are none"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "entre los negros no hay gente buena",
+     "same_as": [
+      "PO-614bfe8849ab"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "creerán los blancos que entre los negros no hay gente buena",
+     "same_as": [
+      "PO-614bfe8849ab"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He sees goodness where the whites do not look for it",
+     "why_en": "He has just called Margarita good and generous",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "estas-paredes",
+   "work_passages": [
+    "WP-5c719e0df85e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The same walls saw her grow and him groan.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "estas paredes os han visto crecer noble y hermosa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "these walls",
+     "object": "Emilia grow up noble and beautiful"
+    },
+    {
+     "key": "s2",
+     "relation": "groaned and bent his brow",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "under slavery",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estas paredes os han visto crecer noble y hermosa"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "han visto a Sebastián gemir y doblar la frente bajo el paso de la esclavitud",
+     "same_as": [
+      "PO-c19b02d46b99"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "estas paredes os han visto crecer noble y hermosa y ellas también han visto a Sebastián gemir y doblar la frente",
+     "same_as": [
+      "PO-c19b02d46b99"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "para-el-amor-no-hay-razas",
+   "work_passages": [
+    "WP-5e35afab07b5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He argues against himself, and she answers.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "En mi pecho palpita un corazón digno de vos, mi mano puede estrechar la vuestra dignamente"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      }
+     ],
+     "words": "Para el amor no hay razas"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "¿Queréis sellar vuestra frente blanca y pura con una mancha infamante?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      }
+     ],
+     "words": "Basta que no lo sea para mí",
+     "answers": "y3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "his heart",
+     "object": "worthy of her"
+    },
+    {
+     "key": "s2",
+     "relation": "belongs to",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a wretched and despised race",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "miserable"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "his hand",
+     "object": "black",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s4",
+     "relation": "there are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "for love",
+     "object": "races"
+    },
+    {
+     "key": "s5",
+     "relation": "seals her white brow",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Emilia",
+     "subject_ids": [
+      "CH-5e4411e03008"
+     ],
+     "object": "with a stain of infamy"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "marrying him",
+     "object": "a stain to Emilia"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un corazón digno de vos",
+     "same_as": [
+      "PO-da407b81e40d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es de un ser que pertenece a una raza miserable y despreciada",
+     "same_as": [
+      "PO-ed61f4d2ce30"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esta mano es negra",
+     "same_as": [
+      "PO-ed61f4d2ce30"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mi mano puede estrechar la vuestra dignamente; pero esta mano es negra, es de un ser que pertenece a una raza miserable y despreciada",
+     "same_as": [
+      "PO-ed61f4d2ce30"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "Para el amor no hay razas",
+     "same_as": [
+      "PO-f0de60e41749"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "¿Queréis sellar vuestra frente blanca y pura con una mancha infamante?",
+     "same_as": [
+      "PO-3c80ec0a6714"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "Basta que no lo sea para mí"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "It is no stain to her, and that is enough.",
+     "answer": "y4",
+     "words": "Basta que no lo sea para mí"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "He speaks with the words of the Countess",
+     "why_en": "He argues against the wedding that he wants",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "bendito-el-medico-negro",
+   "work_passages": [
+    "WP-a985a0c361e0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "In Madrid, a workman.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos",
+       "id": "CH-36cbd0f4d175"
+      },
+      {
+       "role": "addressee",
+       "who": "Julia",
+       "id": "CH-0c5caca5abaf"
+      }
+     ],
+     "words": "Ha curado a mi pobre hijo, atropellado por un carruaje"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos",
+       "id": "CH-36cbd0f4d175"
+      },
+      {
+       "role": "addressee",
+       "who": "Julia",
+       "id": "CH-0c5caca5abaf"
+      }
+     ],
+     "words": "¡Bendito sea el médico negro!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "cured",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "his son, run over by a carriage"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "blessed",
+     "subject_group": "ORI.NEGRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ha curado a mi pobre hijo, atropellado por un carruaje"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "¡Bendito sea el médico negro!",
+     "same_as": [
+      "PO-fc3178b66bed"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "un-bicho-raro",
+   "work_passages": [
+    "WP-b668a7b71aa0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The maid and the workman, on the same man.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julia",
+       "id": "CH-0c5caca5abaf"
+      },
+      {
+       "role": "addressee",
+       "who": "Carlos",
+       "id": "CH-36cbd0f4d175"
+      }
+     ],
+     "words": "Es un mulato... un esclavo que la familia de la señora Condesa puso en libertad"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Carlos",
+       "id": "CH-36cbd0f4d175"
+      },
+      {
+       "role": "addressee",
+       "who": "Julia",
+       "id": "CH-0c5caca5abaf"
+      }
+     ],
+     "words": "Ese hombre vale mucho para mí. Daría mi vida por él"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a mulatto",
+     "subject_group": "ORI.MULATO"
+    },
+    {
+     "key": "s2",
+     "relation": "set free",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the family of the Countess",
+     "object": "a slave",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a curiosity, an odd creature",
+     "subject_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "bicho"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "brought him from Africa",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the family of the Countess",
+     "object": "on a whim",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s5",
+     "relation": "is worth",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "much to Carlos"
+    },
+    {
+     "key": "s6",
+     "relation": "would give",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Carlos",
+     "subject_ids": [
+      "CH-36cbd0f4d175"
+     ],
+     "object": "his life for him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Es un mulato",
+     "same_as": [
+      "PO-f9a057a89c16"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un esclavo que la familia de la señora Condesa puso en libertad",
+     "same_as": [
+      "PO-f9a057a89c16"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Una curiosidad, un bicho raro",
+     "same_as": [
+      "PO-ad47a914378c"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que han tenido el capricho de traerse de Africa",
+     "same_as": [
+      "PO-ad47a914378c"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Ese hombre vale mucho para mí"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "Daría mi vida por él"
+    }
+   ]
+  },
+  {
+   "key": "aun-conservamos-los-lacayos",
+   "work_passages": [
+    "WP-f09106eb9ea5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Europe has no slaves, says the officer, and names what it has.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      }
+     ],
+     "words": "Ya veo que no estamos en Fernando Póo y que habéis comprendido el espíritu democrático y de igualdad que reina en Europa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has understood",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "the democratic spirit of Europe"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Europe",
+     "object": "slaves"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Europe",
+     "object": "its lackeys"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "habéis comprendido el espíritu democrático y de igualdad que reina en Europa"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "en Europa no hay esclavos",
+     "same_as": [
+      "PO-7a76afa6b70a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aun conservamos los lacayos",
+     "same_as": [
+      "PO-7a76afa6b70a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "si en Europa no hay esclavos, aun conservamos los lacayos",
+     "same_as": [
+      "PO-7a76afa6b70a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He mocks him for having come into the drawing room",
+     "why_en": "He has just asked who told him to come there",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c3",
+     "says_en": "Sebastián is one of them",
+     "why_en": "Sebastián takes it so in the next scene",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "esclavo-en-africa-lacayo-en-espana",
+   "work_passages": [
+    "WP-485349c35a60"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What the change of country has given him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "¡Esclavo en Africa... lacayo en España!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      }
+     ],
+     "words": "ese lacayo, ese criado... es mi esposo, es el hombre que idolatro"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a slave in Africa",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a lackey in Spain",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "her husband"
+    },
+    {
+     "key": "s4",
+     "relation": "worships",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Emilia",
+     "subject_ids": [
+      "CH-5e4411e03008"
+     ],
+     "object": "him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Esclavo en Africa",
+     "same_as": [
+      "PO-8dbf79f33816"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "lacayo en España!",
+     "same_as": [
+      "PO-8dbf79f33816"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ese criado... es mi esposo"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es el hombre que idolatro"
+    }
+   ]
+  },
+  {
+   "key": "lo-devuelvo-a-la-colonia",
+   "work_passages": [
+    "WP-fd1a45975693"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He is sent back like something lent.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Lo devuelvo a la Colonia"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "Allí le daré un empleo seguro y retribuído"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "sends him back",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Countess of Villabarta",
+     "subject_ids": [
+      "CH-ba0c7bdf56ba"
+     ],
+     "object": "to the colony",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "relation": "will give him",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Countess of Villabarta",
+     "subject_ids": [
+      "CH-ba0c7bdf56ba"
+     ],
+     "object": "a safe and paid job there"
+    },
+    {
+     "key": "s3",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "chance",
+     "object": "what he is thanked for"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Lo devuelvo a la Colonia",
+     "same_as": [
+      "PO-32de733d715a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Allí le daré un empleo seguro y retribuído"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "leaves_open",
+     "words": "si es que no lo hizo la casualidad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "She still disposes of him",
+     "why_en": "She decides where he is to live without asking him",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "celoso-de-un-negro",
+   "work_passages": [
+    "WP-81fdae85ea41"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He cannot believe it of himself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      }
+     ],
+     "words": "Pues, señor, estoy celoso... de un negro"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is jealous",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Pablo Cardona",
+     "subject_ids": [
+      "CH-3054ef12f85e"
+     ],
+     "object": "of a black man",
+     "object_group": "ORI.NEGRO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estoy celoso... de un negro",
+     "same_as": [
+      "PO-5a30c8139d5f"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A black man could be no rival",
+     "why_en": "He stops before he says the word",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-son-los-suyos",
+   "work_passages": [
+    "WP-b4d9b9f223ad"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The clothes, the race and the colour.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián",
+       "id": "CH-9f6788258525"
+      }
+     ],
+     "words": "Ese infeliz tiene que volver a su isla"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "goes back",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "to his island",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "takes off",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "that kind of clothes",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "those clothes",
+     "object": "his"
+    },
+    {
+     "key": "s4",
+     "relation": "clash",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "those clothes",
+     "object": "with his race and even with his manners",
+     "object_group": "ORI.NEGRO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s2"
+    },
+    {
+     "key": "s5",
+     "relation": "are looked upon",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "black people",
+     "object": "as persons there",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the colour of that skin",
+     "object": "almost a seal of infamy there",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "infamia"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Ese infeliz tiene que volver a su isla"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Tiene que despojarse de esa clase de vestidos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "que no son los suyos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "vestidos que contrastan con su raza y hasta con sus modales",
+     "same_as": [
+      "PO-6d6cdefdc2e7"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Tiene que despojarse de esa clase de vestidos, que no son los suyos, vestidos que contrastan con su raza y hasta con sus modales",
+     "same_as": [
+      "PO-6d6cdefdc2e7"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "los negros no son mirados como personas",
+     "same_as": [
+      "PO-5708468beb00"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "el color de esa tez, casi es un sello de infamia",
+     "same_as": [
+      "PO-5708468beb00"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "casi",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "He says it of Africa so as not to say it of Spain",
+     "why_en": "He says it in Madrid, to his face, in front of everybody",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "cobarde-y-traicionero",
+   "work_passages": [
+    "WP-1d6153c65458"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The insult that breaks his patience.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Cardona",
+       "id": "CH-3054ef12f85e"
+      },
+      {
+       "role": "addressee",
+       "who": "América",
+       "id": "CH-9179a77974bd"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "ya ese hombre se arrepiente de los sueños que una bondad sorprendente le hizo concebir"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "can forget",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "what he has been and still is",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "relation": "would like to be",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "his equal, to challenge him"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "a coward and treacherous",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "cobarde"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "all those of his race",
+     "object": "cowards and treacherous",
+     "subject_group": "ORI.NEGRO",
+     "amount": "all",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "cobarde"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no puede olvidar lo que ha sido, lo que es todavía",
+     "same_as": [
+      "PO-ec4d68dfc4e2"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Quisiera ser mi igual para contestarme, para llevarme al duelo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es, como todos los de su raza, cobarde y traicionero",
+     "same_as": [
+      "PO-00b85c3bb10a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "como todos los de su raza, cobarde y traicionero",
+     "same_as": [
+      "PO-00b85c3bb10a"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Whoever has been a slave is one for ever",
+     "why_en": "He says «lo que es todavía» of a man freed years ago",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "He insults him knowing that he cannot answer",
+     "why_en": "A duel is only for equals",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "vale-mas-que-todos-esos-blancos",
+   "work_passages": [
+    "WP-a800c2df0977"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The daughter confesses, and the mother speaks of a stain.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "Ese hombre, que todos desprecian, ese mulato que vale más que todos esos blancos juntos, es mi esposo ante Dios"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "¡Miserable, has manchado tu nombre! ¡No eres digna de llevar mi apellido!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      },
+      {
+       "role": "addressee",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      }
+     ],
+     "words": "Me bastará con llevar el suyo, no tan ilustre, pero sí tan honrado como el mío"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "despises",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "everybody",
+     "object": "Sebastián",
+     "object_group": "ORI.MULATO",
+     "amount": "all"
+    },
+    {
+     "key": "s2",
+     "relation": "is worth",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "more than all those whites together",
+     "subject_group": "ORI.MULATO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sebastián",
+     "subject_ids": [
+      "CH-9f6788258525"
+     ],
+     "object": "her husband before God"
+    },
+    {
+     "key": "s4",
+     "relation": "has stained",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Emilia",
+     "subject_ids": [
+      "CH-5e4411e03008"
+     ],
+     "object": "her name"
+    },
+    {
+     "key": "s5",
+     "relation": "is worthy",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Emilia",
+     "subject_ids": [
+      "CH-5e4411e03008"
+     ],
+     "object": "of bearing her surname"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "his surname",
+     "object": "as honourable as hers",
+     "subject_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrado"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "his surname",
+     "object": "as illustrious as hers"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "que todos desprecian"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ese mulato que vale más que todos esos blancos juntos",
+     "same_as": [
+      "PO-574058a3cae7"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es mi esposo ante Dios",
+     "same_as": [
+      "PO-574058a3cae7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "has manchado tu nombre",
+     "same_as": [
+      "PO-45824dd6a6e8"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "¡No eres digna de llevar mi apellido!"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "no tan ilustre, pero sí tan honrado como el mío",
+     "same_as": [
+      "PO-ffe00007ae39"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no tan ilustre",
+     "same_as": [
+      "PO-ffe00007ae39"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The mother answers with blood and name, and the daughter with worth",
+     "why_en": "Neither takes up the word of the other",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s6",
+     "what_en": "what his surname is",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "mas-vale-una-hija-muerta",
+   "work_passages": [
+    "WP-0fc45b3dcc9b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The story of the first act comes back.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Narciso Díaz de Escovar"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Condesa de Villabarta",
+       "id": "CH-ba0c7bdf56ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Emilia",
+       "id": "CH-5e4411e03008"
+      }
+     ],
+     "words": "¡Si tu padre saliera de su sepulcro te mataría, porque más vale una hija muerta que deshonrada!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes out",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "her father",
+     "object": "of his grave"
+    },
+    {
+     "key": "s2",
+     "relation": "would kill",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "her father",
+     "object": "her"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s3",
+     "relation": "is better",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a dead daughter",
+     "object": "than a dishonoured one"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "Si tu padre saliera de su sepulcro"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "te mataría"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Si tu padre saliera de su sepulcro te mataría"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "más vale una hija muerta que deshonrada",
+     "same_as": [
+      "PO-dc22a1dd1f71"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "te mataría, porque más vale una hija muerta que deshonrada",
+     "same_as": [
+      "PO-dc22a1dd1f71"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "saliera",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "mataría",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The Duval father is her model",
+     "why_en": "She told that story in the first act to defend tradition",
+     "sure": 3
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "the play, which has no narrator",
+   "name_es": "La obra, que no tiene narrador",
+   "name_en": "The play, which has no narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Facundo",
+   "name_es": "Facundo",
+   "name_en": "Facundo",
+   "stands": "own"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Margarita",
+   "name_es": "Margarita",
+   "name_en": "Margarita",
+   "stands": "own"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Braulio de Guimerá",
+   "name_es": "Braulio de Guimerá",
+   "name_en": "Braulio de Guimerá",
+   "stands": "other"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Condesa de Villabarta",
+   "name_es": "Condesa de Villabarta",
+   "name_en": "The Countess of Villabarta",
+   "stands": "other"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Emilia",
+   "name_es": "Emilia",
+   "name_en": "Emilia",
+   "stands": "other"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Pablo Cardona",
+   "name_es": "Pablo Cardona",
+   "name_en": "Pablo Cardona",
+   "stands": "other"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "América",
+   "name_es": "América",
+   "name_en": "América",
+   "stands": "other"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Sebastián",
+   "name_es": "Sebastián",
+   "name_en": "Sebastián",
+   "stands": "own"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Tolo",
+   "name_es": "Tolo",
+   "name_en": "Tolo",
+   "stands": "own"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Carlos",
+   "name_es": "Carlos",
+   "name_en": "Carlos",
+   "stands": "other"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Julia",
+   "name_es": "Julia",
+   "name_en": "Julia",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Facundo",
+   "id": "CH-b85da97fddb9",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Margarita",
+   "id": "CH-207d004573d9",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Braulio de Guimerá",
+   "id": "CH-894d360d529e",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Condesa de Villabarta",
+   "id": "CH-ba0c7bdf56ba",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Emilia",
+   "id": "CH-5e4411e03008",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Pablo Cardona",
+   "id": "CH-3054ef12f85e",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "América",
+   "id": "CH-9179a77974bd",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Sebastián",
+   "id": "CH-9f6788258525",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Tolo",
+   "id": "CH-6703f8e0aaad",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Carlos",
+   "id": "CH-36cbd0f4d175",
+   "how": "is"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Julia",
+   "id": "CH-0c5caca5abaf",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-9f6788258525",
+   "rank": "freed",
+   "living": "healing",
+   "end": {
+    "rank": "freed",
+    "living": "service"
+   }
+  },
+  {
+   "character": "CH-5e4411e03008",
+   "rank": "noble",
+   "living": "property"
+  },
+  {
+   "character": "CH-ba0c7bdf56ba",
+   "rank": "noble",
+   "living": "property"
+  },
+  {
+   "character": "CH-894d360d529e",
+   "rank": "not_stated",
+   "living": "property"
+  },
+  {
+   "character": "CH-3054ef12f85e",
+   "rank": "not_stated",
+   "living": "arms"
+  },
+  {
+   "character": "CH-9179a77974bd",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-207d004573d9",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "character": "CH-6703f8e0aaad",
+   "rank": "freed",
+   "living": "service"
+  },
+  {
+   "character": "CH-b85da97fddb9",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "character": "CH-0c5caca5abaf",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "character": "CH-36cbd0f4d175",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "character": "CH-baf65f581bce",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "the play, which has no narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-9f6788258525",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-5e4411e03008",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-ba0c7bdf56ba",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-894d360d529e",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-3054ef12f85e",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "badly",
+   "settled": "badly",
+   "why_en": "He owes him his life and humiliates him before everybody."
+  },
+  {
+   "record": "CH-9179a77974bd",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-207d004573d9",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-6703f8e0aaad",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-b85da97fddb9",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "neither",
+   "why_en": "He is shown kind, and the broken speech mocks him in one scene only. He has no part in what happens."
+  },
+  {
+   "record": "CH-0c5caca5abaf",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-36cbd0f4d175",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-baf65f581bce",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-67c53250dbed",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-67c53250dbed",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-9d9bdacc862d",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-9d9bdacc862d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "A bare order."
+  },
+  {
+   "record": "PO-424b8d0ce61d",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-424b8d0ce61d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "«Afortunadamente» says that it is luck as long as only they die."
+  },
+  {
+   "record": "PO-a469a1dfa32b",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-a469a1dfa32b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4633046baf33",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-4633046baf33",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-376a6f16eb32",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-376a6f16eb32",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4998de186dd9",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-4998de186dd9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-96ddc6e0af6e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-96ddc6e0af6e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f09b24fb9c53",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-f09b24fb9c53",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-fd8a8a9581dd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-fd8a8a9581dd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-379ad0c30e6e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-379ad0c30e6e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-192a27a9db55",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-192a27a9db55",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-bfcc4ce0abff",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-bfcc4ce0abff",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "She only corrects the name."
+  },
+  {
+   "record": "PO-c3d0f9a92c18",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c3d0f9a92c18",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ebdb6c5fd9bc",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-ebdb6c5fd9bc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f3bdf2b317ba",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f3bdf2b317ba",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-4088fcb7ff98",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "tells",
+   "why_en": "She tells a story of other people."
+  },
+  {
+   "record": "PO-4088fcb7ff98",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5cf3cc314b1b",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "beside",
+   "settled": "tells",
+   "why_en": "She tells a story of other people."
+  },
+  {
+   "record": "PO-5cf3cc314b1b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b69d7270762c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b69d7270762c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-60bee1a92292",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-60bee1a92292",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0a7dac639494",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-0a7dac639494",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-04c9f2f77bb2",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-04c9f2f77bb2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-3e7fc9e3bcf9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She is called black and he is called a mulatto, and the play keeps the two words apart."
+  },
+  {
+   "record": "PO-3e7fc9e3bcf9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3d0941e78dc4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-3d0941e78dc4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d572f3838236",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-d572f3838236",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c3292748095e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c3292748095e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ce4cff362f8f",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "She has him thrown out of her house."
+  },
+  {
+   "record": "PO-ce4cff362f8f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d4c1b85cc262",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "beside",
+   "settled": "decides",
+   "why_en": "He is sent to throw him out."
+  },
+  {
+   "record": "PO-d4c1b85cc262",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b174274e05dd",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-b174274e05dd",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-72df056fd959",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-72df056fd959",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0832775271ae",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0832775271ae",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-8f61c39e3388",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-8f61c39e3388",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-c5e6f650b769",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "PO-c5e6f650b769",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c8d25b4bc848",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c8d25b4bc848",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-358501dd6856",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-358501dd6856",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5ad505995889",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5ad505995889",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-ae031923eeaa",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ae031923eeaa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-effa6180ab34",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-effa6180ab34",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "He repeats about himself what the others think."
+  },
+  {
+   "record": "PO-d9d202845b1b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-d9d202845b1b",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0bbc3c17d597",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0bbc3c17d597",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c21650e38226",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c21650e38226",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f1321acd3b0e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-f1321acd3b0e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-794579b0bcf4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-794579b0bcf4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-614bfe8849ab",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-614bfe8849ab",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c19b02d46b99",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c19b02d46b99",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "He names the wrong that was done to him."
+  },
+  {
+   "record": "PO-da407b81e40d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-da407b81e40d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ed61f4d2ce30",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ed61f4d2ce30",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He repeats about himself what the others think."
+  },
+  {
+   "record": "PO-f0de60e41749",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f0de60e41749",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-3c80ec0a6714",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-3c80ec0a6714",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-fc3178b66bed",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-fc3178b66bed",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f9a057a89c16",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f9a057a89c16",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-ad47a914378c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ad47a914378c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7a76afa6b70a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-7a76afa6b70a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8dbf79f33816",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-8dbf79f33816",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-32de733d715a",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "She disposes of him as one of her servants."
+  },
+  {
+   "record": "PO-32de733d715a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "She sends him away, and says nothing of what he is."
+  },
+  {
+   "record": "PO-5a30c8139d5f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-5a30c8139d5f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6d6cdefdc2e7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6d6cdefdc2e7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-5708468beb00",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-5708468beb00",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ec4d68dfc4e2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ec4d68dfc4e2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-00b85c3bb10a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-00b85c3bb10a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-574058a3cae7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-574058a3cae7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-45824dd6a6e8",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "owner",
+   "settled": "decides",
+   "why_en": "She speaks to her daughter, and says who may bear her surname."
+  },
+  {
+   "record": "PO-45824dd6a6e8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ffe00007ae39",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ffe00007ae39",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-dc22a1dd1f71",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "owner",
+   "settled": "decides",
+   "why_en": "She speaks to her daughter as the one who judges her."
+  },
+  {
+   "record": "PO-dc22a1dd1f71",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8d56b3cba158",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-8d56b3cba158",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-dfdad44b1339",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-dfdad44b1339",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-75c0f0348a77",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-75c0f0348a77",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-b805fda8f399",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-b805fda8f399",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-24a83b9ccc60",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-24a83b9ccc60",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6d963eacc239",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Here the speaker only talks about people who are not theirs, or no longer theirs."
+  },
+  {
+   "record": "SC-6d963eacc239",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-489a9bce5b91",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She is called black and he is called a mulatto, and the play keeps the two words apart."
+  },
+  {
+   "record": "SC-489a9bce5b91",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-37355cf5a88d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-37355cf5a88d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f1dd5cf21624",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "She is called black and he is called a mulatto, and the play keeps the two words apart."
+  },
+  {
+   "record": "SC-f1dd5cf21624",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-e6532c7b07f7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-e6532c7b07f7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "good",
+   "settled": "neither",
+   "why_en": "The talent is granted only to say that he should know his place."
+  },
+  {
+   "record": "SC-b6e8f42b3b8a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-b6e8f42b3b8a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b2ef20126f17",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-b2ef20126f17",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-3d20cff6a10a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-3d20cff6a10a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c977810bd72e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-c977810bd72e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-d69e0a0796ae",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-d69e0a0796ae",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-418d0fadbade",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-418d0fadbade",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He repeats about himself what the others think."
+  },
+  {
+   "record": "SC-f587d0e1bfc7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-f587d0e1bfc7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0fe4190236f7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-0fe4190236f7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-36179cee12dc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-36179cee12dc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c700492f7e6d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-c700492f7e6d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-282418367b4e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-282418367b4e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  }
+ ],
+ "placed": [],
+ "trait_ideas": [
+  {
+   "record": "PO-67c53250dbed",
+   "words": "corazón muy bueno",
+   "idea": "good"
+  },
+  {
+   "record": "PO-96ddc6e0af6e",
+   "words": "héroe",
+   "idea": "brave"
+  },
+  {
+   "record": "PO-fd8a8a9581dd",
+   "words": "ni tocó siquiera",
+   "idea": "generous"
+  },
+  {
+   "record": "PO-379ad0c30e6e",
+   "words": "desinteresado",
+   "idea": "generous"
+  },
+  {
+   "record": "PO-192a27a9db55",
+   "words": "desinteresado",
+   "idea": "generous"
+  },
+  {
+   "record": "PO-b69d7270762c",
+   "words": "charlatán",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-0a7dac639494",
+   "words": "repugnante",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-3e7fc9e3bcf9",
+   "words": "hermoso",
+   "idea": "beautiful"
+  },
+  {
+   "record": "PO-3d0941e78dc4",
+   "words": "Hermoso",
+   "idea": "beautiful"
+  },
+  {
+   "record": "PO-c3292748095e",
+   "words": "talento",
+   "idea": "clever"
+  },
+  {
+   "record": "PO-c3292748095e",
+   "words": "lo miserable de su condición",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-d4c1b85cc262",
+   "words": "ralea",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-358501dd6856",
+   "words": "pobre viejo",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-d9d202845b1b",
+   "words": "maldita",
+   "idea": "cursed"
+  },
+  {
+   "record": "PO-d9d202845b1b",
+   "words": "desprecian",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-0bbc3c17d597",
+   "words": "más sinceros",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-614bfe8849ab",
+   "words": "gente buena",
+   "idea": "good"
+  },
+  {
+   "record": "PO-ed61f4d2ce30",
+   "words": "miserable",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-ed61f4d2ce30",
+   "words": "despreciada",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-3c80ec0a6714",
+   "words": "mancha infamante",
+   "idea": "tainted"
+  },
+  {
+   "record": "PO-5708468beb00",
+   "words": "un sello de infamia",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-00b85c3bb10a",
+   "words": "cobarde",
+   "idea": "fearful"
+  },
+  {
+   "record": "PO-ffe00007ae39",
+   "words": "tan honrado como el mío",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-5708468beb00",
+   "words": "no son mirados como personas",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-00b85c3bb10a",
+   "words": "traicionero",
+   "idea": "bad"
+  }
+ ]
+}
