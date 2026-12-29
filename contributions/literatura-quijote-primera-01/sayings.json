@@ -37726,7 +37726,7 @@
      "norm": "can",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "vender"
       }
      ]
@@ -40123,7 +40123,7 @@
      "object": "as Sancho has already said",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "hazer dellos"
       }
      ]
@@ -72741,6 +72741,30 @@
    "record": "PO-47b896888716",
    "words": "fiel",
    "idea": "loyal"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "he-would-sell-his-vassals",
+   "record": "he-would-sell-his-vassals",
+   "field": "statements.s6.ideas",
+   "before": "beast_or_thing:vender",
+   "after": "property:vender",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "near-the-sea-to-ship-them",
+   "record": "near-the-sea-to-ship-them",
+   "field": "statements.s4.ideas",
+   "before": "beast_or_thing:hazer dellos",
+   "after": "property:hazer dellos",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
   }
  ]
 }

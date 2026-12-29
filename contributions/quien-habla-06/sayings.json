@@ -2069,11 +2069,6 @@
    "against": true
   },
   {
-   "record": "PO-a73fc518f806",
-   "words": "como guarda de tesoro",
-   "idea": "beast_or_thing"
-  },
-  {
    "record": "PO-e8ef048c4e7b",
    "words": "perrazo",
    "idea": "beast_or_thing"
@@ -2086,11 +2081,6 @@
   {
    "record": "PO-974d9a81d629",
    "words": "algodones",
-   "idea": "beast_or_thing"
-  },
-  {
-   "record": "PO-c910f99f35ac",
-   "words": "gozque",
    "idea": "beast_or_thing"
   },
   {
@@ -2535,6 +2525,30 @@
    "words": "cumplió la palabra",
    "group": "LEG.ENSLAVED",
    "about": "person"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "trait",
+   "id": "PO-a73fc518f806",
+   "words": "como guarda de tesoro",
+   "field": "idea",
+   "before": "beast_or_thing",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. El guarda de un tesoro es una figura que asusta. No es claramente un animal ni una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "trait",
+   "id": "PO-c910f99f35ac",
+   "words": "gozque",
+   "field": "idea",
+   "before": "beast_or_thing",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. El gozque es un perrito de verdad, enviado como regalo. A nadie se le compara con él.",
+   "on": "2026-12-29"
   }
  ]
 }

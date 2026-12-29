@@ -5651,7 +5651,7 @@
   {
    "record": "PO-ded80329f85c",
    "words": "yo le pago",
-   "idea": "beast_or_thing"
+   "idea": "property"
   },
   {
    "record": "PO-ad1b516d253e",
@@ -5712,6 +5712,19 @@
    "record": "PO-af4acea3e25b",
    "words": "mucho dinero",
    "idea": "greedy"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "trait",
+   "id": "PO-ded80329f85c",
+   "words": "yo le pago",
+   "field": "idea",
+   "before": "beast_or_thing",
+   "after": "property",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Se ofrece a pagar por las negras. Nadie las compara con un animal. Los lectores no coinciden: para uno las trata como propiedad, y para el otro no lleva ninguna idea, porque las palabras hablan del pastor y las negras vienen después.",
+   "on": "2026-12-29"
   }
  ]
 }

@@ -53,6 +53,16 @@ def meet(a,b,texts):
     """Do two quotations share a stretch of the same passage?"""
     at=lambda w,t:[(m.start(),m.end()) for m in re.finditer(re.escape(letters(w)),t)] if letters(w) else []
     return any(x<v and u<y for t in map(letters,texts) for x,y in at(a,t) for u,v in at(b,t))
+def lost_traits(j):
+    """The corrections of ideas put on traits that do not fit the file. One names the record, its words, and the idea before and after (none, if the words carry no idea)"""
+    E=[]; has={(x.get('record'),letters(x.get('words') or ''),x.get('idea')) for x in j.get('trait_ideas') or []}
+    for c in j.get('corrections') or []:
+        if c.get('table')!='trait': continue
+        i,w=c.get('id'),c.get('words')
+        if not i or not w or c.get('field')!='idea': E.append(f'a correction of a trait needs "id", "words" and "field": "idea" ({i})'); continue
+        if c.get('after') and (i,letters(w),c['after']) not in has: E.append(f'a correction gives {i} «{w[:60]}» the idea {c["after"]}, and the file does not')
+        if c.get('before') and (i,letters(w),c['before']) in has: E.append(f'a correction takes the idea {c["before"]} from {i} «{w[:60]}», and the file still has it')
+    return E
 def rows_of(j,entity,passages,work_passages,claim,kept={}):
     """One file -> ({table: rows}, errors, notes). entity, claim: turn an identifier into the one of today, or None. passages: {id: (source, text)}.
     work_passages: {id: (edition, text)}. The text is None if this copy does not have it: then its words cannot be compared, and a note says so"""
@@ -71,6 +81,7 @@ def rows_of(j,entity,passages,work_passages,claim,kept={}):
         return n==len(E)
     if not shape('file',j,'the file'): return T,E,A
     if not any(j.get(k) for k in PARTS): E.append('the file: none of '+', '.join(f'"{k}"' for k in PARTS))
+    E+=[f'{b}: '+m for m in lost_traits(j)]
     seen=set(); known=kept.get('traits')   # the ideas of traits that other tables already keep: (record, letters of its words)
     for n,x in enumerate(j.get('trait_ideas') or [],1):
         w=f'{b}, trait idea {n}'
@@ -423,7 +434,7 @@ def rows(base,entity,passages,work_passages,claim,kept={}):
     L=[]; E=[]; C=[]; t=lambda v:v if v is None or isinstance(v,str) else json.dumps(v,ensure_ascii=False)
     for p in sorted(glob.glob(os.path.join(base,'sayings','*.json'))):
         j=json.load(open(p,encoding='utf-8')); T,e,_=rows_of(j,entity,passages,work_passages,claim,kept); L.append(T); E+=['sayings, '+m for m in e]
-        C+=[dict(about=c['id'] if c['table'] in('voice','profile','judgement') else hid({'saying':'SY','stance':'SC','interpretation':'SI','text':'ST'}[c['table']],j['batch'],*([c['text'],c['record']] if c['table']!='text' else [c['text']])),what=c['field'],before=t(c.get('before')),after=t(c.get('after')),cause=c.get('cause') or 'misreading',reason=c['reason_es'],corrected_on=c['on'],batch=j['batch']) for c in j.get('corrections') or []]
+        C+=[dict(about=c['id'] if c['table'] in('voice','profile','judgement','trait') else hid({'saying':'SY','stance':'SC','interpretation':'SI','text':'ST'}[c['table']],j['batch'],*([c['text'],c['record']] if c['table']!='text' else [c['text']])),what=c['field'],before=t(c.get('before')),after=t(c.get('after')),cause=c.get('cause') or 'misreading',reason=c['reason_es'],corrected_on=c['on'],batch=j['batch']) for c in j.get('corrections') or []]
     T=join(L) if L else {t:[] for t in TABLES}; known=kept.get('tellers'); once=set()
     if known is not None: known=known|speakers(T,kept.get('work_of') or {})
     of={r['id'] for t in('voices','profiles','judgements') for r in T[t]}; E+=[f'sayings, {c["batch"]}: a correction is about {c["about"]}, and no voice, profile or judgement has that identifier' for c in C if c['about'][:3] in('VO-','PF-','JD-') and c['about'] not in of]

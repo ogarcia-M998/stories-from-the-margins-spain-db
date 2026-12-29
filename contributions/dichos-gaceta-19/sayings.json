@@ -4297,7 +4297,7 @@
      "subject_group": "ORI.NEGRO",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "efecto"
       }
      ]
@@ -4312,7 +4312,7 @@
      "subject_group": "ORI.NEGRO",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "carga"
       }
      ]
@@ -7105,6 +7105,30 @@
      ]
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-gaceta-19-1097",
+   "record": "dichos-gaceta-19-1097",
+   "field": "statements.s3.ideas",
+   "before": "beast_or_thing:carga",
+   "after": "property:carga",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-gaceta-19-1097",
+   "record": "dichos-gaceta-19-1097",
+   "field": "statements.s2.ideas",
+   "before": "beast_or_thing:efecto",
+   "after": "property:efecto",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
   }
  ]
 }

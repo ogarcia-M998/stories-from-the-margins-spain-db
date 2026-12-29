@@ -1910,7 +1910,7 @@
      "subject_group": "OCC.SEX_SELLER",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "compra-venta"
       }
      ]
@@ -6099,7 +6099,7 @@
      "amount": "30",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "vendido"
       }
      ]
@@ -7095,6 +7095,30 @@
      "words": "Salvado 572."
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-gaceta-23-1698",
+   "record": "dichos-gaceta-23-1698",
+   "field": "statements.s2.ideas",
+   "before": "beast_or_thing:vendido",
+   "after": "property:vendido",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-gaceta-23-1633",
+   "record": "dichos-gaceta-23-1633",
+   "field": "statements.s1.ideas",
+   "before": "beast_or_thing:compra-venta",
+   "after": "property:compra-venta",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
   }
  ]
 }

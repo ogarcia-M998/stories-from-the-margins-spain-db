@@ -291,6 +291,7 @@ def who_says_what_is_no_claim():
     assert one(K('venía huyendo'),tie)[1] and one(K('venía huyendo de su amo y que no tenía casa',[('venía huyendo','affirmed')]),tie)[2] and not one(K('no tenía casa'),lambda t:t.update(left_apart=[dict(id='PO-1',why_en='x')]))[2]
     # an idea given to a trait that another table keeps
     tr=dict(record='AG-1',words='no viven limpios',idea='honest',against=True); f=lambda known,**x:SY.rows_of(dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],trait_ideas=[dict(tr,**x)]),lambda i:i,{},{},lambda i:i,{'traits':known})
+    g=lambda ideas,**c: SY.lost_traits(dict(trait_ideas=[dict(tr,idea=i) for i in ideas],corrections=[dict(dict(table='trait',id='AG-1',words='no viven limpios',field='idea',before='honest',after='dirty'),**c)])); assert not g(['dirty']) and g(['honest']) and g([]) and g(['dirty','honest']) and not g([],after=None) and g(['honest'],after=None) and g(['dirty'],words=None)
     k={('AG-1',SY.letters('no viven, limpios'))}; assert not f(k)[1] and f(k)[0]['trait_ideas'][0]['against']==1 and f(set())[1] and f(k,idea='nothing')[1] and f(k,against='yes')[1] and SY.traits([dict(claim_id=None,event_id=None,argument_id='AG-1',words='no viven limpios')],[dict(id='PO-1',attributes=[dict(words='x')])])=={('AG-1','novivenlimpios'),('PO-1','x')}
     # what the program refuses, looked at one by one: once published, a file that lacks a text would stop the build whatever else it says
     assert not one({})[1]

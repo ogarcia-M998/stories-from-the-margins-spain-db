@@ -19103,7 +19103,7 @@
      "subject_group": "LEG.CAPTIVE",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "presa"
       }
      ]
@@ -76650,12 +76650,12 @@
   {
    "record": "PO-b6132203ea32",
    "words": "la presa",
-   "idea": "beast_or_thing"
+   "idea": "property"
   },
   {
    "record": "PO-ac3a77bc7791",
    "words": "por su parte le diessen mi persona",
-   "idea": "beast_or_thing"
+   "idea": "property"
   },
   {
    "record": "PO-cbac89ccb7ad",
@@ -77232,6 +77232,41 @@
    "record": "PO-883b8dc14f00",
    "words": "no viuieron bien",
    "idea": "bad"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "trait",
+   "id": "PO-b6132203ea32",
+   "words": "la presa",
+   "field": "idea",
+   "before": "beast_or_thing",
+   "after": "property",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Los piratas reparten a las mujeres como botín. Nadie las compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "trait",
+   "id": "PO-ac3a77bc7791",
+   "words": "por su parte le diessen mi persona",
+   "field": "idea",
+   "before": "beast_or_thing",
+   "after": "property",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Al pirata le toca una mujer como parte del botín. Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "the-catch-they-had-in-me",
+   "record": "the-catch-they-had-in-me",
+   "field": "statements.s4.ideas",
+   "before": "beast_or_thing:presa",
+   "after": "property:presa",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
   }
  ]
 }

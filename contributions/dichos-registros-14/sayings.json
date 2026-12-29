@@ -1531,7 +1531,7 @@
      "object_group": "ORI.NEGRO",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "merce"
       }
      ]
@@ -1547,7 +1547,7 @@
      "norm": "must",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "compte"
       }
      ]
@@ -4659,6 +4659,30 @@
      "words": "enterrée au cimetière particulier des gésitains"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-registros-14-411b",
+   "record": "dichos-registros-14-411b",
+   "field": "statements.s3.ideas",
+   "before": "beast_or_thing:merce",
+   "after": "property:merce",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-registros-14-411b",
+   "record": "dichos-registros-14-411b",
+   "field": "statements.s4.ideas",
+   "before": "beast_or_thing:compte",
+   "after": "property:compte",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
   }
  ]
 }
