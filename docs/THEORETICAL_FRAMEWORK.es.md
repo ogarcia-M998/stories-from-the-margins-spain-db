@@ -1,6 +1,6 @@
 # Marco teórico: marginalidad, exclusión y diferencia en España
 
-**Versión 1.5, 29 de diciembre de 2026.** Acompaña a una base de datos de encuentros, etiquetas y medidas con los que se apartó o se admitió a personas, y de cómo vivieron, en la historia de España y su imperio.
+**Versión 1.6, 29 de diciembre de 2026.** Acompaña a una base de datos de encuentros, etiquetas y medidas con los que se apartó o se admitió a personas, y de cómo vivieron, en la historia de España y su imperio.
 
 *Traducción del original inglés, `THEORETICAL_FRAMEWORK.md`, hecha por un sistema de IA y sin revisar por una persona. Si las dos versiones difieren, vale la inglesa. Las citas de documentos españoles conservan su grafía. Las de Foucault y otros autores que vimos en inglés están traducidas por nosotros.*
 
@@ -20,7 +20,9 @@ Tres marcas indican hasta qué punto se ha comprobado una afirmación.
 
 **Para esta versión no se leyó entero ningún libro de teoría.** El 23 de diciembre de 2026 se cotejaron tres citas con reproducciones de los textos (véase el Apéndice A). Desde entonces se ha leído un libro, el 25 de diciembre de 2026: Jesús Ibáñez, *Más allá de la sociología* (1979). Lo leyeron lectores de IA en el texto automático de un escaneo al que le faltan dos páginas. La sección 11 enumera lo que hay que leer antes de que alguien cite este documento como autoridad.
 
-**Qué hay de nuevo en la versión 1.5.** El proyecto tiene ahora procesos leídos enteros, obras de literatura y textos descompuestos en quién dice qué. Traen casos que le faltaban a este documento (§§3.1, 3.2, 3.6, 3.7, 3.8, 4.3, 4.5, 4.7, 4.9 y 6.4), dos partes nuevas (§§7.3 y 7.4), cinco reglas nuevas (§8, de la 18 a la 22) y cifras nuevas (§9). Las dos pruebas de la sección 10 se han hecho por primera vez. Las cifras sin otra fecha son de la versión 6.0.92, del 29 de diciembre de 2026.
+**Qué hay de nuevo en la versión 1.6.** Foucault es ahora un autor entre otros, y ya no el guía principal. La prueba de la sección 10 se había fijado para decidirlo, y su resultado le fue contrario. Cada papel se lee primero con preguntas llanas, y después con las suyas (§§3 y 10, objeción 1).
+
+**Qué había de nuevo en la versión 1.5.** El proyecto tiene ahora procesos leídos enteros, obras de literatura y textos descompuestos en quién dice qué. Traen casos que le faltaban a este documento (§§3.1, 3.2, 3.6, 3.7, 3.8, 4.3, 4.5, 4.7, 4.9 y 6.4), dos partes nuevas (§§7.3 y 7.4), cinco reglas nuevas (§8, de la 18 a la 22) y cifras nuevas (§9). Las dos pruebas de la sección 10 se han hecho por primera vez. Las cifras sin otra fecha son de la versión 6.0.92, del 29 de diciembre de 2026.
 
 Los nombres de los campos de la base de datos van en `código` y se explican en su diccionario de datos. Las abreviaturas de los archivos se explican al final de la sección 12. El Apéndice A, con entradas breves sobre autores y términos técnicos, es un archivo aparte, `AUTHORS_AND_TERMS.es.md`, en la misma carpeta.
 
@@ -91,13 +93,17 @@ Son convenciones. Los cambios deben llevar fecha.
 
 Michel Foucault (1926-1984) fue un historiador y filósofo francés.‡ Escribió sobre el encierro de los locos, sobre el paso del suplicio público a la cárcel y sobre cómo médicos, jueces y confesores aprendieron a hacer que la gente hablara de sí misma.‡ Se preguntó una y otra vez cómo llega una oficina a conocer a las personas, y qué le permite hacer ese conocimiento. A la mayoría de las personas de este proyecto las conocemos por lo que escribió una oficina. Sobre salarios, hambre o enfermedad ayuda menos, y ahí partimos de otro sitio (§4.8).
 
-Es nuestro guía principal en un sentido limitado. **Tomamos sus preguntas y dejamos sus conclusiones sobre la historia.** Tres preguntas hacen la mayor parte del trabajo:
+Aquí es un autor entre otros. **Tomamos sus preguntas y dejamos sus conclusiones sobre la historia.** Hasta la versión 1.5 fue nuestro guía principal. En una prueba con diez papeles, sus preguntas añadieron algo importante en cuatro para un lector y en tres para el otro, menos de la mitad que habíamos fijado (§10, objeción 1). Por eso, el 29 de diciembre de 2026, el dueño del proyecto decidió que pasara a un segundo plano.
+
+**Por dónde empezar.** Cada papel se lee primero con preguntas llanas: quién vivía allí y era tratado como vecino (§5.3), qué bienes, oficio, rentas o deudas estaban en juego y quién salía ganando (§4.8), y quién quería qué de quién. Después se prueban las suyas, y se anota cuándo no añaden nada. Foucault conserva una sección propia porque de él tomamos más preguntas que de ningún otro. Eso no es un rango.
+
+Tres de sus preguntas hacen la mayor parte del trabajo:
 
 - ¿Qué hace esta palabra en este papel?
 - ¿Cómo llegó esto a ser un problema que pedía actuar?
 - El mismo nombre, en dos papeles, ¿designa a las mismas personas?
 
-El encargo del proyecto lo eligió antes de que nadie lo defendiera con argumentos. Nuestra razón es que estudia *el propio papel*, y ese es también su límite. Sobre cómo se tratan los vecinos sin que medie ninguna oficina, el sociólogo Norbert Elias es mejor guía (§4.1). Sobre la pertenencia a una población castellana lo es la historiadora Tamar Herzog (§5.3). Los casos de Foucault, además, son casi todos franceses, del siglo XVII al XIX, y él no dejó de revisar sus ideas. De ahí una regla: **sus ideas se usan para hacer preguntas a los documentos, y nunca como palabras que describen a una persona.**
+El encargo del proyecto lo eligió antes de que nadie lo defendiera con argumentos. Nuestra razón para conservar sus preguntas es que estudia *el propio papel*, y ese es también su límite. Sobre cómo se tratan los vecinos sin que medie ninguna oficina, el sociólogo Norbert Elias es mejor guía (§4.1). Sobre la pertenencia a una población castellana lo es la historiadora Tamar Herzog (§5.3). Los casos de Foucault, además, son casi todos franceses, del siglo XVII al XIX, y él no dejó de revisar sus ideas. De ahí una regla: **sus ideas se usan para hacer preguntas a los documentos, y nunca como palabras que describen a una persona.**
 
 ### 3.1 ¿Qué hace una palabra en un registro?
 
@@ -975,7 +981,7 @@ Estas son las objeciones más fuertes que conocemos.
 
    *La primera prueba se hizo el 29 de diciembre de 2026*, con diez papeles sacados a suerte (cuatro pleitos, dos expedientes de la Inquisición, dos asientos de un registro real y dos registros parroquiales). Dos lectores de IA, por separado, leyeron cada papel primero con las preguntas llanas y después con las de la sección 3. Para uno las preguntas de Foucault mostraron algo importante que la lectura llana no había visto en cuatro papeles, y para el otro en tres. Coincidieron en tres: lo que una morisca tenía que decir para que su caso terminara (AHN, Inquisición, 196, exp. 5), los dos trabajos de la palabra *vaqueros* en un pleito de pastos (ARCHV, Registro de Ejecutorias, caja 3216,15) y lo que la Inquisición admitía como prueba de ascendencia (AHN, Inquisición, 1331, exp. 8). No añadieron nada sobre tributos de pasto, un pleito de tenderos o dos registros parroquiales. *Límites:* diez papeles, dos lectores de la misma clase de IA, y dos papeles en los que no se nombra a ningún grupo.
 
-   Son menos de la mitad. Qué se saca de ello para este documento lo decide el dueño del proyecto, y estaba abierto al escribirse esta versión. La segunda prueba no se ha hecho.
+   Son menos de la mitad. Ese mismo día el dueño del proyecto, al ver el resultado, eligió lo que dice esta regla: Foucault es ahora un autor entre otros (§3). Sus preguntas se quedan, y se hacen después de las llanas. La segunda prueba no se ha hecho.
 
 2. **Puede que siga dando demasiado peso a las palabras y poco al sustento.** Los salarios, las rentas, el hambre, la violencia y la enfermedad no se producen por poner nombres. El sustento es ahora un punto de partida propio (§4.8), y la base de datos tiene campos para él, que solo ahora se están llenando. Faltará la mayor parte. Se conservan cuentas y pleitos de instituciones y de gente que tenía algo que perder. El hambre, la amistad, la fe y el aburrimiento dejan menos papeles, y un hueco en los registros no prueba nada.
 

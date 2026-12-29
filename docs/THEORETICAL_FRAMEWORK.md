@@ -1,6 +1,6 @@
 # Theoretical framework: marginality, exclusion and difference in Spain
 
-**Version 1.5, 29 December 2026.** Companion to a database of encounters, labels and measures through which people were set apart, or admitted, and of how they lived, in the history of Spain and its empire.
+**Version 1.6, 29 December 2026.** Companion to a database of encounters, labels and measures through which people were set apart, or admitted, and of how they lived, in the history of Spain and its empire.
 
 ## How to read this document
 
@@ -18,7 +18,9 @@ Three marks show how far a statement has been checked.
 
 **No theoretical book was read as a whole for this version.** Three quotations were compared on 23 December 2026 with reproductions of the texts (see Appendix A). One book has been read since, on 25 December 2026: Jesús Ibáñez, *Más allá de la sociología* (1979), by AI readers and in the machine text of a scan that lacks two pages. Section 11 lists what must be read before anyone cites this document as an authority.
 
-**What is new in version 1.5.** The project now holds trials read whole, works of literature, and texts taken apart into who says what. They bring cases that this document lacked (§§3.1, 3.2, 3.6, 3.7, 3.8, 4.3, 4.5, 4.7, 4.9 and 6.4), two new parts (§§7.3 and 7.4), five new rules (§8, 18 to 22) and new figures (§9). The two tests of section 10 have been run for the first time. Figures without another date are those of release 6.0.92, of 29 December 2026.
+**What is new in version 1.6.** Foucault is now one author among others, and no longer the main guide. The test in section 10 was set to decide this, and its result went against him. Every paper is read first with plain questions, and with his after that (§§3 and 10, objection 1).
+
+**What was new in version 1.5.** The project now holds trials read whole, works of literature, and texts taken apart into who says what. They bring cases that this document lacked (§§3.1, 3.2, 3.6, 3.7, 3.8, 4.3, 4.5, 4.7, 4.9 and 6.4), two new parts (§§7.3 and 7.4), five new rules (§8, 18 to 22) and new figures (§9). The two tests of section 10 have been run for the first time. Figures without another date are those of release 6.0.92, of 29 December 2026.
 
 Names of database fields are given in `code`, and are explained in its data dictionary. Archive abbreviations are explained at the end of section 12. Appendix A, with short entries on authors and technical terms, is a separate companion file, `AUTHORS_AND_TERMS.md`, in the same folder.
 
@@ -89,13 +91,17 @@ These are conventions. Changes should be dated.
 
 Michel Foucault (1926-1984) was a French historian and philosopher.‡ He wrote about the locking up of the mad, the change from public torture to prisons, and how doctors, judges and confessors learned to make people talk about themselves.‡ He kept asking how an office comes to know people, and what that knowledge lets it do. We know most of the people in this project through what an office wrote. On wages, hunger or illness he is less help, and there we start elsewhere (§4.8).
 
-He is our main guide in a limited sense. **We take his questions and leave his conclusions about history.** Three questions do most of the work:
+He is one author among others here. **We take his questions and leave his conclusions about history.** Until version 1.5 he was our main guide. In a test on ten papers his questions added something that mattered in four for one reader and in three for the other, fewer than the half that we had set (§10, objection 1). So on 29 December 2026 the owner of the project decided that he should step back.
+
+**Where to start.** Read each paper first with plain questions: who lived there and was treated as a member (§5.3), what goods, trade, rents or debts were at stake, and who gained (§4.8), and who wanted what from whom. Then try his questions, and write down when they add nothing. He keeps a section of his own because we take more questions from him than from anybody else. That is not a rank.
+
+Three of his questions do most of the work:
 
 - What is this word doing in this paper?
 - How did this become a problem that called for action?
 - Does the same name, in two papers, mean the same people?
 
-The project's brief chose him before anyone argued for it. Our reason is that he studies *the paper itself*, which is also his limit. On how neighbours treat one another without any office, the sociologist Norbert Elias is a better guide (§4.1). On belonging to a Castilian town, the historian Tamar Herzog is (§5.3). Foucault's cases are also mostly French, from the seventeenth to the nineteenth century, and he kept revising his ideas. Hence one rule: **his ideas are used to ask questions of documents, and never as words that describe a person.**
+The project's brief chose him before anyone argued for it. Our reason for keeping his questions is that he studies *the paper itself*, which is also his limit. On how neighbours treat one another without any office, the sociologist Norbert Elias is a better guide (§4.1). On belonging to a Castilian town, the historian Tamar Herzog is (§5.3). Foucault's cases are also mostly French, from the seventeenth to the nineteenth century, and he kept revising his ideas. Hence one rule: **his ideas are used to ask questions of documents, and never as words that describe a person.**
 
 ### 3.1 What is a word doing in a record?
 
@@ -973,7 +979,7 @@ These are the strongest objections we know.
 
    *The first test was run on 29 December 2026*, on ten papers drawn by lot (four lawsuits, two files of the Inquisition, two entries of a royal register and two parish registers). Two AI readers, apart, first read each paper with the plain questions and then with those of section 3. For one reader Foucault's questions showed something that mattered and that the plain reading missed in four papers, and for the other in three. They agreed on three: what a Morisca had to say for her case to end (AHN, Inquisición, 196, exp. 5), the two jobs of the word *vaqueros* in a lawsuit over pasture (ARCHV, Registro de Ejecutorias, caja 3216,15), and what the Inquisition took as proof of descent (AHN, Inquisición, 1331, exp. 8). They added nothing on grazing taxes, a shopkeepers' lawsuit or two parish registers. *Limits:* ten papers, two readers of the same kind of AI, and two papers in which no group is named.
 
-   That is fewer than half. What follows from it for this document is for the owner of the project to decide, and was open when this version was written. The second test has not been run.
+   That is fewer than half. On the same day the owner of the project, shown the result, chose what this rule says: Foucault is now one author among others (§3). His questions stay, and are asked after the plain ones. The second test has not been run.
 
 2. **It may still overrate words and neglect livelihood.** Wages, rents, hunger, violence and disease are not produced by giving people names. Livelihood is now a starting point of its own (§4.8), and the database has fields for it, which are only now being filled. Most of it will still be missing. Accounts and lawsuits survive from institutions and from people with something to lose. Hunger, friendship, faith and boredom leave fewer papers, and a blank in the records proves nothing.
 

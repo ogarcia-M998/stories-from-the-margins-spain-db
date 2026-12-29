@@ -16,7 +16,7 @@ This repository contains the ongoing work of documenting people, families, event
 ### Project pillars
 
 1. **Theoretical foundation**  
-   Built on Michel Foucault’s epistemology of power-knowledge, biopolitics, the production of the abnormal, and the rational/irrational – inside/outside dualities that solidify in modernity as mechanisms of control. Expanded with related thinkers (Agamben, Deleuze, Elias, Bourdieu, etc.).
+   We read each paper first with plain questions: who lived there and was treated as a member, what goods, trade or debts were at stake, who gained, and who wanted what. Then we try the questions of several authors. Michel Foucault is one of them, with power-knowledge, biopolitics, the production of the abnormal, and the rational/irrational – inside/outside dualities that solidify in modernity as mechanisms of control. The others include Ibáñez, Herzog, Agamben, Deleuze, Elias and Bourdieu. See the [theoretical framework](docs/THEORETICAL_FRAMEWORK.md).
 
 2. **Structured database**  
    - People (with biographical data, group affiliations, places, sources)  
