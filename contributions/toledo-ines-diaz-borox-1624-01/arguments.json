@@ -1,0 +1,252 @@
+{
+ "schema": 1,
+ "batch": "toledo-ines-diaz-borox-1624-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-28",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-ines-diaz-borox-1624-01/report.md"
+ ],
+ "notes": "What was said for and against Inés Díaz in March 1624. One reader.",
+ "texts": [
+  {
+   "key": "d-t01",
+   "source": "F-fbe658d417c1",
+   "images": [
+    2
+   ],
+   "speaker": "Ana del Valle",
+   "speaker_persons": [
+    "P-b18bfba847d9"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el comisario de la Inquisición en Borox",
+   "kind": "statement",
+   "date": "1624-03-19",
+   "place": "Borox",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición, o en un papel de ella",
+   "discourse_why_en": "Said before the Inquisition, or in a paper of it"
+  },
+  {
+   "key": "d-t02",
+   "source": "F-fbe658d417c1",
+   "images": [
+    3
+   ],
+   "speaker": "Isabel del Valle",
+   "speaker_persons": [
+    "P-45f1540552b5"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el comisario de la Inquisición en Borox",
+   "kind": "statement",
+   "date": "1624-03-19",
+   "place": "Borox",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición, o en un papel de ella",
+   "discourse_why_en": "Said before the Inquisition, or in a paper of it"
+  },
+  {
+   "key": "d-t03",
+   "source": "F-fbe658d417c1",
+   "images": [
+    4,
+    5
+   ],
+   "speaker": "Catalina Pérez",
+   "speaker_persons": [
+    "P-5b4ad858fe52"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el comisario de la Inquisición en Borox",
+   "kind": "statement",
+   "date": "1624-03-19",
+   "place": "Borox",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición, o en un papel de ella",
+   "discourse_why_en": "Said before the Inquisition, or in a paper of it"
+  },
+  {
+   "key": "d-t04",
+   "source": "F-fbe658d417c1",
+   "images": [
+    6
+   ],
+   "speaker": "Juan Tello de Contreras",
+   "speaker_persons": [
+    "P-0912d9cb1169"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "not_stated",
+   "to_whom": "la Inquisición de Toledo",
+   "kind": "report",
+   "date": "1624-03-20",
+   "place": "Borox",
+   "answers": [
+    "d-t01",
+    "d-t02",
+    "d-t03"
+   ],
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición, o en un papel de ella",
+   "discourse_why_en": "Said before the Inquisition, or in a paper of it",
+   "asks_es": "Que el tribunal decida.",
+   "asks_en": "That the court decide."
+  }
+ ],
+ "arguments": [
+  {
+   "key": "d-a01",
+   "text": "d-t01",
+   "source": "F-fbe658d417c1",
+   "image": 2,
+   "words": "si lo vbiera hecho de maliçia no lo publicara ella misma",
+   "gist_es": "No fue por malicia: si lo fuera, no lo habría contado ella misma.",
+   "gist_en": "It was not malice: had it been, she would not have told it herself.",
+   "group_named": "ygnorante y simple",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "d-a02",
+   "text": "d-t02",
+   "source": "F-fbe658d417c1",
+   "image": 3,
+   "words": "pues lo conto ella propia",
+   "gist_es": "Fue por ignorancia, pues lo contó ella misma.",
+   "gist_en": "It was ignorance, since she told it herself.",
+   "group_named": "ygnorançia",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "d-a03",
+   "text": "d-t03",
+   "source": "F-fbe658d417c1",
+   "image": 4,
+   "words": "no le avia dado el saçerdote si[no] media forma",
+   "gist_es": "Volvió a comulgar porque solo le habían dado media hostia.",
+   "gist_en": "She took communion again because she had been given only half a host.",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "d-a04",
+   "text": "d-t03",
+   "source": "F-fbe658d417c1",
+   "image": 4,
+   "words": "de la misma manera Re çivia a dios en qualquier parte de la hostia como en toda entera",
+   "gist_es": "No hacía falta: Dios está entero en cualquier parte de la hostia.",
+   "gist_en": "There was no need: God is whole in any part of the host.",
+   "group_named": "ygnorançia",
+   "kind": "offence",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "d-a05",
+   "text": "d-t03",
+   "source": "F-fbe658d417c1",
+   "image": 5,
+   "words": "es muger que no tiene maliçia sino mucha simpliçi dad",
+   "gist_es": "No tiene malicia: es sencilla.",
+   "gist_en": "She has no malice: she is simple.",
+   "group_named": "simpliçi dad",
+   "kind": "character",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "d-a06",
+   "text": "d-t04",
+   "source": "F-fbe658d417c1",
+   "image": 6,
+   "words": "peco de ignorancia, aunque harto culpable",
+   "gist_es": "Pecó por ignorancia, y aun así es bastante culpable.",
+   "gist_en": "She sinned from ignorance, and is quite guilty all the same.",
+   "group_named": "ignorancia",
+   "kind": "offence",
+   "side": "unclear",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "d-a07",
+   "text": "d-t04",
+   "source": "F-fbe658d417c1",
+   "image": 6,
+   "words": "son Personas de muy buena opinion y fama y temerosas de dios",
+   "gist_es": "A las testigos se las puede creer: son de buena fama.",
+   "gist_en": "The witnesses can be believed: they are of good repute.",
+   "kind": "worth",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "d-a08",
+   "text": "d-t04",
+   "source": "F-fbe658d417c1",
+   "image": 6,
+   "words": "no me tocaba a mi el juzgarlo",
+   "gist_es": "No le toca a él juzgarlo, y por eso lo manda.",
+   "gist_en": "It is not for him to judge, and so he sends it.",
+   "kind": "right",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "d-a02",
+   "to": "d-a01",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "d-a06",
+   "to": "d-a05",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}
