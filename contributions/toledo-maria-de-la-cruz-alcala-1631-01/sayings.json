@@ -1,0 +1,5163 @@
+{
+ "schema": 1,
+ "batch": "toledo-maria-de-la-cruz-alcala-1631-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-maria-de-la-cruz-alcala-1631-01/report.md"
+ ],
+ "notes": "The papers of 1631 about María de la Cruz, a widow of Alcalá, and Isabel Ruiz, taken apart text by text: the accusation of the notary, the two statements of doña Úrsula, those of the maid, of the cousin and of the friar, the letter of the commissioner and the cover.",
+ "texts": [
+  {
+   "key": "maria-cruz-cubierta-posterior",
+   "passages": [
+    "T-2d3dceddfbe0",
+    "T-2d1da7a0107b",
+    "T-ffa44e60d722"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The label of the archive, by a later hand.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the later hand on the cover"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the case",
+     "object": "about sorcery and superstition"
+    },
+    {
+     "key": "s2",
+     "relation": "is the widow of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María de la Cruz",
+     "subject_ids": [
+      "P-cc8410a8debc"
+     ],
+     "object": "Juan Guillén, silversmith",
+     "object_ids": [
+      "P-5f6f8b7a8d03"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "María de la Cruz",
+     "subject_ids": [
+      "P-cc8410a8debc"
+     ],
+     "object": "a sorceress",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "hechicera"
+      }
+     ],
+     "object_group": "DIS.SORCERY"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the case",
+     "object": "finished"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Hechiceria y Supersticion"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Viuda de Juan Guillen, platero"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "su Causa de hechicera",
+     "claim": "H-1a0ea1493c30"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "inconclusa"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-cubierta-1631",
+   "passages": [
+    "T-eda0d857443e",
+    "T-9d66b6565ae7",
+    "T-68f67e6f09cb",
+    "T-e093a68ffc33",
+    "T-4ee5fd61b491"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the time, with the order to have the case assessed by the theologians.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the cover of 1631"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo"
+      },
+      {
+       "role": "addressee",
+       "who": "the theologians of the tribunal"
+      }
+     ],
+     "words": "califiquese"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the subject of a case about",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "María de la Cruz",
+     "subject_ids": [
+      "P-cc8410a8debc"
+     ],
+     "object": "sorceries",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "Echiceria[s]"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is the widow of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María de la Cruz",
+     "subject_ids": [
+      "P-cc8410a8debc"
+     ],
+     "object": "Juan Guillén, silversmith",
+     "object_ids": [
+      "P-5f6f8b7a8d03"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is assessed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Echiceria[s]"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "biuda de Juan guillen Platero"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "califiquese"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-nota-de-recibo-8-mayo-1631",
+   "passages": [
+    "T-b205f5747626"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What is written on the letter when it came to Toledo.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the cover of 1631"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was received",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the letter",
+     "object": "on 8 May 1631"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "R(ecebi)da en 8 de maio 1631"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-carta-del-comisario-5-mayo-1631",
+   "passages": [
+    "T-da04f61091ee",
+    "T-6917184ad8dc",
+    "T-c29dcda1d8e5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The commissioner sends the papers to Toledo, and says that he has stopped another denunciation.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo"
+      }
+     ],
+     "words": "V(uestra) S(eño)ria mande lo que fuere de su serviçio"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "sends",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "commissioner Dionisio Rodríguez Torremocha",
+     "subject_ids": [
+      "P-cc293a54639d"
+     ],
+     "object": "the accusation and what followed"
+    },
+    {
+     "key": "s2",
+     "relation": "waited for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "commissioner Dionisio Rodríguez Torremocha",
+     "subject_ids": [
+      "P-cc293a54639d"
+     ],
+     "object": "fma, who was away"
+    },
+    {
+     "key": "s3",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "the provincial chapter at Valladolid"
+    },
+    {
+     "key": "s4",
+     "relation": "puts off",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "commissioner Dionisio Rodríguez Torremocha",
+     "subject_ids": [
+      "P-cc293a54639d"
+     ],
+     "object": "the denunciation of oli, until Toledo sees the two that he has sent"
+    },
+    {
+     "key": "s5",
+     "relation": "orders",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the tribunal",
+     "object": "what it thinks fit"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Con esta remito a V(uestra) S(eño)ria esta delacion"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se ha detenido por examinar a el religioso"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "aora de partida a su capitulo pro vinçial a Valladolid"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "suspendo el proceder en la delacion de D(ieg)o lopez de olivares"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "V(uestra) S(eño)ria mande lo que fuere de su serviçio"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "There was another denunciation, which is not in this file",
+     "why_en": "«las dos que tengo enviadas»: he has sent two, and here there is one",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-denuncia-de-sebastian-de-torres-26-abril-1631",
+   "passages": [
+    "T-20a98af86b52",
+    "T-2ec0039136ff",
+    "T-9bd5651240fb",
+    "T-4924dff9787c",
+    "T-d5d03365e6cb",
+    "T-c3bd1dec93aa"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The notary denounces two widows, on what two men had told him.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Sebastián de Torres, notary",
+       "id": "P-30c1ddda5f76"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Henao, silversmith",
+       "id": "P-871b09c98fd6"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián de Torres, notary",
+       "id": "P-30c1ddda5f76"
+      }
+     ],
+     "words": "abra como un año me dixo"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Agustín Recio, keeper of the gaol",
+       "id": "P-c23d65f59017"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Henao, silversmith",
+       "id": "P-871b09c98fd6"
+      }
+     ],
+     "words": "le avia d(ic)ho que doña ursola de saldaña"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "Agustín Recio, keeper of the gaol",
+       "id": "P-c23d65f59017"
+      }
+     ],
+     "words": "le avia d(ic)ho que las d(ic)has maria de la cruz"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "María de la Cruz",
+       "id": "P-cc8410a8debc"
+      },
+      {
+       "role": "addressee",
+       "who": "the widow of Diego de Villar",
+       "id": "P-0a8315658afe"
+      }
+     ],
+     "words": "a petiçion y rruego de doña ysavel"
+    },
+    {
+     "key": "w5",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the common talk of Alcalá"
+      }
+     ],
+     "words": "se deçia tenia amistad carnal"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Agustín Recio, keeper of the gaol",
+       "id": "P-c23d65f59017"
+      },
+      {
+       "role": "addressee",
+       "who": "Sebastián de Torres, notary",
+       "id": "P-30c1ddda5f76"
+      }
+     ],
+     "words": "deçirse lo y contarselo a este declarante"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is moved by",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián de Torres, notary",
+     "subject_ids": [
+      "P-30c1ddda5f76"
+     ],
+     "object": "the edict of the faith that he heard read on Palm Sunday"
+    },
+    {
+     "key": "s2",
+     "relation": "denounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián de Torres, notary",
+     "subject_ids": [
+      "P-30c1ddda5f76"
+     ],
+     "object": "mcr and the widow of dvi"
+    },
+    {
+     "key": "s3",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Sebastián de Torres, notary",
+     "subject_ids": [
+      "P-30c1ddda5f76"
+     ],
+     "object": "the name of the second widow"
+    },
+    {
+     "key": "s4",
+     "relation": "lives",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the widow of Diego de Villar",
+     "subject_ids": [
+      "P-0a8315658afe"
+     ],
+     "object": "at the corner of the market, by the playhouse yard"
+    },
+    {
+     "key": "s5",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "the daughter of dag"
+    },
+    {
+     "key": "s6",
+     "relation": "speaks out of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Sebastián de Torres, notary",
+     "subject_ids": [
+      "P-30c1ddda5f76"
+     ],
+     "object": "hatred or enmity to any of them"
+    },
+    {
+     "key": "s7",
+     "relation": "declares it for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Sebastián de Torres, notary",
+     "subject_ids": [
+      "P-30c1ddda5f76"
+     ],
+     "object": "his conscience"
+    },
+    {
+     "key": "s8",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Agustín Recio, keeper of the gaol",
+     "subject_ids": [
+      "P-c23d65f59017"
+     ],
+     "object": "jhe the story"
+    },
+    {
+     "key": "s9",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "rcr the story"
+    },
+    {
+     "key": "s10",
+     "relation": "asked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "mcr and the widow of Villar to bewitch dca",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "Hechiçasen"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "went round",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María de la Cruz and the widow of Diego de Villar",
+     "subject_ids": [
+      "P-cc8410a8debc",
+      "P-0a8315658afe"
+     ],
+     "object": "the house of dca by night, with small candles burning on their shoulders and arms"
+    },
+    {
+     "key": "s12",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María de la Cruz and the widow of Diego de Villar",
+     "subject_ids": [
+      "P-cc8410a8debc",
+      "P-0a8315658afe"
+     ],
+     "object": "four ducats"
+    },
+    {
+     "key": "s13",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "the round of the candles from the window of the town hall"
+    },
+    {
+     "key": "s14",
+     "relation": "comes to hate",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "the woman who is now his wife"
+    },
+    {
+     "key": "s15",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "isr and no other woman"
+    },
+    {
+     "key": "s16",
+     "relation": "has carnal friendship with",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "don Diego de la Cámara",
+     "object_ids": [
+      "P-35c8b8d5c11e"
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "bewitched",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María de la Cruz and the widow of Diego de Villar",
+     "subject_ids": [
+      "P-cc8410a8debc",
+      "P-0a8315658afe"
+     ],
+     "object": "dca, as jhe had told it"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "causado de aver oydo publicar el edito general de nuestra santa fe catholica"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "declaro y denunçio de Maria de la Cruz"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no me acuerdo de su nonbre propio"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "vive en la esquina del mercado"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "de Hecho se caso con ella y estan oy casados"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no por odio ni ene mistad que tenga con ninguna de las p(ar)tes"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por descargo de mi conçiençia"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "agus tin rreçio alcayde de la carcel d(e e)sta villa le avia d(ic)ho"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "le avia d(ic)ho que doña ursola de saldaña"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "pidio a las d(ic)has Maria de la Cruz y viuda de villar Hechiçasen"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "las d(ic)has lo avian Hecho con unas candelillas ençendidas en los onbros y braços"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "le avian pedido quatro ducados"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "esto lo avia visto haçer"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "para que aborreçiese a la d(ic)ha que oy es su muger"
+    },
+    {
+     "key": "c15",
+     "saying": "w4",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "que la quisiese a ella"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "tenia amistad carnal con don diego de la camara"
+    },
+    {
+     "key": "c17",
+     "saying": "w6",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "de la forma que el d(ic)ho Juan de henao se lo avia contado"
+    }
+   ],
+   "markers": [
+    {
+     "words": "se deçia",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c16",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-declaracion-de-ursula-de-saldana-27-abril-1631",
+   "passages": [
+    "T-bcbcd6d61b98",
+    "T-7457c71c933c",
+    "T-e5121e2ddd90",
+    "T-cf565602b5dd",
+    "T-716159011c62",
+    "T-aa584ad9141c",
+    "T-d1e481fdcda4",
+    "T-cd7bae03b284",
+    "T-6b10ca4e86df",
+    "T-5eaa6616072b",
+    "T-ede776ed0bfe"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The neighbour who was said to have seen it. She denies it and tells what a maid had told her.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro Fernández, notary",
+       "id": "P-3c10b34049d0"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "si save o presume la causa para que a sido lla mada"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que no la save ni la presume",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "preguntada si save o a oydo deçir que alguna persona"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo q(ue) no lo save de ninguna manera",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "Repreguntada si save o a oydo deçir"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que lo que sabe de lo preguntado",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "conto a esta testigo que la dicha ysabel Ruis su ama"
+    },
+    {
+     "key": "w8",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "se lo ne go todo diçiendo que era enbeleco"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "ay informaçion de que unas mugeres"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que no lo save ni lo vio",
+     "obtained": "examination",
+     "answers": "w9"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "pena de excomu nion mayor"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo lo cumplira",
+     "answers": "w11"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo ser de hedad de quarenta y çinco años",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "Burgos"
+    },
+    {
+     "key": "s2",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "Alcalá, for nine years"
+    },
+    {
+     "key": "s3",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "why she is called"
+    },
+    {
+     "key": "s4",
+     "relation": "knows of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "anybody who has said or done anything against the faith or the Holy Office"
+    },
+    {
+     "key": "s5",
+     "relation": "led",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a woman",
+     "object": "some women to use spells so that a man would love her",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "hechiços"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a woman",
+     "object": "them forty reales"
+    },
+    {
+     "key": "s7",
+     "relation": "went round",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "some women",
+     "object": "the house of the man by night with burning candles"
+    },
+    {
+     "key": "s8",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "urs, some three years ago"
+    },
+    {
+     "key": "s9",
+     "relation": "scolded",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "isr for it"
+    },
+    {
+     "key": "s10",
+     "relation": "is fond of",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "don Diego de la Cámara",
+     "object_ids": [
+      "P-35c8b8d5c11e"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "put",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "some powders in the parsley that dca was eating"
+    },
+    {
+     "key": "s12",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "dca her menstrual blood in red wine"
+    },
+    {
+     "key": "s13",
+     "relation": "urged",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "some women to make spells with candles",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "hechiços de candelillas"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "any of it"
+    },
+    {
+     "key": "s15",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the story",
+     "object": "a trick, a lie and a slander",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "enbeleco men tira y lebantamiento"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "who the women were"
+    },
+    {
+     "key": "s17",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "the round of the candles from the window of the town hall"
+    },
+    {
+     "key": "s18",
+     "relation": "searches",
+     "kind": "like",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "her memory, for the reverence of God"
+    },
+    {
+     "key": "s19",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s20",
+     "relation": "is excommunicated",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "45 years old"
+    },
+    {
+     "key": "s22",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what urs said",
+     "object": "true"
+    },
+    {
+     "key": "s23",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "sign",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "natural q(ue) dijo ser de la ciudad de burgos"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a que rreside en esta villa la susodicha nuebe años"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "si save o presume la causa para que a sido lla mada"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no la save ni la presume"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "alguna persona aya dicho o hecho alguna cossa"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no lo save de ninguna manera ni lo a oydo deçir"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "induxese a unas mugeres para q(ue) usasen de hechiços"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "les diese por preçio quarenta reales"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "rodeando la morada del dicho hombre por calles publicas de noche"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "conto a esta testigo que la dicha ysabel Ruis su ama"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "un dia Reprehendio a la dicha ysabel Ruiz"
+    },
+    {
+     "key": "c12",
+     "saying": "w7",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "afficionada que estaba de don diego de la camara"
+    },
+    {
+     "key": "c13",
+     "saying": "w7",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "le avia dado al di cho don diego en peregil unos polvos"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "en vino tinto sangre de su ordinario"
+    },
+    {
+     "key": "c15",
+     "saying": "w7",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "avia insistido a unas mugeres"
+    },
+    {
+     "key": "c16",
+     "saying": "w8",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "se lo ne go todo"
+    },
+    {
+     "key": "c17",
+     "saying": "w8",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "era enbeleco men tira y lebantamiento"
+    },
+    {
+     "key": "c18",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no save quien son ni de donde"
+    },
+    {
+     "key": "c19",
+     "saying": "w9",
+     "statement": "s17",
+     "stance": "questions",
+     "words": "esta tes tigo las vio desde una bentana"
+    },
+    {
+     "key": "c20",
+     "saying": "w9",
+     "statement": "s18",
+     "stance": "calls_for",
+     "words": "rrecorra su memoria por reverencia de dios"
+    },
+    {
+     "key": "c21",
+     "saying": "w10",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "no lo save ni lo vio"
+    },
+    {
+     "key": "c22",
+     "saying": "w11",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "guarde el secreto"
+    },
+    {
+     "key": "c23",
+     "saying": "w11",
+     "statement": "s20",
+     "stance": "conditional",
+     "words": "pena de excomu nion mayor"
+    },
+    {
+     "key": "c24",
+     "saying": "w12",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "dijo lo cumplira"
+    },
+    {
+     "key": "c25",
+     "saying": "w13",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "dijo ser de hedad de quarenta y çinco años",
+     "claim": "H-b3a1a71210ba"
+    },
+    {
+     "key": "c26",
+     "saying": "w13",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "esta es la verdad para el Juramento"
+    },
+    {
+     "key": "c27",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "denies",
+     "words": "no firmo porque dijo no saver"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w10",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-declaracion-de-jusepa-sanchez-27-abril-1631",
+   "passages": [
+    "T-0741a04df260",
+    "T-7b72811d118b",
+    "T-f74bcc452ff0",
+    "T-37f4f6fecfc7",
+    "T-c52acf79bf55",
+    "T-0d5efbec252b",
+    "T-256d8b9b2128",
+    "T-09a4d788e6dd",
+    "T-91b303fc05bc",
+    "T-f8cda0a86544",
+    "T-809fb05059ec",
+    "T-f6348aea7ba8",
+    "T-aa6f4a0fcae6",
+    "T-aeb53f7d12a0",
+    "T-2b0a76f323d9",
+    "T-f57601f6546d",
+    "T-2489a5d374d1",
+    "T-c190b4b2da25",
+    "T-87855a78bd69"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The maid tells what she saw her mistress do.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro Fernández, notary",
+       "id": "P-3c10b34049d0"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "fue preguntada si save o presume la causa para q(ue) a sido lla mada"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo q(ue) no la save ni la presume",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "alguna perso na aya dicho o hecho alguna cossa"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo q(ue) no lo save ni lo a oydo decir",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "preguntada si save o a oydo decir que una muger"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que lo que save es que esta testigo",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "la dicha su ama la dijo a esta testigo eran"
+    },
+    {
+     "key": "w8",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "decia q(ue) avia de ser de la leche para el e fecto"
+    },
+    {
+     "key": "w9",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "mas que deçia que lla maba al anima sola"
+    },
+    {
+     "key": "w10",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "se lo dijo a esta testigo quando salieron de casa"
+    },
+    {
+     "key": "w11",
+     "inside": "w10",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      }
+     ],
+     "words": "el religioso la respondio que era disparate"
+    },
+    {
+     "key": "w12",
+     "inside": "w6",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "la deçia a esta testigo es posible"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "pena de excomunion mayor"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "lo prometio",
+     "answers": "w13"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo ser de hedad de quinçe años poco mas o menos",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the daughter of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "Juan Sánchez Matalauva and Catalina, both dead"
+    },
+    {
+     "key": "s2",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "the surname of her mother"
+    },
+    {
+     "key": "s3",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "Alonso de Vega"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "why she is called"
+    },
+    {
+     "key": "s5",
+     "relation": "knows of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "anybody who has said or done anything against the faith or the Holy Office"
+    },
+    {
+     "key": "s6",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a woman",
+     "object": "a man powders in parsley and her blood in red wine, so that he would love her"
+    },
+    {
+     "key": "s7",
+     "relation": "led",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a woman",
+     "object": "some women to go round the streets at midnight with candles to bewitch him",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "hechiçarle"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "served",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "isr for a month and a half, at the grape harvest, some three years ago"
+    },
+    {
+     "key": "s9",
+     "relation": "has unchaste dealings with",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "don Diego de la Cámara",
+     "object_ids": [
+      "P-35c8b8d5c11e"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "put",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "some powders in the parsley that dca was eating"
+    },
+    {
+     "key": "s11",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "it"
+    },
+    {
+     "key": "s12",
+     "relation": "lit",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "nine small candles before an image of Our Lady of the Milk"
+    },
+    {
+     "key": "s13",
+     "relation": "leaned out of",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the window and said some words"
+    },
+    {
+     "key": "s14",
+     "relation": "heard",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "the words"
+    },
+    {
+     "key": "s15",
+     "relation": "smoked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the hat of dca with rosemary and her own excrement"
+    },
+    {
+     "key": "s16",
+     "relation": "went with jse to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the Discalced Mercedarians, and asked fma for oil and chrism"
+    },
+    {
+     "key": "s17",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the older widow of the calle de Morales",
+     "subject_ids": [
+      "P-150a5a71fa79"
+     ],
+     "object": "isr how to set the image and the candles and say the words"
+    },
+    {
+     "key": "s18",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "the name of the older widow, or whose widow she is"
+    },
+    {
+     "key": "s19",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the lame daughter",
+     "subject_ids": [
+      "P-d5b20bb95b98"
+     ],
+     "object": "lame, and a widow"
+    },
+    {
+     "key": "s20",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "another person",
+     "object": "it"
+    },
+    {
+     "key": "s21",
+     "relation": "shared",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "it with her cousin mpa"
+    },
+    {
+     "key": "s22",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the powders",
+     "object": "of the altar stone on which mass is said"
+    },
+    {
+     "key": "s23",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "isr and no other woman"
+    },
+    {
+     "key": "s24",
+     "relation": "has to be",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the image",
+     "object": "Our Lady of the Milk, for it to work"
+    },
+    {
+     "key": "s25",
+     "relation": "calls",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the lone soul"
+    },
+    {
+     "key": "s26",
+     "relation": "anoints",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the palms of dca with the oil and chrism, so that he loves her"
+    },
+    {
+     "key": "s27",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what isr asks",
+     "object": "nonsense",
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "disparate"
+      }
+     ]
+    },
+    {
+     "key": "s28",
+     "relation": "is punished",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "by the Holy Office",
+     "norm": "can"
+    },
+    {
+     "key": "s29",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "keep quiet about what she does",
+     "norm": "can"
+    },
+    {
+     "key": "s30",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s31",
+     "relation": "is excommunicated",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ]
+    },
+    {
+     "key": "s32",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "15 years old"
+    },
+    {
+     "key": "s33",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what jse said",
+     "object": "true"
+    },
+    {
+     "key": "s34",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "sign",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hija de Juan san chez mata la vba ya difunto"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no sabe el sobre nombre de ella"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "al presente esta en serviçio de alonso de bega"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si save o presume la causa para q(ue) a sido lla mada"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no la save ni la presume"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "alguna perso na aya dicho o hecho alguna cossa"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no lo save ni lo a oydo decir"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "le diesse en peregil unos polbos y en vino tinto san gre de su ordinario o mes"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "llebando ençendidas unas candelillas para efecto de hechiçarle"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "estubo en ser viçio de ysabel Ruiz"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "trata ba deshonesta mente con don diego de la camara"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le echo en el peregil unos polvos"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "syn que lo viese el dicho don diego"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "ençendia nuebe candelillas de çera ilada amarilla"
+    },
+    {
+     "key": "c15",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "se asomaba a un postigo de la venta[na] y deçia unas palabras"
+    },
+    {
+     "key": "c16",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "unas palabras que no oya esta testigo"
+    },
+    {
+     "key": "c17",
+     "saying": "w6",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "le sa umo el som bre[ro] al dicho don diego"
+    },
+    {
+     "key": "c18",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "le pidio olio y crisma"
+    },
+    {
+     "key": "c19",
+     "saying": "w6",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "la deçia a la dicha ysabel ruiz el modo"
+    },
+    {
+     "key": "c20",
+     "saying": "w6",
+     "statement": "s18",
+     "stance": "denies",
+     "words": "no sabe de quien ni co mo se llamaba"
+    },
+    {
+     "key": "c21",
+     "saying": "w6",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "la otra es coja y esta es viuda"
+    },
+    {
+     "key": "c22",
+     "saying": "w6",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no se acuer da esta testigo q(ue) lo viese otra persona"
+    },
+    {
+     "key": "c23",
+     "saying": "w6",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "lo comuni caba y trataba la dicha ysabel ruiz con una prima suya"
+    },
+    {
+     "key": "c24",
+     "saying": "w7",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "eran de el ara donde se diçe la missa"
+    },
+    {
+     "key": "c25",
+     "saying": "w7",
+     "statement": "s23",
+     "stance": "calls_for",
+     "words": "no quisie se a otra sino a ella"
+    },
+    {
+     "key": "c26",
+     "saying": "w8",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "avia de ser de la leche para el e fecto"
+    },
+    {
+     "key": "c27",
+     "saying": "w9",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "lla maba al anima sola"
+    },
+    {
+     "key": "c28",
+     "saying": "w9",
+     "statement": "s23",
+     "stance": "calls_for",
+     "words": "no quisiese a otra muger sino a ella"
+    },
+    {
+     "key": "c29",
+     "saying": "w10",
+     "statement": "s26",
+     "stance": "calls_for",
+     "words": "untalle con ello las palmas de las manos al dicho don diego"
+    },
+    {
+     "key": "c30",
+     "saying": "w11",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "era disparate lo q(ue) pedia"
+    },
+    {
+     "key": "c31",
+     "saying": "w11",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "la podian castigar por el s(an)to offiçio"
+    },
+    {
+     "key": "c32",
+     "saying": "w12",
+     "statement": "s29",
+     "stance": "denies",
+     "words": "no sabra callarlo"
+    },
+    {
+     "key": "c33",
+     "saying": "w13",
+     "statement": "s30",
+     "stance": "calls_for",
+     "words": "debajo del Juramento q(ue) fecho tiene"
+    },
+    {
+     "key": "c34",
+     "saying": "w13",
+     "statement": "s31",
+     "stance": "conditional",
+     "words": "pena de excomunion mayor"
+    },
+    {
+     "key": "c35",
+     "saying": "w14",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "lo prometio"
+    },
+    {
+     "key": "c36",
+     "saying": "w15",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "dijo ser de hedad de quinçe años poco mas o menos",
+     "claim": "H-5fd6994740b0"
+    },
+    {
+     "key": "c37",
+     "saying": "w15",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "esto es lo que save y la verdad para el Juramento"
+    },
+    {
+     "key": "c38",
+     "saying": "n0",
+     "statement": "s34",
+     "stance": "denies",
+     "words": "no firmo porque dijo no saver fir mar"
+    }
+   ],
+   "markers": [
+    {
+     "words": "no se acuer da",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c22",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The words said at the window",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w13",
+     "answer": "w14",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-segunda-declaracion-de-ursula-de-saldana-1-mayo-1631",
+   "passages": [
+    "T-01402d4dfabe",
+    "T-f48600d86954",
+    "T-b029da96c885",
+    "T-d1015b7ea476",
+    "T-e86c803dfbb0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "She comes back by herself and adds what she has remembered.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro Fernández, notary",
+       "id": "P-3c10b34049d0"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que por descargo de su con çiençia"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "diçiendo la q(ue) era descortesia"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "aq(ue)lla la respondio que la abia partido",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "tan vien le dijo la dicha Jusepa"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      }
+     ],
+     "words": "preguntando le que quien metia a su ama"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      }
+     ],
+     "words": "la dijo que en secreto hablaba",
+     "answers": "w5"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was called",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "made a statement against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "isr on 27 April"
+    },
+    {
+     "key": "s3",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "a candle in the name of isr, and brought it back in two pieces"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what urs said",
+     "object": "true"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "45 years old"
+    },
+    {
+     "key": "s6",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "doña Úrsula de Saldaña",
+     "subject_ids": [
+      "P-c590925d0fb7"
+     ],
+     "object": "sign",
+     "norm": "can"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "to break the candle",
+     "object": "a discourtesy"
+    },
+    {
+     "key": "s8",
+     "relation": "broke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "the candle, to set it with others before the image, nine in all"
+    },
+    {
+     "key": "s9",
+     "relation": "leaned out of",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the window between one and two and said some words"
+    },
+    {
+     "key": "s10",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "isr and no other woman"
+    },
+    {
+     "key": "s11",
+     "relation": "asked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Jusepa Sánchez, maid",
+     "subject_ids": [
+      "P-0cf45cf69bae"
+     ],
+     "object": "the Discalced Mercedarians for a bit of consecrated altar stone, by order of isr"
+    },
+    {
+     "key": "s12",
+     "relation": "draws isr into",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "somebody",
+     "object": "those things"
+    },
+    {
+     "key": "s13",
+     "relation": "talked in secret with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "mcr and jta"
+    },
+    {
+     "key": "s14",
+     "relation": "live together in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María de la Cruz and Justa",
+     "subject_ids": [
+      "P-cc8410a8debc",
+      "P-6f457f8012c5"
+     ],
+     "object": "the calle de Morales, in the suburb of Santiago"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "pareçio presente sin ser llamada"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tiene hecha ante el dicho comisario a veynte y siete abril"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la pidio una candela y dandosela entera la volbio hecha dos pedaços"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "esto es lo q(ue) save y la verdad para el Juramento fecho"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "de hedad de quarenta y çinco años",
+     "claim": "H-b3a1a71210ba"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no firmo por que dijo no save"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "era descortesia"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "la abia partido para ponerla con otras que todas eran nuebe"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "se asomaba a una ventana a ora de entre la una y las dos"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "la quisiese a ella y no a otra persona"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "avia pedido en la merçed descalça un poco de ara consagra da"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "questions",
+     "words": "quien metia a su ama en aquellas cossas"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "en secreto hablaba con una maria de la cruz"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "viven Juntas en el arrabal de santiago"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-declaracion-de-maria-de-pareja-1-mayo-1631",
+   "passages": [
+    "T-97fa418ca696",
+    "T-fcb28e1e83fa",
+    "T-4569fdf860ad",
+    "T-2accada4e75e",
+    "T-87abefd42797",
+    "T-815f0b69f99f",
+    "T-6792673f246c",
+    "T-aca48f9e3342",
+    "T-7fe6d39ecb74",
+    "T-fd7147020d91",
+    "T-96173ab7a955",
+    "T-2c769a69eaa3",
+    "T-1a2d81699608",
+    "T-38869a20e847",
+    "T-949ef4ccd094",
+    "T-28956237f5ff"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The woman who had lived with Isabel. She scolded her twice.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro Fernández, notary",
+       "id": "P-3c10b34049d0"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "fue preguntada si save o presume la causa para q(ue) a ssido llamada"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo q(ue) no la save ni la presume",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "alguna persona aya di cho o hecho alguna cossa"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo q(ue) no lo save ni lo a oydo deçir",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "preguntada si save o a oydo deçir que alguna muger"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo q(ue) abra como dos años poco mas o menos",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doña Úrsula de Saldaña",
+       "id": "P-c590925d0fb7"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "que era mal hecho que la dicha ysabel Ruiz"
+    },
+    {
+     "key": "w8",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "se lo nego la di cha ysabel Ruiz"
+    },
+    {
+     "key": "w9",
+     "inside": "w6",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      }
+     ],
+     "words": "la dijo esta tes tigo a la dicha ysabel Ruiz"
+    },
+    {
+     "key": "w10",
+     "inside": "w6",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "le Respondio la dicha ysabel Ruiz que quereis",
+     "answers": "w9"
+    },
+    {
+     "key": "w11",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "solamente la oyo de çir a ella"
+    },
+    {
+     "key": "w12",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jusepa Sánchez, maid",
+       "id": "P-0cf45cf69bae"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "dijo a esta testigo que avia hecho su ama"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      }
+     ],
+     "words": "pena de excomu nion mayor"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "lo prometio de cum plir",
+     "answers": "w13"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "María de Pareja",
+       "id": "P-3493b300f158"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo ser de hedad de quarenta años po co mas o menos",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "Lorente Concejo"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "Horche"
+    },
+    {
+     "key": "s3",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "Alcalá, for twenty-six years"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "why she is called"
+    },
+    {
+     "key": "s5",
+     "relation": "knows of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "anybody who has said or done anything against the faith or the Holy Office"
+    },
+    {
+     "key": "s6",
+     "relation": "set",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a woman",
+     "object": "burning candles before an image at midnight, and called the lone soul at a window"
+    },
+    {
+     "key": "s7",
+     "relation": "smoked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a woman",
+     "object": "the hat of a man with rosemary and her excrement"
+    },
+    {
+     "key": "s8",
+     "relation": "lived with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "isr some two years ago, and was ill in bed there"
+    },
+    {
+     "key": "s9",
+     "relation": "reproached",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "isr for it"
+    },
+    {
+     "key": "s10",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "isr do it"
+    },
+    {
+     "key": "s11",
+     "relation": "went twice into",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María de la Cruz",
+     "subject_ids": [
+      "P-cc8410a8debc"
+     ],
+     "object": "the house of isr"
+    },
+    {
+     "key": "s12",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "the image in the house of isr"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "to light candles before an image to draw a man",
+     "object": "ill done",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "mal hecho"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "lit",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "candles before an image, so that dca would marry her"
+    },
+    {
+     "key": "s15",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cristóbal de la Cámara",
+     "subject_ids": [
+      "P-5153eb22622f"
+     ],
+     "object": "a great to-do"
+    },
+    {
+     "key": "s16",
+     "relation": "urged",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "María de la Cruz",
+     "subject_ids": [
+      "P-cc8410a8debc"
+     ],
+     "object": "isr to do it"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what urs said",
+     "object": "true"
+    },
+    {
+     "key": "s18",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "those things for some reason"
+    },
+    {
+     "key": "s19",
+     "relation": "only takes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "María de la Cruz",
+     "subject_ids": [
+      "P-cc8410a8debc"
+     ],
+     "object": "the money of isr",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "sacalle su di nero"
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "isr that it would stop the marriage of dca"
+    },
+    {
+     "key": "s21",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the image",
+     "object": "Our Lady of the Milk, painted, giving the breast to the Child"
+    },
+    {
+     "key": "s22",
+     "relation": "was brought from",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the image",
+     "object": "the house of mcr"
+    },
+    {
+     "key": "s23",
+     "relation": "smoked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the hat of dca with rosemary and her own excrement"
+    },
+    {
+     "key": "s24",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s25",
+     "relation": "is excommunicated",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ]
+    },
+    {
+     "key": "s26",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "40 years old"
+    },
+    {
+     "key": "s27",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what mpa said",
+     "object": "true"
+    },
+    {
+     "key": "s28",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "María de Pareja",
+     "subject_ids": [
+      "P-3493b300f158"
+     ],
+     "object": "sign",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cassada con lorente conçejo"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de la villa de horche"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "veynte y seis años"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si save o presume la causa para q(ue) a ssido llamada"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no la save ni la presume"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "alguna persona aya di cho o hecho alguna cossa"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no lo save ni lo a oydo deçir"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "ençen didas delante de una ymagen a la media noche"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "tomando su estiercol molido Junto con Romero"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "estando esta testigo en conpañia de ysabel Ruiz"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "esta testigo se lo afeo a la dicha ysabel Ruiz"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "nunca lo vio haçer"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "entro dos veçes en cassa de la dicha ysabel Ruiz"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no bio en cassa de la dicha ysabel Ruiz la yma gen"
+    },
+    {
+     "key": "c15",
+     "saying": "w7",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "era mal hecho"
+    },
+    {
+     "key": "c16",
+     "saying": "w7",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "ençendiesse unas candelillas delan te de una yma gen"
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s15",
+     "stance": "conditional",
+     "words": "haria grandes ex tremos y abria gran mal"
+    },
+    {
+     "key": "c18",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "in sistia a ysabel Ruiz hiçiesse aquello"
+    },
+    {
+     "key": "c19",
+     "saying": "w8",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "se lo nego"
+    },
+    {
+     "key": "c20",
+     "saying": "w9",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "verdad hera lo que le abia dicho"
+    },
+    {
+     "key": "c21",
+     "saying": "w9",
+     "statement": "s18",
+     "stance": "questions",
+     "words": "para q(ue) haçia aquellas cossas"
+    },
+    {
+     "key": "c22",
+     "saying": "w9",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "no haçia mas de sacalle su di nero aquella muger"
+    },
+    {
+     "key": "c23",
+     "saying": "w10",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "me an dicho que con esto se evitara que no se casse el dicho don diego"
+    },
+    {
+     "key": "c24",
+     "saying": "w11",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "hera de n(uest)ra s(eño)ra de la leche pinta da"
+    },
+    {
+     "key": "c25",
+     "saying": "w11",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "se avia traydo de casa de la dicha ma ria de la cruz"
+    },
+    {
+     "key": "c26",
+     "saying": "w12",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "avia hecho su ama en su presençia el sahume rio del sombrero"
+    },
+    {
+     "key": "c27",
+     "saying": "w13",
+     "statement": "s24",
+     "stance": "calls_for",
+     "words": "guarde el secreto"
+    },
+    {
+     "key": "c28",
+     "saying": "w13",
+     "statement": "s25",
+     "stance": "conditional",
+     "words": "pena de excomu nion mayor"
+    },
+    {
+     "key": "c29",
+     "saying": "w14",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "lo prometio de cum plir"
+    },
+    {
+     "key": "c30",
+     "saying": "w15",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "dijo ser de hedad de quarenta años po co mas o menos",
+     "claim": "H-394fbd43b088"
+    },
+    {
+     "key": "c31",
+     "saying": "w15",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "esto es lo que save y la verdad para el Juramento"
+    },
+    {
+     "key": "c32",
+     "saying": "n0",
+     "statement": "s28",
+     "stance": "denies",
+     "words": "no firmo porq(ue) dijo no save firmar"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w10",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w13",
+     "answer": "w14",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-declaracion-de-fray-marcos-de-san-laurencio-5-mayo-1631",
+   "passages": [
+    "T-c28b378050a3",
+    "T-1309792979ff",
+    "T-295486691162",
+    "T-cb4814b92ec3",
+    "T-aeaa289ac71e",
+    "T-30ef8a126a41",
+    "T-3c09e8e96906",
+    "T-5b99594c65dc",
+    "T-dd037957d18d",
+    "T-17d37d7ba3f5",
+    "T-132e5c49d067",
+    "T-7c404acd671d",
+    "T-daeff15af5e3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The friar who was asked for chrism.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro Fernández, notary",
+       "id": "P-3c10b34049d0"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      }
+     ],
+     "words": "fue preguntado si save o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo q(ue) no la save ni la presume",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      }
+     ],
+     "words": "preguntado si save o a oydo decir que alguna per sona"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que no lo save ni lo a oydo deçir",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      }
+     ],
+     "words": "fue pregunta do si save o a oydo deçir que alguna muger"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que abra como dos años poco maso menos",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w6",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      }
+     ],
+     "words": "le pidio q(ue) le diesse de la crisma"
+    },
+    {
+     "key": "w8",
+     "inside": "w6",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      }
+     ],
+     "words": "este testigo la pregunto que para q(ue) la q(ue)ria",
+     "answers": "w7"
+    },
+    {
+     "key": "w9",
+     "inside": "w6",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      }
+     ],
+     "words": "ella dijo que porque entendia le guardaria secreto",
+     "answers": "w8"
+    },
+    {
+     "key": "w10",
+     "inside": "w9",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a woman whom Isabel did not name"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      }
+     ],
+     "words": "le avia dicho una muger que no le dijo el nombre"
+    },
+    {
+     "key": "w11",
+     "inside": "w6",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      }
+     ],
+     "words": "este testigo la rrepre hendio y le dijo",
+     "answers": "w9"
+    },
+    {
+     "key": "w12",
+     "inside": "w6",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      }
+     ],
+     "words": "rreplico la susodicha por una o dos veçes",
+     "answers": "w11"
+    },
+    {
+     "key": "w13",
+     "inside": "w6",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Ruiz Román",
+       "id": "P-d83b46b85c5e"
+      }
+     ],
+     "words": "la dijo se fuesse con dios",
+     "answers": "w12"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      },
+      {
+       "role": "addressee",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      }
+     ],
+     "words": "de excomunion mayor"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo que lo promete y cumplira",
+     "answers": "w14"
+    },
+    {
+     "key": "w16",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fray Marcos de San Laurencio",
+       "id": "P-eb8d48b42c07"
+      },
+      {
+       "role": "addressee",
+       "who": "commissioner Dionisio Rodríguez Torremocha",
+       "id": "P-cc293a54639d"
+      }
+     ],
+     "words": "dijo ser de hedad de qua renta y quatro años",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "Monforte, in Portugal"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "rector of the college of the Discalced Mercedarians"
+    },
+    {
+     "key": "s3",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "why he is called"
+    },
+    {
+     "key": "s4",
+     "relation": "knows of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "anybody who has said or done anything against the faith or the Holy Office"
+    },
+    {
+     "key": "s5",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a woman",
+     "object": "oil and holy chrism, or altar stone, to draw a man"
+    },
+    {
+     "key": "s6",
+     "relation": "came to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the gate of the college, some two years ago"
+    },
+    {
+     "key": "s7",
+     "relation": "was",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the widow of a tailor then, and is now the wife of rto"
+    },
+    {
+     "key": "s8",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "the name of the tailor"
+    },
+    {
+     "key": "s9",
+     "relation": "sent away",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "Isabel Ruiz Román",
+     "object_ids": [
+      "P-d83b46b85c5e"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "saw or heard",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "another person",
+     "object": "it"
+    },
+    {
+     "key": "s11",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "isr a little of the chrism"
+    },
+    {
+     "key": "s12",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the chrism for something"
+    },
+    {
+     "key": "s13",
+     "relation": "hopes",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "to marry dca"
+    },
+    {
+     "key": "s14",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "to hurry his wedding to the woman who is now his wife"
+    },
+    {
+     "key": "s15",
+     "relation": "anoints",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "the nails and fingers of dca with the chrism"
+    },
+    {
+     "key": "s16",
+     "relation": "marries",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don Diego de la Cámara",
+     "subject_ids": [
+      "P-35c8b8d5c11e"
+     ],
+     "object": "isr and not the other"
+    },
+    {
+     "key": "s17",
+     "relation": "works",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the chrism",
+     "object": "for that, being a sin",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "pecado",
+       "against": false
+      }
+     ],
+     "norm": "can"
+    },
+    {
+     "key": "s18",
+     "relation": "is punished",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "by the Holy Office"
+    },
+    {
+     "key": "s19",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "isr at least a very little"
+    },
+    {
+     "key": "s20",
+     "relation": "goes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Ruiz Román",
+     "subject_ids": [
+      "P-d83b46b85c5e"
+     ],
+     "object": "with God, and speaks no more of it"
+    },
+    {
+     "key": "s21",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s22",
+     "relation": "is excommunicated",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fray Marcos de San Laurencio",
+     "subject_ids": [
+      "P-eb8d48b42c07"
+     ],
+     "object": "44 years old"
+    },
+    {
+     "key": "s24",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what fma said",
+     "object": "true"
+    },
+    {
+     "key": "s25",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the written statement",
+     "object": "well written"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "natural de monforte del reyno"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es Rector del collegio de los merçenarios des calços"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "si save o presume la causa para q(ue) a ssido llamado"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no la save ni la presume"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "alguna per sona ay a dicho o hecho alguna cossa"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no lo save ni lo a oydo deçir"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "alguna muger aya pedido olio y crisma santa o del ara"
+    },
+    {
+     "key": "c8",
+     "saying": "w6",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "llego a la porteria del dicho collegio"
+    },
+    {
+     "key": "c9",
+     "saying": "w6",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "estaba biuda de un sastre"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no se acuerda como se deçia"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "este testigo la des hecho de ssi"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no se a cuerda que ubiese otra persona delan te"
+    },
+    {
+     "key": "c13",
+     "saying": "w7",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "le diesse de la crisma un poco"
+    },
+    {
+     "key": "c14",
+     "saying": "w8",
+     "statement": "s12",
+     "stance": "questions",
+     "words": "para q(ue) la q(ue)ria"
+    },
+    {
+     "key": "c15",
+     "saying": "w9",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "pretendia casarse con don diego de la camara"
+    },
+    {
+     "key": "c16",
+     "saying": "w9",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "queria apresurar el casarse con la muger que oy esta cassado"
+    },
+    {
+     "key": "c17",
+     "saying": "w10",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "un tandole con ella en las uñas y dedos de las manos"
+    },
+    {
+     "key": "c18",
+     "saying": "w10",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "tendria efec to el casarse con ella y no con otra"
+    },
+    {
+     "key": "c19",
+     "saying": "w11",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "aque llo no avia de tener efecto por se[r] pecado"
+    },
+    {
+     "key": "c20",
+     "saying": "w11",
+     "statement": "s18",
+     "stance": "conditional",
+     "words": "la castigaria el santo offiçio"
+    },
+    {
+     "key": "c21",
+     "saying": "w12",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "siquiera la diera un poquito"
+    },
+    {
+     "key": "c22",
+     "saying": "w13",
+     "statement": "s20",
+     "stance": "calls_for",
+     "words": "se fuesse con dios y no tratasse de esso"
+    },
+    {
+     "key": "c23",
+     "saying": "w14",
+     "statement": "s21",
+     "stance": "calls_for",
+     "words": "guarde se creto"
+    },
+    {
+     "key": "c24",
+     "saying": "w14",
+     "statement": "s22",
+     "stance": "conditional",
+     "words": "de excomunion mayor"
+    },
+    {
+     "key": "c25",
+     "saying": "w15",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "dijo que lo promete y cumplira"
+    },
+    {
+     "key": "c26",
+     "saying": "w16",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "dijo ser de hedad de qua renta y quatro años",
+     "claim": "H-98be4aba1efa"
+    },
+    {
+     "key": "c27",
+     "saying": "w16",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "esto es lo q(ue) save y la verdad para el Juram(en)to"
+    },
+    {
+     "key": "c28",
+     "saying": "n0",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "dijo que esta vien escrita"
+    }
+   ],
+   "markers": [
+    {
+     "words": "no se a cuerda",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c12",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w8",
+     "answer": "w9",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w12",
+     "answer": "w13",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w14",
+     "answer": "w15",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "maria-cruz-fe-del-notario-5-mayo-1631",
+   "passages": [
+    "T-f8b5cefab422"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The notary certifies the whole.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Pedro Fernández, notary",
+       "id": "P-3c10b34049d0"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was present at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pedro Fernández, notary",
+     "subject_ids": [
+      "P-3c10b34049d0"
+     ],
+     "object": "all the above"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Pedro Fernández, notary",
+     "subject_ids": [
+      "P-3c10b34049d0"
+     ],
+     "object": "notary of the Holy Office and of the court of the archbishop in Alcalá"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fuy presente a lo que dicho es"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "del numero perpetuo de las audiençias y corte arçovispal"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-69e047506183",
+   "speaker": "the later hand on the cover",
+   "name_es": "La mano del siglo XIX en la cubierta",
+   "name_en": "The nineteenth-century hand on the cover",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "the clerk of the cover of 1631",
+   "name_es": "La mano de la Inquisición en la cubierta y en la carta",
+   "name_en": "The hand of the Inquisition on the cover and the letter",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "commissioner Dionisio Rodríguez Torremocha",
+   "name_es": "Dionisio Rodríguez Torremocha, cura y comisario",
+   "name_en": "Dionisio Rodríguez Torremocha, priest and commissioner",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Pedro Fernández, notary",
+   "name_es": "Pedro Fernández, notario",
+   "name_en": "Pedro Fernández, notary",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Sebastián de Torres, notary",
+   "name_es": "Sebastián de Torres, escribano",
+   "name_en": "Sebastián de Torres, notary",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Juan de Henao, silversmith",
+   "name_es": "Juan de Henao, platero",
+   "name_en": "Juan de Henao, silversmith",
+   "stands": "other",
+   "year": 1631,
+   "through_es": "según Sebastián de Torres",
+   "through_en": "as told by Sebastián de Torres"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Agustín Recio, keeper of the gaol",
+   "name_es": "Agustín Recio, alcaide de la cárcel",
+   "name_en": "Agustín Recio, keeper of the gaol",
+   "stands": "other",
+   "year": 1631,
+   "through_es": "según Sebastián de Torres",
+   "through_en": "as told by Sebastián de Torres"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "doña Úrsula de Saldaña",
+   "name_es": "Úrsula de Saldaña, mujer del alcaide del ayuntamiento",
+   "name_en": "Úrsula de Saldaña, wife of the keeper of the town hall",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Jusepa Sánchez, maid",
+   "name_es": "Jusepa Sánchez, criada",
+   "name_en": "Jusepa Sánchez, maid",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "María de Pareja",
+   "name_es": "María de Pareja, prima de Isabel Ruiz",
+   "name_en": "María de Pareja, cousin of Isabel Ruiz",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "fray Marcos de San Laurencio",
+   "name_es": "Fray Marcos de San Laurencio, rector",
+   "name_en": "Fray Marcos de San Laurencio, rector",
+   "stands": "other",
+   "year": 1631
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Isabel Ruiz Román",
+   "name_es": "Isabel Ruiz Román",
+   "name_en": "Isabel Ruiz Román",
+   "stands": "other",
+   "year": 1631,
+   "through_es": "según quienes declararon",
+   "through_en": "as told by those who testified"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "a woman whom Isabel did not name",
+   "name_es": "Una mujer a la que Isabel no quiso nombrar",
+   "name_en": "A woman whom Isabel would not name",
+   "stands": "other",
+   "year": 1631,
+   "through_es": "según Isabel, que lo cuenta fray Marcos",
+   "through_en": "as told by Isabel, through fray Marcos"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "the common talk of Alcalá",
+   "name_es": "Lo que se decía en Alcalá",
+   "name_en": "What was said in Alcalá",
+   "stands": "other",
+   "year": 1631,
+   "through_es": "según Sebastián de Torres",
+   "through_en": "as told by Sebastián de Torres"
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-69e047506183",
+   "speaker": "commissioner Dionisio Rodríguez Torremocha",
+   "id": "P-cc293a54639d",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Pedro Fernández, notary",
+   "id": "P-3c10b34049d0",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Sebastián de Torres, notary",
+   "id": "P-30c1ddda5f76",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Juan de Henao, silversmith",
+   "id": "P-871b09c98fd6",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Agustín Recio, keeper of the gaol",
+   "id": "P-c23d65f59017",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "doña Úrsula de Saldaña",
+   "id": "P-c590925d0fb7",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Jusepa Sánchez, maid",
+   "id": "P-0cf45cf69bae",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "María de Pareja",
+   "id": "P-3493b300f158",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "fray Marcos de San Laurencio",
+   "id": "P-eb8d48b42c07",
+   "how": "is"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Isabel Ruiz Román",
+   "id": "P-d83b46b85c5e",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-69e047506183",
+   "speaker": "the later hand on the cover",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "the clerk of the cover of 1631",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "commissioner Dionisio Rodríguez Torremocha",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Pedro Fernández, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Sebastián de Torres, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Juan de Henao, silversmith",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Agustín Recio, keeper of the gaol",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "doña Úrsula de Saldaña",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Jusepa Sánchez, maid",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "María de Pareja",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "fray Marcos de San Laurencio",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "Isabel Ruiz Román",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "a woman whom Isabel did not name",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-69e047506183",
+   "speaker": "the common talk of Alcalá",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ]
+}
