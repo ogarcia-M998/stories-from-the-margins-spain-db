@@ -1,0 +1,8587 @@
+{
+ "schema": 1,
+ "batch": "literatura-quinquilleros-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-quinquilleros-01/report.md"
+ ],
+ "notes": "Tomás el quinquillero, taken apart: who says what of whom, and whether they affirm it. The new judgements by two readers, and four of the forty-four texts taken apart twice.",
+ "texts": [
+  {
+   "key": "yo-vivo-de-lo-que-ando",
+   "work_passages": [
+    "WP-02bd746e2a96",
+    "WP-ef9e057570e2",
+    "WP-280cc2b373d2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The pedlar says what he is, and the villager would settle him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      }
+     ],
+     "words": "Qué quieres, yo vivo de lo que ando. El comercio es el movimiento. Y yo soy un comerciante que lleva la tienda á cuestas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Pues mejor estarias fijo en un sitio"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      }
+     ],
+     "words": "Esa es mi única ambicion. Tener una tienda fija; pero no en un pueblo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "from walking",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "trade",
+     "object": "movement"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a merchant who carries his shop on his back",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "would be better",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "settled in one place",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a settled shop, and not in a village",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "yo vivo de lo que ando",
+     "same_as": [
+      "PO-05390f4ef478"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El comercio es el movimiento"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "yo soy un comerciante que lleva la tienda á cuestas",
+     "same_as": [
+      "PO-05390f4ef478"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "mejor estarias fijo en un sitio",
+     "same_as": [
+      "PO-b4f6dce194db"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Esa es mi única ambicion",
+     "same_as": [
+      "PO-dcd7da44312f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Tener una tienda fija; pero no en un pueblo",
+     "same_as": [
+      "PO-dcd7da44312f"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "yo vivo de lo que ando. El comercio es el movimiento",
+     "same_as": [
+      "PO-05390f4ef478"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "A pedlar is a merchant like the others",
+     "why_en": "He takes the name of the rich trade for a man with a basket",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "el-uniforme-del-trabajo",
+   "work_passages": [
+    "WP-fd79cf0ea9d7",
+    "WP-dc1406577926"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A jacket against a «don».",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "con el dinero lo adquieren todo"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      },
+      {
+       "role": "addressee",
+       "who": "Blas",
+       "id": "CH-d61852bf59de"
+      }
+     ],
+     "words": "Menos la educacion. De vez en cuando, sueltan... Por eso yo, aunque llegue á ser rico, no abandonaré nunca la chaqueta. ¿Dónde hay nada mas glorioso para un militar que conservar el uniforme con que ha ganado sus batallas? La chaqueta es el uniforme del trabajo, y yo no pienso dejarla nunca"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Dice bien"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blas",
+       "id": "CH-d61852bf59de"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Pero no le llamarán don Fulano"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Blas",
+       "id": "CH-d61852bf59de"
+      }
+     ],
+     "words": "El don que se adquiere con media vara mas de paño, no es el que me satisface. Llegar á ser algo por medio del trabajo, es lo que yo quiero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "acquire",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the rich who began in doorways",
+     "object": "everything with money"
+    },
+    {
+     "key": "s2",
+     "relation": "acquire",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the rich who began in doorways",
+     "object": "manners with money"
+    },
+    {
+     "key": "s3",
+     "relation": "will give up",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the jacket",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the jacket",
+     "object": "the uniform of work"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s5",
+     "to": "s3",
+     "to_denied": true
+    },
+    {
+     "key": "s5",
+     "relation": "may become",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "rich",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s6",
+     "relation": "will call Tomás",
+     "kind": "called",
+     "holds": "for_now",
+     "subject": "people",
+     "object": "don",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s7",
+     "relation": "satisfies",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "a «don» got with half a yard more of cloth",
+     "object": "Tomás"
+    },
+    {
+     "key": "s8",
+     "relation": "wants to become something",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "by means of work",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "trabajo"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "con el dinero lo adquieren todo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Menos la educacion"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no abandonaré nunca la chaqueta",
+     "same_as": [
+      "PO-6d06b9571b7f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "La chaqueta es el uniforme del trabajo",
+     "same_as": [
+      "PO-e9c9c3f0bbb6"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque llegue á ser rico, no abandonaré nunca la chaqueta",
+     "same_as": [
+      "PO-6d06b9571b7f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "leaves_open",
+     "words": "aunque llegue á ser rico",
+     "same_as": [
+      "PO-6d06b9571b7f"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Dice bien"
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no le llamarán don Fulano",
+     "same_as": [
+      "PO-e7f740cbc6e2"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y5",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "El don que se adquiere con media vara mas de paño, no es el que me satisface"
+    },
+    {
+     "key": "c10",
+     "saying": "y5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Llegar á ser algo por medio del trabajo, es lo que yo quiero",
+     "same_as": [
+      "PO-0a09a25fbe08"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c8",
+     "says_en": "The title goes with the coat and not with the man",
+     "why_en": "The jacket has just been named, and Tomás answers about cloth",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c3",
+     "says_en": "Dress says what class one belongs to, also when one is rich",
+     "why_en": "He will be rich in a jacket",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "empezo-con-un-cajon-de-fosforos",
+   "work_passages": [
+    "WP-f251cf0f756f",
+    "WP-8e4ac3e9caf8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The words that he would like to hear about himself one day.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      },
+      {
+       "role": "addressee",
+       "who": "Blas",
+       "id": "CH-d61852bf59de"
+      }
+     ],
+     "words": "ese á quien saludan todos con cariño, es el tio Tomás el quinquillero"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the people whom Tomás imagines"
+      }
+     ],
+     "words": "ese hombre empezó con un cajon de fósforos, y á fuerza de trabajo y economias ha llegado á ser rico; pero un rico que no se avergüenza de su orígen; que da carrera á los niños huérfanos; que socorre á las viudas; que adelanta al que tiene una cesta para que ponga una tienda; que ayuda á todo el mundo: ese á quien saludan todos con cariño, es el tio Tomás el quinquillero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "began",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "with a box of matches",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "became",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "rich by work and saving",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "rico"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is ashamed",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "of his origin",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "pays for the studies",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "of orphan children",
+     "subject_group": "OCC.QUINCALLERO",
+     "object_group": "POV.ORPHAN"
+    },
+    {
+     "key": "s5",
+     "relation": "helps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "widows",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s6",
+     "relation": "lends money to those who have a basket",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "so that they set up a shop",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s7",
+     "relation": "helps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "everybody",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "ayuda"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "greets with affection",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "everybody",
+     "object": "Tomás the quinquillero",
+     "object_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "empezó con un cajon de fósforos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "á fuerza de trabajo y economias ha llegado á ser rico"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "un rico que no se avergüenza de su orígen",
+     "same_as": [
+      "PO-93815d86a5f7"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "da carrera á los niños huérfanos"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "socorre á las viudas"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "adelanta al que tiene una cesta para que ponga una tienda"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "ayuda á todo el mundo",
+     "same_as": [
+      "PO-93815d86a5f7"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "saludan todos con cariño, es el tio Tomás el quinquillero",
+     "same_as": [
+      "PO-93815d86a5f7"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "ese hombre",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Other rich men are ashamed of having been pedlars",
+     "why_en": "He says it with «pero», as something out of the ordinary",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c6",
+     "says_en": "He thinks first of the other pedlars",
+     "why_en": "The one with a basket is what he is now",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "es-usted-un-hombre-honrado",
+   "work_passages": [
+    "WP-e5f3a9d4b056",
+    "WP-ba271eb66376"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A dying woman asks one question before giving him a child.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Eugenia Pérez",
+       "id": "CH-fdefbc333e60"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Es usted, Tomás el quinquillero?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Eugenia Pérez",
+       "id": "CH-fdefbc333e60"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Usted es un hombre honrado?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Eugenia Pérez",
+       "id": "CH-fdefbc333e60"
+      }
+     ],
+     "words": "Si; lo que usted me mande",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Eugenia Pérez",
+       "id": "CH-fdefbc333e60"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Tome usted esta niña... y esta cartera"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the man whom she hears",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "an honest man",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrado"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "take",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the girl and the wallet"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Es usted, Tomás el quinquillero?",
+     "same_as": [
+      "PO-189a0c9de71e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Usted es un hombre honrado?",
+     "same_as": [
+      "PO-189a0c9de71e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Si"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Tome usted esta niña... y esta cartera"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He says yes, and that he will do what she asks.",
+     "answer": "y3",
+     "words": "Si; lo que usted me mande"
+    },
+    {
+     "question": "y1",
+     "met": "silent",
+     "told_by": "text",
+     "note_en": "He does not say his name again.",
+     "words": "¿Es usted, Tomás el quinquillero?"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "A pedlar has to be asked",
+     "why_en": "She knows him by his trade, and asks this before anything else",
+     "sure": 1
+    }
+   ]
+  },
+  {
+   "key": "aqui-esta-el-pupitre",
+   "work_passages": [
+    "WP-95a4af50de75"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A man offers his back, and the others laugh.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "El jorobado",
+       "id": "CH-d23f497d95a0"
+      }
+     ],
+     "words": "¿Pero y la mesa?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El jorobado",
+       "id": "CH-d23f497d95a0"
+      },
+      {
+       "role": "addressee",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "Ramirez",
+       "id": "CH-4e014d728f2f"
+      }
+     ],
+     "words": "Aqui está el pupitre",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "El jorobado",
+       "id": "CH-d23f497d95a0"
+      }
+     ],
+     "words": "¡Buena idea!"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "Ramirez",
+       "id": "CH-4e014d728f2f"
+      }
+     ],
+     "words": "¡Calla! Y os sirve de mesa un jorobado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the hunchback",
+     "subject_ids": [
+      "CH-d23f497d95a0"
+     ],
+     "object": "a table"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "once",
+     "subject": "the hump of the hunchback",
+     "object": "the desk"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "once",
+     "subject": "to use the hump as a desk",
+     "object": "a good idea"
+    },
+    {
+     "key": "s4",
+     "relation": "serves López and Ramírez",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the hunchback",
+     "subject_ids": [
+      "CH-d23f497d95a0"
+     ],
+     "object": "as a table",
+     "subject_group": "HEA.DISABILITY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Pero y la mesa?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Aqui está el pupitre",
+     "same_as": [
+      "PO-1c4d2c8b4f81"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "¡Buena idea!",
+     "same_as": [
+      "PO-fc9cfc388d0e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "os sirve de mesa un jorobado",
+     "same_as": [
+      "PO-e1942d45e924"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He offers his hump.",
+     "answer": "y2",
+     "words": "Aqui está el pupitre"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "A man is taken for a piece of furniture",
+     "why_en": "The Count laughs as he says it, and nobody objects",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "ya-saben-donde-tienen-un-pupitre",
+   "work_passages": [
+    "WP-bc24d48bef9b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He takes the coins and offers himself again.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El jorobado",
+       "id": "CH-d23f497d95a0"
+      },
+      {
+       "role": "addressee",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "Ramirez",
+       "id": "CH-4e014d728f2f"
+      }
+     ],
+     "words": "Muchas gracias, señores; y siempre que les ocurra, ya saben donde tienen un pupitre"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have in him",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the gentlemen",
+     "object": "a desk whenever they need it",
+     "object_group": "HEA.DISABILITY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ya saben donde tienen un pupitre",
+     "same_as": [
+      "PO-728b3bd26681"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He makes his living from the hump that others laugh at",
+     "why_en": "They have just given him some coins",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "la-hija-del-quinquillero",
+   "work_passages": [
+    "WP-3f3182c94a02",
+    "WP-daa9c4b0fdc5",
+    "WP-01c0197f14e8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A laugh at the name of a trade.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "Ramirez",
+       "id": "CH-4e014d728f2f"
+      }
+     ],
+     "words": "Con el de ver pasar á una jóven florista, de quien está perdidamente enamorado"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ramirez",
+       "id": "CH-4e014d728f2f"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "¿Una jóven del pueblo?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "¿Pues y los instintos?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "Ramirez",
+       "id": "CH-4e014d728f2f"
+      }
+     ],
+     "words": "La hija de Tomás el quinquillero",
+     "answers": "y2"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "¡Já, já!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is in love",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the Count of la Oliva",
+     "subject_ids": [
+      "CH-88692a47b604"
+     ],
+     "object": "with a young flower maker"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Luisa",
+     "subject_ids": [
+      "CH-a855e86e1fed"
+     ],
+     "object": "a girl of the people"
+    },
+    {
+     "key": "s3",
+     "relation": "allow him",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the aristocratic instincts of the Count",
+     "object": "to love a girl of the people"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Luisa",
+     "subject_ids": [
+      "CH-a855e86e1fed"
+     ],
+     "object": "the daughter of Tomás the quinquillero",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "once",
+     "subject": "it",
+     "object": "laughable that a count should love her"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "una jóven florista, de quien está perdidamente enamorado"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Una jóven del pueblo?"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿Pues y los instintos?"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "La hija de Tomás el quinquillero",
+     "same_as": [
+      "PO-c9f6e61cf755"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y5",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "¡Já, já!",
+     "same_as": [
+      "PO-c6e64a6b43eb"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "She says whose daughter she is.",
+     "answer": "y4",
+     "words": "La hija de Tomás el quinquillero"
+    },
+    {
+     "question": "y3",
+     "met": "silent",
+     "told_by": "text",
+     "note_en": "The Count answers about the baroness and not about himself.",
+     "words": "¿Pues y los instintos?"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The word quinquillero is enough to make them laugh",
+     "why_en": "The laugh comes right after it",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c3",
+     "says_en": "The Count had just said that his aristocratic instincts kept him from trade",
+     "why_en": "It is on the same page",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "un-pobre-tendero",
+   "work_passages": [
+    "WP-503b4725a1ad",
+    "WP-3c674c8d8adc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He bows to the rich merchant.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      }
+     ],
+     "words": "¿Un comerciante tan rico como usted necesita hablar á un pobre tendero?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Si, tengo que proponer á usted un negocio",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "needs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Pedro de Hinestrosa",
+     "subject_ids": [
+      "CH-b4a8b5bf2294"
+     ],
+     "object": "to speak to a poor shopkeeper",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a poor shopkeeper",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Un comerciante tan rico como usted necesita hablar á un pobre tendero?",
+     "same_as": [
+      "PO-bd7926fdb052"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un pobre tendero",
+     "same_as": [
+      "PO-bd7926fdb052"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Si, tengo que proponer á usted un negocio"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He says yes.",
+     "answer": "y2",
+     "words": "Si, tengo que proponer á usted un negocio"
+    }
+   ]
+  },
+  {
+   "key": "rico-de-corazon",
+   "work_passages": [
+    "WP-ef737ae17ff3",
+    "WP-2a36b7342363"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two ways to be rich.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Yo tengo empeño en hacerle rico"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      }
+     ],
+     "words": "Pues si lo soy. Otros son ricos de dinero; yo soy rico de corazon. Si usted supiera lo dichoso que vivo con mi tienda, no trataria de quitármela. Todas esas gentes que alborotan delante de mi mostrador, ni viven ni sosiegan buscando la riqueza; yo no busco mas que trabajo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "wants to make Tomás",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Pedro de Hinestrosa",
+     "subject_ids": [
+      "CH-b4a8b5bf2294"
+     ],
+     "object": "rich"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "rich at heart",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "rico de corazon"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "lives",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "happily with his shop",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "rest",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "those who gamble with mining shares",
+     "object": "while they seek wealth"
+    },
+    {
+     "key": "s5",
+     "relation": "seeks",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "nothing but work",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "trabajo"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Yo tengo empeño en hacerle rico"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "yo soy rico de corazon",
+     "same_as": [
+      "PO-943321745c04"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "lo dichoso que vivo con mi tienda"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "ni viven ni sosiegan buscando la riqueza"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "yo no busco mas que trabajo",
+     "same_as": [
+      "PO-c64b94c867aa"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "ni viven ni sosiegan buscando la riqueza; yo no busco mas que trabajo",
+     "same_as": [
+      "PO-c64b94c867aa"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "la-tienda-de-un-pobre-quinquillero",
+   "work_passages": [
+    "WP-2b8039e0514d",
+    "WP-ebe27884d4f8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He counts what she has, and asks why she wants the little that is his.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      }
+     ],
+     "words": "usted tiene un gran título, una familia ilustre, un marido poderoso, es usted rica, muy rica, dichosa"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      }
+     ],
+     "words": "¡Dichosa!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      }
+     ],
+     "words": "¿Qué falta le hace á usted la tienda de un pobre quinquillero?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Magdalena de Ponzoa",
+     "subject_ids": [
+      "CH-54bbb18f4c3d"
+     ],
+     "object": "a great title, an illustrious family and a powerful husband"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Magdalena de Ponzoa",
+     "subject_ids": [
+      "CH-54bbb18f4c3d"
+     ],
+     "object": "very rich and happy"
+    },
+    {
+     "key": "s3",
+     "relation": "needs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Magdalena de Ponzoa",
+     "subject_ids": [
+      "CH-54bbb18f4c3d"
+     ],
+     "object": "the shop of a poor quinquillero",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a poor quinquillero",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "usted tiene un gran título, una familia ilustre, un marido poderoso"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es usted rica, muy rica, dichosa"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¡Dichosa!"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "¿Qué falta le hace á usted la tienda de un pobre quinquillero?",
+     "same_as": [
+      "PO-e0499d210f17"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "un pobre quinquillero",
+     "same_as": [
+      "PO-e0499d210f17"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Her answer is not copied here: she offers money, and lets him stay when he speaks of his daughter."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He makes himself small to defend his place",
+     "why_en": "A little later he says that he will send his daughter to beg her",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "la-hija-del-humilde-quinquillero",
+   "work_passages": [
+    "WP-c943dcab68a7",
+    "WP-1642c791618d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "She measures the distance by the trade of her father.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      }
+     ],
+     "words": "Yo no podré nunca poseer el corazon de Ricardo, ni salvar la distancia que separa al médico... de la hija del humilde quinquillero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will be able to",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Luisa",
+     "subject_ids": [
+      "CH-a855e86e1fed"
+     ],
+     "object": "have the heart of Ricardo"
+    },
+    {
+     "key": "s2",
+     "relation": "separates",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "a distance",
+     "object": "the physician from the daughter of the quinquillero",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a humble quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Yo no podré nunca poseer el corazon de Ricardo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la distancia que separa al médico... de la hija del humilde quinquillero",
+     "same_as": [
+      "PO-f8ca62d81456"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "humilde quinquillero",
+     "same_as": [
+      "PO-f8ca62d81456"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Yo no podré nunca poseer el corazon de Ricardo, ni salvar la distancia",
+     "same_as": [
+      "PO-f8ca62d81456"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "A trade is handed down to the daughter as a rank",
+     "why_en": "She makes flowers, and measures herself by what her father is",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "un-tenderillo",
+   "work_passages": [
+    "WP-8f0553c0f67b",
+    "WP-e01e8dd4a4c6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The Count cannot believe who has seized him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Á quién se atreve usted á poner las manos encima? ¿No sabe que soy el Conde de la Oliva?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "Pues por eso le voy á sacudir á usted la aceituna",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Á mí? ¡un tenderillo!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "dares",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "to lay hands on the Count",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the Count of la Oliva",
+     "subject_ids": [
+      "CH-88692a47b604"
+     ],
+     "object": "the Count of la Oliva"
+    },
+    {
+     "key": "s3",
+     "relation": "is going to beat",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the Count",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a petty shopkeeper",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "tenderillo"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "may beat",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a petty shopkeeper",
+     "object": "a count",
+     "norm": "may"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se atreve usted á poner las manos encima"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "soy el Conde de la Oliva"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le voy á sacudir á usted la aceituna"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por eso le voy á sacudir á usted la aceituna"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "¡un tenderillo!",
+     "same_as": [
+      "PO-a3f759e7175c"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "¿Á mí? ¡un tenderillo!",
+     "same_as": [
+      "PO-a3f759e7175c"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He makes a joke with the title: oliva and aceituna are the same thing.",
+     "words": "por eso le voy á sacudir á usted la aceituna"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The insult is in the ending of the word",
+     "why_en": "«tenderillo», not «tendero»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-es-un-nacimiento-que-se-deba-desear",
+   "work_passages": [
+    "WP-24a9fc72c19e",
+    "WP-ed7bef8a269f",
+    "WP-dccc9c1885f4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He says what he is worth, and she changes the word.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      }
+     ],
+     "words": "¡Bah! ¡Hija de un quinquillero!... No es un nacimiento que se deba desear"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¡Hija de un hombre honrado!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Quién me querrá ahora?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "to be the daughter of a quinquillero",
+     "object": "a birth to be wished for",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Luisa",
+     "subject_ids": [
+      "CH-a855e86e1fed"
+     ],
+     "object": "the daughter of an honest man"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "an honest man",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrado"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "will love",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "somebody",
+     "object": "Luisa now"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No es un nacimiento que se deba desear",
+     "same_as": [
+      "PO-82fbaf0f2657"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¡Hija de un hombre honrado!",
+     "same_as": [
+      "PO-3cb7b82fc635"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "un hombre honrado",
+     "same_as": [
+      "PO-3cb7b82fc635"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "¿Quién me querrá ahora?"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "He answers in the next line, not copied: he will, always."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "A father is worth what he does, and not the trade he has",
+     "why_en": "She puts one word in the place of the other, «con orgullo»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c1",
+     "says_en": "He says it to comfort her, and believes it",
+     "why_en": "Two scenes later he says it of himself, alone",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "mozo-gastador",
+   "work_passages": [
+    "WP-387bbf049ba6",
+    "WP-dffe4b500670",
+    "WP-d2f32f898166"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What he was before he had a child to feed.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      }
+     ],
+     "words": "Cuando yo te adopté por hija mia, era un mozo gastador que consumia en francachelas cuanto ganaba"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      }
+     ],
+     "words": "Y si hoy me veo hecho un comerciante de la Puerta del Sol con treinta y cuatro mil reales en cartera y la casa puesta; todo te lo debo á tí, todo es obra tuya"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a spendthrift young man",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "spent on sprees",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "all that he earned",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "relation": "became",
+     "kind": "becomes",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a merchant of the Puerta del Sol",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "thirty-four thousand reales and a furnished house",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "relation": "owes",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "all of it to Luisa",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "era un mozo gastador",
+     "same_as": [
+      "PO-2bdea5ccb4f1"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "consumia en francachelas cuanto ganaba",
+     "same_as": [
+      "PO-2bdea5ccb4f1"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "hoy me veo hecho un comerciante de la Puerta del Sol",
+     "same_as": [
+      "PO-df00c20abe18"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "treinta y cuatro mil reales en cartera y la casa puesta"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "todo te lo debo á tí, todo es obra tuya"
+    }
+   ]
+  },
+  {
+   "key": "zafio-basto-quinquillero",
+   "work_passages": [
+    "WP-496dc22a0066",
+    "WP-4f16f112151b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "Alone before a mirror, he puts the three words in a row.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¡Ah! bárbaro Tomás! ¿conque tú habias pensado que se enamoraria de tí?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Una criatura tan linda... tan fina... enamorarse de un tio zafio... basto... de un quinquillero"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Que tienes buen corazon... Pero eso no se lleva en la cara, que es la que miran las muchachas"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "would fall in love",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Luisa",
+     "subject_ids": [
+      "CH-a855e86e1fed"
+     ],
+     "object": "with Tomás",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Luisa",
+     "subject_ids": [
+      "CH-a855e86e1fed"
+     ],
+     "object": "pretty and refined",
+     "ideas": [
+      {
+       "idea": "beautiful",
+       "word": "linda"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "coarse and rough",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "zafio"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a good heart",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "buen corazon"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "a good heart",
+     "object": "in the face"
+    },
+    {
+     "key": "s7",
+     "relation": "look at",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "girls",
+     "object": "the face"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s5",
+     "to": "s6",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "¿conque tú habias pensado que se enamoraria de tí?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Una criatura tan linda... tan fina"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "un tio zafio... basto",
+     "same_as": [
+      "PO-3f1f9317b19d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de un quinquillero",
+     "same_as": [
+      "PO-3f1f9317b19d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "tienes buen corazon",
+     "same_as": [
+      "PO-3f1f9317b19d"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "eso no se lleva en la cara"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "la que miran las muchachas"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Que tienes buen corazon... Pero eso no se lleva en la cara",
+     "same_as": [
+      "PO-3f1f9317b19d"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "He scolds himself, and nobody is there."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The trade is one more fault, like being coarse",
+     "why_en": "It ends the list",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "acaba-como-empezo-bailando",
+   "work_passages": [
+    "WP-b130bd8154fd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A guest tells another where the hostess comes from.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "¿De modo que la baronesa?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      }
+     ],
+     "words": "Acaba como empezó... bailando",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Felipe, «el Zurdo»",
+       "id": "CH-d85976964f07"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "Pero es cierto que la baronesa"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Felipe, «el Zurdo»",
+       "id": "CH-d85976964f07"
+      }
+     ],
+     "words": "¿Consiguió sus primeros triunfos en el tablado de un teatro? Todo el mundo lo sabe",
+     "answers": "y3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "ruined"
+    },
+    {
+     "key": "s2",
+     "relation": "ends",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "as she began, dancing",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "something said about the baroness",
+     "object": "true"
+    },
+    {
+     "key": "s4",
+     "relation": "had her first triumphs",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "on the boards of a theatre",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s5",
+     "relation": "knows",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "everybody",
+     "object": "that she was on the stage"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿De modo que la baronesa?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Acaba como empezó... bailando",
+     "same_as": [
+      "PO-23df77a0d46c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "Pero es cierto que la baronesa"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "¿Consiguió sus primeros triunfos en el tablado de un teatro?",
+     "same_as": [
+      "PO-d2be9c0031cc"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Todo el mundo lo sabe",
+     "same_as": [
+      "PO-d2be9c0031cc"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He says that she ends as she began.",
+     "answer": "y2",
+     "words": "Acaba como empezó... bailando"
+    },
+    {
+     "question": "y3",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He finishes the question for him and says that everybody knows.",
+     "answer": "y4",
+     "words": "Todo el mundo lo sabe"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "To give a ball and to dance on a stage are put in one word",
+     "why_en": "She is giving a ball that night",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "la-graciosa-lola",
+   "work_passages": [
+    "WP-496e2e4b112d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The name that she had on the stage.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Felipe, «el Zurdo»",
+       "id": "CH-d85976964f07"
+      }
+     ],
+     "words": "bailando el jaleo, fué como la graciosa Lola inspiró al baron del Piélago la pasion que llegó á convertirla en su esposa. Pues otra pasion es la que le obliga ahora á arruinarse"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was called",
+     "kind": "called",
+     "holds": "for_now",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "la graciosa Lola",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "won the love of the baron",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "by dancing the jaleo",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "made her",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "that passion",
+     "object": "his wife",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "relation": "forces her",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "another passion",
+     "object": "to ruin herself",
+     "object_group": "OCC.PLAYER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la graciosa Lola",
+     "same_as": [
+      "PO-9c0078020143"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "bailando el jaleo, fué como la graciosa Lola inspiró al baron del Piélago la pasion",
+     "same_as": [
+      "PO-9c0078020143"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la pasion que llegó á convertirla en su esposa"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "otra pasion es la que le obliga ahora á arruinarse"
+    }
+   ]
+  },
+  {
+   "key": "hoy-soy-un-quinquillero-que-puede",
+   "work_passages": [
+    "WP-d68ac5ac7777",
+    "WP-0678849bf1b8",
+    "WP-8ba1187ace5b",
+    "WP-d507302bca61"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He says the word three times at the door of a ball.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      }
+     ],
+     "words": "No hay que asustarse. Soy el que ustedes se figuran en cuerpo y alma. Tomás, el tio Tomás el quinquillero"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      }
+     ],
+     "words": "¡El quinquillero de la calle del Cofre!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Usted es un... ¡já! ¡já! ¡un quinquillero!"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "Si, señora... pero tranquilícese usted... la fortuna se ha encargado de hacer de mí lo que se llama un personaje... hoy soy un quinquillero que puede gastar diez mil duros por dia"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      }
+     ],
+     "words": "¡No puede ser! Estará borracho"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "be afraid",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the guests",
+     "object": "of him"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "Tomás the quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the quinquillero of the calle del Cofre",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "has made of him",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "fortune",
+     "object": "what is called a personage",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "relation": "can spend",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "ten thousand duros a day",
+     "subject_group": "OCC.QUINCALLERO",
+     "norm": "can",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "puede gastar diez mil duros"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "drunk",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "drunk",
+       "word": "borracho"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "No hay que asustarse"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Tomás, el tio Tomás el quinquillero",
+     "same_as": [
+      "PO-c3ecf0f066a4"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "¡El quinquillero de la calle del Cofre!",
+     "same_as": [
+      "PO-677e1af7f29b"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Usted es un... ¡já! ¡já! ¡un quinquillero!",
+     "same_as": [
+      "PO-0176e4327fef"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Si, señora"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la fortuna se ha encargado de hacer de mí lo que se llama un personaje"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "un quinquillero que puede gastar diez mil duros por dia",
+     "same_as": [
+      "PO-614b2283b30d"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y5",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "¡No puede ser!",
+     "same_as": [
+      "PO-1e54fe8b981e"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y5",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Estará borracho",
+     "same_as": [
+      "PO-1e54fe8b981e"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "Estará",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c9",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "He keeps the name of the trade on purpose",
+     "why_en": "He says «hoy soy un quinquillero», and not that he was one",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c9",
+     "says_en": "A rich quinquillero cannot be",
+     "why_en": "The first explanation that comes to him is wine",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "querran-humillarme",
+   "work_passages": [
+    "WP-46651e1951cc",
+    "WP-77d3cceffe39",
+    "WP-d8c49f71f0da"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "They want to put him out, and he understands.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "Se burla de nosotros... Imposible que tenga"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      }
+     ],
+     "words": "yo creo que debemos hacerle comprender"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "Si, que su figura y su presencia"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Qué querrán hacerme? Humillarme?"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Voy á ver si los hago yo besarme los pies"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "mocks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the guests",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "can have",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "that money",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "relation": "make Tomás understand",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the guests",
+     "object": "something that he does not finish saying",
+     "norm": "must",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "suit",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the looks of Tomás",
+     "object": "that house",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "relation": "want to humiliate",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the guests",
+     "object": "Tomás",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s6",
+     "relation": "will make them",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "kiss his feet",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Se burla de nosotros",
+     "same_as": [
+      "PO-7e292f089766"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "Imposible que tenga",
+     "same_as": [
+      "PO-7e292f089766"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "debemos hacerle comprender"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Si"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "su figura y su presencia",
+     "same_as": [
+      "PO-46699dd89713"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "¿Qué querrán hacerme? Humillarme?",
+     "same_as": [
+      "PO-3e36091533f3"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y5",
+     "statement": "s6",
+     "stance": "leaves_open",
+     "words": "si los hago yo besarme los pies"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y4",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "He says it to himself."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c7",
+     "says_en": "He makes them bend down to the floor for his banknotes",
+     "why_en": "It happens in the lines that follow",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "what about his looks: the sentence is cut short",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "maneras-tan-millonarias",
+   "work_passages": [
+    "WP-a27c489aa15d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The same man, the same clothes, ten minutes later.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¡Ya me aplauden! Y hace un rato querian irse"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "López",
+       "id": "CH-11c4036df737"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      }
+     ],
+     "words": "¡Es un hombre de genio!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      },
+      {
+       "role": "addressee",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      }
+     ],
+     "words": "Y cómo ha mejorado de figura... Qué maneras tan"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      }
+     ],
+     "words": "Tan millonarias"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "applaud",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the guests",
+     "object": "Tomás",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "wanted",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the guests",
+     "object": "to leave"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a man of genius",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "genio"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "has improved",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "in looks",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "beautiful",
+       "word": "mejorado de figura"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the manners of Tomás",
+     "object": "those of a millionaire",
+     "object_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Ya me aplauden!"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hace un rato querian irse"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "¡Ya me aplauden! Y hace un rato querian irse"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "¡Es un hombre de genio!",
+     "same_as": [
+      "PO-fe504cb517c6"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "cómo ha mejorado de figura",
+     "same_as": [
+      "PO-266b5249848e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Tan millonarias",
+     "same_as": [
+      "PO-ce87507b0104"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "Money gives looks, manners and talent",
+     "why_en": "They found him ridiculous before the banknotes fell",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "cambiar-de-sastre",
+   "work_passages": [
+    "WP-9be3687d90db",
+    "WP-7cefda5f407a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What he still lacks.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "creo que para ser un hombre distinguido solo le falta á usted"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "¿Hablar mejor?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "No, cambiar de sastre",
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a man of distinction",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "needs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "to speak better",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "relation": "needs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "to change his tailor",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "para ser un hombre distinguido solo le falta á usted",
+     "same_as": [
+      "PO-6e378fcf513e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Hablar mejor?",
+     "same_as": [
+      "PO-6e378fcf513e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cambiar de sastre"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "No: it is the clothes.",
+     "answer": "y3",
+     "words": "No, cambiar de sastre"
+    }
+   ]
+  },
+  {
+   "key": "un-angel-que-bailaba-la-jota",
+   "work_passages": [
+    "WP-937c1d850e04"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "One says angel, the other does not let go of the dance.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      }
+     ],
+     "words": "qué bien dicen que bailaba la jota en el teatro del Balon de Cádiz"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Si... pero era un ángel"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      }
+     ],
+     "words": "Un ángel que bailaba la jota"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "danced",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "the jota in the theatre of the Balón",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "an angel",
+     "subject_group": "OCC.PLAYER",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "ángel"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "bailaba la jota en el teatro del Balon de Cádiz",
+     "same_as": [
+      "PO-827a3d1d4562"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Si"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "era un ángel",
+     "same_as": [
+      "PO-17bb76c38ae4"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Si... pero era un ángel",
+     "same_as": [
+      "PO-17bb76c38ae4"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "Un ángel que bailaba la jota",
+     "same_as": [
+      "PO-211a0c36cff8"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "dicen",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "An angel does not dance on a stage",
+     "why_en": "He repeats the two halves together to make them clash",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "lo-primero-que-debe-mirar-todo-marido",
+   "work_passages": [
+    "WP-4b5219ae7d4a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Whether a past counts.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Qué me importa su pasado?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      }
+     ],
+     "words": "es lo primero que debe mirar todo marido"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Una mujer que derrocha su fortuna... que representa la odiosa memoria del hombre"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      }
+     ],
+     "words": "Que la sacó de las tablas. Es una ingratitud y una locura"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "matters",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the past of the baroness",
+     "object": "to Ricardo",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "must look first",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "every husband",
+     "object": "at the past of his wife",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "squanders",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "the fortune of the dead man",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "relation": "took her",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the baron",
+     "object": "out of the theatre",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "ungrateful",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "¿Qué me importa su pasado?",
+     "same_as": [
+      "PO-40525abac7d7"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es lo primero que debe mirar todo marido",
+     "same_as": [
+      "PO-d53a33cc30b1"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Una mujer que derrocha su fortuna"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la sacó de las tablas",
+     "same_as": [
+      "PO-29f68c8f8a9e"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Es una ingratitud",
+     "same_as": [
+      "PO-29f68c8f8a9e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Que la sacó de las tablas. Es una ingratitud",
+     "same_as": [
+      "PO-29f68c8f8a9e"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He does not say what it matters to him, but what every husband must do.",
+     "words": "es lo primero que debe mirar todo marido"
+    }
+   ]
+  },
+  {
+   "key": "quien-se-atrevera-a-hablar",
+   "work_passages": [
+    "WP-436ebb772736"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Whether giving away a fortune washes a name.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Un rasgo que la rehabilita"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿quién habrá que se atreva á hablar de ella cuando despues de tanta abnegacion la mire casada conmigo?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      }
+     ],
+     "words": "Todo el que la haya conocido antes de casarse",
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "clears",
+     "kind": "becomes",
+     "holds": "lasting",
+     "subject": "her giving away the fortune",
+     "object": "the baroness",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "will dare",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "somebody",
+     "object": "to talk about her once she is married",
+     "object_group": "OCC.PLAYER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Un rasgo que la rehabilita",
+     "same_as": [
+      "PO-687cb7e236a3"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "quién habrá que se atreva á hablar de ella"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Todo el que la haya conocido antes de casarse",
+     "same_as": [
+      "PO-6a10c439710c"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Everybody who knew her before.",
+     "answer": "y3",
+     "words": "Todo el que la haya conocido antes de casarse"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The dancer has something to be cleared of",
+     "why_en": "Both men take it for granted",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "pobre-tomas-el-quinquillero",
+   "work_passages": [
+    "WP-6639a5e4decb",
+    "WP-6cd97ece9b9c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A laugh at a quinquillero who courts a baroness.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      }
+     ],
+     "words": "todos esos objetos, incluso tu corazon, te los devolveré dentro de una hora"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¡Loco de atar. Pobre Tomás el quinquillero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will give back",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the tokens and the heart of Ricardo",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "stark mad",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "relation": "deserves",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Tomás the quinquillero",
+     "object": "pity",
+     "subject_group": "OCC.QUINCALLERO",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "todos esos objetos, incluso tu corazon, te los devolveré dentro de una hora"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "¡Loco de atar",
+     "same_as": [
+      "PO-36473474d411"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Pobre Tomás el quinquillero",
+     "same_as": [
+      "PO-bf49a88851cd"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He pities him for aiming too high",
+     "why_en": "It is the trade that he names, and not the fortune",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "no-pueden-perdonarle-su-origen",
+   "work_passages": [
+    "WP-15b8c3d4a4a3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What the ladies come to her house for.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "no pueden perdonarla á usted su orígen... Sus amigas estan cansadas de verla á usted rica baronesa, y desean abonarse al teatro del Balon"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿Al teatro?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "Si, porque esperan volverla á ver repicando las castañuelas",
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "can forgive",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "her friends",
+     "object": "her origin",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "are tired",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "her friends",
+     "object": "of seeing her a rich baroness",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "want to subscribe",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "her friends",
+     "object": "to the theatre of the Balón"
+    },
+    {
+     "key": "s4",
+     "relation": "will be seen again",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "playing the castanets",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no pueden perdonarla á usted su orígen",
+     "same_as": [
+      "PO-4b258bf1c015"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Sus amigas estan cansadas de verla á usted rica baronesa"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "desean abonarse al teatro del Balon"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿Al teatro?"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Si"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "leaves_open",
+     "words": "esperan volverla á ver repicando las castañuelas",
+     "same_as": [
+      "PO-be9b6ef98a98"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Si, porque esperan volverla á ver repicando las castañuelas",
+     "same_as": [
+      "PO-be9b6ef98a98"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Yes: they hope to see her dance again.",
+     "answer": "y3",
+     "words": "Si, porque esperan volverla á ver repicando las castañuelas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "To have been on a stage is a fault that is never forgiven",
+     "why_en": "The word is «perdonar»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "una-jorobadita-con-cara-de-pecado-mortal",
+   "work_passages": [
+    "WP-6ff0934a2b8c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "To defend one woman he insults the body of another.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "Una jorobadita con cara de pecado mortal era la que llevaba la voz y las demas reian á carcajadas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "¡Ah! infame... La duquesa de Tovar... siempre me ha odiado de muerte"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the duchess of Tovar",
+     "subject_ids": [
+      "CH-6c2bcff971c6"
+     ],
+     "object": "a little hunchback",
+     "subject_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the duchess of Tovar",
+     "subject_ids": [
+      "CH-6c2bcff971c6"
+     ],
+     "object": "a face like mortal sin",
+     "subject_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "s3",
+     "relation": "led",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the duchess of Tovar",
+     "subject_ids": [
+      "CH-6c2bcff971c6"
+     ],
+     "object": "the talk against the baroness",
+     "subject_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the duchess of Tovar",
+     "subject_ids": [
+      "CH-6c2bcff971c6"
+     ],
+     "object": "infamous",
+     "subject_group": "HEA.DISABILITY",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "infame"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the duchess of Tovar",
+     "subject_ids": [
+      "CH-6c2bcff971c6"
+     ],
+     "object": "the baroness",
+     "subject_group": "HEA.DISABILITY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Una jorobadita",
+     "same_as": [
+      "PO-e142da319a36"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cara de pecado mortal",
+     "same_as": [
+      "PO-e142da319a36"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "era la que llevaba la voz"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "¡Ah! infame"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "siempre me ha odiado de muerte"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "One bodily trait is enough to know who it is",
+     "why_en": "She names the duchess at once",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "he-salido-del-fondo-de-la-pobreza",
+   "work_passages": [
+    "WP-b311dd6417c9",
+    "WP-b5393f2f9bac"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He takes the side of the dancer because he comes from below too.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "yo que odio tambien á esas señoronas porque he salido del fondo de la pobreza, me he propuesto que no se diviertan con usted"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "the great ladies",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "came",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "from the depths of poverty",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobreza"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "will keep them",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "from amusing themselves with her",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "odio tambien á esas señoronas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "he salido del fondo de la pobreza",
+     "same_as": [
+      "PO-a763e54a5454"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "me he propuesto que no se diviertan con usted"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "odio tambien á esas señoronas porque he salido del fondo de la pobreza",
+     "same_as": [
+      "PO-a763e54a5454"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "antes-moriria-que-comer-su-pan",
+   "work_passages": [
+    "WP-dc99c2ba2ce6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The words of a mother, brought by another.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "se quiere casar con una bailarina.»\nMatilde. Con una...\nTomás. «¡Oh! si tal hiciera, añadia la pobre madre, antes que recibir un pedazo de pan de sus manos me moriria en medio de las calles"
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La madre de Ricardo",
+       "id": "CH-0a5f0d0e008b"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "se quiere casar con una bailarina"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Con una"
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La madre de Ricardo",
+       "id": "CH-0a5f0d0e008b"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "si tal hiciera, añadia la pobre madre, antes que recibir un pedazo de pan de sus manos me moriria en medio de las calles"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "wants to marry",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ricardo Carvajal",
+     "subject_ids": [
+      "CH-da6519b322b2"
+     ],
+     "object": "a dancer",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "would die in the street",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the mother of Ricardo",
+     "subject_ids": [
+      "CH-0a5f0d0e008b"
+     ],
+     "object": "before taking bread from the hands of a dancer",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "marries",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ricardo Carvajal",
+     "subject_ids": [
+      "CH-da6519b322b2"
+     ],
+     "object": "her",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se quiere casar con una bailarina",
+     "same_as": [
+      "PO-84d8e0b4aab1"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "Con una"
+    },
+    {
+     "key": "c3",
+     "saying": "y4",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "antes que recibir un pedazo de pan de sus manos me moriria en medio de las calles",
+     "same_as": [
+      "PO-6b2aa38f6e47"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "si tal hiciera"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "si tal hiciera, añadia la pobre madre, antes que recibir un pedazo de pan de sus manos me moriria",
+     "same_as": [
+      "PO-6b2aa38f6e47"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The bread of a dancer is worse than hunger",
+     "why_en": "She would take the street before it",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "whether the mother said these words or Tomás makes them up to persuade her",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "una-bailarina-no-puede",
+   "work_passages": [
+    "WP-4084f1f9636d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "She finishes the sentence against herself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "por usted, que no tiene ya mas medio de defenderse que la riqueza, renuncie usted"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Si, si, una bailarina no puede"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "La sociedad no transige"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "any defence but wealth",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "give up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "the marriage",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "may do",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a dancer",
+     "object": "what a lady may",
+     "subject_group": "OCC.PLAYER",
+     "norm": "may"
+    },
+    {
+     "key": "s4",
+     "relation": "gives way",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "society",
+     "object": "in such a case"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3",
+     "from_denied": true,
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene ya mas medio de defenderse que la riqueza",
+     "same_as": [
+      "PO-3823fd4ab355"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "renuncie usted"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Si, si"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "una bailarina no puede",
+     "same_as": [
+      "PO-130aee100064"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "La sociedad no transige",
+     "same_as": [
+      "PO-80a2eb4915fe"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "La sociedad no transige",
+     "same_as": [
+      "PO-80a2eb4915fe"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "Nobody in particular forbids it, and so nobody can be asked for leave",
+     "why_en": "He says «la sociedad»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "what a dancer cannot do: the sentence is cut short",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "bajo-su-ruda-corteza",
+   "work_passages": [
+    "WP-1414c7c934dd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Praise that keeps the insult.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      },
+      {
+       "role": "addressee",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      }
+     ],
+     "words": "Tomás es un hombre que bajo su ruda corteza abriga un gran corazon y un alma que admiro"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "¿De veras?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a rough bark",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "ruda"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a great heart",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "gran corazon"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "admires",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "his soul",
+     "object_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "su ruda corteza",
+     "same_as": [
+      "PO-776e86399660"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "abriga un gran corazon",
+     "same_as": [
+      "PO-776e86399660"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "un alma que admiro",
+     "same_as": [
+      "PO-776e86399660"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿De veras?"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "She goes on, and does not answer him."
+    }
+   ]
+  },
+  {
+   "key": "debia-acabar-amando-a-un-quinquillero",
+   "work_passages": [
+    "WP-c6a1ada13293",
+    "WP-63ed4922e9ee"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two trades in one insult.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Carvajal",
+       "id": "CH-da6519b322b2"
+      },
+      {
+       "role": "addressee",
+       "who": "Matilde, baronesa del Piélago",
+       "id": "CH-848967f056a9"
+      }
+     ],
+     "words": "¡Quien empezó como tú debia acabar amando á un quinquillero!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "began",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "in a way that he does not name",
+     "subject_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "was bound to end",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Matilde",
+     "subject_ids": [
+      "CH-848967f056a9"
+     ],
+     "object": "loving a quinquillero",
+     "subject_group": "OCC.PLAYER",
+     "object_group": "OCC.QUINCALLERO",
+     "norm": "must"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Quien empezó como tú",
+     "same_as": [
+      "PO-292f4e27d72f"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "debia acabar amando á un quinquillero",
+     "same_as": [
+      "PO-5d41b883a9dc"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "¡Quien empezó como tú debia acabar amando á un quinquillero!",
+     "same_as": [
+      "PO-292f4e27d72f",
+      "PO-5d41b883a9dc"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "A dancer and a quinquillero belong together at the bottom",
+     "why_en": "One is the beginning and the other the end",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "ese-honrado-artesano",
+   "work_passages": [
+    "WP-1cf460f8d236",
+    "WP-6ad01a4db52d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The marchioness finds another name for him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      }
+     ],
+     "words": "ese hombre del pueblo, ese honrado artesano que te ha recogido y educado, cuando te veia crecer tan bella, tan inocente, se miraba en tí con la ternura de un padre; pero poco á poco sintió trasformarse su cariño"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a man of the people and an honest craftsman",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrado"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "took in and brought up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "Luisa",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "relation": "looked on Luisa",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "with the tenderness of a father",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "relation": "changed",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the affection of Tomás",
+     "object": "into love",
+     "object_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ese hombre del pueblo, ese honrado artesano",
+     "same_as": [
+      "PO-94eefe917dfe"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "te ha recogido y educado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se miraba en tí con la ternura de un padre"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "poco á poco sintió trasformarse su cariño"
+    }
+   ]
+  },
+  {
+   "key": "que-he-hecho-para-merecer",
+   "work_passages": [
+    "WP-256acc732663",
+    "WP-69be8052ea61"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The last words of the play.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "¿qué he hecho yo para merecer?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Ser un hombre honrado",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has done something",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "to deserve Luisa",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "an honest man",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrado"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s3",
+     "relation": "deserves",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "Luisa",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿qué he hecho yo para merecer?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Ser un hombre honrado",
+     "same_as": [
+      "PO-ab41bf4b334f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Ser un hombre honrado",
+     "same_as": [
+      "PO-ab41bf4b334f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Ser un hombre honrado",
+     "same_as": [
+      "PO-ab41bf4b334f"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "To be an honest man.",
+     "answer": "y2",
+     "words": "Ser un hombre honrado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The question of the dying woman gets its answer",
+     "why_en": "She asked «¿Usted es un hombre honrado?»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "la-viuda-que-mas-envidias-causa",
+   "work_passages": [
+    "WP-e47f4d6691aa"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "A compliment that is really a courtship.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      },
+      {
+       "role": "addressee",
+       "who": "Eugenia Pérez",
+       "id": "CH-fdefbc333e60"
+      }
+     ],
+     "words": "Que es usted la viuda que mas envidias causa á las solteras en diez leguas á la redonda"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Eugenia",
+     "subject_ids": [
+      "CH-fdefbc333e60"
+     ],
+     "object": "a widow"
+    },
+    {
+     "key": "s2",
+     "relation": "causes more envy than any other widow",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Eugenia",
+     "subject_ids": [
+      "CH-fdefbc333e60"
+     ],
+     "object": "among the unmarried women for ten leagues around",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "envidias"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es usted la viuda"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la viuda que mas envidias causa á las solteras en diez leguas á la redonda"
+    }
+   ]
+  },
+  {
+   "key": "un-hombre-que-vive-solo-en-una-choza",
+   "work_passages": [
+    "WP-e89a2c18168a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A suspicion built on where a man lives.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blas",
+       "id": "CH-d61852bf59de"
+      },
+      {
+       "role": "addressee",
+       "who": "Serapio",
+       "id": "CH-116a8a3f7567"
+      }
+     ],
+     "words": "Yo creo que todos los robos que se cometen en el camino real... un hombre que vive en medio del campo, solo... en una choza"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are committed",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "robberies",
+     "object": "on the highway"
+    },
+    {
+     "key": "s2",
+     "relation": "lives",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Felipe el Zurdo",
+     "subject_ids": [
+      "CH-d85976964f07"
+     ],
+     "object": "alone in a hut in the middle of the fields"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los robos que se cometen en el camino real"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un hombre que vive en medio del campo, solo... en una choza"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "To live alone in a hut is enough to be taken for the robber",
+     "why_en": "He never finishes the sentence, and puts the hut in place of the proof",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "who commits them: the sentence is cut short",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "el-depositario-del-dote",
+   "work_passages": [
+    "WP-965a9fa76bdf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A mother tells the nurse where the money is.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      },
+      {
+       "role": "addressee",
+       "who": "Eugenia Pérez",
+       "id": "CH-fdefbc333e60"
+      }
+     ],
+     "words": "Ese hombre es el depositario del futuro dote de mi Luisa, á quien le será entregado al cumplirse ese plazo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Pedro de Hinestrosa",
+     "subject_ids": [
+      "CH-b4a8b5bf2294"
+     ],
+     "object": "the future dowry of Luisa"
+    },
+    {
+     "key": "s2",
+     "relation": "will be handed",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "the dowry",
+     "object": "to Luisa when the term is over"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ese hombre es el depositario del futuro dote de mi Luisa"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "á quien le será entregado al cumplirse ese plazo"
+    }
+   ]
+  },
+  {
+   "key": "es-que-sospechan",
+   "work_passages": [
+    "WP-13f0978c2baf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The pedlar beside the wounded woman, with a child in his arms.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "los aldeanos",
+       "id": "CH-438ea9d81872"
+      }
+     ],
+     "words": "¿Por qué miran ustedes de ese modo? Es que sospechan"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "look",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the villagers",
+     "object": "at Tomás in a certain way",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "suspect",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the villagers",
+     "object": "Tomás",
+     "object_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¿Por qué miran ustedes de ese modo?",
+     "same_as": [
+      "PO-1cd85e6b220b"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Es que sospechan",
+     "same_as": [
+      "PO-1cd85e6b220b"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "Es que",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "In the play Serapio answers: as long as Eugenia does not speak."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The stranger with the basket is the first to be suspected",
+     "why_en": "They find him there, and look at him before they ask",
+     "sure": 1
+    }
+   ]
+  },
+  {
+   "key": "mi-taller-y-mi-tienda",
+   "work_passages": [
+    "WP-e7fbca0fa17c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What he would lose with the shop.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro de Hinestrosa",
+       "id": "CH-b4a8b5bf2294"
+      }
+     ],
+     "words": "¿Y dónde pongo yo mi taller de encuadernacion y mi\ntienda de quincalla?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a bindery and a shop of small metalware",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "there",
+     "object": "another place for them"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "mi taller de encuadernacion y mi\ntienda de quincalla",
+     "same_as": [
+      "PO-36e7db2642bf"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "¿Y dónde pongo yo mi taller de encuadernacion"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "In the play Pedro answers that he need not work: the rent will be enough."
+    }
+   ]
+  },
+  {
+   "key": "senora-marquesa",
+   "work_passages": [
+    "WP-19ac13687e49"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "He greets the lady of the house by her title.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      }
+     ],
+     "words": "¡Ah! señora marquesa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "Magdalena de Ponzoa",
+     "subject_ids": [
+      "CH-54bbb18f4c3d"
+     ],
+     "object": "señora marquesa",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "marquesa"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "señora marquesa"
+    }
+   ]
+  },
+  {
+   "key": "hombre-de-bien",
+   "work_passages": [
+    "WP-19e9b7b3262c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "She grants him one thing before asking him to go.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Magdalena de Ponzoa",
+       "id": "CH-54bbb18f4c3d"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Sé que es usted un hombre de bien, y no quiero perjudicarle"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a man of good character",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "hombre de bien"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Magdalena de Ponzoa",
+     "subject_ids": [
+      "CH-54bbb18f4c3d"
+     ],
+     "object": "to harm Tomás",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es usted un hombre de bien",
+     "same_as": [
+      "PO-d0fec7a7a3ee"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no quiero perjudicarle"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Sé que es usted un hombre de bien, y no quiero perjudicarle",
+     "same_as": [
+      "PO-d0fec7a7a3ee"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "el-quinquillero-esta-fuera",
+   "work_passages": [
+    "WP-2bf9b0d1be98"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The trade in place of the name.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-a855e86e1fed"
+      }
+     ],
+     "words": "El quinquillero está fuera; le he visto salir"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "out",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Count of la Oliva",
+     "subject_ids": [
+      "CH-88692a47b604"
+     ],
+     "object": "Tomás go out",
+     "object_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El quinquillero está fuera",
+     "same_as": [
+      "PO-b4a005980f23"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le he visto salir",
+     "same_as": [
+      "PO-b4a005980f23"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Nobody will come to help her",
+     "why_en": "She has just said that she will call her father",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "senor-quinquillero",
+   "work_passages": [
+    "WP-c523cfba5205"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A title and a trade put together.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "el Conde de la Oliva",
+       "id": "CH-88692a47b604"
+      },
+      {
+       "role": "addressee",
+       "who": "Tomás el quinquillero",
+       "id": "CH-d9d27b25e3a2"
+      }
+     ],
+     "words": "Señor quinquillero, si á usted le parece"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "señor quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Señor quinquillero",
+     "same_as": [
+      "PO-52c9bf47f3f9"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "«Señor» in front of the trade is a joke",
+     "why_en": "He has just praised him as a millionaire",
+     "sure": 1
+    }
+   ]
+  },
+  {
+   "key": "cesta-de-quincalla",
+   "work_passages": [
+    "WP-7963a1aec991"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The stage direction shows him with his goods.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      },
+      {
+       "role": "composer",
+       "who": "Manuel Ortiz de Pinedo"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the play, which has no narrator"
+      }
+     ],
+     "words": "Trae al brazo una\ngran cesta de quincalla y encajes"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "carries",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tomás",
+     "subject_ids": [
+      "CH-d9d27b25e3a2"
+     ],
+     "object": "a large basket of small metalware and lace",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Trae al brazo una\ngran cesta de quincalla y encajes",
+     "same_as": [
+      "PO-6e6dac5b8823"
+     ]
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "the play, which has no narrator",
+   "name_es": "La obra, que no tiene narrador",
+   "name_en": "The play, which has no narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Serapio",
+   "name_es": "Serapio",
+   "name_en": "Serapio",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Blas",
+   "name_es": "Blas",
+   "name_en": "Blas",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "the people whom Tomás imagines",
+   "name_es": "La gente que Tomás imagina",
+   "name_en": "The people whom Tomás imagines",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "El jorobado",
+   "name_es": "El jorobado",
+   "name_en": "The hunchback",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Ramirez",
+   "name_es": "Ramirez",
+   "name_en": "Ramírez",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Pedro de Hinestrosa",
+   "name_es": "Pedro de Hinestrosa",
+   "name_en": "Pedro de Hinestrosa",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Felipe, «el Zurdo»",
+   "name_es": "Felipe, «el Zurdo»",
+   "name_en": "Felipe el Zurdo",
+   "stands": "other"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "La madre de Ricardo",
+   "name_es": "La madre de Ricardo",
+   "name_en": "The mother of Ricardo",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Serapio",
+   "id": "CH-116a8a3f7567",
+   "how": "is"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Blas",
+   "id": "CH-d61852bf59de",
+   "how": "is"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "El jorobado",
+   "id": "CH-d23f497d95a0",
+   "how": "is"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Ramirez",
+   "id": "CH-4e014d728f2f",
+   "how": "is"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Pedro de Hinestrosa",
+   "id": "CH-b4a8b5bf2294",
+   "how": "is"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Felipe, «el Zurdo»",
+   "id": "CH-d85976964f07",
+   "how": "is"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "La madre de Ricardo",
+   "id": "CH-0a5f0d0e008b",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-b4a8b5bf2294",
+   "rank": "not_stated",
+   "living": "trade"
+  },
+  {
+   "character": "CH-d23f497d95a0",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "character": "CH-6c2bcff971c6",
+   "rank": "noble",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-116a8a3f7567",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-d61852bf59de",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-4e014d728f2f",
+   "rank": "not_stated",
+   "living": "trade"
+  },
+  {
+   "character": "CH-0a5f0d0e008b",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "the play, which has no narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "the people whom Tomás imagines",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-b4a8b5bf2294",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He serves Tomás and finds him better once he is rich. The play takes no side."
+  },
+  {
+   "record": "CH-d23f497d95a0",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "badly",
+   "why_en": "The play brings him in only so that his hump can be laughed at."
+  },
+  {
+   "record": "CH-6c2bcff971c6",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-116a8a3f7567",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A minor part. The play takes no side."
+  },
+  {
+   "record": "CH-d61852bf59de",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-4e014d728f2f",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-0a5f0d0e008b",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A minor part. The play takes no side."
+  },
+  {
+   "record": "PO-b4f6dce194db",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b4f6dce194db",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-6d06b9571b7f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6d06b9571b7f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He is proud of the jacket and will not give it up."
+  },
+  {
+   "record": "PO-e7f740cbc6e2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e7f740cbc6e2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "He reminds him of the title that people will never give him."
+  },
+  {
+   "record": "PO-0a09a25fbe08",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-0a09a25fbe08",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-1c4d2c8b4f81",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1c4d2c8b4f81",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-fc9cfc388d0e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-fc9cfc388d0e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e1942d45e924",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e1942d45e924",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-728b3bd26681",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-728b3bd26681",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c64b94c867aa",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c64b94c867aa",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-23df77a0d46c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-23df77a0d46c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d2be9c0031cc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-d2be9c0031cc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9c0078020143",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-9c0078020143",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "The Count tells it to laugh at where the baroness comes from."
+  },
+  {
+   "record": "PO-677e1af7f29b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-677e1af7f29b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1e54fe8b981e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-1e54fe8b981e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7e292f089766",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-7e292f089766",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-fe504cb517c6",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-fe504cb517c6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-266b5249848e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-266b5249848e",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ce87507b0104",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ce87507b0104",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "The praise is a joke: the manners are only the money."
+  },
+  {
+   "record": "PO-827a3d1d4562",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-827a3d1d4562",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-17bb76c38ae4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-17bb76c38ae4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-211a0c36cff8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-211a0c36cff8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-40525abac7d7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-40525abac7d7",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He says that her past does not count against her."
+  },
+  {
+   "record": "PO-d53a33cc30b1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-d53a33cc30b1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-29f68c8f8a9e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-29f68c8f8a9e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-687cb7e236a3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-687cb7e236a3",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "good",
+   "settled": "mixed",
+   "why_en": "It clears her, and grants that there was something to clear."
+  },
+  {
+   "record": "PO-6a10c439710c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6a10c439710c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-36473474d411",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-36473474d411",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4b258bf1c015",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-4b258bf1c015",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-be9b6ef98a98",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-be9b6ef98a98",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-e142da319a36",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e142da319a36",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-84d8e0b4aab1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-84d8e0b4aab1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6b2aa38f6e47",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-6b2aa38f6e47",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-130aee100064",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-130aee100064",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "She repeats about herself what the others think."
+  },
+  {
+   "record": "PO-80a2eb4915fe",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-80a2eb4915fe",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "He tells what society does, and does not say that it is right."
+  },
+  {
+   "record": "PO-3823fd4ab355",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-3823fd4ab355",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-776e86399660",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-776e86399660",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-292f4e27d72f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-292f4e27d72f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6863cba47405",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6863cba47405",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-84aba28f14b5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He makes other people say it."
+  },
+  {
+   "record": "SC-84aba28f14b5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-882a356c2879",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-882a356c2879",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-df1b5d9a570e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-df1b5d9a570e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-b382566975d6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-b382566975d6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-9a774984c7ec",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-9a774984c7ec",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6ff890e03007",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6ff890e03007",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-0e185c32dadc",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-0e185c32dadc",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-19f7e230ba97",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-19f7e230ba97",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-23b70e841b26",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-23b70e841b26",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-b23e74985f1d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-b23e74985f1d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-61f752f12df8",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-61f752f12df8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-21c93f8a9a15",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-21c93f8a9a15",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-d1a5b154209f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-d1a5b154209f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a4dea0b0784a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-a4dea0b0784a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-316dabbd059d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-316dabbd059d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-fe993e2504f7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-fe993e2504f7",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-373b119659e0",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-373b119659e0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-15e9c380f83d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-15e9c380f83d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9a9e225228d1",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-9a9e225228d1",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-1365fd6d01f9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-1365fd6d01f9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "It is granted only to praise his heart."
+  },
+  {
+   "record": "SC-8b68f0b79214",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-8b68f0b79214",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-42a2a632ed33",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-42a2a632ed33",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-0c877cad99ac",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-0c877cad99ac",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c544bbf9ebcc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-c544bbf9ebcc",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  }
+ ],
+ "placed": [],
+ "trait_ideas": [
+  {
+   "record": "PO-0a09a25fbe08",
+   "words": "por medio del trabajo",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-c64b94c867aa",
+   "words": "no busco mas que trabajo",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-1e54fe8b981e",
+   "words": "borracho",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-fe504cb517c6",
+   "words": "hombre de genio",
+   "idea": "clever"
+  },
+  {
+   "record": "PO-266b5249848e",
+   "words": "mejorado de figura",
+   "idea": "beautiful"
+  },
+  {
+   "record": "PO-ce87507b0104",
+   "words": "millonarias",
+   "idea": "rich"
+  },
+  {
+   "record": "PO-776e86399660",
+   "words": "ruda corteza",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-776e86399660",
+   "words": "un gran corazon",
+   "idea": "good"
+  },
+  {
+   "record": "PO-17bb76c38ae4",
+   "words": "un ángel",
+   "idea": "good"
+  }
+ ]
+}
