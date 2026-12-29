@@ -836,6 +836,16 @@
 {"vocabulary": "outcome", "code": "suspended", "label_en": "suspended", "label_es": "suspendido"}
 {"vocabulary": "outcome", "code": "warned", "label_en": "warned", "label_es": "apercibido"}
 {"vocabulary": "outcome", "code": "won_as_defendant", "label_en": "won as defendant", "label_es": "gana como demandado"}
+{"vocabulary": "page_counts", "code": "entry", "label_en": "entry", "label_es": "ficha", "definition_en": "No page: the entry of the catalogue"}
+{"vocabulary": "page_counts", "code": "file", "label_en": "file", "label_es": "del archivo", "definition_en": "The order of the page inside the file that we link to, counting from 1. The number printed on the paper is another"}
+{"vocabulary": "page_counts", "code": "image", "label_en": "image", "label_es": "imagen", "definition_en": "An image of the archive"}
+{"vocabulary": "page_counts", "code": "issue", "label_en": "issue", "label_es": "del número", "definition_en": "The order of the page inside that issue of the newspaper, which may be longer than the file"}
+{"vocabulary": "page_counts", "code": "leaf", "label_en": "leaf", "label_es": "folio", "definition_en": "A leaf of the document"}
+{"vocabulary": "page_counts", "code": "other", "label_en": "other", "label_es": "otra cosa", "definition_en": "Something else: a number of a list, a chapter, words that are no number"}
+{"vocabulary": "page_counts", "code": "page", "label_en": "page", "label_es": "página", "definition_en": "A page, and nobody said whether it is the printed number or the order in the file"}
+{"vocabulary": "page_counts", "code": "printed", "label_en": "printed", "label_es": "impresa", "definition_en": "The number printed on the paper"}
+{"vocabulary": "page_how", "code": "file_name", "label_en": "file name", "label_es": "por el nombre del archivo", "definition_en": "The name of the file gives the printed pages that it holds, and the number fits only as one of the two. We did not open the file to see it"}
+{"vocabulary": "page_how", "code": "words", "label_en": "words", "label_es": "lo dice la página", "definition_en": "The page says so: \"p. 12 del PDF\", \"img 3\""}
 {"vocabulary": "pass_answer", "code": "filled", "label_en": "filled", "label_es": "rellenado", "definition_en": "The text says something about this, and it was entered"}
 {"vocabulary": "pass_answer", "code": "not_asked", "label_en": "not asked", "label_es": "sin preguntar", "definition_en": "Only in the view v_reading_pass: nobody has answered for this text. The question may be newer than the reading"}
 {"vocabulary": "pass_answer", "code": "not_done", "label_en": "not done", "label_es": "sin hacer", "definition_en": "Somebody read the text and did not look for this. why_en says why"}
@@ -1765,6 +1775,8 @@
 {"vocabulary": "transcription_rule", "code": "not_stated", "label_en": "not stated", "label_es": "no consta", "definition_en": "The reader did not say how the words were copied"}
 {"vocabulary": "transcription_rule", "code": "ocr_corrected", "label_en": "ocr corrected", "label_es": "OCR corregido"}
 {"vocabulary": "transcription_rule", "code": "ocr_raw", "label_en": "ocr raw", "label_es": "OCR sin corregir"}
+{"vocabulary": "translation_kind", "code": "ours", "label_en": "ours", "label_es": "nuestro", "definition_en": "A text that we wrote, in Spanish"}
+{"vocabulary": "translation_kind", "code": "quotation", "label_en": "quotation", "label_es": "cita", "definition_en": "Words of a document or of a work, in the language in which they stand there"}
 {"vocabulary": "undermined", "code": "event_refuted", "label_en": "event refuted", "label_es": "evento refutado", "definition_en": "The event it belongs to has been refuted"}
 {"vocabulary": "undermined", "code": "joined_since", "label_en": "joined since", "label_es": "unidos después", "definition_en": "It was a doubt whether two records are one. They have been joined since, so there is no doubt left to count"}
 {"vocabulary": "undermined", "code": "rests_on_refuted", "label_en": "rests on refuted", "label_es": "se apoya en algo refutado", "definition_en": "It cites a claim that has since been corrected, refuted or withdrawn"}
