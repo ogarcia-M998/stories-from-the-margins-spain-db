@@ -70,13 +70,7 @@
      "kind": "like",
      "holds": "for_now",
      "object": "decently",
-     "subject_group": "COM.GITANO",
-     "ideas": [
-      {
-       "idea": "honest",
-       "word": "decentemente"
-      }
-     ]
+     "subject_group": "COM.GITANO"
     },
     {
      "key": "s3",
@@ -1766,6 +1760,19 @@
      "words": "á fin de que comparezca dentro del término y al objeto indicados"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-gaceta-26-045e",
+   "record": "dichos-gaceta-26-045e",
+   "field": "statements.s2.ideas",
+   "before": "honest:decentemente",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. «Decentemente» habla de la ropa, no de la conducta.",
+   "on": "2026-12-29"
   }
  ]
 }

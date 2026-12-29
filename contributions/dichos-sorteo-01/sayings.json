@@ -8054,13 +8054,7 @@
      "relation": "is",
      "kind": "like",
      "holds": "not_said",
-     "object": "well done",
-     "ideas": [
-      {
-       "idea": "good",
-       "word": "bien"
-      }
-     ]
+     "object": "well done"
     },
     {
      "key": "s3",
@@ -14804,6 +14798,19 @@
      "words": "no les oculten en sus casas, encubran, ni den ayuda para ello"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "lot-103",
+   "record": "lot-103",
+   "field": "statements.s2.ideas",
+   "before": "good:bien",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Las palabras alaban lo que se hace con esas personas, no a las personas. Lo que parece bien es lo hecho en la busca.",
+   "on": "2026-12-29"
   }
  ]
 }

@@ -948,7 +948,7 @@
      "subject_group": "COM.VAQUEIRO",
      "ideas": [
       {
-       "idea": "outsider",
+       "idea": "apart",
        "word": "sin entrar en poblado"
       }
      ]
@@ -5743,7 +5743,7 @@
      "saying": "y6",
      "statement": "s32",
      "stance": "denies",
-     "words": "hera solamente personal, pues se fundava en posiçion, uso",
+     "words": "no hera solamente personal, pues se fundava en posiçion, uso",
      "same_as": [
       "AG-81b9f398f58b"
      ]
@@ -5778,6 +5778,30 @@
      "why_en": "\"perpetuo silençio\""
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "stance",
+   "text": "dichos-pleitos-13-474h",
+   "record": "c32",
+   "field": "words",
+   "before": "hera solamente personal, pues se fundava en posiçion, uso",
+   "after": "no hera solamente personal, pues se fundava en posiçion, uso",
+   "cause": "entry",
+   "reason_es": "Las palabras copiadas empezaban después de «no», y así parecían afirmar lo que el texto niega. Ahora incluyen la negación.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-pleitos-13-474b",
+   "record": "dichos-pleitos-13-474b",
+   "field": "statements.s38.ideas",
+   "before": "outsider:sin entrar en poblado",
+   "after": "apart:sin entrar en poblado",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Dice que no tienen casa y que viven en el campo sin entrar en poblado, no que vengan de fuera.",
+   "on": "2026-12-29"
   }
  ]
 }

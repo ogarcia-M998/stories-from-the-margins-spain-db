@@ -5462,7 +5462,7 @@
      "object_group": "HEA.MADNESS",
      "ideas": [
       {
-       "idea": "dull",
+       "idea": "ill",
        "word": "caresçer de sentido natural"
       }
      ]
@@ -5814,12 +5814,14 @@
      "object": "of sound mind",
      "ideas": [
       {
-       "idea": "clever",
-       "word": "buen seso"
+       "idea": "ill",
+       "word": "buen seso",
+       "against": true
       },
       {
-       "idea": "clever",
-       "word": "cuerdo"
+       "idea": "ill",
+       "word": "cuerdo",
+       "against": true
       }
      ]
     },
@@ -5846,7 +5848,7 @@
        "against": false
       },
       {
-       "idea": "dull",
+       "idea": "ill",
        "word": "mal seso",
        "against": false
       }
@@ -7586,6 +7588,52 @@
    "sex": "group",
    "rank": "not_stated",
    "living": "office"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "nigroponte-alegato-de-locura-1487",
+   "record": "nigroponte-alegato-de-locura-1487",
+   "field": "statements.s1.ideas",
+   "before": "dull:caresçer de sentido natural",
+   "after": "ill:caresçer de sentido natural",
+   "cause": "wrong_inference",
+   "reason_es": "Dice que tiene el juicio o la cabeza enfermos. No dice que sea necio o lento.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "nigroponte-testigos-de-la-carcel-1487",
+   "record": "nigroponte-testigos-de-la-carcel-1487",
+   "field": "statements.s2.ideas",
+   "before": "dull:mal seso",
+   "after": "ill:mal seso",
+   "cause": "wrong_inference",
+   "reason_es": "Dice que tiene el juicio o la cabeza enfermos. No dice que sea necio o lento.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "nigroponte-testigos-de-la-carcel-1487",
+   "record": "nigroponte-testigos-de-la-carcel-1487",
+   "field": "statements.s1.ideas",
+   "before": "clever:buen seso",
+   "after": "ill:buen seso (against)",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. «Buen seso» o «cuerdo» quiere decir aquí que no está loco, que es lo que se discute en el proceso. No dice que sea agudo o astuto.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "nigroponte-testigos-de-la-carcel-1487",
+   "record": "nigroponte-testigos-de-la-carcel-1487",
+   "field": "statements.s1.ideas",
+   "before": "clever:cuerdo",
+   "after": "ill:cuerdo (against)",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. «Buen seso» o «cuerdo» quiere decir aquí que no está loco, que es lo que se discute en el proceso. No dice que sea agudo o astuto.",
+   "on": "2026-12-29"
   }
  ]
 }

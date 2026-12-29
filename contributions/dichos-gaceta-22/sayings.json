@@ -2255,7 +2255,7 @@
      "subject_group": "REL.JEW",
      "ideas": [
       {
-       "idea": "clever",
+       "idea": "able",
        "word": "Profesor"
       }
      ]
@@ -4665,7 +4665,7 @@
      "subject_group": "HEA.DISABILITY",
      "ideas": [
       {
-       "idea": "clever",
+       "idea": "able",
        "word": "profesor"
       }
      ]
@@ -7370,6 +7370,30 @@
      "words": "por ver si se puede conseguir la captura del Mariano López"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-gaceta-22-1532",
+   "record": "dichos-gaceta-22-1532",
+   "field": "statements.s1.ideas",
+   "before": "clever:profesor",
+   "after": "able:profesor",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Es profesor de piano: dice una capacidad, no agudeza.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-gaceta-22-1485",
+   "record": "dichos-gaceta-22-1485",
+   "field": "statements.s1.ideas",
+   "before": "clever:Profesor",
+   "after": "able:Profesor",
+   "cause": "wrong_inference",
+   "reason_es": "Se le nombra profesor: dice una capacidad, no agudeza.",
+   "on": "2026-12-29"
   }
  ]
 }
