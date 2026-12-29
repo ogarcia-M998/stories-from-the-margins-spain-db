@@ -49,7 +49,7 @@ erDiagram
     text text
     text words_by
     text words_by_basis
-    text report_hash
+    text edition_id FK
   }
   passage_links {
     text passage_id FK
@@ -296,6 +296,7 @@ erDiagram
   batches ||--o{ rules_invoked : "batch"
   sources ||--o{ passages : "source_id"
   sources |o--o{ passages : "read_in_source_id"
+  work_editions |o--o{ passages : "edition_id"
   passages ||--o{ passage_locations : "passage_id"
   passages ||--o{ passage_checks : "passage_id"
   passages |o--o{ passage_checks : "second_passage_id"
@@ -355,12 +356,12 @@ erDiagram
   sources ||--o{ arguments : "source_id"
   arguments ||--o{ argument_links : "from_id"
   arguments ||--o{ argument_links : "to_id"
-  work_editions ||--o{ work_passages : "edition_id"
+  sources ||--o{ work_editions : "source_id"
   persons |o--o{ characters : "real_person_id"
   places |o--o{ episodes : "place_id"
-  work_passages ||--o{ portrayals : "passage_id"
+  passages ||--o{ portrayals : "passage_id"
   characters |o--o{ portrayals : "speaker_id"
-  sources |o--o{ saying_texts : "source_id"
+  sources ||--o{ saying_texts : "source_id"
   work_editions |o--o{ saying_texts : "edition_id"
   saying_texts ||--o{ sayings : "text_id"
   sayings |o--o{ sayings : "inside_id"

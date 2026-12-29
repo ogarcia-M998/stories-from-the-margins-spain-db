@@ -26,7 +26,7 @@ def published():
     known={r[0] for r in find.q('SELECT id FROM sources')}|{r[0] for r in find.q('SELECT id FROM works')}
     home={r[0]:r[1] for r in find.q('SELECT id,source_id FROM passages')}; of_edition={r[0]:r[1] for r in find.q('SELECT id,work_id FROM work_editions')}; home.update({r[0]:of_edition.get(r[1]) for r in find.q('SELECT id,edition_id FROM work_passages')})
     rec={r[0]:r[1] for r in find.q('SELECT id,source_id FROM claims')}; rec.update({r[0]:r[1] for r in find.q('SELECT a.id,t.source_id FROM arguments a JOIN argument_texts t ON t.id=a.text_id')}); rec.update({r[0]:r[1] for r in find.q('SELECT id,work_id FROM portrayals')}); rec.update({r[0]:r[1] for r in find.q('SELECT id,work_id FROM characters')})
-    rec.update({r[0]:r[1] for r in find.q('SELECT a.id,COALESCE(t.source_id,e.work_id) FROM stances a JOIN saying_texts t ON t.id=a.text_id LEFT JOIN work_editions e ON e.id=t.edition_id')})
+    rec.update({r[0]:r[1] for r in find.q('SELECT a.id,COALESCE(e.work_id,t.source_id) FROM stances a JOIN saying_texts t ON t.id=a.text_id LEFT JOIN work_editions e ON e.id=t.edition_id')})
     apart=set()
     for r in find.q('SELECT passage_ids,work_passage_ids FROM saying_texts'): apart|={i for c in r if c for i in json.loads(c)}
     out={r[0] for r in find.q('SELECT passage_id FROM passages_left_out')} if find.q("SELECT 1 FROM sqlite_master WHERE name='passages_left_out'") else set()

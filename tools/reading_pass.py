@@ -10,7 +10,7 @@ A second-reader section may wait: it needs somebody who has not seen the first j
 import glob,json,os,re
 # code | for | question | in Spanish | tables | how it is seen | second
 SECTIONS=[dict(zip(('code','of','en','es','tables','seen','second'),[x.strip() for x in l.split('|')]+[''])) for l in '''
-words | both | What does the text say, word for word? What was read, and what was not? | ¿Qué dice el texto, palabra por palabra? ¿Qué se leyó y qué no? | sources readings passages passage_locations passage_links work_editions work_passages | b:passages b:readings W:passages
+words | both | What does the text say, word for word? What was read, and what was not? | ¿Qué dice el texto, palabra por palabra? ¿Qué se leyó y qué no? | sources readings passages passage_locations passage_links work_editions | b:passages b:readings W:passages
 paper | document | Who wrote the paper, asked for it, published it or keeps it? | ¿Quién escribió el papel, lo pidió, lo publicó o lo guarda? | source_makers | b:source_makers
 about_paper | document | Does anybody say that the paper is a copy, forged or misdated? Which documents does it cite or rest on? | ¿Dice alguien que el papel es copia, falso o de otra fecha? ¿Qué documentos cita o en cuáles se apoya? | source_remarks primary_sources | b:source_remarks b:primary_sources
 people | document | Who is named or described, also as witness, clerk, neighbour or child, and under which names? | ¿Quién aparece, con nombre o descrito, también testigos, escribanos, vecinos o niños, y con qué nombres? | persons names records entities collectives | c:* c:member_of,part_of

@@ -2,7 +2,7 @@
 
 *[En español](WORKS.es.md)*
 
-A novel, a play or a song can speak of gitanos, Jews or chuetas, invent some of them, and tell what is done to them. This page explains how the database keeps those works, their characters and their words, on a level of their own.
+A novel, a play or a song can speak of gitanos, Jews or chuetas, invent some of them, and tell what is done to them. The book is a document of the database like any other. Its characters and scenes are not people or events, and this page explains how they are kept, on a level of their own.
 
 *Óscar, the owner of the project, asked for this on 26 December 2026. The first file is [literatura-gitanos-judios-chuetas-01](../contributions/literatura-gitanos-judios-chuetas-01/report.md).*
 
@@ -49,7 +49,9 @@ It is the setting of the words. It is not the trade of the speaker, nor the kind
 
 The copy that was opened: place, printer, year, link, and how a page is found among the images. `edition_kind` is `first`, `later`, `collected`, `facsimile`, `modern` or `unknown`. A passage gives the `page`, the `image` and the `text`. `read_from` is `image` or `ocr`, and `ocr` means that nobody has yet looked at the image. For an edition known only by its text, `image` is 0.
 
-In the public tables they are `work_editions` and `work_passages`. They are not `sources`, so they do not add to the number of documents.
+The program makes a document from each edition, by its link: a row of `sources`, with `type` taken from `form` and `role` = `literature`. The passages go into `passages`, with all the others. So a book counts once, also when several works are read in it, and a work read in two books is one work in two documents. You do nothing for this: hand in the works as this page says. In the public tables the edition is `work_editions`, with `source_id` for its book, and `work_passages` is a view.
+
+**A book can also be the source of facts**, such as the notes of whoever collected the songs. Then name it in the `sources` of a batch, with the same link, and copy those words there as `passages`. If the work presents itself as invented, no statement may rest on its words, and the build stops. If it is `presented_as_true` or `mixed`, a reader may join a statement to one of its passages (`WP-…`) with a `link` that gives the reason.
 
 ### `characters`
 
@@ -109,7 +111,7 @@ Each entry has `basis` (a code of `grounds`), `words` (exact, inside `words` of 
 
 ## In the database
 
-From release 6.0.55 each file fills six tables: `works`, `work_editions`, `work_passages`, `characters`, `episodes` and `portrayals`. The fields have the names of this page, with these differences: a key becomes an identifier (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), a list of keys becomes a list of identifiers (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), and `order` is `story_order`. `leads` stays in the file. If a character has `real_person_id`, nothing changes in the record of that person.
+Each file fills `works`, `work_editions`, `characters`, `episodes` and `portrayals`, and puts its books in `sources` and its words in `passages` and `passage_locations`. The fields have the names of this page, with these differences: a key becomes an identifier (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), a list of keys becomes a list of identifiers (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), and `order` is `story_order`. `leads` stays in the file. If a character has `real_person_id`, nothing changes in the record of that person.
 
 ## How to add a file
 

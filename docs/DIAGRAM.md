@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 103 tables, 1303 fields and 313 joins. 92 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 102 tables, 1300 fields and 312 joins. 91 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -27,11 +27,12 @@ flowchart TB
   groups["<b>Names of groups, and the reasons given for them</b><br/>7 tables"]
   sayings["<b>Who says what, and whether they affirm it</b><br/>19 tables"]
   arguments["<b>Arguments</b><br/>4 tables"]
-  works["<b>Literary works, apart from real people</b><br/>6 tables"]
+  works["<b>Literary works, with characters and scenes that are nobody real</b><br/>5 tables"]
   codes["<b>Codes, translations and data of the release</b><br/>3 tables"]
   sources -->|4| claims
   sources -->|3| events
   sources -->|1| groups
+  sources -->|1| works
   claims -->|11| people
   claims -->|2| places
   claims -->|4| sources
@@ -61,8 +62,8 @@ flowchart TB
   groups -->|5| arguments
   groups -->|6| sources
   groups -->|1| works
-  sayings -->|6| sources
-  sayings -->|16| works
+  sayings -->|7| sources
+  sayings -->|13| works
   sayings -->|5| people
   sayings -->|5| groups
   sayings -->|3| claims
@@ -72,6 +73,7 @@ flowchart TB
   arguments -->|1| people
   arguments -->|1| places
   works -->|3| groups
+  works -->|3| sources
   works -->|1| people
   works -->|1| places
   style sources fill:#2f6f8f,color:#fff,stroke:#2f6f8f
@@ -115,6 +117,7 @@ erDiagram
   sources ||--o{ page_numbers : "source_id"
   sources ||--o{ passages : "source_id"
   sources |o--o{ passages : "read_in_source_id"
+  work_editions |o--o{ passages : "edition_id"
   passages ||--o{ passage_locations : "passage_id"
   passages ||--o{ passage_checks : "passage_id"
   passages |o--o{ passage_checks : "second_passage_id"
@@ -140,6 +143,8 @@ erDiagram
     text reuse "required"
     text credit
     text found_by FK
+    text role
+    text role_from
   }
   source_read_in {
     text source_id PK, FK
@@ -219,8 +224,10 @@ erDiagram
     text words_by_basis "not published, required"
     text read_from
     text report "not published"
-    text report_hash "not published, required"
+    text report_hash "not published"
     text recorded_on "not published"
+    text edition_id FK
+    int file_order
     text text_state "required"
   }
   passage_locations {
@@ -1314,10 +1321,10 @@ erDiagram
 
 ```mermaid
 erDiagram
-  sources |o--o{ saying_texts : "source_id"
+  sources ||--o{ saying_texts : "source_id"
   work_editions |o--o{ saying_texts : "edition_id"
   passages |o..o{ saying_texts : "passage_ids"
-  work_passages |o..o{ saying_texts : "work_passage_ids"
+  passages |o..o{ saying_texts : "work_passage_ids"
   saying_texts ||--o{ sayings : "text_id"
   sayings |o--o{ sayings : "inside_id"
   sayings |o--o{ sayings : "answers_id"
@@ -1387,14 +1394,12 @@ erDiagram
   sources |o--o{ reading_pass : "source_id"
   works |o--o{ reading_pass : "work_id"
   passages |o..o{ passages_left_out : "passage_id"
-  work_passages |o..o{ passages_left_out : "passage_id"
   passages |o..o{ passages_left_out : "like_id"
-  work_passages |o..o{ passages_left_out : "like_id"
   saying_texts {
     text id PK
     text batch "required"
     int position "required"
-    text source_id FK
+    text source_id FK "required"
     text edition_id FK
     json passage_ids FK
     json work_passage_ids FK
@@ -1706,15 +1711,15 @@ erDiagram
   }
 ```
 
-### Literary works, apart from real people
+### Literary works, with characters and scenes that are nobody real
 
-- [`works`](data-dictionary.md#works), [`work_editions`](data-dictionary.md#work_editions), [`work_passages`](data-dictionary.md#work_passages), [`characters`](data-dictionary.md#characters), [`episodes`](data-dictionary.md#episodes), [`portrayals`](data-dictionary.md#portrayals).
+- [`works`](data-dictionary.md#works), [`work_editions`](data-dictionary.md#work_editions), [`characters`](data-dictionary.md#characters), [`episodes`](data-dictionary.md#episodes), [`portrayals`](data-dictionary.md#portrayals).
 
 ```mermaid
 erDiagram
   groups |o..o{ works : "groups"
   works ||--o{ work_editions : "work_id"
-  work_editions ||--o{ work_passages : "edition_id"
+  sources ||--o{ work_editions : "source_id"
   works ||--o{ characters : "work_id"
   groups |o..o{ characters : "groups"
   persons |o--o{ characters : "real_person_id"
@@ -1722,9 +1727,9 @@ erDiagram
   characters |o..o{ episodes : "by_ids"
   characters |o..o{ episodes : "to_ids"
   places |o--o{ episodes : "place_id"
-  work_passages |o..o{ episodes : "passage_ids"
+  passages |o..o{ episodes : "passage_ids"
   works ||--o{ portrayals : "work_id"
-  work_passages ||--o{ portrayals : "passage_id"
+  passages ||--o{ portrayals : "passage_id"
   characters |o--o{ portrayals : "speaker_id"
   characters |o..o{ portrayals : "about_ids"
   groups |o..o{ portrayals : "groups"
@@ -1765,17 +1770,8 @@ erDiagram
     text read_from "required"
     text reuse "required"
     text holder
+    text source_id FK "required"
     text note_es
-  }
-  work_passages {
-    text id PK
-    text batch "required"
-    int position "required"
-    text edition_id FK "required"
-    text page "required"
-    int image "required"
-    text text "required"
-    text read_from "required"
   }
   characters {
     text id PK
@@ -2036,12 +2032,12 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `argument_readings.argument_ids` | `arguments` |
 | `episodes.by_ids` | `characters` |
 | `episodes.to_ids` | `characters` |
-| `episodes.passage_ids` | `work_passages` |
+| `episodes.passage_ids` | `passages` |
 | `portrayals.about_ids` | `characters` |
-| `passages_left_out.passage_id` | `passages`, `work_passages` |
-| `passages_left_out.like_id` | `passages`, `work_passages` |
+| `passages_left_out.passage_id` | `passages` |
+| `passages_left_out.like_id` | `passages` |
 | `saying_texts.passage_ids` | `passages` |
-| `saying_texts.work_passage_ids` | `work_passages` |
+| `saying_texts.work_passage_ids` | `passages` |
 | `saying_roles.who_id` | `entities`, `characters` |
 | `voice_people.who_id` | `entities`, `characters` |
 | `profiles.about_id` | `characters`, `voices` |
@@ -2099,4 +2095,4 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 - `life_stops`: the view `v_life_stops`, saved.
 - `life_route_steps`: the view `v_life_route_steps`, saved.
 
-The 64 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
+The 65 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).

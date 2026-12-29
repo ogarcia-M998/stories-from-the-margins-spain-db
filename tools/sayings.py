@@ -346,8 +346,8 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim,kept):
     for q in {q for q,_ in once}:
         if (q,None) in once and len([1 for y,_ in once if y==q])>1: E.append(f'{w}: "{q}" has an answer and has none')
 def told(T,work_of):
-    """Who speaks in each saying of the texts broken down, as v_stances names them: {saying: (document or work, name)}. work_of: {edition: work}"""
-    home={t['id']:t['source_id'] or work_of.get(t['edition_id']) for t in T['saying_texts']}; of={y['id']:home.get(y['text_id']) for y in T['sayings']}; who=collections.defaultdict(list)
+    """Who speaks in each saying of the texts broken down, as v_stances names them: {saying: (document or work, name)}. work_of: {edition: work}. The work goes first: the book that carries it is a document too"""
+    home={t['id']:work_of.get(t['edition_id']) or t['source_id'] for t in T['saying_texts']}; of={y['id']:home.get(y['text_id']) for y in T['sayings']}; who=collections.defaultdict(list)
     for r in sorted(T['saying_roles'],key=lambda r:r['position']): who[r['saying_id'],r['role']].append(r['who'])
     return {y:(of[y],'; '.join(who.get((y,'speaker')) or who.get((y,'writer')) or [])) for y in of}
 def speakers(T,work_of): return set(told(T,work_of).values())

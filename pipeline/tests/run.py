@@ -223,9 +223,41 @@ def a_literary_work_is_nobody_real():
      episodes=[dict(key='s',work='w',order=1,title_es='x',title_en='x',what_es='x',what_en='x',place='Madrid',place_kind='real',place_role='set_there',pages='1',by=['c'])],
      portrayals=[dict(key='q',work='w',passage='p',words='era gitana',voice_in_work='narrator',about=['c'],groups=['COM.GITANO'],name_use='claimed',gist_es='x',gist_en='x',sure=3,found_by=1,attributes=[dict(what_es='x',what_en='x',words='era',stance='denied',of_whom='not_all')],bases=[dict(basis='blood',words='era',told='stated',use='rejected',sure=3)])],
      corrections=[dict(table='portrayals',record='q',field='name_use',before='denied',after='claimed',reason_es='x',on='2026-12-26')])
-    put('data/works/novel.json',j); build(); Z=dump(); six={'works','work_editions','work_passages','characters','episodes','portrayals'}
-    assert {t for t in A_ if A_[t]!=Z[t]}<=six|{'ledger','corrections'} and all(len(Z[t])==1 for t in six),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]; assert q('select about,before,after from corrections where batch="novel"')==[(q('select id from portrayals')[0][0],'denied','claimed')]; assert q('select level,denied from v_denials where level="literature" order by 2')==[('literature','ground'),('literature','trait')]
+    put('data/works/novel.json',j); build(); Z=dump(); five={'works','work_editions','characters','episodes','portrayals'}; more={'sources','passages','passage_locations'}
+    assert {t for t in A_ if A_[t]!=Z[t]}<=five|more|{'ledger','corrections'} and all(len(Z[t])==1 for t in five) and all(len(Z[t])==len(A_[t])+1 for t in more),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]; assert q('select about,before,after from corrections where batch="novel"')==[(q('select id from portrayals')[0][0],'denied','claimed')]; assert q('select level,denied from v_denials where level="literature" order by 2')==[('literature','ground'),('literature','trait')]
+    assert q("select type,role,role_from,date from sources where url='https://a/b'")==[('tale','literature','rule','1613')] and q('select page,image,text from work_passages')==[('1',1,'Dijo que era gitana')]
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
+@test
+def a_book_is_one_document_and_fiction_is_no_proof():
+    W=lambda k,truth='fiction',**x:dict(dict(key=k,title=k,author='A',form='play',language='es',truth=truth,discourse='literary',read='whole',read_note_es='x',groups=[],summary_es='x',summary_en='x'),**x)
+    D=lambda k,w,u='https://archive.org/details/tomo1',**x:dict(dict(key=k,work=w,title='Obras reunidas de un autor, tomo I: «'+w+'»',place='Madrid',printer='x',year='1908',edition_kind='collected',url=u,page_images_es='x',opened_on='2026-12-26',read_from='image',reuse='free'),**x)
+    j=dict(batch='plays',works=[W('Uno'),W('Dos')],editions=[D('a','Uno'),D('b','Dos',u='https://archive.org/details/tomo1/page/9/mode/1up'),D('c','Dos',u='https://archive.org/details/otro',reuse='link_only')],
+     passages=[dict(key=k,edition=e,page=str(n),image=n,text=t,read_from='image') for n,(k,e,t) in enumerate((('p','a','Una gitana que hurta'),('q','b','Otra que baila'),('r','c','Otra que canta')))])
+    reset(); build(); A_=dump(); put('data/works/plays.json',j); build(); assert len(q('select 1 from sources'))==len(A_['sources'])+2 and q('select count(distinct source_id),count(*) from work_editions')==[(2,3)]
+    assert q("select title from sources where url like '%tomo1'")==[('Obras reunidas de un autor, tomo I',)]; assert q("select count(*) from v_passages_apart where work_id is not null")==[(2,)]
+    assert [r[:2] for r in q('select image,page from work_passages order by position')]==[(0,'0'),(1,'1'),(2,'2')]
+    r,_=export(); assert not r.returncode,r.stderr[-400:]
+    # no statement about anybody real on the words of an invented work, and with a reason on those of one that is not
+    wp=q("select id from passages where text='Una gitana que hurta'")[0][0]; hc=q("select id from claims where made_by='reader' and subject=? order by id",I('one','ines'))[0][0]
+    def linked(truth):
+        j['works'][0]['truth']=truth; put('data/works/plays.json',j)
+        put('incoming/join.json',dict(schema=3,batch='join',study='several',created_on='2026-12-24',created_by='t',reports=['t/r.md'],sources={},links=[dict(passage=wp,claim=hc,relation='supports',words='gitana',reason='x')])); return build('--incorporate',ok=False)
+    r=linked('fiction'); assert r.returncode and 'presents itself as invented' in r.stdout+r.stderr,(r.stdout+r.stderr)[:900]
+    r=linked('mixed'); assert not r.returncode,(r.stdout+r.stderr)[:900]; build(); assert q('select claim_id,decided_by from passage_links where passage_id=?',wp)==[(hc,'reader')]
+@test
+def a_book_of_fiction_is_a_source_only_for_what_stands_outside_it():
+    reset(); build(); f,u,t=q('select s.id,s.url,p.text from sources s join passages p on p.source_id=s.id limit 1')[0]; batch=json.load(open(B+'/data/batches/one.json',encoding='utf-8')); k=next(k for k,o in batch['sources'].items() if o['id']==f)
+    def carries(truth,text,url='https://a/fic'):
+        again(lambda d:d['sources'][k].update(url=url)); put('data/works/n.json',dict(batch='n',works=[dict(key='w',title='N',author='A',form='novel',language='es',truth=truth,discourse='literary',read='whole',read_note_es='x',groups=[],summary_es='x',summary_en='x')],editions=[dict(key='e',work='w',title='t',place='x',printer='x',year='1613',edition_kind='first',url=url,page_images_es='x',opened_on='2026-12-26',read_from='image',reuse='free')],passages=[dict(key='p',edition='e',page='1',image=1,text=text,read_from='image')])); return build(ok=False)
+    r=carries('mixed','Otra cosa'); assert not r.returncode,(r.stdout+r.stderr)[-500:]; assert q('select id,role from sources where url=?','https://a/fic')==[(f,'literature')] and q('select source_id from work_editions')==[(f,)]
+    r=carries('fiction',t); assert r.returncode and 'they are the words of an invented work' in r.stdout+r.stderr,(r.stdout+r.stderr)[-500:]
+@test
+def what_a_document_is_to_us():
+    import works as WO
+    R=lambda t,said=None,d=(),**x:WO.role(dict(type=t,**x),said,d)
+    assert R('case_file')==('of_the_time','rule') and R('article')==('study','rule') and R('book')==(None,None) and R('book','study')==('study','reader') and R('book',None,['literary'])==('literature','rule')
+    assert R('catalogue',shelfmark='AHN, Consejos, 35079, Exp. 3')[0]=='of_the_time' and R('catalogue',title='Catálogo de las causas')[0]=='finding_aid' and R('press',date_to='1844-12-31')[0]=='of_the_time' and R('press',date_to='2015-12-31')[0] is None
+    reset(); build(); again(lambda d:next(iter(d['sources'].values())).update(role='study')); build(); assert ('study','reader') in q('select role,role_from from sources')
 @test
 def who_says_what_is_no_claim():
     reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups'}
@@ -280,6 +312,9 @@ def who_says_what_is_no_claim():
     v=dict(source=src,speaker='the clerk',name_es='El escribano',name_en='The clerk',stands='other',year=1583); who=q('select distinct speaker from v_words_said'); assert who and not q('select 1 from v_words_said where voice_en is not null')
     v['speaker']=who[0][0]; put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[v])); build(); assert q('select distinct voice_es,voice_en,stands,year,carried_by_en from v_words_said where speaker=?',v['speaker'])==[('El escribano','The clerk','other',1583,None)]
     r,_=export(); assert not r.returncode,r.stderr[-400:]
+    # words that name the group may speak of one person: until somebody judges it, "about" is empty
+    g_=copy.deepcopy(j); g_['texts'][0]['statements'][1]['subject_group']='LEG.ENSLAVED'; old_=open(B+'/data/sayings/who.json').read(); put('data/sayings/who.json',g_); build(); assert q("select distinct group_code,shown_under,about from v_words_said where group_code is not null")==[('LEG.ENSLAVED','LEG.ENSLAVED',None)],q("select distinct group_code,shown_under,about from v_words_said")
+    put('data/sayings/who.json',json.loads(old_)); build()
     # the side of a voice for one group is judged apart, and the rest repeats that of the whole paper
     sd=dict(source=src,speaker=v['speaker'],group='LEG.ENSLAVED',stands='own',why_en='t'); sides=lambda *L:put('data/sayings/sides.json',dict(schema=1,batch='sides',created_by='t',created_on='2026-12-29',reports=['t/r.md'],sides=list(L)))
     sides(sd); build(); assert q('select distinct stands,stands_here,side_judged from v_words_said where shown_under is null and speaker=?',v['speaker'])==[('other','other',0)]
@@ -386,7 +421,7 @@ def export(*a):
 def the_public_copy_is_a_database_and_names_everybody():
     import tempfile as tf
     reset(); victim(harm=True); build(); o=tf.mkdtemp(dir=M)+'/pub'
-    r=subprocess.run([sys.executable,B+'/tools/export_public.py',o],capture_output=True,text=True); assert not r.returncode,(r.stdout+r.stderr)[-600:]
+    r=subprocess.run([sys.executable,B+'/tools/export_public.py',o],capture_output=True,text=True); assert not r.returncode,(r.stdout+r.stderr)[:900]
     d=sqlite3.connect(o+'/marginalia-public.sqlite'); V={x for x, in d.execute("select name from sqlite_master where type='view'")}
     assert {'v_life','v_stops','v_route_steps','v_ties','v_cases','v_money','v_group_claims','v_by_sex_and_group','v_claim_evidence','v_sex_as_reason'}<=V,V
     for v in V: d.execute(f'select * from {v}').fetchall()

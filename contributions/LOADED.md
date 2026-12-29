@@ -1463,3 +1463,14 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [frases-colocadas-01](frases-colocadas-01/report.md) | 6.0.92 | Under which group each phrase that names none is shown |
 | [quien-habla-23](quien-habla-23/report.md) | 6.0.92 | Who speaks, and for or against: 1,023 phrases of older papers and the three Toledo trials |
 | [frases-colocadas-02](frases-colocadas-02/report.md) | 6.0.92 | Of whom 5,119 phrases speak: the group, several people or one |
+| [toledo-antonio-vendeca-amolador-1569-01](toledo-antonio-vendeca-amolador-1569-01/report.md) | 6.0.93 | Antonio de Vendeza, knife-grinder in Madrid, over words said in a quarrel at home, 1569-1570 |
+| [toledo-juan-gomez-cestero-tamborilero-1570-01](toledo-juan-gomez-cestero-tamborilero-1570-01/report.md) | 6.0.93 | Juan Gómez, called Juan de Madrid, basket maker and drummer, twice married, 1569-1571 |
+| [toledo-juan-de-la-comba-herbolario-madrid-1636-01](toledo-juan-de-la-comba-herbolario-madrid-1636-01/report.md) | 6.0.93 | Juan de la Comba, French herbalist in Madrid, who looked for stolen things with two children and a flask of water, 1636-1637 |
+| [toledo-juan-sanchez-danzante-1637-01](toledo-juan-sanchez-danzante-1637-01/report.md) | 6.0.93 | Juan Sánchez Holgado, dancer in Toledo, denounced by his neighbours, 1637 |
+| [toledo-ambrosio-montes-saludador-1648-01](toledo-ambrosio-montes-saludador-1648-01/report.md) | 6.0.93 | Ambrosio Montes, seventh son who healed by touch: first trial, Alcalá and Toledo, 1648 |
+| [toledo-ambrosio-montes-saludador-1649-02](toledo-ambrosio-montes-saludador-1649-02/report.md) | 6.0.93 | Ambrosio Montes: second trial, Valladolid, 1649-1651 |
+| [toledo-ambrosio-montes-saludador-1651-03](toledo-ambrosio-montes-saludador-1651-03/report.md) | 6.0.93 | Ambrosio Montes: third trial, Ávila and Valladolid, and the road to Aragon, 1651-1653 |
+| [toledo-ambrosio-montes-saludador-1655-04](toledo-ambrosio-montes-saludador-1655-04/report.md) | 6.0.93 | Ambrosio Montes: fourth trial, Colmenar de Oreja and Toledo, 1655-1659 |
+| [correcciones-enlaces-29](correcciones-enlaces-29/report.md) | 6.0.93 | Corrections: seven officials of the Inquisition of Toledo, 1561 to 1571 and 1636 to 1637 |
+| [correcciones-enlaces-30](correcciones-enlaces-30/report.md) | 6.0.93 | Corrections: what a notice only says or supposes, and officials of the trials of Ambrosio Montes |
+| [palabras-con-su-no-01](palabras-con-su-no-01/report.md) | 6.0.93 | Eleven quotations that had lost the word that denies, in full |

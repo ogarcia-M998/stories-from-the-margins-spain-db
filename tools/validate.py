@@ -8,7 +8,7 @@ VO=V.VOCAB; ENTER={k:[c for c in v if c not in V.ONLY_SUMMARY.get(k,())] for k,v
 # key: type. t text, n number, % 0 to 100, b true or false, d date, L list of texts, r reference to a key or identifier, w reference or plain words, #list code, #list* list of codes, @kind list of objects. ! = required
 SPEC=dict(
 root='schema:n! batch:t! study:#study! created_on:t! created_by:t! model:t reports:L! notes:t sources:x persons:x collectives:x events:x claims:x corrections:x novelty:x discarded:x not_same:x passages:x links:x checks:x readings:x source_remarks:x primary_sources:x leads:x objections:x searches:x rules_invoked:x group_bases:x group_consequences:x group_attributes:x basis_readings:x place_names:x place_relations:x institutions:x institution_relations:x institution_powers:x institution_acts:x source_makers:x',
-source='id:t shelfmark:t title:t type:#source_type date:d url:t pares_id:t method:#method! page:t note:t copy_of:r read_in:L reuse:#reuse credit:t found_by:t',
+source='id:t shelfmark:t title:t type:#source_type date:d url:t pares_id:t method:#method! page:t note:t copy_of:r read_in:L reuse:#reuse credit:t found_by:t role:#source_role',
 person='id:t name:t descriptor:t sex:#sex level:#level! reason:t study:#study* spellings:L aliases:L names:@name summary_es:t summary_en:t life_story_es:t life_story_en:t translation_status:t not_to_confuse_with:t note:t',
 name='wording:t! type:#name_type! source:r speaker:#speaker date:d doubtful:b',
 collective='id:t description_es:t! description_en:t type:#collective_type sex:#sex place:t date:d groups:#group* level:#level source:r page:t speaker:#speaker speaker_id:w note:t',

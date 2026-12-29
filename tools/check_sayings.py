@@ -31,6 +31,7 @@ def check(folder):
     try: j=json.load(open(p,encoding='utf-8'))
     except (OSError,ValueError) as x: return [f'{p}: {x}'],[],None,None
     P={r['id']:(r['source_id'],r['text']) for r in find.q('SELECT id,source_id,text FROM passages')}; Q={r['id']:(r['edition_id'],r['text']) for r in find.q('SELECT id,edition_id,text FROM work_passages')}; E=[]
+    for i in Q: P.pop(i,None)   # the words of a work are among the passages too: here they belong to its edition
     fresh=set()   # people, events, bodies and claims of a batch that waits in the same folder: they have no identifier yet, and these are the ones they will be given
     for f in glob.glob(os.path.join(os.path.dirname(p),'*.json')):   # what waits in the same folder
         d=json.load(open(f,encoding='utf-8'))
@@ -66,6 +67,10 @@ def check(folder):
     try: judged={tuple(r) for r in find.q('SELECT voice_id,group_code FROM voice_sides')}
     except sqlite3.OperationalError: judged=set()   # a copy older than this table
     for h,s,L in SY.many_sided(T,of_work,judged): A.append(f'"{s}" in {h} speaks of {", ".join(L)}. On which side is this voice for each of them? One row of "sides" for each group')
+    S_={s['id']:s for s in T['statements']}; put={(r['record_id'],r['words']) for r in T['phrase_groups']}|{(r[0],r[1]) for r in find.q('SELECT record_id,words FROM phrase_groups')}
+    for a in T['stances']:   # the words name a group and may speak of one person: "Juan Perez su esclavo"
+        s=S_.get(a['statement_id']) or {}
+        if s.get('subject_group') and s.get('ideas') and (a['id'],a['words']) not in put: A.append(f'does this phrase speak of the group, of these people or of one person? In "placed": '+json.dumps(dict(record=a['id'],words=a['words'],group=s['subject_group'],about='group | these | person'),ensure_ascii=False))
     if T['voices']:
         works=of_work; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
         known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')]+[dict(r,work_id=r['work'],name=next((c['name'] for c in new('characters') if c['id']==r['speaker']),None)) for r in new('portrayals')])|waiting(j.get('batch'),P)[0]

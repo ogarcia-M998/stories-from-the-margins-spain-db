@@ -70,6 +70,7 @@ Goes in: `sources`, an object: key → source.
 | `reuse` | code [reuse](data-dictionary.md#codes-reuse) |  |
 | `credit` | text |  |
 | `found_by` | text |  |
+| `role` | code [source_role](data-dictionary.md#codes-source_role) |  |
 
 ## person
 
