@@ -1456,3 +1456,10 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [correcciones-enlaces-27](correcciones-enlaces-27/report.md) | 6.0.91 | Corrections: five officials of the Inquisition of Toledo, also in 1552 and 1645 |
 | [quien-habla-21](quien-habla-21/report.md) | 6.0.91 | Ideas said by a denial, and the side of each voice |
 | [quien-habla-22](quien-habla-22/report.md) | 6.0.91 | Who speaks, and for or against, in the four Toledo trials read last |
+| [toledo-filiberto-borges-saboyano-torrejon-1636-01](toledo-filiberto-borges-saboyano-torrejon-1636-01/report.md) | 6.0.92 | Filiberto Borges, poor wayfarer from the Bresse, Torrejón de Velasco, 1636-1637 |
+| [toledo-pedro-juan-esclavo-madrid-1665-01](toledo-pedro-juan-esclavo-madrid-1665-01/report.md) | 6.0.92 | Amete, called Pedro Juan, enslaved in Madrid, tried over a baptism he denied, 1665-1667 |
+| [toledo-juan-de-la-cruz-berberisco-mascaraque-1666-01](toledo-juan-de-la-cruz-berberisco-mascaraque-1666-01/report.md) | 6.0.92 | Juan de la Cruz, healer born in Algiers, Mascaraque, 1666-1668 |
+| [correcciones-enlaces-28](correcciones-enlaces-28/report.md) | 6.0.92 | Corrections: eight officials of the Inquisition of Toledo in several years, and the address of 24 issues of the Gaceta |
+| [frases-colocadas-01](frases-colocadas-01/report.md) | 6.0.92 | Under which group each phrase that names none is shown |
+| [quien-habla-23](quien-habla-23/report.md) | 6.0.92 | Who speaks, and for or against: 1,023 phrases of older papers and the three Toledo trials |
+| [frases-colocadas-02](frases-colocadas-02/report.md) | 6.0.92 | Of whom 5,119 phrases speak: the group, several people or one |

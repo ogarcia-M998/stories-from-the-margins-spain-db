@@ -889,6 +889,17 @@ How a case ended for one person. No row means not recorded, not that there was n
 - `our_words`: The same in our words
 - `derived`: 1 if a program took it from existing text and nobody has checked it
 
+## page_numbers
+
+What each page number counts: the page printed on the paper, the order of the page inside the file, an image, a leaf. The program works it out for every page of every document that any table names, and joins it by source_id and page. It changes no page and nobody enters it.
+
+- `source_id`: The document
+- `page`: The page, as it is written in the other tables
+- `counts`: What the number counts
+- `how`: How we know. Empty if we do not
+- `printed`: The number printed on the paper, if it is known. The first one if the page names several
+- `in_file`: The order of that page inside the file, counting from 1, to open it there: the link of the document, and #page= with this number
+
 ## passage_checks
 
 Each time a passage was read again AND the two readings were compared. Rows are only added.
@@ -1336,6 +1347,13 @@ Which institution made a paper, asked for it, published it or keeps it. It is no
 - `sure`: 3 the paper says it, 2 it follows, 1 doubtful
 - `note`: Note
 
+## source_read_in
+
+The study, edition or other work through which we know a document that we have not read ourselves. source_id is the document, and read_in_source_id is the work that we opened. A document may have several. Without a row, nobody has said it, or we read the document.
+
+- `source_id`: The document
+- `read_in_source_id`: The study or other work in which we read of it
+
 ## source_remarks
 
 What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it.
@@ -1494,6 +1512,7 @@ English for the free Spanish texts of the tables, by the Spanish text itself, so
 - `text_es`: Text in Spanish, exactly as in the table
 - `text_en`: English
 - `status`: Who has read it
+- `kind`: Whose words the first column holds: ours, or those of a document, which may be in another language than Spanish. Join by the text and by kind, because the same word may be ours in one place and of a document in another
 
 ## unknowns
 
