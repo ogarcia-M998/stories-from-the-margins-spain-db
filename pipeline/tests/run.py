@@ -625,6 +625,15 @@ def a_loss_without_a_reason_fails_the_release():
         with contextlib.redirect_stdout(io.StringIO()): RF.tests(T_,T_+'c')
         return json.load(open(T_+'releases/9.9.9/tests.json'))['all_pass']
     assert not all_pass(); w('losses.json','[]'); assert all_pass(); w('losses.json','[{"loss":"x","reason":null}]'); assert not all_pass(); w('losses.json','[{"loss":"x","reason":"y"}]'); assert all_pass()
+@test
+def a_signature_in_a_new_batch_does_not_draw_a_statement_away_from_its_page():
+    open(M+'/t/sig1.md','w').write('# One\n\nPRUEBA, Inquisición, leg. 1, f. 5: «Doctor Mendoza manda que Inés Prova quede presa en esta villa»\n')
+    open(M+'/t/sig2.md','w').write('# Two\n\nPRUEBA, Inquisición, leg. 1, f. 90: «firmó el Doctor Mendoza»\n')
+    s=dict(s1=S('PRUEBA, Inquisición, leg. 1','case_file','1604')); one=lambda n,r,f,w:batch(n,reports=[r],passages=[dict(source='s1',text=w,page=f['page'] or 'f. 7',words_by='document',read_from='image')],sources=s,persons=dict(x=P('Doctor Mendoza','male')),claims=[c('x','occupation','inquisidor',quote='Doctor Mendoza',**f)])
+    at=lambda:{g:t for g,t in q("select c.batch,p.text from passage_links l join claims c on c.id=l.claim_id join passages p on p.id=l.passage_id where l.words='Doctor Mendoza'")}
+    for f1,f2 in((dict(page='f. 5'),dict(page='f. 90')),(dict(page=None),dict(page=None))):
+        reset(); build(); one('sig-01','t/sig1.md',f1,'Doctor Mendoza manda que Inés Prova quede presa en esta villa'); build(); before=at(); assert 'manda' in before['sig-01'],before
+        one('sig-02','t/sig2.md',f2,'firmó el Doctor Mendoza'); build(); now=at(); assert now['sig-01']==before['sig-01'] and now['sig-02'].startswith('firmó'),now
 
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)
