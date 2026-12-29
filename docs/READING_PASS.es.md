@@ -116,7 +116,7 @@ Esta lista se hace a partir de `pipeline/tools/reading_pass.py`, y se cambia all
 
 | Apartado | Pregunta | Tablas |
 |---|---|---|
-| `words` | ¿Qué dice el texto, palabra por palabra? ¿Qué se leyó y qué no? | `work_editions`, `work_passages` |
+| `words` | ¿Qué dice el texto, palabra por palabra? ¿Qué se leyó y qué no? | `work_editions` |
 | `sayings` | Descompuesto: ¿quién dice qué a quién, dentro de las palabras de quién, y lo afirma, lo niega, lo pregunta o lo ordena? | `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words` |
 | `questions` | ¿Qué preguntas se hacen y cómo se responde a cada una? ¿Hay algún silencio? | `question_replies` |
 | `implied` | ¿Qué dan a entender las palabras sin decirlo? ¿Qué dejan abierto? | `interpretations`, `unknowns` |

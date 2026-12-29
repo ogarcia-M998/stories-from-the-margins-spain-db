@@ -217,6 +217,8 @@ def compute(batches,today,known_ledger,public,av):
         R=q.pop('_rows'); ks=DD(list); [ks[source_key(o)].append(l) for l,o in R]
         if len(ks)>1: stop(f'source {i} has different references: '+'; '.join(f'"{k}" in {", ".join(sorted(set(v))[:3])}' for k,v in sorted(ks.items()))+'. Correct them all with tools/correct.py')
         f=lambda k:next((o[k] for _,o in R if o.get(k)),None)
+        ro_={o['role'] for _,o in R if o.get('role')}; q['_role']=min(ro_,default=None)
+        if len(ro_)>1: stop(f'source {i}: readers give it different roles: {", ".join(sorted(ro_))}. Correct one with tools/correct.py')
         q.update({k:f(k) for k in('shelfmark','title','type','url','pares_id','credit','found_by')},reuse=f('reuse') or 'unknown',date=date_union([o.get('date') for _,o in R]))
         try: q['date_from'],q['date_to']=parse_date(q['date'])
         except ValueError: q['date_from']=q['date_to']=None
@@ -655,10 +657,11 @@ def compute(batches,today,known_ledger,public,av):
         for x in psg.values():
             if x.get('read_in_source_id') and x['read_in_source_id'] not in srcs: x['read_in_source_id']=None
     else: off=set()
-    pid=lambda l,k:k if re.fullmatch(r'T-[0-9a-f]{12}',k) else PK.get((l,k))
+    pid=lambda l,k:k if re.fullmatch(r'(?:T|WP)-[0-9a-f]{12}',k) else PK.get((l,k)); wq=WO_.words(BASE+'data'); say_=collections.ChainMap(psg,wq)   # the words of works too, for a link that a reader writes. No rule ever looks for a quotation among them
     for o in links_:
         t=pid(o['batch'],o['passage']); c=KEYS[o['batch']].get(o.get('claim'),o.get('claim')); e=o.get('event') and (ST_.refs(batches[o['batch']])(o['event']) or o['event'])
-        if t not in psg or c and c not in claims or e and e not in evs: stop(f'{o["batch"]}: a link joins {o["passage"]} and {c or e}, and one of them does not exist (or the passage was not accepted)'); continue
+        if t in wq and wq[t]['truth']=='fiction': stop(f'{o["batch"]}: {c or e} cannot rest on {t}: it is the words of a work that presents itself as invented'); continue
+        if t not in say_ or c and c not in claims or e and e not in evs: stop(f'{o["batch"]}: a link joins {o["passage"]} and {c or e}, and one of them does not exist (or the passage was not accepted)'); continue
         plinks.append(dict(passage_id=t,claim_id=c,event_id=e and emap[e],impact=0,relation=o['relation'],words=o.get('words'),words_en=o.get('words_en'),page=o.get('page'),decided_by='reader',reason=o['reason']))
     at=lambda x:(x['passage_id'],x.get('claim_id'),x.get('event_id')); read={at(x) for x in plinks if x['decided_by']=='reader' and x['relation'] in('supports','contradicts')}
     plinks=[x for x in plinks if not(x['decided_by']=='reader' and x['relation']=='not_judged' and at(x) in read)]   # "nobody has judged it" ends when a reader does
@@ -693,11 +696,11 @@ def compute(batches,today,known_ledger,public,av):
         if x.get('decided_by')=='rule' and x.get('claim_id') and x['claim_id'] in claims and not SU.said(x['words'],dict(claims[x['claim_id']],offences=claims[x['claim_id']].get('offences')),lb): x['relation']='not_judged'
     unver=[dict({k:v for k,v in x.items() if k!='where'},claim_id=x['where'].get('claim_id'),event_id=x['where'].get('event_id')) for x in unver]; plinks=[json.loads(x) for x in sorted({json.dumps({k:v for k,v in x.items() if k!='_v'},sort_keys=True,ensure_ascii=False) for x in plinks})]
     NW=DD(list); [NW[x['person_id']].append(x['wording']) for x in names]; pn={p['id']:p['name'] for p in pers}
-    for x in plinks: g=x.get('claim_id') and claims[x['claim_id']]['subject'] if x.get('claim_id') in claims else None; x['names_person']=SU.names_whom(x['words'],psg[x['passage_id']]['text'],[pn[g],*NW[g]]) if g in pn else None
+    for x in plinks: g=x.get('claim_id') and claims[x['claim_id']]['subject'] if x.get('claim_id') in claims else None; x['names_person']=SU.names_whom(x['words'],say_[x['passage_id']]['text'],[pn[g],*NW[g]]) if g in pn else None
     LK=DD(list); LE=DD(list); LN=DD(list); [LK[x['claim_id']].append(x['passage_id']) if x.get('claim_id') else LE[x['event_id']].append((x['passage_id'],x['words'])) for x in plinks if x['relation']=='supports']; [LN[x['claim_id']].append(x['passage_id']) for x in plinks if x['relation']=='not_judged']; UN={x['claim_id'] for x in unver}; UE={x['event_id'] for x in unver}
     for h in claims.values():
         EV_=LE[h['subject']] if h['made_by']=='builder' else []; L=LK[h['id']] or [p for p,w in EV_ if SU.said(w,h,lb) or h['predicate']=='occurred_on' and h['date_from'] and int(h['date_from'][:4]) in SU.numbers(w)]; near=LN[h['id']] or EV_; un=h['id'] in UN or h['made_by']=='builder' and h['subject'] in UE
-        h['evidence']='inferred' if h.get('basis')=='inferred' or not h.get('source_id') or h['modality']=='deduced' and h.get('speaker')=='researcher' else ('transcribed' if any(psg[p]['words_by']=='document' for p in L) else 'described') if L else 'passage_not_judged' if near else 'quote_unverified' if un else 'inferred' if h['modality']=='deduced' and h.get('speaker')!='scholar' else 'no_transcription_yet'
+        h['evidence']='inferred' if h.get('basis')=='inferred' or not h.get('source_id') or h['modality']=='deduced' and h.get('speaker')=='researcher' else ('transcribed' if any(say_[p]['words_by']=='document' for p in L) else 'described') if L else 'passage_not_judged' if near else 'quote_unverified' if un else 'inferred' if h['modality']=='deduced' and h.get('speaker')!='scholar' else 'no_transcription_yet'
     # --- why a statement has no words that support it. A link takes the row away, except where the page says otherwise: a reader closes that one
     gaps=[]; f_=BASE+'data/support-gaps.tsv'
     for l in open(f_,encoding='utf-8').read().split('\n')[1:] if os.path.exists(f_) else []:
@@ -783,6 +786,16 @@ def compute(batches,today,known_ledger,public,av):
     said_in_=collections.defaultdict(list); [said_in_[x['source_id']].append(x['text']) for x in psg.values()]
     known_places_={x['id'] for x in pl['places']}
     corr=list(corr)+WO_.corrections(BASE+'data'); WORK,bad_=WO_.rows(BASE+'data',lambda i:i if i in srcs or i in known_places_ else R(i) if exists(R(i)) else None); [stop(m) for m in bad_]
+    # --- one collection of documents: the books of those works go among the sources, and their words among the passages
+    new_,home_,wpsg,wloc,bad_=WO_.documents(WORK,srcs,known_ledger); [stop(m) for m in bad_]; srcs.update({x['id']:x for x in new_}); own_={x['source_id'] for x in psg.values()}; carries=DD(list)
+    for x in WORK['work_editions']: carries[home_[x['id']]].append(next(w for w in WORK['works'] if w['id']==x['work_id']))
+    for i,q in srcs.items(): q['role'],q['role_from']=WO_.role(q,q.pop('_role',None),[w['discourse'] for w in carries.get(i,())])
+    tale={i for i,L_ in carries.items() if all(w['truth']=='fiction' for w in L_)}; rests={x['claim_id'] for x in plinks if x.get('claim_id')}; made_up=DD(set); [made_up[x['source_id']].add(norm(x['text'])) for x in wpsg if x['source_id'] in tale]
+    # nothing said of real people rests on fiction as if it were fact. A book of fiction can still give a fact outside its works, such as the date in a preface: then those words are copied as a passage of the book
+    for i,h in claims.items():
+        if h.get('source_id') in tale and h['made_by']=='reader' and i not in rests: stop(f'{h["batch"]}: {i} cites {h["source_id"]}, a book that carries only invented works, and no passage outside them shows it')
+    for w_,L_ in(('an event',evs.values()),('group_bases',gbas),('group_consequences',gcon),('group_attributes',gatt)): [stop(f'{o["batch"]}: {w_} cites {o["source_id"]}, a book that carries only invented works, and nothing was copied from it outside them') for o in L_ if o.get('source_id') in tale-own_]
+    [stop(f'passage {x["id"]} is given as words of the book {x["source_id"]}, and they are the words of an invented work: "{x["text"][:60]}"') for x in psg.values() if x['source_id'] in tale and any(norm(x['text']) in t for t in made_up[x['source_id']])]
     ARG,argcor,bad_=ARG_.rows(BASE+'data',lambda i:R(i) if R(i) in PP else None,lambda i:i if i in srcs else None,lambda s:geo(s),said_in_); [stop(m) for m in bad_]; known_a={x['id'] for t in list(ARG)[:2] for x in (ARG[t] if isinstance(ARG,dict) else t)}
     # --- sayings: texts broken down into who says what. Never counted with the claims
     char_={x['id'] for x in WORK['characters']}; names_of_={x['id']:x['name'] for x in WORK['characters']}; p_={i:(x['source_id'],x['text']) for i,x in psg.items()}; w_={x['id']:(x['edition_id'],x['text']) for x in WORK['work_passages']}
@@ -823,11 +836,12 @@ def compute(batches,today,known_ledger,public,av):
         for h in L_:
             v=(h.get('speaker_id') or h.get('speaker_name')) if f_=='speaker' else h.get(k_); j=called_(v) if v else None
             if j: imen.append(dict(institution_id=j,field=f_,record_id=str(h['id']),words=None if v==j else v))
+    del WORK['work_passages']; WORK['work_editions']=[dict(x,source_id=home_[x['id']]) for x in WORK['work_editions']]; SAY['saying_texts']=[dict(t,source_id=t['source_id'] or home_[t['edition_id']]) for t in SAY['saying_texts']]
     ROWS=dict(entities=[dict(id=p['id'],kind='person',label=p['label']) for p in pers]+[dict(id=e['id'],kind='event',label=e['title_es']) for e in ev2]+[dict(id=c['id'],kind='collective',label=c['description_es']) for c in col2],
      persons=pers,**ARG,**WORK,**SAY,**PASS,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
      versions=[dict(o,id=i,entity_id=emap[i],speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in evs.items()]+[dict(o,id=i,entity_id=cmap[i],title_es=o['description_es'],description_es=None,speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in cols.items()],
      event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,collectives=col2,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
-     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,source_read_in=[dict(source_id=i,read_in_source_id=y,batch=l) for (i,y),l in rdin.items()],primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values()),passage_locations=locs,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,support_gaps=gaps,
+     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,source_read_in=[dict(source_id=i,read_in_source_id=y,batch=l) for (i,y),l in rdin.items()],primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values())+wpsg,passage_locations=locs+wloc,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,support_gaps=gaps,
      withdrawn=[dict(id=i,kind='reading' if i[1]!='-' else left[i][0][0] if left.get(i) else {'P':'person','E':'event','C':'collective','H':'claim','F':'source','T':'passage'}[i[0]],reason=x['reason'],by_decision=x['id'],withdrawn_on=x['decided_on']) for i,x in gone.items()]+[dict(id=i,kind='passage',code=x['code'],reason=x['reason'],text=disk[0][i]['text'],withdrawn_on=x['withdrawn_on']) for i,x in wd.items() if i not in gone],
      groups=[dict(g,code=k) for k,g in V.GROUPS.items()],vocabulary=[dict(vocabulary=v,code=c,label_en=x[0],label_es=x[1],definition_en=x[2],family=V.FAMILY.get(v,{}).get(c)) for v,L_ in V.VOCAB.items() for c,x in L_.items()],places=pl['places'],place_wordings=[dict(wording=k,n=n,place_id=geo(k),confidence=entry(k).get('confidence'),reason=entry(k).get('reason') or (pl.get('not_located') or {}).get(k)) for k,n in lit.items()],
      corrections=corr,novelty=nov,discarded=disc,searches=sea,leads=leads,hypotheses=hyp,hypothesis_evidence=hev,objections=objs,batches=[{k:v for k,v in batches[l].items() if k in('batch','study','created_on','created_by','model','reports','notes')} for l in names_],

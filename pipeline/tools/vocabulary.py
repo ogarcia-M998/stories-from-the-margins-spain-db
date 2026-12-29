@@ -261,8 +261,21 @@ book|libro|
 article|artículo|
 catalogue|catálogo|
 database|base de datos|
+novel|novela|The book carries a novel, or several
+short_novel|novela corta|
+tale|cuento o leyenda|
+play|teatro|
+poem|poema|
+song|canción|
+sketch|cuadro de costumbres|
+essay|ensayo|
 own_report|informe nuestro|A working report of this project. Not a source: the document behind it has not been identified
 other|otro|"""),
+source_role=_v("""of_the_time|papel de la época|Made when things happened, by those who took part or by those who told them then: courts, parishes, offices, letters, newspapers
+literature|literatura|It carries a novel, a play, a song or the like. What it tells may be invented
+study|estudio moderno|Somebody later studies the past, or edits old papers
+finding_aid|instrumento de búsqueda|A catalogue, an index or a database that leads to documents
+ours|nuestro|A working report of this project"""),
 level=_v("""main|principal|A main subject of the record: we follow this life or this event
 connected|relacionado|Kin, neighbours and others we follow in part
 background|contexto|Judges, officials, owners and others needed to understand the rest"""),

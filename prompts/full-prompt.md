@@ -28,7 +28,7 @@ Somebody enters when a source applies to them a name that set people apart, char
 
 Connected people enter too: kin, owners, employers, partners, neighbours who testify, judges, clerks. Their `level` says why (`main`, `connected`, `background`).
 
-**What does not enter**: anything without a source; scholars who only wrote about the history, as people of it (they enter as authors of their sources); novels and legends as if they were facts. A legend enters only as something that somebody said, with who and when. What a novel, a play or a song says about a group has a file of its own, `works.json`, where nobody invented is counted as real: [How literary works are recorded](../docs/WORKS.md).
+**What does not enter**: anything without a source; scholars who only wrote about the history, as people of it (they enter as authors of their sources); novels and legends as if they were facts. A legend enters only as something that somebody said, with who and when. What a novel, a play or a song says about a group has a file of its own, `works.json`. The book counts as a document like any other, and nobody invented is counted as real: [How literary works are recorded](../docs/WORKS.md).
 
 ## 1. Define the job
 

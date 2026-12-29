@@ -116,7 +116,7 @@ This list is made from `pipeline/tools/reading_pass.py`, and is changed there.
 
 | Section | Question | Tables |
 |---|---|---|
-| `words` | What does the text say, word for word? What was read, and what was not? | `work_editions`, `work_passages` |
+| `words` | What does the text say, word for word? What was read, and what was not? | `work_editions` |
 | `sayings` | Taken apart: who says what to whom, inside whose words, and do they affirm it, deny it, ask it or order it? | `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words` |
 | `questions` | Which questions are asked, and how is each one met? Is there a silence? | `question_replies` |
 | `implied` | What do the words hint at without saying it? What do they leave open? | `interpretations`, `unknowns` |
