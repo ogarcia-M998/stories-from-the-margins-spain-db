@@ -75,6 +75,13 @@ def the_public_recipes_and_the_public_example_are_valid():
 def a_doubtful_place_keeps_its_coordinates():
     reset(); build(); again(lambda d:d['claims'].append(c('judge','was_in','Toledo',place_confidence=50))); build(); assert q("select place_id,place_confidence from claims where value='Toledo' and place_confidence=50")==[('L-toledo-toledo',50.0)]
 @test
+def a_place_has_its_english_name_only_if_it_is_another():
+    reset(); build(); E=json.load(open(B+'/schema/place-names-en.json')); Z=json.load(open(B+'/data/places.json'))['places']
+    assert q("select name_en,country_en from places where name in('Burdeos','Sevilla','Teruel') order by name")==[('Bordeaux','France'),('Seville','Spain'),(None,'Spain')]
+    assert not q('select id from places where name_en=name or province_en=province or region_en=region or country_en=country'); gone=set(E['places'])-{x['id'] for x in Z}; assert not gone,gone
+    left={x['country'] for x in Z if x.get('country')}-set(E['areas']); assert not left,f'countries without an English name in place-names-en.json, also if it is the same: {left}'
+    both=[x['id'] for x in Z if E['areas'].get(x['name'],x['name'])!=x['name'] and x['id'] not in E['places'] and not x.get('name_en')]; assert not both,f'their name has another in English when it is an area, and none as a place: {both}'
+@test
 def two_builds_are_identical():
     reset(); build(); build(); a=dump(()); build(); b=dump(()); assert a==b,[(t,[x for x in a[t] if x not in b[t]][:2],[x for x in b[t] if x not in a[t]][:2]) for t in a if a[t]!=b[t]]
 @test
