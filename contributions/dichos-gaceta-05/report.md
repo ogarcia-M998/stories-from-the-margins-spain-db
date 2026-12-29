@@ -4,7 +4,7 @@
 - **De dónde salen las palabras:** de pasajes que ya estaban en la base. No se volvieron a mirar las imágenes, y no hay pasajes nuevos
 - **Cómo se lee este archivo:** [docs/SAYINGS.es.md](../../docs/SAYINGS.es.md)
 
-**No añade ninguna afirmación a la base y no cambia ninguna.** Son 145 documentos en 181 textos, con 260 dichos, 1192 declaraciones y 1265 posturas. Que alguien diga algo de otro no prueba que fuera así.
+**No añade ninguna afirmación a la base y no cambia ninguna.** Son 145 documentos en 181 textos, con 260 dichos, 1193 declaraciones y 1266 posturas. Que alguien diga algo de otro no prueba que fuera así.
 
 ## Qué se descompuso
 
@@ -14,7 +14,7 @@ Son avisos de una misma fórmula, y los separó un programa: abajo, en «Cómo s
 
 ## Lo que se ve
 
-- **El juez manda buscar o citar, y al hacerlo da un nombre.** De los 181 avisos, 116 llaman a la persona quinquillero o quincallero, 25 gitano y 9 buhonero o vendedor ambulante. Es la palabra del juez o de quien le informó, y no lo que la persona dijo de sí.
+- **El juez manda buscar o citar, y al hacerlo da un nombre.** De los 181 avisos, 117 llaman a la persona quinquillero o quincallero, 25 gitano y 9 buhonero o vendedor ambulante. Es la palabra del juez o de quien le informó, y no lo que la persona dijo de sí.
 - **Una causa no es una condena.** El aviso dice que la persona tiene una causa, y así está anotado. Lo más frecuente es hurto (49), robo (26), lesiones (11), estafa (5), homicidio (4). Un ejemplo: «hurto de caballerías».
 - **No tener casa fija se escribe como una seña.** Aparece en 20 avisos, con palabras como «sin domicilio fijo». En 50 se dice además que no se sabe dónde está la persona, y en 65 se describen su cuerpo o su ropa.
 - **El castigo por no venir va siempre con un «si».** En 65 avisos se amenaza con la rebeldía. Está como condición, no como algo que pasó.
@@ -90,7 +90,7 @@ Repiten lo que ya dicen los pasajes usados del mismo documento, o son cuentas, f
 | dichos-gaceta-05-1022 | [Gaceta de Madrid, 1859/286](https://www.boe.es/datos/pdfs/BOE//1859/286/A00003-00003.pdf) | 2 | A search of María Oficial y Barrachina, San Mateo. |
 | dichos-gaceta-05-1023 | [Gaceta de Madrid, 1889/270](https://www.boe.es/datos/pdfs/BOE//1889/270/A00987-00991.pdf) | 3 | A search of Fructuoso de la Santísima Trinidad Expósito, Granada. |
 | dichos-gaceta-05-1025 | [Gaceta de Madrid, 1894/305](https://www.boe.es/datos/pdfs/BOE//1894/305/A00365-00368.pdf) | 9 | A search of Eusebio Martínez, Clara Pérez and Nicolás Martínez Pérez: a death, Sagunto. |
-| dichos-gaceta-05-1027a | [Gaceta de Madrid, 1904/186](https://www.boe.es/datos/pdfs/BOE//1904/186/A00040-00046.pdf) | 3 | A search of Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez: theft of livestock, Mérida. |
+| dichos-gaceta-05-1027a | [Gaceta de Madrid, 1904/186](https://www.boe.es/datos/pdfs/BOE//1904/186/A00040-00046.pdf) | 3 | A search of Eduardo Marcelo de la Santísima Trinidad: theft of livestock, Mérida. |
 | dichos-gaceta-05-1027b | [Gaceta de Madrid, 1904/186](https://www.boe.es/datos/pdfs/BOE//1904/186/A00040-00046.pdf) | 1 | A search of Juan del Olmo Martínez: theft, Miranda de Ebro. |
 | dichos-gaceta-05-1028a | [Gaceta de Madrid, 1915/197](https://www.boe.es/gazeta/dias/1915/07/16/pdfs/D00189-00196.pdf) | 1 | A search of Agustín José María Vega Saavedra: theft of horses, mules or donkeys, Badajoz. |
 | dichos-gaceta-05-1028b | [Gaceta de Madrid, 1915/197](https://www.boe.es/gazeta/dias/1915/07/16/pdfs/D00189-00196.pdf) | 1 | A search of Juan Santiago Díaz, Murcia. |

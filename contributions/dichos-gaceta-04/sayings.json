@@ -4454,6 +4454,15 @@
    "statements": [
     {
      "key": "s1",
+     "subject": "Manuel Bilbao Expósito",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quincaliero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
      "subject": "Antonio de Gracia",
      "relation": "is",
      "kind": "classed",
@@ -4462,7 +4471,7 @@
      "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s2",
+     "key": "s3",
      "subject": "Manuel Bilbao Expósito",
      "relation": "is a native of",
      "kind": "tied",
@@ -4471,7 +4480,7 @@
      "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s3",
+     "key": "s4",
      "subject": "Manuel Bilbao Expósito",
      "relation": "has no",
      "kind": "like",
@@ -4480,7 +4489,7 @@
      "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s4",
+     "key": "s5",
      "subject": "Antonio de Gracia",
      "relation": "is called",
      "kind": "called",
@@ -4489,7 +4498,7 @@
      "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s5",
+     "key": "s6",
      "subject": "Antonio de Gracia",
      "relation": "is a native of",
      "kind": "tied",
@@ -4498,7 +4507,7 @@
      "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s6",
+     "key": "s7",
      "subject": "Manuel Bilbao Expósito and Antonio de Gracia",
      "relation": "are on trial for",
      "kind": "undergoes",
@@ -4507,7 +4516,7 @@
      "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s7",
+     "key": "s8",
      "subject": "Manuel Bilbao Expósito and Antonio de Gracia",
      "relation": "have to",
      "kind": "acts",
@@ -4516,7 +4525,7 @@
      "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s8",
+     "key": "s9",
      "subject": "Manuel Bilbao Expósito and Antonio de Gracia",
      "relation": "are declared",
      "kind": "becomes",
@@ -4531,7 +4540,7 @@
      ]
     },
     {
-     "key": "s9",
+     "key": "s10",
      "subject": "Manuel Bilbao Expósito and Antonio de Gracia",
      "relation": "are looked for and seized by",
      "kind": "undergoes",
@@ -4546,61 +4555,68 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "quincallero"
+     "words": "quincaliero"
     },
     {
      "key": "c2",
      "saying": "y1",
      "statement": "s2",
      "stance": "affirms",
-     "words": "natural de Bilbao"
+     "words": "quincallero"
     },
     {
      "key": "c3",
      "saying": "y1",
      "statement": "s3",
      "stance": "affirms",
-     "words": "sin vecindad fija"
+     "words": "natural de Bilbao"
     },
     {
      "key": "c4",
      "saying": "y1",
      "statement": "s4",
      "stance": "affirms",
-     "words": "conocido por Salvador Palados"
+     "words": "sin vecindad fija"
     },
     {
      "key": "c5",
      "saying": "y1",
      "statement": "s5",
      "stance": "affirms",
-     "words": "natural de Zaragoza"
+     "words": "conocido por Salvador Palados"
     },
     {
      "key": "c6",
      "saying": "y1",
      "statement": "s6",
      "stance": "affirms",
-     "words": "disparo y lesiones"
+     "words": "natural de Zaragoza"
     },
     {
      "key": "c7",
      "saying": "y1",
      "statement": "s7",
-     "stance": "calls_for",
-     "words": "práctica de una diligencia judicial en la causa que"
+     "stance": "affirms",
+     "words": "disparo y lesiones"
     },
     {
      "key": "c8",
      "saying": "y1",
      "statement": "s8",
+     "stance": "calls_for",
+     "words": "práctica de una diligencia judicial en la causa que"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
      "stance": "conditional",
      "words": "se les declarará rebeldes"
     },
     {
-     "key": "c9",
+     "key": "c10",
      "saying": "y2",
-     "statement": "s9",
+     "statement": "s10",
      "stance": "calls_for",
      "words": "busca y captura"
     }
@@ -9917,7 +9933,7 @@
       {
        "role": "addressee",
        "who": "José María Martínez and Feliciana Fuertes Torres",
-       "group": "OCC.QUINCALLERO"
+       "group": "MOV.ITINERANT"
       }
      ]
     }
@@ -9930,7 +9946,7 @@
      "kind": "classed",
      "holds": "not_said",
      "object": "quinealleros ambulantes",
-     "subject_group": "OCC.QUINCALLERO"
+     "subject_group": "MOV.ITINERANT"
     },
     {
      "key": "s2",
@@ -9939,7 +9955,7 @@
      "kind": "called",
      "holds": "not_said",
      "object": "Pepe el Pañero",
-     "subject_group": "OCC.QUINCALLERO"
+     "subject_group": "MOV.ITINERANT"
     },
     {
      "key": "s3",
@@ -9948,7 +9964,7 @@
      "kind": "tied",
      "holds": "lasting",
      "object": "Don Benito",
-     "subject_group": "OCC.QUINCALLERO"
+     "subject_group": "MOV.ITINERANT"
     },
     {
      "key": "s4",
@@ -9957,7 +9973,7 @@
      "kind": "like",
      "holds": "for_now",
      "object": "fixed or known home",
-     "subject_group": "OCC.QUINCALLERO"
+     "subject_group": "MOV.ITINERANT"
     },
     {
      "key": "s5",
@@ -9966,7 +9982,7 @@
      "kind": "like",
      "holds": "not_said",
      "object": "the looks or clothes described",
-     "subject_group": "OCC.QUINCALLERO"
+     "subject_group": "MOV.ITINERANT"
     },
     {
      "key": "s6",
@@ -9975,7 +9991,7 @@
      "kind": "undergoes",
      "holds": "for_now",
      "object": "theft of horses, mules or donkeys",
-     "subject_group": "OCC.QUINCALLERO",
+     "subject_group": "MOV.ITINERANT",
      "ideas": [
       {
        "idea": "thief",
@@ -9990,7 +10006,7 @@
      "kind": "acts",
      "holds": "once",
      "object": "the court",
-     "subject_group": "OCC.QUINCALLERO",
+     "subject_group": "MOV.ITINERANT",
      "pieces": {
       "when": "within 15 days"
      }
@@ -10002,7 +10018,7 @@
      "kind": "undergoes",
      "holds": "not_said",
      "object": "the harm that the law sets",
-     "subject_group": "OCC.QUINCALLERO"
+     "subject_group": "MOV.ITINERANT"
     }
    ],
    "stances": [

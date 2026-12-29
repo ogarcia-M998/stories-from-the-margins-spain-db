@@ -415,7 +415,8 @@
       },
       {
        "role": "addressee",
-       "who": "Clemente Martínez Sánchez and Manuel Martínez"
+       "who": "Clemente Martínez Sánchez and Manuel Martínez",
+       "group": "OCC.QUINCALLERO"
       }
      ]
     }
@@ -423,6 +424,15 @@
    "statements": [
     {
      "key": "s1",
+     "subject": "Clemente Martínez Sánchez",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquiliero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
      "subject": "the court",
      "relation": "looks into",
      "kind": "acts",
@@ -430,30 +440,32 @@
      "object": "wounding"
     },
     {
-     "key": "s2",
+     "key": "s3",
      "subject": "Clemente Martínez Sánchez and Manuel Martínez",
      "relation": "appear before",
      "kind": "acts",
      "holds": "once",
      "object": "the court",
+     "subject_group": "OCC.QUINCALLERO",
      "pieces": {
       "when": "within 10 days"
      }
     },
     {
-     "key": "s3",
+     "key": "s4",
      "subject": "Clemente Martínez Sánchez and Manuel Martínez",
      "relation": "suffer",
      "kind": "undergoes",
      "holds": "not_said",
-     "object": "the harm that the law sets"
+     "object": "the harm that the law sets",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s4",
+     "key": "s5",
      "kind": "link",
      "relation": "condition_for",
-     "from": "s2",
-     "to": "s3",
+     "from": "s3",
+     "to": "s4",
      "from_denied": true
     }
    ],
@@ -463,33 +475,40 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "lesiones inferidas el día 1"
+     "words": "quinquiliero"
     },
     {
      "key": "c2",
      "saying": "y1",
      "statement": "s2",
-     "stance": "calls_for",
-     "words": "comparezca ante este Juzgado"
+     "stance": "affirms",
+     "words": "lesiones inferidas el día 1"
     },
     {
      "key": "c3",
      "saying": "y1",
      "statement": "s3",
-     "stance": "conditional",
-     "words": "parará el perjuicio"
+     "stance": "calls_for",
+     "words": "comparezca ante este Juzgado"
     },
     {
      "key": "c4",
      "saying": "y1",
-     "statement": "s2",
+     "statement": "s4",
      "stance": "conditional",
-     "words": "que de no comparecer"
+     "words": "parará el perjuicio"
     },
     {
      "key": "c5",
      "saying": "y1",
-     "statement": "s4",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "que de no comparecer"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
      "stance": "affirms",
      "words": "que de no comparecer"
     }

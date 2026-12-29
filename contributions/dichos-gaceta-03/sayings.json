@@ -950,7 +950,8 @@
       },
       {
        "role": "addressee",
-       "who": "Matías Muñiz Vázquez"
+       "who": "Matías Muñiz Vázquez",
+       "group": "OCC.QUINCALLERO"
       }
      ]
     }
@@ -959,18 +960,29 @@
     {
      "key": "s1",
      "subject": "Matías Muñiz Vázquez",
-     "relation": "is a native of",
-     "kind": "tied",
-     "holds": "lasting",
-     "object": "Ferreira de Ibias"
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquiliero",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
      "key": "s2",
+     "subject": "Matías Muñiz Vázquez",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "Ferreira de Ibias",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
      "subject": "Matías Muñiz Vázquez",
      "relation": "is on trial for",
      "kind": "undergoes",
      "holds": "for_now",
      "object": "fraud",
+     "subject_group": "OCC.QUINCALLERO",
      "ideas": [
       {
        "idea": "liar",
@@ -985,12 +997,19 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "natural de Ferreira de Ibias"
+     "words": "quinquiliero"
     },
     {
      "key": "c2",
      "saying": "y1",
      "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de Ferreira de Ibias"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
      "stance": "affirms",
      "words": "estafa"
     }
@@ -14587,7 +14606,8 @@
       },
       {
        "role": "addressee",
-       "who": "Silverio Marino"
+       "who": "Silverio Marino",
+       "group": "OCC.QUINCALLERO"
       }
      ]
     }
@@ -14596,18 +14616,29 @@
     {
      "key": "s1",
      "subject": "Silverio Marino",
-     "relation": "has no",
-     "kind": "like",
-     "holds": "for_now",
-     "object": "fixed or known home"
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquiliero",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
      "key": "s2",
+     "subject": "Silverio Marino",
+     "relation": "has no",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "fixed or known home",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
      "subject": "Silverio Marino",
      "relation": "is on trial for",
      "kind": "undergoes",
      "holds": "for_now",
      "object": "theft of livestock",
+     "subject_group": "OCC.QUINCALLERO",
      "ideas": [
       {
        "idea": "thief",
@@ -14616,31 +14647,34 @@
      ]
     },
     {
-     "key": "s3",
+     "key": "s4",
      "subject": "Silverio Marino",
      "relation": "appears before",
      "kind": "acts",
      "holds": "once",
      "object": "the court",
+     "subject_group": "OCC.QUINCALLERO",
      "pieces": {
       "when": "within 10 days"
      }
     },
     {
-     "key": "s4",
+     "key": "s5",
      "subject": "Silverio Marino",
      "relation": "has to",
      "kind": "acts",
      "holds": "once",
-     "object": "make a statement"
+     "object": "make a statement",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s5",
+     "key": "s6",
      "subject": "Silverio Marino",
      "relation": "is declared",
      "kind": "becomes",
      "holds": "not_said",
      "object": "in defiance of the court",
+     "subject_group": "OCC.QUINCALLERO",
      "ideas": [
       {
        "idea": "rebel",
@@ -14649,11 +14683,11 @@
      ]
     },
     {
-     "key": "s6",
+     "key": "s7",
      "kind": "link",
      "relation": "condition_for",
-     "from": "s3",
-     "to": "s5",
+     "from": "s4",
+     "to": "s6",
      "from_denied": true
     }
    ],
@@ -14663,47 +14697,54 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "sin vecindad ni residencia fijas"
+     "words": "quinquiliero"
     },
     {
      "key": "c2",
      "saying": "y1",
      "statement": "s2",
      "stance": "affirms",
-     "words": "hurto de reses lanares"
+     "words": "sin vecindad ni residencia fijas"
     },
     {
      "key": "c3",
      "saying": "y1",
      "statement": "s3",
-     "stance": "calls_for",
-     "words": "se presente ante este Juzgado á prestar declaración de inquicir en la"
+     "stance": "affirms",
+     "words": "hurto de reses lanares"
     },
     {
      "key": "c4",
      "saying": "y1",
      "statement": "s4",
      "stance": "calls_for",
-     "words": "prestar declaración"
+     "words": "se presente ante este Juzgado á prestar declaración de inquicir en la"
     },
     {
      "key": "c5",
      "saying": "y1",
      "statement": "s5",
-     "stance": "conditional",
-     "words": "será declarado rebelde"
+     "stance": "calls_for",
+     "words": "prestar declaración"
     },
     {
      "key": "c6",
      "saying": "y1",
-     "statement": "s3",
+     "statement": "s6",
      "stance": "conditional",
-     "words": "que de no comparecer"
+     "words": "será declarado rebelde"
     },
     {
      "key": "c7",
      "saying": "y1",
-     "statement": "s6",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "que de no comparecer"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
      "stance": "affirms",
      "words": "que de no comparecer"
     }

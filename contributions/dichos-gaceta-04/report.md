@@ -4,7 +4,7 @@
 - **De dónde salen las palabras:** de pasajes que ya estaban en la base. No se volvieron a mirar las imágenes, y no hay pasajes nuevos
 - **Cómo se lee este archivo:** [docs/SAYINGS.es.md](../../docs/SAYINGS.es.md)
 
-**No añade ninguna afirmación a la base y no cambia ninguna.** Son 144 documentos en 181 textos, con 268 dichos, 1290 declaraciones y 1383 posturas. Que alguien diga algo de otro no prueba que fuera así.
+**No añade ninguna afirmación a la base y no cambia ninguna.** Son 144 documentos en 181 textos, con 268 dichos, 1291 declaraciones y 1384 posturas. Que alguien diga algo de otro no prueba que fuera así.
 
 ## Qué se descompuso
 
@@ -14,7 +14,7 @@ Son avisos de una misma fórmula, y los separó un programa: abajo, en «Cómo s
 
 ## Lo que se ve
 
-- **El juez manda buscar o citar, y al hacerlo da un nombre.** De los 181 avisos, 122 llaman a la persona quinquillero o quincallero, 21 gitano y 11 buhonero o vendedor ambulante. Es la palabra del juez o de quien le informó, y no lo que la persona dijo de sí.
+- **El juez manda buscar o citar, y al hacerlo da un nombre.** De los 181 avisos, 121 llaman a la persona quinquillero o quincallero, 21 gitano y 11 buhonero o vendedor ambulante. Es la palabra del juez o de quien le informó, y no lo que la persona dijo de sí.
 - **Una causa no es una condena.** El aviso dice que la persona tiene una causa, y así está anotado. Lo más frecuente es hurto (44), robo (33), lesiones (8), sustracción (5), atentado o resistencia (4). Un ejemplo: «hurto de caballerías».
 - **No tener casa fija se escribe como una seña.** Aparece en 21 avisos, con palabras como «sin residencia ni vecindad fija». En 57 se dice además que no se sabe dónde está la persona, y en 68 se describen su cuerpo o su ropa.
 - **El castigo por no venir va siempre con un «si».** En 72 avisos se amenaza con la rebeldía. Está como condición, no como algo que pasó.

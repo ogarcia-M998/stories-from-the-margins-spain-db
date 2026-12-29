@@ -3867,7 +3867,7 @@
    ],
    "readers": 1,
    "read_on": "2026-12-29",
-   "note_en": "A search of Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez: theft of livestock, Mérida.",
+   "note_en": "A search of Eduardo Marcelo de la Santísima Trinidad: theft of livestock, Mérida.",
    "sayings": [
     {
      "key": "y1",
@@ -3881,7 +3881,7 @@
       },
       {
        "role": "addressee",
-       "who": "Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez"
+       "who": "Eduardo Marcelo de la Santísima Trinidad"
       }
      ]
     },
@@ -3921,7 +3921,7 @@
     },
     {
      "key": "s3",
-     "subject": "the whereabouts of Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez",
+     "subject": "the whereabouts of Eduardo Marcelo de la Santísima Trinidad",
      "relation": "are",
      "kind": "like",
      "holds": "for_now",
@@ -3929,16 +3929,16 @@
     },
     {
      "key": "s4",
-     "subject": "some of those called",
-     "relation": "have",
+     "subject": "Eduardo Marcelo de la Santísima Trinidad",
+     "relation": "has",
      "kind": "like",
      "holds": "not_said",
      "object": "the looks or clothes described"
     },
     {
      "key": "s5",
-     "subject": "Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez",
-     "relation": "are on trial for",
+     "subject": "Eduardo Marcelo de la Santísima Trinidad",
+     "relation": "is on trial for",
      "kind": "undergoes",
      "holds": "for_now",
      "object": "theft of livestock",
@@ -3951,8 +3951,8 @@
     },
     {
      "key": "s6",
-     "subject": "Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez",
-     "relation": "appear before",
+     "subject": "Eduardo Marcelo de la Santísima Trinidad",
+     "relation": "appears before",
      "kind": "acts",
      "holds": "once",
      "object": "the court",
@@ -3962,8 +3962,8 @@
     },
     {
      "key": "s7",
-     "subject": "Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez",
-     "relation": "are declared",
+     "subject": "Eduardo Marcelo de la Santísima Trinidad",
+     "relation": "is declared",
      "kind": "becomes",
      "holds": "not_said",
      "object": "in defiance of the court",
@@ -3984,16 +3984,16 @@
     },
     {
      "key": "s9",
-     "subject": "Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez",
-     "relation": "are seized by",
+     "subject": "Eduardo Marcelo de la Santísima Trinidad",
+     "relation": "is seized by",
      "kind": "undergoes",
      "holds": "once",
      "object": "the authorities"
     },
     {
      "key": "s10",
-     "subject": "Eduardo Marcelo de la Santísima Trinidad and Ramón Jiménez",
-     "relation": "are taken to",
+     "subject": "Eduardo Marcelo de la Santísima Trinidad",
+     "relation": "is taken to",
      "kind": "undergoes",
      "holds": "once",
      "object": "prison"
@@ -4005,7 +4005,7 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "conocido por Andrés de la Cruz Expósito y"
+     "words": "conocido por Andrés de la Cruz Expósito"
     },
     {
      "key": "c2",
@@ -14751,7 +14751,8 @@
       },
       {
        "role": "addressee",
-       "who": "Mateo Lavín Gómez"
+       "who": "Mateo Lavín Gómez",
+       "group": "OCC.QUINCALLERO"
       }
      ]
     },
@@ -14776,34 +14777,47 @@
     {
      "key": "s1",
      "subject": "Mateo Lavín Gómez",
-     "relation": "is the child of",
-     "kind": "tied",
-     "holds": "lasting",
-     "object": "Francisco y de Maris"
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquiilero",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
      "key": "s2",
      "subject": "Mateo Lavín Gómez",
-     "relation": "is a native of",
+     "relation": "is the child of",
      "kind": "tied",
      "holds": "lasting",
-     "object": "Arredondo"
+     "object": "Francisco y de Maris",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
      "key": "s3",
+     "subject": "Mateo Lavín Gómez",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "Arredondo",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
      "subject": "the whereabouts of Mateo Lavín Gómez",
      "relation": "are",
      "kind": "like",
      "holds": "for_now",
-     "object": "not known"
+     "object": "not known",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s4",
+     "key": "s5",
      "subject": "Mateo Lavín Gómez",
      "relation": "is on trial for",
      "kind": "undergoes",
      "holds": "for_now",
      "object": "a death",
+     "subject_group": "OCC.QUINCALLERO",
      "ideas": [
       {
        "idea": "murderer",
@@ -14812,20 +14826,22 @@
      ]
     },
     {
-     "key": "s5",
+     "key": "s6",
      "subject": "Mateo Lavín Gómez",
      "relation": "has to",
      "kind": "acts",
      "holds": "once",
-     "object": "take part in a step of the case"
+     "object": "take part in a step of the case",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s6",
+     "key": "s7",
      "subject": "Mateo Lavín Gómez",
      "relation": "is looked for and seized by",
      "kind": "undergoes",
      "holds": "once",
-     "object": "the authorities"
+     "object": "the authorities",
+     "subject_group": "OCC.QUINCALLERO"
     }
    ],
    "stances": [
@@ -14834,40 +14850,47 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "hijo de Francisco y de Maris"
+     "words": "quinquiilero"
     },
     {
      "key": "c2",
      "saying": "y1",
      "statement": "s2",
      "stance": "affirms",
-     "words": "natural de Arredondo"
+     "words": "hijo de Francisco y de Maris"
     },
     {
      "key": "c3",
      "saying": "y1",
      "statement": "s3",
      "stance": "affirms",
-     "words": "ignorándose su setual paradero"
+     "words": "natural de Arredondo"
     },
     {
      "key": "c4",
      "saying": "y1",
      "statement": "s4",
      "stance": "affirms",
-     "words": "muerte de Ezequiel Viguri en el pueblo de Subijarra de Morillas la noche"
+     "words": "ignorándose su setual paradero"
     },
     {
      "key": "c5",
      "saying": "y1",
      "statement": "s5",
+     "stance": "affirms",
+     "words": "muerte de Ezequiel Viguri en el pueblo de Subijarra de Morillas la noche"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
      "stance": "calls_for",
      "words": "practicar ciertas diligencias y responder á los c"
     },
     {
-     "key": "c6",
+     "key": "c7",
      "saying": "y2",
-     "statement": "s6",
+     "statement": "s7",
      "stance": "calls_for",
      "words": "busca y captura"
     }

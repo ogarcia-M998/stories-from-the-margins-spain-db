@@ -2521,7 +2521,8 @@
       },
       {
        "role": "addressee",
-       "who": "Antonio Moreno Herrero"
+       "who": "Antonio Moreno Herrero",
+       "group": "OCC.QUINCALLERO"
       }
      ]
     },
@@ -2546,18 +2547,29 @@
     {
      "key": "s1",
      "subject": "Antonio Moreno Herrero",
-     "relation": "has",
-     "kind": "like",
+     "relation": "is",
+     "kind": "classed",
      "holds": "not_said",
-     "object": "the looks or clothes described"
+     "object": "quinquiliero",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
      "key": "s2",
+     "subject": "Antonio Moreno Herrero",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "object": "the looks or clothes described",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
      "subject": "Antonio Moreno Herrero",
      "relation": "is on trial for",
      "kind": "undergoes",
      "holds": "for_now",
      "object": "theft of horses, mules or donkeys",
+     "subject_group": "OCC.QUINCALLERO",
      "ideas": [
       {
        "idea": "thief",
@@ -2566,31 +2578,34 @@
      ]
     },
     {
-     "key": "s3",
+     "key": "s4",
      "subject": "Antonio Moreno Herrero",
      "relation": "appears before",
      "kind": "acts",
      "holds": "once",
      "object": "the court",
+     "subject_group": "OCC.QUINCALLERO",
      "pieces": {
       "when": "within 10 days"
      }
     },
     {
-     "key": "s4",
+     "key": "s5",
      "subject": "Antonio Moreno Herrero",
      "relation": "has to",
      "kind": "acts",
      "holds": "once",
-     "object": "be questioned as accused"
+     "object": "be questioned as accused",
+     "subject_group": "OCC.QUINCALLERO"
     },
     {
-     "key": "s5",
+     "key": "s6",
      "subject": "Antonio Moreno Herrero",
      "relation": "is declared",
      "kind": "becomes",
      "holds": "not_said",
      "object": "in defiance of the court",
+     "subject_group": "OCC.QUINCALLERO",
      "ideas": [
       {
        "idea": "rebel",
@@ -2599,20 +2614,21 @@
      ]
     },
     {
-     "key": "s6",
+     "key": "s7",
      "kind": "link",
      "relation": "condition_for",
-     "from": "s3",
-     "to": "s5",
+     "from": "s4",
+     "to": "s6",
      "from_denied": true
     },
     {
-     "key": "s7",
+     "key": "s8",
      "subject": "Antonio Moreno Herrero",
      "relation": "is seized by",
      "kind": "undergoes",
      "holds": "once",
-     "object": "the authorities"
+     "object": "the authorities",
+     "subject_group": "OCC.QUINCALLERO"
     }
    ],
    "stances": [
@@ -2621,54 +2637,61 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "pelo canoso, alto, afeitado y sin señas particulares"
+     "words": "quinquiliero"
     },
     {
      "key": "c2",
      "saying": "y1",
      "statement": "s2",
      "stance": "affirms",
-     "words": "hurto de caballerías"
+     "words": "pelo canoso, alto, afeitado y sin señas particulares"
     },
     {
      "key": "c3",
      "saying": "y1",
      "statement": "s3",
-     "stance": "calls_for",
-     "words": "comparezca en este Juzgado á prestar indagatoria en el sumario que"
+     "stance": "affirms",
+     "words": "hurto de caballerías"
     },
     {
      "key": "c4",
      "saying": "y1",
      "statement": "s4",
      "stance": "calls_for",
-     "words": "prestar indagatoria"
+     "words": "comparezca en este Juzgado á prestar indagatoria en el sumario que"
     },
     {
      "key": "c5",
      "saying": "y1",
      "statement": "s5",
-     "stance": "conditional",
-     "words": "será declarado rebelde"
+     "stance": "calls_for",
+     "words": "prestar indagatoria"
     },
     {
      "key": "c6",
      "saying": "y1",
-     "statement": "s3",
+     "statement": "s6",
      "stance": "conditional",
-     "words": "si no comparece"
+     "words": "será declarado rebelde"
     },
     {
      "key": "c7",
      "saying": "y1",
-     "statement": "s6",
-     "stance": "affirms",
+     "statement": "s4",
+     "stance": "conditional",
      "words": "si no comparece"
     },
     {
      "key": "c8",
-     "saying": "y2",
+     "saying": "y1",
      "statement": "s7",
+     "stance": "affirms",
+     "words": "si no comparece"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s8",
      "stance": "calls_for",
      "words": "captura y remisión"
     }

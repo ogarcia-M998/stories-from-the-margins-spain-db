@@ -659,8 +659,7 @@
       },
       {
        "role": "addressee",
-       "who": "José Pardo Pérez",
-       "group": "OCC.QUINCALLERO"
+       "who": "José Pardo Pérez"
       }
      ]
     }
@@ -669,32 +668,21 @@
     {
      "key": "s1",
      "subject": "José Pardo Pérez",
-     "relation": "is",
-     "kind": "classed",
-     "holds": "not_said",
-     "object": "quintallero",
-     "subject_group": "OCC.QUINCALLERO"
-    },
-    {
-     "key": "s2",
-     "subject": "José Pardo Pérez",
      "relation": "is the child of",
      "kind": "tied",
      "holds": "lasting",
-     "object": "Lino y María",
-     "subject_group": "OCC.QUINCALLERO"
+     "object": "Lino y María"
     },
     {
-     "key": "s3",
+     "key": "s2",
      "subject": "the whereabouts of José Pardo Pérez",
      "relation": "are",
      "kind": "like",
      "holds": "for_now",
-     "object": "not known",
-     "subject_group": "OCC.QUINCALLERO"
+     "object": "not known"
     },
     {
-     "key": "s4",
+     "key": "s3",
      "subject": "the court",
      "relation": "looks into",
      "kind": "acts",
@@ -702,25 +690,23 @@
      "object": "wounding"
     },
     {
-     "key": "s5",
+     "key": "s4",
      "subject": "José Pardo Pérez",
      "relation": "appears before",
      "kind": "acts",
      "holds": "once",
      "object": "the court",
-     "subject_group": "OCC.QUINCALLERO",
      "pieces": {
       "when": "within 10 days"
      }
     },
     {
-     "key": "s6",
+     "key": "s5",
      "subject": "José Pardo Pérez",
      "relation": "has to",
      "kind": "acts",
      "holds": "once",
-     "object": "make a statement",
-     "subject_group": "OCC.QUINCALLERO"
+     "object": "make a statement"
     }
    ],
    "stances": [
@@ -729,40 +715,33 @@
      "saying": "y1",
      "statement": "s1",
      "stance": "affirms",
-     "words": "quintallero"
+     "words": "hijo de Lino y María"
     },
     {
      "key": "c2",
      "saying": "y1",
      "statement": "s2",
      "stance": "affirms",
-     "words": "hijo de Lino y María"
+     "words": "de ignorado paradero"
     },
     {
      "key": "c3",
      "saying": "y1",
      "statement": "s3",
      "stance": "affirms",
-     "words": "de ignorado paradero"
+     "words": "lesiones y muerte"
     },
     {
      "key": "c4",
      "saying": "y1",
      "statement": "s4",
-     "stance": "affirms",
-     "words": "lesiones y muerte"
+     "stance": "calls_for",
+     "words": "comparezca ante este Juzgado á fin de prestar declaración en la causa"
     },
     {
      "key": "c5",
      "saying": "y1",
      "statement": "s5",
-     "stance": "calls_for",
-     "words": "comparezca ante este Juzgado á fin de prestar declaración en la causa"
-    },
-    {
-     "key": "c6",
-     "saying": "y1",
-     "statement": "s6",
      "stance": "calls_for",
      "words": "prestar declaración"
     }
@@ -1827,7 +1806,7 @@
      "relation": "has to",
      "kind": "acts",
      "holds": "once",
-     "object": "recognise somebody or something",
+     "object": "be examined or recognised",
      "subject_group": "OCC.QUINCALLERO"
     },
     {
@@ -1882,7 +1861,7 @@
      "saying": "y1",
      "statement": "s5",
      "stance": "calls_for",
-     "words": "reconocido"
+     "words": "ser reconocido"
     },
     {
      "key": "c6",
@@ -26989,7 +26968,7 @@
      "relation": "has to",
      "kind": "acts",
      "holds": "once",
-     "object": "recognise somebody or something",
+     "object": "be examined or recognised",
      "subject_group": "COM.GITANO"
     },
     {
@@ -27037,7 +27016,7 @@
      "saying": "y1",
      "statement": "s4",
      "stance": "calls_for",
-     "words": "reconocido de las lesiones que sufre por el Médico"
+     "words": "ser reconocido"
     },
     {
      "key": "c5",
