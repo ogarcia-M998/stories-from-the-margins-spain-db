@@ -6494,11 +6494,8 @@
   {
    "key": "dichos-pleitos-10-413",
    "passages": [
-    "T-290eab0efb8e",
     "T-59eaa96b74cb",
     "T-878c02330dcc",
-    "T-d2194cfdc37d",
-    "T-e910c4a6fd55",
     "T-f35c9ba4fcd8"
    ],
    "readers": 1,
@@ -6550,22 +6547,6 @@
       {
        "role": "addressee",
        "who": "Luis González"
-      }
-     ]
-    },
-    {
-     "key": "y4",
-     "inside": "y1",
-     "force": "orders",
-     "words": "confirmamos con que los quatro mill marabedis",
-     "roles": [
-      {
-       "role": "speaker",
-       "who": "the judges of the Royal Chancery, August 1591"
-      },
-      {
-       "role": "addressee",
-       "who": "Juan Jerónimo Cedrián"
       }
      ]
     }
@@ -6632,16 +6613,6 @@
      "object": "four years, or serves at the oar without pay",
      "subject_group": "MOV.VAGRANT",
      "amount": "4"
-    },
-    {
-     "key": "s6",
-     "subject": "Juan Jerónimo Cedrián",
-     "relation": "pays to the king and the court",
-     "kind": "undergoes",
-     "holds": "once",
-     "object": "six thousand \"maravedís\" instead of four",
-     "subject_group": "MOV.VAGRANT",
-     "amount": "6000"
     }
    ],
    "stances": [
@@ -6679,13 +6650,6 @@
      "statement": "s5",
      "stance": "calls_for",
      "words": "por tienpo y espaçio de quatro años cunplidos"
-    },
-    {
-     "key": "c6",
-     "saying": "y4",
-     "statement": "s6",
-     "stance": "calls_for",
-     "words": "sean sseys mill marabedis"
     }
    ],
    "interpretations": [
@@ -6695,6 +6659,183 @@
      "sure": 2,
      "says_en": "He is cleared of the theft and punished for how he lives",
      "why_en": "\"por la demas culpa\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-pleitos-10-413b",
+   "passages": [
+    "T-2e05421c3acd",
+    "T-d6dc30cc5109",
+    "T-00fbd462338e",
+    "T-2ee3167b713c",
+    "T-c00472447f1b"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "Juan Jerónimo Cedrián, of Tarazona, tried in Soria, appeals. The Chancery keeps the exile, adds the court to it and a fine, and then raises the fine from four to six thousand \"maravedís\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "estando haçiendo audiençia publica en la d(ic)ha villa de valladolid a primero de julio",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Royal Chancery of Valladolid, 1591"
+      },
+      {
+       "role": "addressee",
+       "who": "the courts of the kingdom"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "le condenaron en destierro e costas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of Soria, 1590 or 1591"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Jerónimo Cedrián"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y1",
+     "force": "orders",
+     "words": "debemos de confirmar e confirmamos su juyçio e ssentençia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of the Royal Chancery, July 1591"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Jerónimo Cedrián"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y1",
+     "force": "orders",
+     "words": "confirmamos con que los quatro mill marabedis",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judges of the Royal Chancery, August 1591"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Jerónimo Cedrián"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan Jerónimo Cedrián",
+     "relation": "is banished and pays",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the costs",
+     "subject_group": "MOV.VAGRANT",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "subject": "Juan Jerónimo Cedrián",
+     "relation": "is banished also from",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the court and five leagues around it",
+     "subject_group": "MOV.VAGRANT",
+     "norm": "must",
+     "amount": "5"
+    },
+    {
+     "key": "s3",
+     "subject": "Juan Jerónimo Cedrián",
+     "relation": "is banished for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "two years",
+     "subject_group": "MOV.VAGRANT",
+     "norm": "must",
+     "amount": "2"
+    },
+    {
+     "key": "s4",
+     "subject": "Juan Jerónimo Cedrián",
+     "relation": "pays, half to the king and half to the costs of justice,",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "four thousand \"maravedís\"",
+     "subject_group": "MOV.VAGRANT",
+     "amount": "4000"
+    },
+    {
+     "key": "s5",
+     "subject": "Juan Jerónimo Cedrián",
+     "relation": "pays to the king and the court",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "six thousand \"maravedís\" instead of four",
+     "subject_group": "MOV.VAGRANT",
+     "amount": "6000"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "le condenaron en destierro e costas"
+    },
+    {
+     "key": "c2",
+     "saying": "y3",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "juzgaron e pronunçiaron bien"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "con que el d(ic)ho destierro ssea anssimismo de esta corte e chançelleria"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "por dos años"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "condenamos mas al d(ic)ho juan geronimo cedrian en quatro mill marabedis"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "sean sseys mill marabedis"
     }
    ]
   },

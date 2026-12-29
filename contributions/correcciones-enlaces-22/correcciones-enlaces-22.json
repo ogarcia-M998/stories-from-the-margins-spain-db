@@ -1,0 +1,120 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-22",
+ "study": "several",
+ "created_on": "2026-12-29",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-22/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-ffaa14f03cca",
+   "shelfmark": "AGS, CCA, CED, 158",
+   "method": "image",
+   "type": "royal_order",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360557"
+  },
+  "m": {
+   "id": "F-b779c59c2629",
+   "shelfmark": "ACA, Cancillería, reg. 3642",
+   "type": "register",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/2562429",
+   "method": "image"
+  }
+ },
+ "claims": [
+  {
+   "subject": "P-20d15a8ac4c3",
+   "predicate": "spouse_of",
+   "object": "P-6198bf9b8fa4",
+   "source": "m",
+   "page": "págs. 244-247",
+   "basis": "written",
+   "speaker": "administration",
+   "modality": "recorded",
+   "date_said": "1486-11-25",
+   "quote": "philippum clementem ac eciam Catherinam velasquez uxorem vestram"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "F-0ed570531d68",
+   "what": "source of five passages",
+   "before": "F-62bf89a7f855",
+   "after": "F-0ed570531d68",
+   "cause": "wrong_inference",
+   "reason": "Dos ejecutorias de 1591 compartían la ficha F-62bf89a7f855, porque las dos decían solo «ARCHV, Registro de Ejecutorias»: la de Luis González (PARES 5594449) y la de Juan Jerónimo Cedrián (PARES 5601472). Los cinco pasajes de la segunda pasan a su propia ficha con identificador nuevo; los viejos quedan anotados como retirados."
+  },
+  {
+   "about": "F-62bf89a7f855",
+   "what": "shelfmark",
+   "after": "ARCHV, REGISTRO DE EJECUTORIAS,CAJA 1696,33",
+   "cause": "wrong_inference",
+   "reason": "La referencia estaba incompleta, y por eso la ficha se confundía con la de otra ejecutoria. Viene de la página del archivo (PARES 5594449), copiada en nuestro informe.",
+   "before": "ARCHV, Registro de Ejecutorias"
+  },
+  {
+   "about": "F-62bf89a7f855",
+   "what": "title",
+   "after": "Ejecutoria del pleito litigado por el fiscal del rey con Luis González, vagabundo, preso en la cárcel pública de Zamora, sobre mendicidad, hurto de agujas en casa de Hernán García, especiero, y hurto de alforjas en casa de Antonio de Quiñones, ambos vecinos de dicha ciudad",
+   "cause": "wrong_inference",
+   "reason": "La referencia estaba incompleta, y por eso la ficha se confundía con la de otra ejecutoria. Viene de la página del archivo (PARES 5594449), copiada en nuestro informe."
+  },
+  {
+   "about": "F-62bf89a7f855",
+   "what": "date",
+   "after": "1591-07-01",
+   "cause": "wrong_inference",
+   "reason": "La referencia estaba incompleta, y por eso la ficha se confundía con la de otra ejecutoria. Viene de la página del archivo (PARES 5594449), copiada en nuestro informe.",
+   "before": "1591"
+  },
+  {
+   "about": "H-268249c51cec",
+   "what": "speaker",
+   "after": "researcher",
+   "cause": "wrong_inference",
+   "reason": "Que Francisco era hijo de Esteban lo dice el edicto de 1894 (Gaceta de Madrid, 1894/083), y está dicho aparte con sus palabras. Este edicto de 1899 no lo dice: la relación la pusimos nosotros por los apellidos."
+  },
+  {
+   "about": "H-268249c51cec",
+   "what": "modality",
+   "after": "deduced",
+   "cause": "wrong_inference",
+   "reason": "Que Francisco era hijo de Esteban lo dice el edicto de 1894 (Gaceta de Madrid, 1894/083), y está dicho aparte con sus palabras. Este edicto de 1899 no lo dice: la relación la pusimos nosotros por los apellidos.",
+   "before": "recorded"
+  },
+  {
+   "about": "H-822b17cb37d3",
+   "what": "note",
+   "after": "El registro 3642 de la misma Cancillería (25 de noviembre de 1486) también la llama su mujer, y ahí sí tenemos copiadas las palabras.",
+   "cause": "omitted_context",
+   "reason": "Otro documento lo dice con palabras que ya están copiadas."
+  },
+  {
+   "about": "P-c05912c946e5",
+   "what": "name",
+   "after": "[…] de la Gasca, licenciado",
+   "cause": "misreading",
+   "reason": "La firma «Blasco[?]» de la causa de la zambra (AHN, Inquisición, 191, Exp.24, img 17) está entre la de Vaguer y la de Medina. En otras dos sentencias del mismo tribunal, de agosto y septiembre de 1538, el que firma entre los dos es «gasca licenciatus» (Inquisición 23, Exp.5, img 11, y 24, Exp.20, img 14), y el voto de la segunda dice «licenciado de la gasca» (img 12). La lectura «Blasco» ya era dudosa.",
+   "before": "Blasco (nombre dudoso)"
+  },
+  {
+   "about": "P-c05912c946e5",
+   "what": "summary_es",
+   "after": "Licenciado y vicario general de Alcalá. En 1538 votó y firmó con el inquisidor Vaguer y el doctor Medina, en Guadalajara, las causas de los de la zambra, de Antona de Ango y de Cecilia Fernández.",
+   "cause": "omitted_context",
+   "reason": "Se juntan en una las cuatro fichas del mismo juez.",
+   "before": "Licenciado que firmó en Guadalajara la sentencia de los de la zambra, en 1538."
+  },
+  {
+   "about": "P-017e1dc4a3e7",
+   "what": "summary_es",
+   "before": "Votó la causa de los de la zambra en 1538. La sentencia habla también en su nombre a los curas de Guadalajara.",
+   "after": "Licenciado y vicario general de Alcalá. En 1538 votó y firmó con el inquisidor Vaguer y el doctor Medina, en Guadalajara, las causas de los de la zambra, de Antona de Ango y de Cecilia Fernández. La sentencia de la zambra habla también en su nombre a los curas de Guadalajara.",
+   "cause": "omitted_context",
+   "reason": "Se juntan en una las cuatro fichas del mismo juez."
+  }
+ ]
+}
