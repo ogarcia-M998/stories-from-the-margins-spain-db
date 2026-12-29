@@ -94,6 +94,7 @@ def check(folder):
         if i not in apart and i not in out: (E if strict and h not in known else A).append(f'{say(h)}: {i} was not taken apart into who says what, nor left out: «{find.cut(t,70)}»')
     bare=sorted(h for h in read if h not in known and not any(x==h for x,_ in here.values()))
     for h in bare: (E if strict else A).append(f'{say(h)}: it was read and none of its words are in "passages", so nobody can take them apart')
+    import check_together; e,n=check_together.of(folder); E+=[m for m in e if m.startswith('the passage')]; A+=[m for m in n if m.startswith('the passage')]   # what check_sayings.py does not say
     return E,A
 def start(folder):
     """A pass.json to finish"""

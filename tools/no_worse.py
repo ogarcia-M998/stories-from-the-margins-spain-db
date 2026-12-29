@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Says whether a change makes the repository poorer.   python3 tools/no_worse.py [base, by default origin/main]
 It compares the files here with those of another commit. The rule is in AGENTS.md: what is here may be corrected, completed and made clearer, never lost, cut or blurred.
-  data/           no identifier may vanish (joined people stay in redirects), no field that had something may be left empty, no text may lose more than a fifth of its length, nothing may rest on a
+  data/           no identifier may vanish (what is joined, a person, an event, a collective or a place, stays in redirects), no field that had something may be left empty, no text may lose more than a fifth of its length, nothing may rest on a
                   weaker reading than before, no charge, outcome, penalty, harm, sum, effect or name may be dropped, and no code of what a claim says (stance, force, speaker,
                   reasons, object) may change without a correction that says so. Nothing may move more than 40 km to another place without one
   contributions/  no file may vanish and no batch may lose entries
@@ -25,6 +25,7 @@ SAYS={'claims':('subject','predicate','object','value','stance','modality','spea
 HANGS={'names':('person_id','wording'),'versions':('entity_id',None),'event_impacts':('event_id',None),'claim_links':('claim_id','relation'),'place_readings':('claim_id','place_text'),'money':('claim_id','kind'),'measures':('claim_id','aspect'),'claim_codes':('claim_id','code'),'offences':('claim_id','code'),'outcomes':('claim_id','code'),'penalties':('claim_id','kind'),'harms':('claim_id','code'),'source_remarks':('source_id','kind'),'primary_sources':('source_id',None),'passage_locations':('passage_id',None),'readings':('source_id',None),'hypothesis_evidence':('hypothesis_id',None),'novelty':('about',None),'event_groups':('event_id','group_code'),'claim_trades':('claim_id','code')}
 WHOLE=('records','collectives','groups','vocabulary','places','place_wordings','corrections','discarded','searches','rules_invoked','place_names','place_relations','institutions','institution_names','institution_relations','institution_powers','institution_acts','source_makers','source_read_in','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups','reading_pass','passages_left_out','unknowns','leads','hypotheses','batches','decisions','passage_links','stops','route_steps','event_sizes','cases','by_sex_and_group','group_counts')   # these may not shrink by more than one row in a hundred, and the lists of our own work by none
 NEVER=('corrections','searches','rules_invoked','place_names','place_relations','institutions','institution_names','institution_relations','institution_powers','institution_acts','source_makers','source_read_in','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','stances','interpretations','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups','leads','hypotheses','batches','decisions','groups','vocabulary','discarded')
+ONE_EACH=dict(collectives='id',institutions='collective_id')
 ALSO={'date_from':('date',),'death_from':('date',),'place_id':('place',)}   # how a correction calls the field
 SMALL=set('nombre leido para como pero sobre entre desde hasta segun antes despues'.split())
 TIES=dict(spouse_of='mujer marido casada casado viuda viudo',father_of='padre hija hijo progenitor',mother_of='madre hija hijo',master_of='amo dueno duena esclavo esclava',employer_of='amo ama criado criada',sibling_of='hermano hermana')
@@ -44,7 +45,7 @@ def compare(old,new,why=None):
     why={} if why is None else why
     import collections
     bad=[]; cols=lambda c,t:[r[1] for r in c.execute(f'PRAGMA table_info({t})')]; both=lambda t:[x for x in cols(old,t) if x in cols(new,t)]
-    moved=dict(new.execute('SELECT record_id,person_id FROM redirects')) if cols(new,'redirects') else {}; told=collections.defaultdict(set); given={}
+    moved=dict(new.execute(f"SELECT record_id,{'entity_id' if 'entity_id' in cols(new,'redirects') else 'person_id'} FROM redirects")) if cols(new,'redirects') else {}; told=collections.defaultdict(set); given={}
     if cols(new,'corrections'):
         was=set(old.execute('SELECT about,what,after FROM corrections')) if cols(old,'corrections') else set()
         for a,w,z,y in new.execute(f"SELECT about,what,after,{'reason' if 'reason' in cols(new,'corrections') else 'NULL'} FROM corrections"):
@@ -91,7 +92,7 @@ def compare(old,new,why=None):
                 elif f in says and a[f]!=z[f] and a[f] not in(None,'','unknown') and moved.get(a[f])!=z[f] and not told[i] and not told[subject.get(i)]: bad.append(f'{i}: {f} was "{str(a[f])[:40]}" and is "{str(z[f])[:40]}", and no correction says so')
     if both('places'):
         from lib import JOINED_PLACES
-        now={r[0] for r in new.execute('SELECT id FROM places')}; bad+=[f'places: {i} is gone' for i, in old.execute('SELECT id FROM places') if i not in now and JOINED_PLACES.get(i) not in now]
+        now={r[0] for r in new.execute('SELECT id FROM places')}; bad+=[f'places: {i} is gone' for i, in old.execute('SELECT id FROM places') if i not in now and JOINED_PLACES.get(i) not in now and moved.get(i) not in now]
     if both('places') and both('events') and both('claims'):   # the same name may be two places far apart: nothing goes from one to the other in silence
         at={**{r[0]:r for r in old.execute('SELECT id,lat,lon FROM places')},**{r[0]:r for r in new.execute('SELECT id,lat,lon FROM places')}}
         for t in('events','claims'):
@@ -110,6 +111,7 @@ def compare(old,new,why=None):
     for t in WHOLE:
         if not cols(old,t): continue
         a=old.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0]; z=new.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0] if cols(new,t) else 0
+        if t in ONE_EACH: a-=sum(moved.get(i,i)!=i for i, in old.execute(f'SELECT {ONE_EACH[t]} FROM {t}'))   # two that are found to be one are one row from then on
         if z<a and (t in NEVER or z<0.99*a): bad.append(f'the table {t} went from {a} to {z} rows')
     return bad
 def database(raw):

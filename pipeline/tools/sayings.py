@@ -2,7 +2,7 @@
 The public repository has the same file in tools/, where check_sayings.py uses it: change both. docs/SAYINGS.md explains every field.
 Nothing here is a claim: these tables are another reading of passages that are already in the database, and nothing counts them with the claims.
 Identifiers depend on the batch and the keys, except those of statements, which depend on what is said: equal parts give one statement."""
-import collections,glob,json,os,re
+import collections,glob,json,os,re,functools
 from lib import hid
 import vocabulary as V
 TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups')
@@ -34,6 +34,7 @@ CODE={('saying','force'):'saying_force',('saying','obtained'):'obtained',('sayin
 PARTS=('texts','trait_ideas','voices','sides','voice_people','profiles','judgements','placed')   # a file has one of them at least
 AGAINST_FROM='2026-12-30'   # from this day a file says of each idea of a statement that somebody denies whether they deny the idea too, or say it by denying the statement
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
+@functools.lru_cache(maxsize=None)   # the same words of the database are compared again for every file
 def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
 def kept(passages,work_passages,arguments,portrayals):
     """What the database already keeps of each passage in another table: {passage: [(identifier, words, [(words, stance) of each trait])]}"""

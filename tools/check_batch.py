@@ -5,6 +5,7 @@ It says whether the batch is well formed and warns of what is unlikely. It canno
 import sys,os,glob,json,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE)
 os.environ['PROJECT_ROOT']=os.path.join(BASE,'contributions'); sys.path.insert(0,HERE)
+from check_together import loaded
 import validate as VA, find, passages as PS, vocabulary as V_
 from lib import source_key
 def files(arg):
@@ -104,10 +105,6 @@ def corrected_places(p):
         if not str(x.get('reason') or '').strip(): bad.append(f'{i}: it does not say why ("reason")')
         if ('lat' in x)!=('lon' in x) or 'lat' in x and not (-90<=x['lat']<=90 and -180<=x['lon']<=180): bad.append(f'{i}: lat and lon go together, and are degrees')
     return bad
-def loaded():
-    """-> the batches that are already in the database, and since which release"""
-    p=os.path.join(BASE,'contributions','LOADED.md')
-    return dict(re.findall(r'^\| \[?`?([\w-]+)`?(?:\]\([^)]*\))? \| ([\d.]+) \|',open(p,encoding='utf-8').read(),re.M)) if os.path.exists(p) else {}
 def main(args):
     if not args: print(__doc__); return 2
     known=find.identifiers(); wrong=0

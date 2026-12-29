@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 102 tables, 1300 fields and 312 joins. 91 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 102 tables, 1302 fields and 315 joins. 91 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -42,8 +42,8 @@ flowchart TB
   claims -->|2| sayings
   people -->|1| groups
   people -->|2| sources
+  people -->|2| places
   people -->|2| claims
-  people -->|1| places
   events -->|1| people
   events -->|2| places
   events -->|1| sources
@@ -564,7 +564,10 @@ erDiagram
   persons ||--o{ names : "person_id"
   sources |o--o{ names : "source_id"
   records |o..o{ redirects : "record_id"
+  versions |o..o{ redirects : "record_id"
   persons |o..o{ redirects : "person_id"
+  entities |o..o{ redirects : "entity_id"
+  places |o..o{ redirects : "entity_id"
   persons ||--o{ lives : "main_person_id"
   lives ||--o{ life_persons : "life_id"
   persons ||--o{ life_persons : "person_id"
@@ -629,6 +632,8 @@ erDiagram
   redirects {
     text record_id PK, FK
     text person_id FK
+    text entity_id FK
+    text kind
   }
   lives {
     text id PK
@@ -2012,8 +2017,9 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | Field | Leads to |
 |---|---|
 | `institution_mentions.record_id` | `claims`, `event_impacts` |
-| `redirects.record_id` | `records` |
+| `redirects.record_id` | `records`, `versions` |
 | `redirects.person_id` | `persons` |
+| `redirects.entity_id` | `entities`, `places` |
 | `claim_links.other_id` | `claims` |
 | `claims.on_behalf_of` | `entities`, or plain words |
 | `claims.decided_by` | `entities`, or plain words |
@@ -2087,7 +2093,7 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 
 ## Tables saved from a view
 
-- `redirects`: every identifier that a person has had, taken from the working table `records`.
+- `redirects`: every identifier that a person has had, and those of the events, collectives and places that were joined to another. Taken from the working tables `records` and `versions` and from the list of joined places.
 - `cases`: the view `v_cases`, saved.
 - `event_sizes`: the view `v_event_size_range`, saved.
 - `stops`: the view `v_stops`, saved.
