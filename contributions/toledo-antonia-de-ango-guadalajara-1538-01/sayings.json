@@ -1,0 +1,3472 @@
+{
+ "schema": 1,
+ "batch": "toledo-antonia-de-ango-guadalajara-1538-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-antonia-de-ango-guadalajara-1538-01/report.md"
+ ],
+ "notes": "A cover, a petition, two witnesses, one audience, an accusation and a sentence, taken apart as they were read.",
+ "texts": [
+  {
+   "key": "portada-del-proceso-1538",
+   "passages": [
+    "T-c32f9977ad29",
+    "T-e662b809f321",
+    "T-d30991347b58"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the trial, with two notes of how it ended.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the cover of 1538"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are a trial of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the papers",
+     "object": "Antona de Ango",
+     "object_ids": [
+      "P-bbe44bbd5c4b"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Guadalajara"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a penitent of the Inquisition",
+     "object_group": "REL.PENANCED"
+    },
+    {
+     "key": "s4",
+     "relation": "goes out",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "to the scaffold, it seems"
+    },
+    {
+     "key": "s5",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "other penances"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "q(ontr)a Antona de ango"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "v(ecin)a de gu(adalajar)a",
+     "claim": "H-66ee437da2c5"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pen(itencia)da En Agosto. 1538",
+     "claim": "H-3be738731fa7"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Q(ue) salga"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "y otras pen(itenci)as"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "On which day of August she did penance, and how this fits with her petition of 2 September",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "peticion-de-antona-2-septiembre-1538",
+   "passages": [
+    "T-18a299a45d27",
+    "T-045a08fee913"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Antona asks to be let out of prison. Somebody writes for her: the hand is not that of the notary, and there is no signature.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a prisoner",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s2",
+     "relation": "put in prison",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "an alcalde of Guadalajara",
+     "subject_ids": [
+      "P-075982d03a00"
+     ],
+     "object": "Antona de Ango",
+     "object_ids": [
+      "P-bbe44bbd5c4b"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the case of the alcalde",
+     "object": "finished"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps in prison",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the Inquisition",
+     "object": "Antona de Ango",
+     "object_ids": [
+      "P-bbe44bbd5c4b"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "confession"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4",
+     "from_denied": true,
+     "to_denied": false
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "very ill",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "muy enferma"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is dying of",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "hunger",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "muero de hanbre"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "in great distress",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "muy afligida"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "shirts"
+    },
+    {
+     "key": "s10",
+     "relation": "has",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "her flesh worn through"
+    },
+    {
+     "key": "s11",
+     "relation": "sets free",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doctor Vaguer, inquisitor",
+     "subject_ids": [
+      "P-0a263e0eaaa4"
+     ],
+     "object": "Antona de Ango",
+     "object_ids": [
+      "P-bbe44bbd5c4b"
+     ]
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s11",
+     "from_denied": false,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "antona presa q(ue) estoy en la carçel publica desta çibdad"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "he estado y estoy presa en el carçel desta çibdad por vno de los alcaldes della / y esta ya acabado",
+     "tells": [
+      "E-769290fbd134"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esta ya acabado"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por lo q(ue) toca a v(uest)ra Reverençia estoy enbaraçada en la d(ic)ha carçel"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no co(n)fese dos años"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "estoy enbaraçada en la d(ic)ha carçel p(or)q(ue) no co(n)fese dos años"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "estoy muy enferma"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "muero de hanbre"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "estoy muy afligida"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "falta de camysas"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "tengo mys carnes horadadas"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "me mande probeer con myse ricordia mandandome soltar",
+     "tells": [
+      "E-ad6e7ffb8d89"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "p(ues) q(ue) estoy muy enferma"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "She presents the matter as a delay in confessing, and says nothing of the two marriages",
+     "why_en": "Two weeks before she had told the inquisitor of both. The petition names only «porque no confese dos años»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Why the alcalde had put her in prison",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "testigo-juana-15-julio-1538",
+   "passages": [
+    "T-161a6fd4e556"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The mother of her second husband, who had her in her house for two years.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, wife of Min Allende",
+       "id": "P-3e9a1af73a06"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) vna antona q(ue) esta presa e(n) la carcel",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a son of Castillo",
+       "id": "P-498780f388ac"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, wife of Min Allende",
+       "id": "P-3e9a1af73a06"
+      }
+     ],
+     "words": "oyo a vn hijo de castillo q(ue) fue amo de la d(ic)ha antona"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, wife of Min Allende",
+       "id": "P-3e9a1af73a06"
+      }
+     ],
+     "words": "preg(unta)da. q(ue) por q(ue) no se co(n)fesava o q(ue) dezia"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, wife of Min Allende",
+       "id": "P-3e9a1af73a06"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) la d(ic)ha antona le dixo",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "w4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, wife of Min Allende",
+       "id": "P-3e9a1af73a06"
+      }
+     ],
+     "words": "le dixo q(ue) no hazia mal ny quitaba lo suyo a nadie"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a prisoner",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s2",
+     "relation": "has gone without confessing for",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "two years"
+    },
+    {
+     "key": "s3",
+     "relation": "lived in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "the house of jua, for two years"
+    },
+    {
+     "key": "s4",
+     "relation": "advised",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juana, wife of Min Allende",
+     "subject_ids": [
+      "P-3e9a1af73a06"
+     ],
+     "object": "ant to confess"
+    },
+    {
+     "key": "s5",
+     "relation": "wanted to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "confess"
+    },
+    {
+     "key": "s6",
+     "relation": "gives herself to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "the devils, that they may take her"
+    },
+    {
+     "key": "s7",
+     "relation": "has gone without confessing for",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "seven years"
+    },
+    {
+     "key": "s8",
+     "relation": "was the master of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Castillo, once her master",
+     "subject_ids": [
+      "P-bc84eda39f4e"
+     ],
+     "object": "Antona de Ango",
+     "object_ids": [
+      "P-bbe44bbd5c4b"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "has before his door",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Castillo, once her master",
+     "subject_ids": [
+      "P-bc84eda39f4e"
+     ],
+     "object": "two elms"
+    },
+    {
+     "key": "s10",
+     "relation": "heard",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the hospitalera of San Miguel",
+     "subject_ids": [
+      "P-3334a323809b"
+     ],
+     "object": "the son of Castillo say it"
+    },
+    {
+     "key": "s11",
+     "relation": "gave for not confessing",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s12",
+     "relation": "bore a child to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Castillo, once her master",
+     "object_ids": [
+      "P-bc84eda39f4e"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a lost woman who goes about",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "an da por ay"
+      },
+      {
+       "idea": "bad",
+       "word": "p(er)dida"
+      }
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "bore a child to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Alonso Doñoro",
+     "object_ids": [
+      "P-315000e2411f"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "is a son of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Alonso Doñoro",
+     "subject_ids": [
+      "P-315000e2411f"
+     ],
+     "object": "Juana, wife of Min Allende",
+     "object_ids": [
+      "P-3e9a1af73a06"
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "harms",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "anybody, or takes what is theirs"
+    },
+    {
+     "key": "s17",
+     "relation": "needs to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "confess"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s16",
+     "to": "s17",
+     "from_denied": true,
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "esta presa e(n) la carcel",
+     "claim": "H-fba065863040"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a dos años q(ue) no se co(n)fiesa"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la tu vo e(n) su casa dos años",
+     "tells": [
+      "E-e6f99f1aff5e"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la aco(n)sejaba q(ue) se co(n)fesase"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no q(ue)ria"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "se encome(n)dava y dava a los diablos q(ue) la lleba se(n) en creyente"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "le dixo q(ue) avia siete años q(ue) no se co(n)fesava"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "castillo q(ue) fue amo de la d(ic)ha antona"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "tiene dos olmos ante su puerta"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "lo oyo la espita lera de s(an)t. miguel al d(ic)ho hijo de castillo"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "questions",
+     "words": "por q(ue) no se co(n)fesava o q(ue) dezia"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la d(ic)ha antona pario del d(ic)ho castillo",
+     "tells": [
+      "E-e7a99dd01eed"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "w4",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "es vna p(er)dida q(ue) an da por ay"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "pario de vn a(lons)o doñoro hijo desta t(estig)o",
+     "tells": [
+      "E-c6ec98663ed7"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "w4",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "a(lons)o doñoro hijo desta t(estig)o"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no hazia mal ny quitaba lo suyo a nadie"
+    },
+    {
+     "key": "c17",
+     "saying": "w5",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "no tenia necesidad de se co(n)fesar"
+    },
+    {
+     "key": "c18",
+     "saying": "w5",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "la d(ic)ha antona le dixo q(ue) no hazia mal ny quitaba lo suyo a nadie y q(ue) no tenia necesidad de se co(n)fesar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w4",
+     "says_en": "Whoever does no harm has nothing to confess: for her, sin is what is done to somebody else",
+     "why_en": "«no hazia mal ny quitaba lo suyo a nadie y que no tenia necesidad de se confesar»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "That her son was the second husband of a woman who already had one",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "audiencia-de-antona-17-agosto-1538",
+   "passages": [
+    "T-d507e2a98cd6",
+    "T-a18b5244b4e2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The only questioning of Antona. She tells of both marriages without being pressed.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "preguntada q(ue) si es casada y co(n) quie(n)"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue). fue desposa da",
+     "obtained": "confession",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "q(ue) si al tie(m)po q(ue) se caso co(n) este a(lons)o doñoro"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "lo an dubo pesquysando por ay si era muerto el d(ic)ho a(lons)o de arago(n) y q(ue) nadie la sabia d(ezi)r nada del",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "q(ue) si es v(er)dad q(ue) a estado esta declar(ante) siete años o mas por confesar y a quie(n) lo dixo"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no se hallara tal ny lo a d(ic)ho a nadie",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "q(ue) porq(ue). no se co(n)feso aq(ue)llos dos años"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) porq(ue) estaba mal co(n) çierta p(er)sona",
+     "obtained": "examination",
+     "answers": "w7"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "q(ue) si es v(er)dad q(ue) reprehe(n)diendola çierta p(er)sona q(ue) porq(ue) no se co(n)fesava"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no se hallara tal / fuele d(ic)ho",
+     "obtained": "examination",
+     "answers": "w9"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "fuele d(ic)ho q(ue) si qua(n)do la dezia(n) q(ue) se co(n)fesase"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) nu(n)ca tal se hallara",
+     "obtained": "examination",
+     "answers": "w11"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "q(ue) co(n) quie(n) se probara el p(rimer)o matrim(oni)o de a(lons)o de arago(n) y co(n) quie(n) el segundo"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) se desposo co(n) el d(ic)ho a(lons)o de arago(n) e(n) el barrio de budierca",
+     "answers": "w13"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "q(ue) si sabia el d(ic)ho doñoro q(ue) estaba desposada con el d(ic)ho a(lons)o de arago(n)"
+    },
+    {
+     "key": "w16",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no lo sabia ny esta declar(ante) se lo dixo",
+     "obtained": "examination",
+     "answers": "w15"
+    },
+    {
+     "key": "w17",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ],
+     "words": "fuele d(ic)ho si quiere d(ezi)r o alegar cosa alg(un)a e(n) su defensa"
+    },
+    {
+     "key": "w18",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no quiere d(ezi)r nada",
+     "obtained": "examination",
+     "answers": "w17"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was born in",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "albancon, land of Cogolludo"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "married"
+    },
+    {
+     "key": "s3",
+     "relation": "is married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s4",
+     "relation": "was betrothed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Alonso de Aragón",
+     "object_ids": [
+      "P-eb4b18936472"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "went away",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Alonso de Aragón",
+     "subject_ids": [
+      "P-eb4b18936472"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "whether ara is alive or dead"
+    },
+    {
+     "key": "s7",
+     "relation": "took up with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Alonso Doñoro",
+     "object_ids": [
+      "P-315000e2411f"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is betrothed to",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Alonso Doñoro",
+     "object_ids": [
+      "P-315000e2411f"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Alonso Doñoro",
+     "subject_ids": [
+      "P-315000e2411f"
+     ],
+     "object": "Hontanar"
+    },
+    {
+     "key": "s10",
+     "relation": "inquired",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "whether her first husband was dead"
+    },
+    {
+     "key": "s11",
+     "relation": "could tell her",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "somebody",
+     "object": "anything of ara"
+    },
+    {
+     "key": "s12",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "any other proof that he is dead"
+    },
+    {
+     "key": "s13",
+     "relation": "has gone without confessing for",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "seven years"
+    },
+    {
+     "key": "s14",
+     "relation": "told it to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s15",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "anybody so"
+    },
+    {
+     "key": "s16",
+     "relation": "has gone without confessing for",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "two years"
+    },
+    {
+     "key": "s17",
+     "relation": "did not confess because of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s18",
+     "relation": "was on bad terms with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a certain person"
+    },
+    {
+     "key": "s19",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "that she did no harm, and so need not confess"
+    },
+    {
+     "key": "s20",
+     "relation": "gives herself to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "the devils, that they may take her"
+    },
+    {
+     "key": "s21",
+     "relation": "can be proved by",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the first marriage",
+     "object": "?",
+     "norm": "can"
+    },
+    {
+     "key": "s22",
+     "relation": "can be proved by",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the second marriage",
+     "object": "?",
+     "norm": "can"
+    },
+    {
+     "key": "s23",
+     "relation": "was made",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the first betrothal",
+     "object": "in front of the house of the bachiller Lebrija"
+    },
+    {
+     "key": "s24",
+     "relation": "betrothed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a cleric called de Umanes",
+     "subject_ids": [
+      "P-51fcd39e49fa"
+     ],
+     "object": "ant and ara"
+    },
+    {
+     "key": "s25",
+     "relation": "was made",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the first betrothal",
+     "object": "inside the house of the bachiller Lebrija"
+    },
+    {
+     "key": "s26",
+     "relation": "were present at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "la de Cifuentes and doña Juana de Luján",
+     "subject_ids": [
+      "P-ce3c3cd77a3e",
+      "P-cd863d0a3ed6"
+     ],
+     "object": "the first betrothal"
+    },
+    {
+     "key": "s27",
+     "relation": "were present at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the sons of leb",
+     "object": "the first betrothal"
+    },
+    {
+     "key": "s28",
+     "relation": "lives beside",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "doña Juana de Luján",
+     "subject_ids": [
+      "P-cd863d0a3ed6"
+     ],
+     "object": "the marchioness of Cogolludo",
+     "object_ids": [
+      "P-04157b6f0863"
+     ]
+    },
+    {
+     "key": "s29",
+     "relation": "lived as a wife with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "ara, for three years"
+    },
+    {
+     "key": "s30",
+     "relation": "was betrothed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Alonso Doñoro",
+     "object_ids": [
+      "P-315000e2411f"
+     ]
+    },
+    {
+     "key": "s31",
+     "relation": "joined",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango and Alonso Doñoro",
+     "subject_ids": [
+      "P-bbe44bbd5c4b",
+      "P-315000e2411f"
+     ],
+     "object": "hands"
+    },
+    {
+     "key": "s32",
+     "relation": "were present at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "María la hornera and la de Enciso and la de Pedro Caverios and a servant called Ginete",
+     "subject_ids": [
+      "P-c4c0789eaed6",
+      "P-d03996166b43",
+      "P-a5bba9c1f826",
+      "P-b7bb3b31a809"
+     ],
+     "object": "the second betrothal"
+    },
+    {
+     "key": "s33",
+     "relation": "lived as a wife with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "dno, for four years"
+    },
+    {
+     "key": "s34",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Alonso Doñoro",
+     "subject_ids": [
+      "P-315000e2411f"
+     ],
+     "object": "alive, being cured in the hospital of San Miguel"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s25",
+     "to": "s23",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s35",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Alonso Doñoro",
+     "subject_ids": [
+      "P-315000e2411f"
+     ],
+     "object": "that she was betrothed to ara"
+    },
+    {
+     "key": "s36",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "dno that she was betrothed to ara"
+    },
+    {
+     "key": "s37",
+     "relation": "wanted",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "dno to give up marrying her"
+    },
+    {
+     "key": "s38",
+     "relation": "marries",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Alonso Doñoro",
+     "subject_ids": [
+      "P-315000e2411f"
+     ],
+     "object": "her all the same"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s38",
+     "to": "s36",
+     "from_denied": false,
+     "to_denied": true
+    },
+    {
+     "key": "s39",
+     "relation": "will hear",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "ant, and do justice"
+    },
+    {
+     "key": "s40",
+     "relation": "wants to say",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "something in her defence"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la d(ic)ha antona de ango natural de albanco(n) tie rra de cogolludo",
+     "tells": [
+      "E-bed6dff278c8"
+     ],
+     "claim": "H-d3b8db7e9752"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "si es casada"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "co(n) quie(n)"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fue desposa da co(n) vno q(ue) se dezia a(lons)o de arago(n) abra nuebe o diez años",
+     "tells": [
+      "E-dca0a72e5b12"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el q(ua)l se fue por ay adelante",
+     "tells": [
+      "E-47460bbb5ebe"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no sabe si es muerto ny bibo"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "se e(n)bolvio co(n) otro"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "con el q(ua)l esta aora desposada"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "v(ecin)o de hontanar",
+     "claim": "H-4622a2335967"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "nu(n)ca a sabido si es bibo ni muerto"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "questions",
+     "words": "si hizo al gunas dilig(enci)as. p(ar)a saber si su esposo era muerto"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "lo an dubo pesquysando por ay si era muerto",
+     "tells": [
+      "E-13da6599188b"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "nadie la sabia d(ezi)r nada del"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no tiene otro Reca do ni(ngun)o"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "questions",
+     "words": "a estado esta declar(ante) siete años o mas por confesar"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "a quie(n) lo dixo"
+    },
+    {
+     "key": "c17",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no se hallara tal"
+    },
+    {
+     "key": "c18",
+     "saying": "w6",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "ny lo a d(ic)ho a nadie"
+    },
+    {
+     "key": "c19",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "es v(er)dad q(ue) ella a estado dos años por co(n)fesar"
+    },
+    {
+     "key": "c20",
+     "saying": "w7",
+     "statement": "s17",
+     "stance": "questions",
+     "words": "porq(ue). no se co(n)feso aq(ue)llos dos años"
+    },
+    {
+     "key": "c21",
+     "saying": "w8",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "porq(ue) estaba mal co(n) çierta p(er)sona"
+    },
+    {
+     "key": "c22",
+     "saying": "w9",
+     "statement": "s19",
+     "stance": "questions",
+     "words": "lo dexava de hazer porq(ue) ella no hazia mal a nadie ni tomava a nadie lo suyo"
+    },
+    {
+     "key": "c23",
+     "saying": "w10",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "dixo q(ue) no se hallara tal"
+    },
+    {
+     "key": "c24",
+     "saying": "w11",
+     "statement": "s20",
+     "stance": "questions",
+     "words": "si dezia de xadme dome a los diablos"
+    },
+    {
+     "key": "c25",
+     "saying": "w12",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "dixo q(ue) nu(n)ca tal se hallara"
+    },
+    {
+     "key": "c26",
+     "saying": "w13",
+     "statement": "s21",
+     "stance": "questions",
+     "words": "co(n) quie(n) se probara el p(rimer)o matrim(oni)o"
+    },
+    {
+     "key": "c27",
+     "saying": "w13",
+     "statement": "s22",
+     "stance": "questions",
+     "words": "co(n) quie(n) el segundo"
+    },
+    {
+     "key": "c28",
+     "saying": "w14",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se desposo co(n) el d(ic)ho a(lons)o de arago(n)",
+     "tells": [
+      "E-dca0a72e5b12"
+     ]
+    },
+    {
+     "key": "c29",
+     "saying": "w14",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "se desposo co(n) el d(ic)ho a(lons)o de arago(n) e(n) el barrio de budierca en gu(adalajar)a. e(n) frente de casa del b(achille)r lebrixa"
+    },
+    {
+     "key": "c30",
+     "saying": "w14",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "los desposo vn clerigo q(ue) se dezia tal de vmanes"
+    },
+    {
+     "key": "c31",
+     "saying": "w14",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "torno a d(ezi)r q(ue) se desposo en casa del b(achille)r lebrija"
+    },
+    {
+     "key": "c32",
+     "saying": "w14",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "la de çifuentes q(ue) bibe al d(ic)ho barrio y doña ju(an)a. de luxan"
+    },
+    {
+     "key": "c33",
+     "saying": "w14",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "estaba(n) prese(n)tes sus hijos del d(ic)ho b(achille)r lebrija"
+    },
+    {
+     "key": "c34",
+     "saying": "w14",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "doña ju(an)a. de luxan q(ue) bibe e(n) barrio nuevo cabe la marq(ue)sa de co golludo"
+    },
+    {
+     "key": "c35",
+     "saying": "w14",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "estuvo desposada con el tres años y q(ue) dormia(n) en vna cama y comia(n) a vna mesa"
+    },
+    {
+     "key": "c36",
+     "saying": "w14",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "abra q(ua)tro años q(ue) se desposo co(n) estotro a(lons)o doñoro y q(ue) se desposo en vna casa q(ue) esta e(n) la calle juela de la ocañe sa",
+     "tells": [
+      "E-8023e8a313b4"
+     ]
+    },
+    {
+     "key": "c37",
+     "saying": "w14",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "alli se tomaro(n) las manos"
+    },
+    {
+     "key": "c38",
+     "saying": "w14",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "estaba(n) presentes m(ari)a la hornera y la de ençiso y la de p(edr)o caverios y vn hula no Ginete criado de do(n) […]"
+    },
+    {
+     "key": "c39",
+     "saying": "w14",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "estuviero(n) q(ua)tro años juntos desposados y comia(n) y dormia(n) juntos"
+    },
+    {
+     "key": "c40",
+     "saying": "w14",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "a ora bibo el d(ic)ho a(lons)o doñoro curandose e(n) el hospital de s(an)t mi guel"
+    },
+    {
+     "key": "c41",
+     "saying": "w14",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "torno a d(ezi)r q(ue) se desposo en casa del b(achille)r lebrija"
+    },
+    {
+     "key": "c42",
+     "saying": "w15",
+     "statement": "s35",
+     "stance": "questions",
+     "words": "si sabia el d(ic)ho doñoro q(ue) estaba desposada"
+    },
+    {
+     "key": "c43",
+     "saying": "w16",
+     "statement": "s35",
+     "stance": "denies",
+     "words": "no lo sabia"
+    },
+    {
+     "key": "c44",
+     "saying": "w16",
+     "statement": "s36",
+     "stance": "denies",
+     "words": "ny esta declar(ante) se lo dixo"
+    },
+    {
+     "key": "c45",
+     "saying": "w16",
+     "statement": "s37",
+     "stance": "denies",
+     "words": "porq(ue) no de xase de casarse con ella"
+    },
+    {
+     "key": "c46",
+     "saying": "w16",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "no lo sabia ny esta declar(ante) se lo dixo porq(ue) no de xase de casarse con ella"
+    },
+    {
+     "key": "c47",
+     "saying": "w17",
+     "statement": "s39",
+     "stance": "affirms",
+     "words": "la oyra(n) y hara(n) just(ici)a"
+    },
+    {
+     "key": "c48",
+     "saying": "w17",
+     "statement": "s40",
+     "stance": "questions",
+     "words": "si quiere d(ezi)r o alegar cosa alg(un)a e(n) su defensa"
+    },
+    {
+     "key": "c49",
+     "saying": "w18",
+     "statement": "s40",
+     "stance": "denies",
+     "words": "dixo q(ue) no quiere d(ezi)r nada"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w16",
+     "says_en": "She knew that the second marriage was at risk if the truth came out",
+     "why_en": "She kept silent «porque no dexase de casarse con ella»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "w2",
+     "says_en": "Nobody ever told her that the first husband was dead, and she does not say that anybody did",
+     "why_en": "She says that nobody could tell her anything, and that she has no other proof",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w2",
+     "what_en": "The person with whom she was on bad terms, and why that kept her from confessing",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w10",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w13",
+     "answer": "w14",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w15",
+     "answer": "w16",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w17",
+     "answer": "w18",
+     "met": "wont_say",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "peticion-de-una-presa-17-agosto-1538",
+   "passages": [
+    "T-5c4ade18d682"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A woman held in the same gaol writes to the inquisitor. The notary copies what matters. Her name, Librada, is blotted.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Librada, a prisoner",
+       "id": "P-7fb0bf4be69f"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "y hago saber a v. m",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      },
+      {
+       "role": "addressee",
+       "who": "Librada, a prisoner",
+       "id": "P-7fb0bf4be69f"
+      }
+     ],
+     "words": "vna muger q(ue) esta aqui presa q(ue) se llama antona dixo delante de vna moça de cas tro q(ue) estava aqui presa y delante de mi q(ue) estaba m(ari)a. de la mota tan salba como dios estaba"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a prisoner",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "a girl of Castro, prisoner",
+     "subject_ids": [
+      "P-8f53a40f345e"
+     ],
+     "object": "a prisoner",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s3",
+     "relation": "said it before",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "moz and lib"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "María de la Mota",
+     "subject_ids": [
+      "P-305f80d3664e"
+     ],
+     "object": "as saved as God",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "tan salba como dios"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "falls into",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Librada, a prisoner",
+     "subject_ids": [
+      "P-7fb0bf4be69f"
+     ],
+     "object": "excommunication"
+    },
+    {
+     "key": "s6",
+     "relation": "escapes",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Librada, a prisoner",
+     "subject_ids": [
+      "P-7fb0bf4be69f"
+     ],
+     "object": "excommunication"
+    },
+    {
+     "key": "s7",
+     "relation": "tells it to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Librada, a prisoner",
+     "subject_ids": [
+      "P-7fb0bf4be69f"
+     ],
+     "object": "the inquisitor"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s6",
+     "to": "s7",
+     "from_denied": false,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vna muger q(ue) esta aqui presa"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vna moça de cas tro q(ue) estava aqui presa",
+     "claim": "H-fa1f968de2af"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "delante de vna moça de cas tro q(ue) estava aqui presa y delante de mi",
+     "tells": [
+      "E-16fd33d29026"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "estaba m(ari)a. de la mota tan salba como dios estaba"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "por q(ue) no cayga en pena de exco(muni)on"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por q(ue) no cayga en pena de exco(muni)on lo hago saber a v. m"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "It is praise beyond measure of a woman, and not a denial of God",
+     "why_en": "«tan salba como dios estaba». Whether she was dead or had been punished is not said, and the inquisitor never asked",
+     "sure": 1
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Who María de la Mota was",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "acusacion-del-fiscal-agosto-1538",
+   "passages": [
+    "T-327c7fb8a1ba",
+    "T-28353228fb5d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The accusation in a few lines, and a note that the vote is in another book.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cristóbal Maldonado, prosecutor",
+       "id": "P-2687f2354a85"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "la acusava e ponia por cargo a la d(ic)ha antona todo lo q(ue) Resulta co(n)tra ella de la ynformaçio(n) de t(estig)os y de su co(n)fisio(n)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is guilty of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "all that comes out of the witnesses and of her confession"
+    },
+    {
+     "key": "s2",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "full justice"
+    },
+    {
+     "key": "s3",
+     "relation": "closed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cristóbal Maldonado, prosecutor",
+     "subject_ids": [
+      "P-2687f2354a85"
+     ],
+     "object": "his case"
+    },
+    {
+     "key": "s4",
+     "relation": "voted",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the case, in the book of votes of Guadalajara"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la acusava e ponia por cargo a la d(ic)ha antona todo lo q(ue) Resulta co(n)tra ella de la ynformaçio(n) de t(estig)os y de su co(n)fisio(n)",
+     "tells": [
+      "E-6b6c598d868c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "pidio cum plim(ient)o de just(ici)a"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "e co(n)cluyo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "votado e(n) el q(ua)derno de botos de gu(adalajar)a"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He does not name the offence",
+     "why_en": "«todo lo que Resulta contra ella». The words «casada dos bezes» come only in the sentence",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "sentencia-de-antona-1538",
+   "passages": [
+    "T-54f99f6e6eef",
+    "T-4470b9e1cb0f",
+    "T-538127b1cea6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The judges first tell what the prosecutor charged, and then decide. The second part is in another hand.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Antona de Ango",
+       "id": "P-bbe44bbd5c4b"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cristóbal Maldonado, prosecutor",
+       "id": "P-2687f2354a85"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "como el d(ic)ho fiscal acuso a la suso d(ic)ha"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has committed",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "many crimes against the faith"
+    },
+    {
+     "key": "s2",
+     "relation": "thinks ill of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "the faith and of the sacrament of marriage",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "sient[e] a mal de n(uest)ra s(an)ta. fee"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was betrothed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a certain person, by words of the present"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "whether ara is alive or dead"
+    },
+    {
+     "key": "s5",
+     "relation": "was betrothed again",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a few days after the first husband went away"
+    },
+    {
+     "key": "s6",
+     "relation": "inquired",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "whether her first husband was dead"
+    },
+    {
+     "key": "s7",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "for a long time"
+    },
+    {
+     "key": "s8",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "that she did no harm, and so need not confess"
+    },
+    {
+     "key": "s9",
+     "relation": "gives herself to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "the devils, that they may take her"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "perjured"
+    },
+    {
+     "key": "s11",
+     "relation": "stayed",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a long time excommunicated"
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "a bad Christian",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "mala xpiana"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "twice married",
+     "object_group": "GEN.BIGAMY"
+    },
+    {
+     "key": "s14",
+     "relation": "holds",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "that censures and oaths do not bind her"
+    },
+    {
+     "key": "s15",
+     "relation": "punishes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "ant, with the gravest penalties"
+    },
+    {
+     "key": "s16",
+     "relation": "wanted to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the parties",
+     "object": "allege anything"
+    },
+    {
+     "key": "s17",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cristóbal Maldonado, prosecutor",
+     "subject_ids": [
+      "P-2687f2354a85"
+     ],
+     "object": "his charge against ant"
+    },
+    {
+     "key": "s18",
+     "relation": "was betrothed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Alonso de Aragón",
+     "object_ids": [
+      "P-eb4b18936472"
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "was betrothed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "Alonso Doñoro",
+     "object_ids": [
+      "P-315000e2411f"
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "little fear of God",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "poco temor de dios"
+      }
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "were",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "the faithful",
+     "object": "gravely scandalised"
+    },
+    {
+     "key": "s22",
+     "relation": "deserves",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "grave penalties"
+    },
+    {
+     "key": "s23",
+     "relation": "can punish",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "ant in her person and goods",
+     "norm": "can"
+    },
+    {
+     "key": "s24",
+     "relation": "treats with mercy",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "Antona de Ango",
+     "object_ids": [
+      "P-bbe44bbd5c4b"
+     ]
+    },
+    {
+     "key": "s25",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "of her own accord"
+    },
+    {
+     "key": "s26",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "proof against ant"
+    },
+    {
+     "key": "s27",
+     "relation": "was made by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the betrothal",
+     "object": "a cleric"
+    },
+    {
+     "key": "s28",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "veiled"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s25",
+     "to": "s24",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s29",
+     "relation": "goes out to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "the scaffold as a penitent"
+    },
+    {
+     "key": "s30",
+     "relation": "is read",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the sentence of ant",
+     "object": "in public"
+    },
+    {
+     "key": "s31",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Antona de Ango",
+     "subject_ids": [
+      "P-bbe44bbd5c4b"
+     ],
+     "object": "other penances"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "av(er) cometido muchos y div(er)sos crimines y eçesos co(n)tra n(uest)ra s(an)ta. fee"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sient[e] a mal de n(uest)ra s(an)ta. fee catholica y sacram(ent)o del matri monio"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "estando desposada por palabras de pre se(n)te con çierta p(er)sona"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "sin saber si era muerto / o bibo"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "dende a pocos dias se torno a desposar",
+     "tells": [
+      "E-8023e8a313b4"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "sin hazer ni(ngun)as. dilig(enci)as. si era muerto o bibo el p(rimer)o"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no se co(n)fe sava y pasava mucho t(iem)po q(ue) no lo hazia"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "dixo q(ue) lo dexava de hazer porq(ue) ella no hazia mal a nadie ni hurtava a nadie nada"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "se e(n)come(n)dava a los diablos"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "a sido y es p(er)jura"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "a sido y es p(er)jura y se a p(er)mitido est[ar] mucho t(iem)po e(n) sen(tenci)a de exco(muni)on"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "como mala xpiana"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "casada dos bezes",
+     "claim": "H-dc1914e9085b"
+    },
+    {
+     "key": "c14",
+     "saying": "w1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "tenie(n)do q(ue) no le liga(n) ni obliga(n) su guarda"
+    },
+    {
+     "key": "c15",
+     "saying": "w1",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "a exe cuçio(n) de las mayores y mas graves penas"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no quisiero(n) d(ezi)r ny alegar cosa ni(ngun)a"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "probo su Jnte(n)cion co(n)tra la dicha antona"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "se aver se desposado con alo(n)so de aragon"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "se desposo con alonso doñoro",
+     "tells": [
+      "E-8023e8a313b4"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "con poco temor de dios y de su consciencia"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "en grave scandalo de los fieles"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "Jncurrio en graves penas"
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "le podiamos graveme(n)te castigar en su p(er)sona e bienes"
+    },
+    {
+     "key": "c24",
+     "saying": "n0",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "queriendo vsar con ella de misericordia"
+    },
+    {
+     "key": "c25",
+     "saying": "n0",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "co(n)feso spontaneame(n)te"
+    },
+    {
+     "key": "c26",
+     "saying": "n0",
+     "statement": "s26",
+     "stance": "denies",
+     "words": "sin tener probança co(n)tra ella"
+    },
+    {
+     "key": "c27",
+     "saying": "n0",
+     "statement": "s27",
+     "stance": "denies",
+     "words": "no conste q(ue) fuese por mano de clerigo"
+    },
+    {
+     "key": "c28",
+     "saying": "n0",
+     "statement": "s28",
+     "stance": "denies",
+     "words": "ni fue velada"
+    },
+    {
+     "key": "c29",
+     "saying": "n0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "pero queriendo vsar con ella de misericordia porq(ue) co(n)feso spontaneame(n)te sin tener probança co(n)tra ella"
+    },
+    {
+     "key": "c30",
+     "saying": "n0",
+     "statement": "s29",
+     "stance": "calls_for",
+     "words": "salga al cadahalso como penite(n)te",
+     "tells": [
+      "E-0d4ffb406e50"
+     ]
+    },
+    {
+     "key": "c31",
+     "saying": "n0",
+     "statement": "s30",
+     "stance": "calls_for",
+     "words": "le sea leyda su se(n)te(n)cia publica(men)te"
+    },
+    {
+     "key": "c32",
+     "saying": "n0",
+     "statement": "s31",
+     "stance": "calls_for",
+     "words": "cu(m)pla las otras penite(n)cias q(ue) por nos le sera(n) ma(n)dadas"
+    }
+   ],
+   "markers": [
+    {
+     "words": "no conste",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c27",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "A marriage without a priest or a veiling weighs less for these judges, although they punish it",
+     "why_en": "They give it as a reason for mercy: «no conste que fuese por mano de clerigo ni fue velada»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "They set aside the first witness, for they say that there was no proof against her",
+     "why_en": "Juana spoke of her not confessing, and not of the two marriages",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Which of the two husbands she must live with",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "What the other penances were",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Antona de Ango",
+   "name_es": "Antona de Ango",
+   "name_en": "Antona de Ango",
+   "stands": "own",
+   "year": 1538
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Juana, wife of Min Allende",
+   "name_es": "Juana, mujer de Min Allende, madre del segundo marido",
+   "name_en": "Juana, wife of Min Allende, mother of the second husband",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "a son of Castillo",
+   "name_es": "Un hijo de Castillo, el antiguo amo",
+   "name_en": "A son of Castillo, the former master",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Juana",
+   "through_en": "as told by Juana"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Librada, a prisoner",
+   "name_es": "Una presa, quizá llamada Librada",
+   "name_en": "A prisoner, perhaps called Librada",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "doctor Vaguer, inquisitor",
+   "name_es": "El inquisidor Vaguer",
+   "name_en": "The inquisitor Vaguer",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Cristóbal Maldonado, prosecutor",
+   "name_es": "El fiscal de la Inquisición",
+   "name_en": "The prosecutor of the Inquisition",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "García de Salinas, notary",
+   "name_es": "El notario de la Inquisición",
+   "name_en": "The notary of the Inquisition",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "whoever wrote the cover of 1538",
+   "name_es": "Quien escribió la portada",
+   "name_en": "Whoever wrote the cover",
+   "stands": "other",
+   "year": 1538
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Antona de Ango",
+   "id": "P-bbe44bbd5c4b",
+   "how": "is"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Juana, wife of Min Allende",
+   "id": "P-3e9a1af73a06",
+   "how": "is"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "a son of Castillo",
+   "id": "P-498780f388ac",
+   "how": "is"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Librada, a prisoner",
+   "id": "P-7fb0bf4be69f",
+   "how": "is"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "doctor Vaguer, inquisitor",
+   "id": "P-0a263e0eaaa4",
+   "how": "is"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Cristóbal Maldonado, prosecutor",
+   "id": "P-2687f2354a85",
+   "how": "is"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "García de Salinas, notary",
+   "id": "P-b20a75e70563",
+   "how": "is"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "the Inquisition of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Antona de Ango",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Juana, wife of Min Allende",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "a son of Castillo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Librada, a prisoner",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "doctor Vaguer, inquisitor",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "Cristóbal Maldonado, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "García de Salinas, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "not_stated",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-baf04509f413",
+   "speaker": "whoever wrote the cover of 1538",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}

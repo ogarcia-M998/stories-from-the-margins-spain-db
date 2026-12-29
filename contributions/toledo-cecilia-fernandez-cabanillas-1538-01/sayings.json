@@ -1,0 +1,5386 @@
+{
+ "schema": 1,
+ "batch": "toledo-cecilia-fernandez-cabanillas-1538-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-cecilia-fernandez-cabanillas-1538-01/report.md"
+ ],
+ "notes": "Two petitions, a confession, two hearings, two witnesses, an accusation, the votes, a sentence and a penance, taken apart as they were read.",
+ "texts": [
+  {
+   "key": "portada-del-proceso-1538",
+   "passages": [
+    "T-5769250a0f92",
+    "T-deae81675d91"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the trial, and the day of the sentence.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the cover of 1538"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are a trial of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the papers",
+     "object": "Cecilia Fernández",
+     "object_ids": [
+      "P-3f89e4314210"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Salas, her second husband",
+     "object_ids": [
+      "P-61f3f9c2ce41"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Salas, her second husband",
+     "subject_ids": [
+      "P-61f3f9c2ce41"
+     ],
+     "object": "a smith of Cabanillas"
+    },
+    {
+     "key": "s4",
+     "relation": "has been",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "married twice",
+     "object_group": "GEN.BIGAMY"
+    },
+    {
+     "key": "s5",
+     "relation": "was sentenced",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "on 15 September 1538"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "q(ontr)a ceçilia frr(ande)s"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "muger de Salas"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "herrero de Cavanjllas",
+     "claim": "H-421f2bd6ef9d"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Casada dos vezes",
+     "claim": "H-151b460d85aa"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Senten(ci)ado 15. Set(iembr)e 1538",
+     "tells": [
+      "E-98f3bcf35564"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The writer mixes two husbands, and leaves one out",
+     "why_en": "In the trial Salas is a crossbowman, and the smith is Pedro del Castillo, the third husband",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "peticion-de-cecilia-4-julio-1538",
+   "passages": [
+    "T-7474ad332272",
+    "T-38d604178421",
+    "T-6390de620a51"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Cecilia comes with a paper about her sister Isabel and the scribe Cazorla. Another hand writes it. It says nothing of her own marriages.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the common talk"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "en segundo el bulgo y fa ma vbo"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cazorla, the scribe",
+       "id": "P-083809a9df9a"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Fernández, her sister",
+       "id": "P-e1cfb7018b1c"
+      }
+     ],
+     "words": "hizo Jurame(n)to q(ue) otra me dian te dios no seria su muger si ella no"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the neighbours of Isabel",
+       "id": "C-fe10978c6dc5"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "sus vezinas me lo dixero(n)"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Fernández, her sister",
+       "id": "P-e1cfb7018b1c"
+      },
+      {
+       "role": "addressee",
+       "who": "Cazorla, the scribe",
+       "id": "P-083809a9df9a"
+      }
+     ],
+     "words": "le dixo q(ue) que era aquello q(ue) escrivie"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cazorla, the scribe",
+       "id": "P-083809a9df9a"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Fernández, her sister",
+       "id": "P-e1cfb7018b1c"
+      }
+     ],
+     "words": "le respo(n)dio q(ue) era cosa de dios y de santa marja",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Fernández, her sister",
+       "id": "P-e1cfb7018b1c"
+      },
+      {
+       "role": "addressee",
+       "who": "Cazorla, the scribe",
+       "id": "P-083809a9df9a"
+      }
+     ],
+     "words": "ella le res pondio q(ue) si era cosa de dios q(ue) le diese a ella vna lomina"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cazorla, the scribe",
+       "id": "P-083809a9df9a"
+      }
+     ],
+     "words": "dezia la çedula"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "swore to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the petition"
+    },
+    {
+     "key": "s2",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Guadalajara"
+    },
+    {
+     "key": "s3",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Cabanillas"
+    },
+    {
+     "key": "s4",
+     "relation": "had a friendship with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "Cazorla, the scribe",
+     "object_ids": [
+      "P-083809a9df9a"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "had",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "a swelling of the plague, and was near death"
+    },
+    {
+     "key": "s6",
+     "relation": "was betrothed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cazorla, the scribe",
+     "subject_ids": [
+      "P-083809a9df9a"
+     ],
+     "object": "Isabel Fernández, her sister",
+     "object_ids": [
+      "P-e1cfb7018b1c"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "betrothed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pacheco, a cleric",
+     "subject_ids": [
+      "P-05f866054ecf"
+     ],
+     "object": "isa and caz"
+    },
+    {
+     "key": "s8",
+     "relation": "take badly",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the father and mother",
+     "subject_ids": [
+      "C-5a66793fed5c"
+     ],
+     "object": "the betrothal"
+    },
+    {
+     "key": "s9",
+     "relation": "suffers",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "when she learns it"
+    },
+    {
+     "key": "s10",
+     "relation": "will have",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cazorla, the scribe",
+     "subject_ids": [
+      "P-083809a9df9a"
+     ],
+     "object": "no other wife than isa"
+    },
+    {
+     "key": "s11",
+     "relation": "swore on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cazorla, the scribe",
+     "subject_ids": [
+      "P-083809a9df9a"
+     ],
+     "object": "an image of Our Lady"
+    },
+    {
+     "key": "s12",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the betrothal"
+    },
+    {
+     "key": "s13",
+     "relation": "lived with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "caz, for more than four years"
+    },
+    {
+     "key": "s14",
+     "relation": "was betrothed to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cazorla, the scribe",
+     "subject_ids": [
+      "P-083809a9df9a"
+     ],
+     "object": "the other betrothed of Cazorla",
+     "object_ids": [
+      "P-1a99743549d3"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "sued",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "caz, before the vicar of Alcalá"
+    },
+    {
+     "key": "s16",
+     "relation": "goes",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the suit of Isabel",
+     "object": "well"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the paper of Cazorla",
+     "object": "?"
+    },
+    {
+     "key": "s18",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the paper of Cazorla",
+     "object": "a thing of God and of Saint Mary"
+    },
+    {
+     "key": "s19",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cazorla, the scribe",
+     "subject_ids": [
+      "P-083809a9df9a"
+     ],
+     "object": "isa a written prayer to wear"
+    },
+    {
+     "key": "s20",
+     "relation": "hid",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "the paper in a hole"
+    },
+    {
+     "key": "s21",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the sisters of Cazorla",
+     "subject_ids": [
+      "C-cd66d113e3b7"
+     ],
+     "object": "the paper to the alcalde Diego de Estrada"
+    },
+    {
+     "key": "s22",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "six months a prisoner",
+     "object_group": "LEG.PRISONER"
+    },
+    {
+     "key": "s23",
+     "relation": "were put",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Cazorla, the scribe and Isabel, sister of Cazorla",
+     "subject_ids": [
+      "P-083809a9df9a",
+      "P-0ad6f9d660d7"
+     ],
+     "object": "in prison"
+    },
+    {
+     "key": "s24",
+     "relation": "was sent to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case of Isabel",
+     "object": "the Inquisition of Toledo"
+    },
+    {
+     "key": "s25",
+     "relation": "set free",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "Isabel Fernández, her sister",
+     "object_ids": [
+      "P-e1cfb7018b1c"
+     ]
+    },
+    {
+     "key": "s26",
+     "relation": "has gone to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cazorla, the scribe",
+     "subject_ids": [
+      "P-083809a9df9a"
+     ],
+     "object": "Toledo"
+    },
+    {
+     "key": "s27",
+     "relation": "holds",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Adam",
+     "object": "you"
+    },
+    {
+     "key": "s28",
+     "relation": "seizes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "my heart",
+     "object": "you"
+    },
+    {
+     "key": "s29",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "what else the paper said"
+    },
+    {
+     "key": "s30",
+     "relation": "is held to be",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "a rebel"
+    },
+    {
+     "key": "s31",
+     "relation": "comes before",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the inquisitor"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s30",
+     "to": "s31",
+     "from_denied": true,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la presento la dicha ceçilia y la juro en forma"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "v(ecin)a desta çibdad de gu(adalajar)a"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "bibo al prese(n)te e(n) cabanillas"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "abra seis años q(ue) vna h(e)r(man)a mia tuvo amistad co(n) caçorla escrivano del açipreste",
+     "tells": [
+      "E-042416a96cad"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "tuvo vna se ca / y luego en el estremo de la muerte"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "el d(ic)ho caçorla se desposo co(n) ella",
+     "tells": [
+      "E-2fa839c986fc"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "los desposo vn clerigo q(ue) se llama va pacheco"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "a viendo lo su padre y madre a mal"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "la d(ic)ha mi h(erman)a rreçibio pena"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "otra me dian te dios no seria su muger si ella no"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "tomo vna ymajen de n(uest)ra señora y hizo Jurame(n)to"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "yo no estando en este pueblo no lo vi"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "sus vezinas me lo dixero(n)"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "despues q(ue) paso esto estuviero(n) Ju(n)tos mas de quatro años"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "truxero(n) casa mi(ent)o al d(ic)ho co(n) otra y pareçe ser q(ue) el se desposo co(n) otra",
+     "tells": [
+      "E-4474257779de"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "ella se presento en alcala para lo pleytear ante el vicario de alcala",
+     "tells": [
+      "E-a2160d2d353f"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "traye(n)do su pleito bueno"
+    },
+    {
+     "key": "c18",
+     "saying": "w4",
+     "statement": "s17",
+     "stance": "questions",
+     "words": "que era aquello q(ue) escrivie"
+    },
+    {
+     "key": "c19",
+     "saying": "w5",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "era cosa de dios y de santa marja"
+    },
+    {
+     "key": "c20",
+     "saying": "w6",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "le diese a ella vna lomina"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "como la tomo la metio en vn agujero",
+     "tells": [
+      "E-a56fb5f6a35f"
+     ]
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "al t(iem)po q(ue) ella estava en alcala las h(erman)as del d(ic)ho le tomaro(n) la ora çion y la dan a vn alcalde q(ue) se llama di(eg)o destrada",
+     "tells": [
+      "E-32e930284d8d"
+     ]
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "ella tiene presa seis meses en la carçel"
+    },
+    {
+     "key": "c24",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "a cabo de seis meses echaro(n) al d(ic)ho caçorla pr(es)o y a su h(erman)a ysabel"
+    },
+    {
+     "key": "c25",
+     "saying": "n0",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "lo rimitiero(n) a la s(an)ta Jnq(uisici)on de toledo y ella y yo y mi marido la enbiamos a toledo"
+    },
+    {
+     "key": "c26",
+     "saying": "n0",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "alla la diero(n) por libre",
+     "tells": [
+      "E-0057fc7ae6c8"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "n0",
+     "statement": "s26",
+     "stance": "denies",
+     "words": "no a ydo alla"
+    },
+    {
+     "key": "c28",
+     "saying": "w7",
+     "statement": "s27",
+     "stance": "calls_for",
+     "words": "adan te tenga"
+    },
+    {
+     "key": "c29",
+     "saying": "w7",
+     "statement": "s28",
+     "stance": "calls_for",
+     "words": "mi coraço(n) te prenda"
+    },
+    {
+     "key": "c30",
+     "saying": "n0",
+     "statement": "s29",
+     "stance": "denies",
+     "words": "lo demas no lo se"
+    },
+    {
+     "key": "c31",
+     "saying": "n0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por no yncurir a ser rrebelde vengo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "She tells of a love charm that her sister took for a prayer, and so clears her sister",
+     "why_en": "Isabel asks for it as a nómina, because he had told her that it was a thing of God",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "Being near death is given as the reason of the wedding, and not as a doubt about it",
+     "why_en": "She adds at once that they lived together for more than four years",
+     "sure": 1
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether the father and mother are those of Isabel or those of Cazorla",
+     "mark": "undecided"
+    },
+    {
+     "about": "n0",
+     "what_en": "Whether the friendship was a love affair before the betrothal",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "In which town all this happened",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "confesion-de-cecilia-4-julio-1538",
+   "passages": [
+    "T-3bb761631bcc",
+    "T-f64d18a292b4",
+    "T-f02ec0d2956d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What she adds by word of mouth, and five questions. The inquisitor himself seems to write it.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "Item dixo y co(n)feso",
+     "obtained": "confession"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "preg(unta)da. si al t(iem)po q(ue) se caso con el dicho salas si supo de çierto"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no lo supo",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Castillo, trumpeter of the duke",
+       "id": "P-966db0b8cd56"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "vn tro(n)peta del duque q(ue) se dezia castillo le dixo"
+    },
+    {
+     "key": "w5",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Gascón, servant of the archdeacon",
+       "id": "P-e869636931c8"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "q(ue) se dize gascon le dixo"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "preg(unta)da. si supo despues de lo q(ue) le dixo el tro(n)peta"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no lo supo / fuele dicho",
+     "obtained": "examination",
+     "answers": "w6"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "fuele dicho q(ue) pues tan çerca estava buytrago"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) por descuydo lo dexo de hazer",
+     "obtained": "examination",
+     "answers": "w8"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "pregu(nta)da. si cree q(ue) stando vivo su primer marido se puede casar"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) bien sabe q(ue) no se puede casar",
+     "obtained": "examination",
+     "answers": "w10"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "fuele dicho si tiene alguna letra o dilege(n)cia"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no tiene nada",
+     "obtained": "examination",
+     "answers": "w12"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "fui prese(n)te yo g(a)r(ci)a de salinas not(ari)o"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "mase Francisco, her first husband",
+     "object_ids": [
+      "P-3a7f2d00de46"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "Barcelona"
+    },
+    {
+     "key": "s3",
+     "relation": "went away",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Salas, her second husband",
+     "object_ids": [
+      "P-61f3f9c2ce41"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "died",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Salas, her second husband",
+     "subject_ids": [
+      "P-61f3f9c2ce41"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "sent letters to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Barcelona, to know whether fra was alive"
+    },
+    {
+     "key": "s7",
+     "relation": "tells her",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "somebody",
+     "object": "anything of fra"
+    },
+    {
+     "key": "s8",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Pedro del Castillo, her third husband",
+     "object_ids": [
+      "P-258ec83883b2"
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "knows for certain",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "that fra is dead"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "ill, at Sepúlveda",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "malo"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "ill, in a hospital at Buitrago",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "malo"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "reached",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "Barcelona"
+    },
+    {
+     "key": "s13",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "whether fra reached Barcelona"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Buitrago",
+     "object": "near"
+    },
+    {
+     "key": "s15",
+     "relation": "went to Buitrago, or sent",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "to know whether fra was dying"
+    },
+    {
+     "key": "s16",
+     "relation": "neglected",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "to ask"
+    },
+    {
+     "key": "s17",
+     "relation": "can marry",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a woman",
+     "object": "another man while her husband is alive",
+     "norm": "can"
+    },
+    {
+     "key": "s18",
+     "relation": "trusts",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "that fra must be dead"
+    },
+    {
+     "key": "s19",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "again"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s18",
+     "to": "s19",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s20",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "a letter or inquiry about the death of fra"
+    },
+    {
+     "key": "s21",
+     "relation": "said it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "on her oath, at Guadalajara on 4 July 1538"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fue casada con vn armero",
+     "tells": [
+      "E-63df741e1514"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "era de barcelona",
+     "claim": "H-717890104885"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "despues se fue"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se caso abra vii años o ocho con salas ballestero",
+     "tells": [
+      "E-06190dbf01a5"
+     ],
+     "claim": "H-ba0cacb24beb"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "es fallesçido",
+     "tells": [
+      "E-e736bea3dc5d"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "a Jnbiado Cartas a barcelona por saber si era vivo",
+     "tells": [
+      "E-52fd12b09767"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "nadi le da cue(n)ta dello"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "agora vn año se a buelto a casar con vn herrero q(ue) se dize pedro del castillo q(ue) vive en cavanyllas",
+     "tells": [
+      "E-fda1092e7b97"
+     ],
+     "claim": "H-f6b78d26f370"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "si supo de çierto q(ue) era muerto mase fra(n)c(isc)o"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "dixo q(ue) no lo supo"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "nu(n)ca avn q(ue) lo a procurado a sabido"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le dexava en Sepulbeda malo"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "le avia allado en vn spital en buytra go malo",
+     "tells": [
+      "E-792f37532e79"
+     ]
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "questions",
+     "words": "ovise aportado mase fra(n)c(isc)o su primer marido a barcelona"
+    },
+    {
+     "key": "c15",
+     "saying": "w7",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "dixo q(ue) no lo supo"
+    },
+    {
+     "key": "c16",
+     "saying": "w8",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "tan çerca estava buytrago"
+    },
+    {
+     "key": "c17",
+     "saying": "w8",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "porq(ue) no fue alla o Jnbio a saber"
+    },
+    {
+     "key": "c18",
+     "saying": "w9",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "lo dexo de hazer"
+    },
+    {
+     "key": "c19",
+     "saying": "w9",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "por descuydo"
+    },
+    {
+     "key": "c20",
+     "saying": "w10",
+     "statement": "s17",
+     "stance": "questions",
+     "words": "se puede casar con otro segun ley de xpianos"
+    },
+    {
+     "key": "c21",
+     "saying": "w11",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "dixo q(ue) bien sabe q(ue) no se puede casar"
+    },
+    {
+     "key": "c22",
+     "saying": "w11",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "se caso con co(n)fiança q(ue) seria muerto"
+    },
+    {
+     "key": "c23",
+     "saying": "w12",
+     "statement": "s20",
+     "stance": "questions",
+     "words": "si tiene alguna letra o dilege(n)cia"
+    },
+    {
+     "key": "c24",
+     "saying": "w13",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "dixo q(ue) no tiene nada"
+    },
+    {
+     "key": "c25",
+     "saying": "w14",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "dixo todo lo suso d(ic)ho en gu(adalajar)a. iiii° de Julio 1538",
+     "tells": [
+      "E-cc2268acad13"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w9",
+     "says_en": "She gives neglect as her reason, and it becomes the ground of the sentence",
+     "why_en": "The sentence speaks of «la mucha negligençia que tuvo»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "How many years ago he left: twenty or fifteen",
+     "mark": "illegible"
+    },
+    {
+     "about": "n0",
+     "what_en": "Whether Salas and Pedro del Castillo knew of the first husband",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w6",
+     "answer": "w7",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w8",
+     "answer": "w9",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w10",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w12",
+     "answer": "w13",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nota-de-mase-pedro-1538",
+   "passages": [
+    "T-ff301263233e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A line at the foot of the leaf, in another hand.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "mase Pedro, a smith",
+     "subject_ids": [
+      "P-b2d6cffda59c"
+     ],
+     "object": "Cabanillas"
+    },
+    {
+     "key": "s2",
+     "relation": "moved to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "mase Pedro, a smith",
+     "subject_ids": [
+      "P-b2d6cffda59c"
+     ],
+     "object": "Málaga"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "stava en cavanjllas"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se paso a malaga"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who he is, when he left, and why it is noted here",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "segunda-peticion-de-cecilia-6-julio-1538",
+   "passages": [
+    "T-d253ada6beb1",
+    "T-4601a1e3892c",
+    "T-9971e07dd132"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two days later she brings another paper, by another hand. Now she had been told of the death. Below, a note of the inquisitor about a sieve.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "por v. m(e)r(ce)d le fue preguntado"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Isabel Fernández, her sister",
+       "id": "P-e1cfb7018b1c"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "ysabel my herm(an)a me a d(ic)ho e certi ficado"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a man whose name Isabel does not remember"
+      },
+      {
+       "role": "addressee",
+       "who": "Isabel Fernández, her sister",
+       "id": "P-e1cfb7018b1c"
+      }
+     ],
+     "words": "avie oydo dezir a vn onbre"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "ansy mysmo le a d(ic)ho la de castillo"
+    },
+    {
+     "key": "w5",
+     "inside": "w4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a man who brought news"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "trayendole vn on bre nuevas"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "Item dixo q(ue) a dicho a otras p(er)sonas",
+     "obtained": "confession"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was presented to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the paper",
+     "object": "the inquisitor on 6 July 1538"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Salas, her second husband",
+     "subject_ids": [
+      "P-61f3f9c2ce41"
+     ],
+     "object": "in glory"
+    },
+    {
+     "key": "s3",
+     "relation": "knew of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the death of fra when she married sal"
+    },
+    {
+     "key": "s4",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "Guadalajara more than twenty years ago"
+    },
+    {
+     "key": "s5",
+     "relation": "knew for certain",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "that fra was dying in a hospital near Buitrago"
+    },
+    {
+     "key": "s6",
+     "relation": "was told",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "that fra was dead"
+    },
+    {
+     "key": "s7",
+     "relation": "remembers it",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "well"
+    },
+    {
+     "key": "s8",
+     "relation": "heard it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "before the wedding with sal"
+    },
+    {
+     "key": "s9",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Isabel Fernández, her sister",
+     "subject_ids": [
+      "P-e1cfb7018b1c"
+     ],
+     "object": "who the man was"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s11",
+     "relation": "died in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "a hospital"
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the son of Juana Díaz",
+     "object": "dead"
+    },
+    {
+     "key": "s13",
+     "relation": "was looking for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a man who brought news",
+     "object": "Cecilia Fernández",
+     "object_ids": [
+      "P-3f89e4314210"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "lives opposite",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "the house of sua"
+    },
+    {
+     "key": "s15",
+     "relation": "asks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doctor Vaguer, inquisitor",
+     "subject_ids": [
+      "P-0a263e0eaaa4"
+     ],
+     "object": "jdz about it"
+    },
+    {
+     "key": "s16",
+     "relation": "do",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "other persons",
+     "object": "the sieve"
+    },
+    {
+     "key": "s17",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the sieve done in the house of cer"
+    },
+    {
+     "key": "s18",
+     "relation": "worked",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Meneses, a maiden",
+     "subject_ids": [
+      "P-ee5d58439293"
+     ],
+     "object": "the sieve"
+    },
+    {
+     "key": "s19",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Meneses, a maiden",
+     "subject_ids": [
+      "P-ee5d58439293"
+     ],
+     "object": "married, by the gate of the market"
+    },
+    {
+     "key": "s20",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "another maiden",
+     "subject_ids": [
+      "P-0b18eafc6493"
+     ],
+     "object": "married, in Medinaceli"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Presentada en vi de Jullio 1538",
+     "tells": [
+      "E-9abd2a37cedc"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quie(n) ay a gloria"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "si al t(iem)po q(ue) se caso con el d(ic)ho salas avie sabido de la muerte de fran(cis)co armero"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fran(cis)co armero su marido primero que a mas de veynte años. que se fue desta çibdad",
+     "tells": [
+      "E-3e2172fe8964"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "supo de çierto como el d(ic)ho su marido estava a la muerte en vn ospital en tierra de buytrago"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "tengo por çierto que me dixeron que era muerto"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no se me acuerda bien"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "al t(iem)po q(ue) yo me casse y antes avie oydo dezir a vn onbre"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no se acuerda q(ui)en es"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "el d(ic)ho su marido era muerto",
+     "claim": "H-a85169e47e30"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "murio en vn os pital"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "fura muerto vn hijo suyo"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "hera muerto el d(ic)ho su marido"
+    },
+    {
+     "key": "c14",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "q(ue) buscava la d(ic)ha çeçilla ferr(ande)s"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "esta de castillo vibe frontero de casa de Suarez el clerigo"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "v. m(e)r(ce)d. se podra ynformar"
+    },
+    {
+     "key": "c17",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "q(ue) hiziesen lo del cedaço"
+    },
+    {
+     "key": "c18",
+     "saying": "w6",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "lo vido hazer en casa de don a(lons)o de la cerda"
+    },
+    {
+     "key": "c19",
+     "saying": "w6",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "en casa del dicho don a(lons)o vido a vna donzella q(ue) se dezia meneses q(ue) agora esta casada a la puerta del mercado echava el cedaço",
+     "tells": [
+      "E-f38755adb30c"
+     ]
+    },
+    {
+     "key": "c20",
+     "saying": "w6",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "agora esta casada a la puerta del mercado",
+     "claim": "H-aee02b7b48ef"
+    },
+    {
+     "key": "c21",
+     "saying": "w6",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "esta casada en medina celi",
+     "claim": "H-3342078e363a"
+    }
+   ],
+   "markers": [
+    {
+     "words": "no se me acuerda bien",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c7",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "In two days she passes from not knowing to being almost certain",
+     "why_en": "On 4 July: «no lo supo». On 6 July: «tengo por çierto que me dixeron que era muerto», and at once: «no se me acuerda bien»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w6",
+     "what_en": "What the sieve was asked about",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "audiencias-de-cecilia-3-y-4-agosto-1538",
+   "passages": [
+    "T-3b0a1216a337",
+    "T-a89b6ed7c879"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The inquisitor asks for proof, and she names two witnesses.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "fue preg(unta)da. si tiene alg(un)as. dilig(enci)as"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) vna muger q(ue) bibe cabe la de Suarez",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "la de castillo le dixo"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "fuele d(ic)ho q(ue) no es sufiçiente desculpa"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) ella preguntara en gu(adalajar)a"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "su m(erce)d dixo q(ue) se le da term(in)o"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) ella no(n)bra por t(estig)os"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "more inquiries about the death of her first and second husbands"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "any other proof that fra is dead"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the son of Juana Díaz",
+     "object": "dead"
+    },
+    {
+     "key": "s4",
+     "relation": "died in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "the war"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what cec says",
+     "object": "excuse enough"
+    },
+    {
+     "key": "s6",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "whatever helps her defence"
+    },
+    {
+     "key": "s7",
+     "relation": "will ask",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "in Guadalajara who knows that fra is dead"
+    },
+    {
+     "key": "s8",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doctor Vaguer, inquisitor",
+     "subject_ids": [
+      "P-0a263e0eaaa4"
+     ],
+     "object": "cec four days"
+    },
+    {
+     "key": "s9",
+     "relation": "will be decided",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the case of cec",
+     "object": "with what has been said"
+    },
+    {
+     "key": "s10",
+     "relation": "testify to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Clara de Herrera and Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-17daac93f7e1",
+      "P-8c0d36ca6b82"
+     ],
+     "object": "the death of fra"
+    },
+    {
+     "key": "s11",
+     "relation": "lives opposite",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Clara de Herrera",
+     "subject_ids": [
+      "P-17daac93f7e1"
+     ],
+     "object": "the small door of Santiago"
+    },
+    {
+     "key": "s12",
+     "relation": "lives beside",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "the house of sua, at la Cotilla"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si tiene alg(un)as. dilig(enci)as. demas de las q(ue) d(ic)ho tiene"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no tiene otro Recabdo ni(ngun)o"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "era muerto vn hijo suyo"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "alla e(n) la guerra avia muerto el d(ic)ho su marido",
+     "tells": [
+      "E-e8ec6f56fb15"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no es sufiçiente desculpa la q(ue) ella da"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "q(ue) vea si quiere d(ezi)r. o alegar cosa alg(un)a. e(n) su defensa"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "ella preguntara en gu(adalajar)a. si sabe alg(un)a. p(er)sona"
+    },
+    {
+     "key": "c8",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "se le da term(in)o de quatro dias",
+     "tells": [
+      "E-3f77922b6286"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "se determinara su cabsa co(n) lo q(ue) esta d(ic)ho"
+    },
+    {
+     "key": "c10",
+     "saying": "w7",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "no(n)bra por t(estig)os p(ar)a q(ue) su m(erce)d aya ynformaçio(n) de la muer te de su p(rimer)o marido a clara de herrera frontero de la puerta peq(ue)ña de s(an)tiago / y a la de castillo q(ue) bibe cabe casa de Suarez. a la cotilla",
+     "tells": [
+      "E-c42c996ab265"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "w7",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "clara de herrera frontero de la puerta peq(ue)ña de s(an)tiago"
+    },
+    {
+     "key": "c12",
+     "saying": "w7",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "bibe cabe casa de Suarez. a la cotilla"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether the first hearing was on 3 or on 4 August",
+     "mark": "undecided"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-juana-diaz-5-agosto-1538",
+   "passages": [
+    "T-a38cbd072107",
+    "T-4cb326c86d9d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first of the two witnesses whom Cecilia named. She does not bear her out.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "preg(unta)da. de q(ue) edad es"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "es de lxv. años",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "sy conoçe a çeçilia hrr(ande)s"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) la conoçe a la d(ic)ha cecilia",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "preg(unta)da q(ue) si la a hablado alg(un)a. p(er)sona"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) es v(er)dad q(ue) la d(ic)ha cecilia hrr(ande)s hablo a esta t(estig)o",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w6",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "q(ue) la dixo s(eñor)a. ya conoçio a mi marido"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "preg(unta)da. q(ue) si supo [o a oydo]"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no sabe mas de q(ue) a oydo d(ezi)r a la d(ic)ha cecilia",
+     "obtained": "examination",
+     "answers": "w8"
+    },
+    {
+     "key": "w10",
+     "inside": "w9",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "a oydo d(ezi)r a la d(ic)ha cecilia hrr(ande)s"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "preg(unta)da. si Reçibio esta declar(ante) alguna carta"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no lo sabe ni Reçibio",
+     "obtained": "examination",
+     "answers": "w11"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      }
+     ],
+     "words": "preg(unta)da q(ue) si dio esta declar(ante) alg(un)a. c(art)a"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana Díaz, la de Castillo",
+       "id": "P-8c0d36ca6b82"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) nu(n)ca esta t(estig)o Reçibio tal c(art)a",
+     "obtained": "examination",
+     "answers": "w13"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "? years old"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "65 years old"
+    },
+    {
+     "key": "s3",
+     "relation": "knows",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "cec and fra"
+    },
+    {
+     "key": "s4",
+     "relation": "was married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "mase Francisco, her first husband",
+     "object_ids": [
+      "P-3a7f2d00de46"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "spoke to jdz",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "somebody",
+     "object": "so that she should say that fra was dead"
+    },
+    {
+     "key": "s6",
+     "relation": "spoke to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "jdz, eight days before"
+    },
+    {
+     "key": "s7",
+     "relation": "spoke to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "hja, for the same"
+    },
+    {
+     "key": "s8",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "that she has heard that fra is dead"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s10",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "anything of the death, but by cec"
+    },
+    {
+     "key": "s11",
+     "relation": "received",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "a letter from the war about the two deaths"
+    },
+    {
+     "key": "s12",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "whether her son is dead or alive"
+    },
+    {
+     "key": "s13",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "cec a letter that said that fra was dead"
+    },
+    {
+     "key": "s14",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juana Díaz, la de Castillo",
+     "subject_ids": [
+      "P-8c0d36ca6b82"
+     ],
+     "object": "a letter of her son, or of anybody"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "de q(ue) edad es"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es de lxv. años",
+     "claim": "H-f089d167b2d3"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "sy conoçe a çeçilia hrr(ande)s y si conoçio a mase fran(cis)co"
+    },
+    {
+     "key": "c4",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "conoçio al d(ic)ho ma se fran(cis)co su marido y q(ue) los vido juntos hazer vida como marido y muger"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los vido juntos hazer vida como marido y muger"
+    },
+    {
+     "key": "c6",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "si la a hablado alg(un)a. p(er)sona p(ar)a q(ue) dixese"
+    },
+    {
+     "key": "c7",
+     "saying": "w6",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "la d(ic)ha cecilia hrr(ande)s hablo a esta t(estig)o abra ocho dias",
+     "tells": [
+      "E-e373fe2face7"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "w6",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "otro tanto hablo a vna hija desta t(estig)o p(ar)a q(ue) se lo dixese si se lo preguntase(n)"
+    },
+    {
+     "key": "c9",
+     "saying": "w7",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "pide(n) me aora no se q(ue) por amor de dios q(ue) si la preguntare(n) al go q(ue) diga como a oydo d(ezi)r q(ue) es muerto el d(ic)ho mi marido"
+    },
+    {
+     "key": "c10",
+     "saying": "w8",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "q(ue) el d(ic)ho fran(cis)co armero fuese muerto"
+    },
+    {
+     "key": "c11",
+     "saying": "w9",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no sabe mas"
+    },
+    {
+     "key": "c12",
+     "saying": "w10",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "el d(ic)ho su marido el p(rimer)o. era muerto"
+    },
+    {
+     "key": "c13",
+     "saying": "w11",
+     "statement": "s11",
+     "stance": "questions",
+     "words": "si Reçibio esta declar(ante) alguna carta"
+    },
+    {
+     "key": "c14",
+     "saying": "w12",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "ni Reçibio ni(ngun)a. carta"
+    },
+    {
+     "key": "c15",
+     "saying": "w12",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "ni avn aora sabe si es muerto o bibo el d(ic)ho su hijo"
+    },
+    {
+     "key": "c16",
+     "saying": "w13",
+     "statement": "s13",
+     "stance": "questions",
+     "words": "si dio esta declar(ante) alg(un)a. c(art)a a la d(ic)ha cecilia"
+    },
+    {
+     "key": "c17",
+     "saying": "w14",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "nu(n)ca esta t(estig)o Reçibio tal c(art)a"
+    },
+    {
+     "key": "c18",
+     "saying": "w14",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "ny la e(n)bio a la d(ic)ha ce çilia"
+    },
+    {
+     "key": "c19",
+     "saying": "w14",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "ni vio c(art)a de su hijo ni de otra p(er)sona"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The inquisitor suspects that the witnesses have been prepared",
+     "why_en": "He asks whether anybody has spoken to her «para que dixese como abia sabido que era muerto»",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w8",
+     "answer": "w9",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w13",
+     "answer": "w14",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-clara-de-herrera-5-agosto-1538",
+   "passages": [
+    "T-24ece23b033d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second witness whom Cecilia named, the same day.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "y dixo s(er) de lx años"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      }
+     ],
+     "words": "preg(unta)da. si conoçe a cecilia"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) los conoçe",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      }
+     ],
+     "words": "preg(unta)da. si la a hablado la d(ic)ha çeçilia"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) es v(er)dad q(ue) la d(ic)ha cecilia hrr(ande)s hablo ayer",
+     "obtained": "examination",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "w5",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      }
+     ],
+     "words": "sobre q(ue) si se acor daba"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      }
+     ],
+     "words": "preg(unta)da q(ue) si sabe esta t(estig)o"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no sabe nada mas de q(ue) vn dia",
+     "obtained": "examination",
+     "answers": "w7"
+    },
+    {
+     "key": "w9",
+     "inside": "w8",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "Clara de Herrera",
+       "id": "P-17daac93f7e1"
+      }
+     ],
+     "words": "q(ue) la dixo como su marido era muerto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Clara de Herrera",
+     "subject_ids": [
+      "P-17daac93f7e1"
+     ],
+     "object": "60 years old"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Andrés de Morales",
+     "subject_ids": [
+      "P-d2df96dfffb4"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s3",
+     "relation": "knows",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Clara de Herrera",
+     "subject_ids": [
+      "P-17daac93f7e1"
+     ],
+     "object": "cec, once the wife of fra and then of sal"
+    },
+    {
+     "key": "s4",
+     "relation": "spoke to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "cla about this"
+    },
+    {
+     "key": "s5",
+     "relation": "spoke to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "cla about this"
+    },
+    {
+     "key": "s6",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Clara de Herrera",
+     "subject_ids": [
+      "P-17daac93f7e1"
+     ],
+     "object": "a letter that said that fra was dead"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s8",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Clara de Herrera",
+     "subject_ids": [
+      "P-17daac93f7e1"
+     ],
+     "object": "anything of the death, but by cec"
+    },
+    {
+     "key": "s9",
+     "relation": "came weeping into",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the house of cla, about sixteen years ago"
+    },
+    {
+     "key": "s10",
+     "relation": "put on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the headdress of a widow"
+    },
+    {
+     "key": "s11",
+     "relation": "knows of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Clara de Herrera",
+     "subject_ids": [
+      "P-17daac93f7e1"
+     ],
+     "object": "a letter"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dixo s(er) de lx años",
+     "claim": "H-f6dfdd2f80ec"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "andres de morales def(unt)o",
+     "claim": "H-1316638fca66"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "si conoçe a cecilia hrr(ande)s muger q(ue) fue de mase fran(cis)co. y despues fue muger de vn salas"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los conoçe"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si la a hablado la d(ic)ha çeçilia hrr(ande)s v otra p(er)sona"
+    },
+    {
+     "key": "c6",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "hablo ayer a esta t(estig)o dos o tres vezes y oy otra"
+    },
+    {
+     "key": "c7",
+     "saying": "w6",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "si se acor daba q(ue) avia(n) traydo vna c(art)a"
+    },
+    {
+     "key": "c8",
+     "saying": "w7",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "q(ue) el d(ic)ho mase fran(cis)co. sea muerto"
+    },
+    {
+     "key": "c9",
+     "saying": "w8",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no sabe nada mas"
+    },
+    {
+     "key": "c10",
+     "saying": "w8",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "vn dia avra xvi años entro la d(ic)ha cecilia hrr(ande)s e(n) casa desta t(estig)o llora(n)do",
+     "tells": [
+      "E-ce41322dc035"
+     ]
+    },
+    {
+     "key": "c11",
+     "saying": "w8",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "se puso vna beatilla como bibda"
+    },
+    {
+     "key": "c12",
+     "saying": "w8",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no sabe mas ni de c(art)a de no c(art)a"
+    },
+    {
+     "key": "c13",
+     "saying": "w9",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "su marido era muerto",
+     "claim": "H-a85169e47e30"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w8",
+     "says_en": "By her account Cecilia believed it, or showed that she did, long before the second wedding",
+     "why_en": "She wept and dressed as a widow about 1522, some eight years before marrying Salas",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "licencia-7-agosto-1538",
+   "passages": [
+    "T-1e1cfdb9c335"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Leave to go home.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "dio liçe(nci)a a la d(ic)ha cecilia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "goes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "home for eight days",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "p(ar)a q(ue) se vaya a su casa",
+     "tells": [
+      "E-68a5dfbd0c51"
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Where she had been held or lodged until then",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "acusacion-y-votos-1538",
+   "passages": [
+    "T-dca8ca2b7a2d",
+    "T-514da98cfbda",
+    "T-75465d830a9b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The accusation of 8 August, the close of 13 September and the votes of that day.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cristóbal Maldonado, prosecutor",
+       "id": "P-2687f2354a85"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) la acusava e ponia por cargo"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "fue d(ic)ho si q(ue)ria d(ezi)r o alegar alg(un)a. cosa e(n) su defensa"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      }
+     ],
+     "words": "dixo q(ue) no tiene q(ue) d(ezi)r",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "speaker",
+       "who": "the licentiate de la Gasca",
+       "id": "P-05ae9a757afc"
+      },
+      {
+       "role": "speaker",
+       "who": "doctor Medina",
+       "id": "P-5d35583de7d5"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "viero(n) este proçesso y dixero(n)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has been",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "married three times",
+     "object_group": "GEN.BIGAMY"
+    },
+    {
+     "key": "s2",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "full justice"
+    },
+    {
+     "key": "s3",
+     "relation": "will hear",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "cec, and do justice"
+    },
+    {
+     "key": "s4",
+     "relation": "wants to say",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "something more in her defence"
+    },
+    {
+     "key": "s5",
+     "relation": "closes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "her defence"
+    },
+    {
+     "key": "s6",
+     "relation": "showed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "disrespect for the sacrament of marriage"
+    },
+    {
+     "key": "s7",
+     "relation": "inquired",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "whether her husband was dead"
+    },
+    {
+     "key": "s8",
+     "relation": "goes out to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the scaffold, and hears her sentence there"
+    },
+    {
+     "key": "s9",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "other penances"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "aver sido casada tres vezes",
+     "tells": [
+      "E-80f3e6bf403e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "pidio cumplim(ient)o de just(ici)a"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la oyra(n) e hara(n) just(ici)a"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si q(ue)ria d(ezi)r o alegar alg(un)a. cosa e(n) su defensa"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no tiene q(ue) d(ezi)r"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sino q(ue) co(n)cluye"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "el desacato q(ue) tuvo al sa(n) to sacram(ent)o del matrim(oni)o"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "sin hazer dili g(enci)as. de si era muerto su marido"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "q(ue) salga al cadahalso y le sea leyda su sen(tenci)a",
+     "tells": [
+      "E-cb1908632029"
+     ]
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "las otras pen(itenci)as"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w4",
+     "says_en": "They count the second wedding, and say nothing of the third",
+     "why_en": "«e(n) casarse segunda bez». The accusation had said three times",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-de-cecilia-15-septiembre-1538",
+   "passages": [
+    "T-f0347e54c5c7",
+    "T-ea666cbe0dc9",
+    "T-e83de0ffcc55"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The judges tell the charge, weigh it, and decide. The second part is in another hand.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Cristóbal Maldonado, prosecutor",
+       "id": "P-2687f2354a85"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "como el d(ic)ho promutor fiscal acuso"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has been",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "married three times",
+     "object_group": "GEN.BIGAMY"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "mase Francisco, her first husband",
+     "subject_ids": [
+      "P-3a7f2d00de46"
+     ],
+     "object": "alive"
+    },
+    {
+     "key": "s3",
+     "relation": "shows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "anything",
+     "object": "that fra is dead"
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "little fear of God",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "poco te mor de dios"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "scorned",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the sacrament of marriage",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "menos preçio del s(an)to sacram(ent)o"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "were",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "the faithful",
+     "object": "scandalised"
+    },
+    {
+     "key": "s7",
+     "relation": "punishes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "cec, with the gravest penalties"
+    },
+    {
+     "key": "s8",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "that she is the wife of pca"
+    },
+    {
+     "key": "s9",
+     "relation": "was given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "a term to bring papers or inquiries"
+    },
+    {
+     "key": "s10",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "that fra is dead"
+    },
+    {
+     "key": "s11",
+     "relation": "was",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "very negligent in asking after fra"
+    },
+    {
+     "key": "s12",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cristóbal Maldonado, prosecutor",
+     "subject_ids": [
+      "P-2687f2354a85"
+     ],
+     "object": "his charge against cec"
+    },
+    {
+     "key": "s13",
+     "relation": "was married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "mase Francisco, her first husband",
+     "object_ids": [
+      "P-3a7f2d00de46"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Salas, her second husband",
+     "object_ids": [
+      "P-61f3f9c2ce41"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Pedro del Castillo, her third husband",
+     "object_ids": [
+      "P-258ec83883b2"
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "lives as a wife with",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "Pedro del Castillo, her third husband",
+     "object_ids": [
+      "P-258ec83883b2"
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "offend",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the three marriages",
+     "object": "God, and scandalise the faithful"
+    },
+    {
+     "key": "s18",
+     "relation": "can punish",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "cec gravely",
+     "norm": "can"
+    },
+    {
+     "key": "s19",
+     "relation": "treats with mercy",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "Cecilia Fernández",
+     "object_ids": [
+      "P-3f89e4314210"
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "some excuse"
+    },
+    {
+     "key": "s21",
+     "relation": "was told",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "that fra was dead"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s20",
+     "to": "s19",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s22",
+     "relation": "made",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "all the inquiries that she had to"
+    },
+    {
+     "key": "s23",
+     "relation": "goes out to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the scaffold, and hears her sentence there"
+    },
+    {
+     "key": "s24",
+     "relation": "abjures",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "de levi"
+    },
+    {
+     "key": "s25",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "other penances"
+    },
+    {
+     "key": "s26",
+     "relation": "decides on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the vicar",
+     "object": "the marriage of cec"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "sido casada tres bezes"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tenie(n)do el p(rimer)o marido bibo"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "o a lo menos no constar ser muerto"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "co(n) poco te mor de dios"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "menos preçio del s(an)to sacram(ent)o. del ma trimonio"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "co(n) escandalo de los fieles xpianos"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "proçediesemos co(n)tra la suso d(ic)ha como co(n)tra casada tres bezes a exsecuçio(n) de las mas gra ves penas"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "muger q(ue) dize s(er) de p(edr)o del castillo"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "la fue dado termino p(ar)a q(ue) prese(n) tase alg(un)a. escriptura"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no provo ni alego cosa ni(ngun)a"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se presume s(er) bibo"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "la mucha negligençia q(ue) tuvo en hazer alg(un)a. dilig(enci)a. p(ar)a saber si era muerto o bibo el d(ic)ho su marido an tes q(ue) se casase segunda ni t(erce)ra. bez"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "probo su Jntention contra la dicha Cecilia"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "Casada antes con mase fra(n)c(isc)o armero"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "se caso con salas ballestero",
+     "claim": "H-b74e94ad305f"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "se caso ahora con pedro herrero",
+     "claim": "H-6a1e28efb413"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "haze vida maridable"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "todo es en muy gran offensa de dios n(uest)ro s(eñ)or y de lo q(ue) tiene la yglesia y en gra ve daño de su consciencia y scandalo de los fieles xpia nos"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "si ovieramos de seguir el rigor del drecho le pudieramos castigar graveme(n)te"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "queriendo con ella vsar de misericordia"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "paresce q(ue) tubo alguna desculpa"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "averle dicho q(ue) era muerto"
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "queriendo con ella vsar de misericordia / porq(ue) paresce q(ue) tubo alguna desculpa por el mucho t(iem)po q(ue) no avia sabido de su ma rido y por averle dicho q(ue) era muerto"
+    },
+    {
+     "key": "c24",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "no hizo todas las dili gencias q(ue) era obligada segund drecho"
+    },
+    {
+     "key": "c25",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "calls_for",
+     "words": "le ma(n)damos q(ue) salga al cadahalso el dia q(ue) por nos le sera senyalado y ay le sea leyda su se(n)te(n)cia",
+     "tells": [
+      "E-98f3bcf35564"
+     ]
+    },
+    {
+     "key": "c26",
+     "saying": "n0",
+     "statement": "s24",
+     "stance": "calls_for",
+     "words": "ad jure de levi"
+    },
+    {
+     "key": "c27",
+     "saying": "n0",
+     "statement": "s25",
+     "stance": "calls_for",
+     "words": "cumpla todas las otras penite(n)cias q(ue) por nos le sera(n) senyaladas assi t(em)porales como spirituales"
+    },
+    {
+     "key": "c28",
+     "saying": "n0",
+     "statement": "s26",
+     "stance": "calls_for",
+     "words": "del matri(moni)o lo remytimos al s. vic(ari)o q(ue) presente esta para q(ue) haga lo q(ue) allare por Justicia"
+    }
+   ],
+   "markers": [
+    {
+     "words": "se presume",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c11",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "They believe that she had been told, although neither witness bore her out",
+     "why_en": "«por averle dicho que era muerto» stands among the reasons for mercy",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "Nobody decides that day whose wife she is",
+     "why_en": "The bond is left to the vicar, and they say only that she lives as a wife with the smith",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What the vicar decided",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "Who the vicar is, and whether he is Gasca, one of the three judges",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "pronunciamiento-15-septiembre-1538",
+   "passages": [
+    "T-3a15107b15a1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The notary writes where the sentence was read, and before whom.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was read",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the sentence of cec",
+     "object": "in the square of Nuestra Señora de la Fuente"
+    },
+    {
+     "key": "s2",
+     "relation": "was held",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "an auto de fe",
+     "object": "there, on 15 September 1538"
+    },
+    {
+     "key": "s3",
+     "relation": "were present at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the duchess of Infantado and the count of Saldaña and the countess of Saldaña and a marquis",
+     "subject_ids": [
+      "P-3ef426df78d7",
+      "P-067d4bb67b36",
+      "P-a96f0e7efac0",
+      "P-7d22b62d85c6"
+     ],
+     "object": "the auto de fe"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Dada y pronu(n)çiada fue esta sen(tenci)a",
+     "tells": [
+      "E-98f3bcf35564"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se hizo avto de la fee en quinze dias del mes de set(iembr)e 1538"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "duq(ue)sa del ynfantazgo co(n)de y [co(nde)sa] de saldaña mar q(ue)s do(n) […] y otras muchas p(er)sonas"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The first name of the marquis",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "penitencia-16-septiembre-1538",
+   "passages": [
+    "T-3aedd0f90e26"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The other penances, told to her the day after.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "García de Salinas, notary",
+       "id": "P-b20a75e70563"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Vaguer, inquisitor",
+       "id": "P-0a263e0eaaa4"
+      },
+      {
+       "role": "addressee",
+       "who": "Cecilia Fernández",
+       "id": "P-3f89e4314210"
+      }
+     ],
+     "words": "su m(erce)d mando"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "five Fridays"
+    },
+    {
+     "key": "s2",
+     "relation": "gives alms",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "on each of them"
+    },
+    {
+     "key": "s3",
+     "relation": "says the rosary",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "every Saturday for a year"
+    },
+    {
+     "key": "s4",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "the hermitage of la Concepción in Cabanillas"
+    },
+    {
+     "key": "s5",
+     "relation": "asks God for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Cecilia Fernández",
+     "subject_ids": [
+      "P-3f89e4314210"
+     ],
+     "object": "pardon of her offences"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "ayune çinco biernes",
+     "tells": [
+      "E-65b1b5b42f5a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "en cada vno de vna limosna"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Re ze en vn año todos los sabados el Rosario"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "vaya los d(ic)hos sabados a visitar la hermita"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "pida a dios p(er)do(n) de las ofensas q(ue) le a hecho"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "The penance is done where her neighbours can see it",
+     "why_en": "She must go to the hermitage of her own village every Saturday for a year",
+     "sure": 2
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cecilia Fernández",
+   "name_es": "Cecilia Fernández",
+   "name_en": "Cecilia Fernández",
+   "stands": "own",
+   "year": 1538
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Juana Díaz, la de Castillo",
+   "name_es": "Juana Díaz, «la de Castillo»",
+   "name_en": "Juana Díaz, la de Castillo",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Clara de Herrera",
+   "name_es": "Clara de Herrera, viuda",
+   "name_en": "Clara de Herrera, a widow",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Isabel Fernández, her sister",
+   "name_es": "Isabel, hermana de Cecilia",
+   "name_en": "Isabel, sister of Cecilia",
+   "stands": "for_them",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cazorla, the scribe",
+   "name_es": "El escribano Cazorla",
+   "name_en": "The scribe Cazorla",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Castillo, trumpeter of the duke",
+   "name_es": "Un trompeta del duque",
+   "name_en": "A trumpeter of the duke",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Gascón, servant of the archdeacon",
+   "name_es": "Un criado del arcediano",
+   "name_en": "A servant of the archdeacon",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the neighbours of Isabel",
+   "name_es": "Vecinas de Isabel",
+   "name_en": "Neighbours of Isabel",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the common talk",
+   "name_es": "La fama del pueblo",
+   "name_en": "The common talk of the town",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "a man whose name Isabel does not remember",
+   "name_es": "Un hombre cuyo nombre Isabel no recuerda",
+   "name_en": "A man whose name Isabel does not remember",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "a man who brought news",
+   "name_es": "Un hombre que traía nuevas",
+   "name_en": "A man who brought news",
+   "stands": "other",
+   "year": 1538,
+   "through_es": "según Cecilia Fernández",
+   "through_en": "as told by Cecilia Fernández"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "doctor Vaguer, inquisitor",
+   "name_es": "El inquisidor Vaguer",
+   "name_en": "The inquisitor Vaguer",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cristóbal Maldonado, prosecutor",
+   "name_es": "El fiscal de la Inquisición",
+   "name_en": "The prosecutor of the Inquisition",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "García de Salinas, notary",
+   "name_es": "El notario de la Inquisición",
+   "name_en": "The notary of the Inquisition",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1538
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "whoever wrote the cover of 1538",
+   "name_es": "Quien escribió la portada",
+   "name_en": "Whoever wrote the cover",
+   "stands": "other",
+   "year": 1538
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cecilia Fernández",
+   "id": "P-3f89e4314210",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Juana Díaz, la de Castillo",
+   "id": "P-8c0d36ca6b82",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Clara de Herrera",
+   "id": "P-17daac93f7e1",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Isabel Fernández, her sister",
+   "id": "P-e1cfb7018b1c",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cazorla, the scribe",
+   "id": "P-083809a9df9a",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Castillo, trumpeter of the duke",
+   "id": "P-966db0b8cd56",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Gascón, servant of the archdeacon",
+   "id": "P-e869636931c8",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the neighbours of Isabel",
+   "id": "C-fe10978c6dc5",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "doctor Vaguer, inquisitor",
+   "id": "P-0a263e0eaaa4",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cristóbal Maldonado, prosecutor",
+   "id": "P-2687f2354a85",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "García de Salinas, notary",
+   "id": "P-b20a75e70563",
+   "how": "is"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the Inquisition of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cecilia Fernández",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Juana Díaz, la de Castillo",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Clara de Herrera",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Isabel Fernández, her sister",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cazorla, the scribe",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Castillo, trumpeter of the duke",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Gascón, servant of the archdeacon",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the neighbours of Isabel",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the common talk",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "a man whose name Isabel does not remember",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "a man who brought news",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "doctor Vaguer, inquisitor",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "Cristóbal Maldonado, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "García de Salinas, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "not_stated",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-dac4ed5e0dca",
+   "speaker": "whoever wrote the cover of 1538",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}
