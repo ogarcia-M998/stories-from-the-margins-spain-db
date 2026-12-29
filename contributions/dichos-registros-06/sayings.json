@@ -2623,13 +2623,7 @@
      "relation": "is",
      "kind": "classed",
      "holds": "lasting",
-     "object": "so holy an exercise",
-     "ideas": [
-      {
-       "idea": "good",
-       "word": "sant"
-      }
-     ]
+     "object": "so holy an exercise"
     },
     {
      "key": "s4",
@@ -9699,13 +9693,7 @@
      "relation": "is",
      "kind": "classed",
      "holds": "for_now",
-     "object": "good",
-     "ideas": [
-      {
-       "idea": "good",
-       "word": "bien"
-      }
-     ]
+     "object": "good"
     },
     {
      "key": "s3",
@@ -13267,6 +13255,30 @@
      "words": "Agustin Cortes, [id.] Margarita Fuster, [id.]"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-registros-06-171b",
+   "record": "dichos-registros-06-171b",
+   "field": "statements.s2.ideas",
+   "before": "good:bien",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Las palabras alaban lo que se hace con esas personas, no a las personas. Lo que está bien es el castigo de los moriscos.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-registros-06-139c",
+   "record": "dichos-registros-06-139c",
+   "field": "statements.s3.ideas",
+   "before": "good:sant",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Las palabras alaban lo que se hace con esas personas, no a las personas. Lo santo es ir contra ellos.",
+   "on": "2026-12-29"
   }
  ]
 }

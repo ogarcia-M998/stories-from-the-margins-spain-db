@@ -1653,13 +1653,7 @@
      "relation": "is for a State",
      "kind": "like",
      "holds": "lasting",
-     "object": "a stain",
-     "ideas": [
-      {
-       "idea": "infamous",
-       "word": "baldón"
-      }
-     ]
+     "object": "a stain"
     },
     {
      "key": "s3",
@@ -4777,6 +4771,19 @@
      "words": "siendo sus padrinos la Sra. Marquesa de San Joaquin y el señor Marques de Cáceres"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-gaceta-13-377",
+   "record": "dichos-gaceta-13-377",
+   "field": "statements.s2.ideas",
+   "before": "infamous:baldón",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. El baldón es para el Estado que cobra el impuesto, no para las mujeres.",
+   "on": "2026-12-29"
   }
  ]
 }

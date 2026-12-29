@@ -1798,13 +1798,7 @@
      "kind": "classed",
      "holds": "not_said",
      "object": "a very holy work",
-     "object_group": "REL.MORISCO",
-     "ideas": [
-      {
-       "idea": "good",
-       "word": "sancta"
-      }
-     ]
+     "object_group": "REL.MORISCO"
     },
     {
      "key": "s4",
@@ -7181,13 +7175,7 @@
      "kind": "classed",
      "holds": "not_said",
      "object": "a good work",
-     "object_group": "REL.MORISCO",
-     "ideas": [
-      {
-       "idea": "good",
-       "word": "buena"
-      }
-     ]
+     "object_group": "REL.MORISCO"
     },
     {
      "key": "s5",
@@ -7632,6 +7620,30 @@
      "words": "racione secte mahometice quam declinarunt"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-registros-11-311",
+   "record": "dichos-registros-11-311",
+   "field": "statements.s3.ideas",
+   "before": "good:sancta",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras alaban lo que se hace con esas personas, no a las personas. Lo santo es la obra de la reforma.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-registros-11-340c",
+   "record": "dichos-registros-11-340c",
+   "field": "statements.s4.ideas",
+   "before": "good:buena",
+   "after": null,
+   "cause": "wrong_inference",
+   "reason_es": "Las palabras alaban lo que se hace con esas personas, no a las personas. La buena obra es asentar cristianos viejos en el lugar de los convertidos.",
+   "on": "2026-12-29"
   }
  ]
 }
