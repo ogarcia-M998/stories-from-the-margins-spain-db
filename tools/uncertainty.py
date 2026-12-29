@@ -14,7 +14,7 @@ import find as F, anomalies
 # One row for each claim. Six questions, each with its own answer. It uses only published columns.
 VIEW="""CREATE VIEW v_evidence_profile AS
 WITH linked AS (SELECT l.claim_id,MAX(l.relation='supports') AS supports,MAX(l.relation='contradicts') AS contradicts,MAX(EXISTS(SELECT 1 FROM passage_checks c WHERE l.passage_id IN (c.passage_id,c.second_passage_id))) AS compared FROM passage_links l WHERE l.claim_id IS NOT NULL GROUP BY l.claim_id),
-joined AS (SELECT person_id,COUNT(*) AS records FROM redirects GROUP BY person_id),
+joined AS (SELECT person_id,COUNT(*) AS records FROM redirects WHERE person_id IS NOT NULL GROUP BY person_id),
 doubted AS (SELECT subject AS person_id FROM claims WHERE predicate='possibly_same' AND standing=1 AND undermined IS NULL UNION SELECT object FROM claims WHERE predicate='possibly_same' AND standing=1 AND undermined IS NULL)
 SELECT k.id AS claim_id,k.subject,k.predicate,k.standing,k.made_by,
  CASE WHEN k.method IN ('image','blind_rereading') THEN 'image' WHEN k.method IN ('ocr','htr') THEN 'machine_text' WHEN k.method IS NULL THEN 'not_stated' ELSE k.method END AS source_access,
@@ -55,7 +55,7 @@ def figures(c):
     D['people']=dict(all=one('SELECT COUNT(*) FROM persons'),
       never_read_in_the_document=one(f"SELECT COUNT(*) FROM persons p WHERE EXISTS(SELECT 1 FROM temp.v_evidence_profile v WHERE v.subject=p.id AND {read}) AND NOT EXISTS(SELECT 1 FROM temp.v_evidence_profile v WHERE v.subject=p.id AND {read} AND v.source_access IN ('image','machine_text'))"),
       with_no_words_copied=one(f"SELECT COUNT(*) FROM persons p WHERE EXISTS(SELECT 1 FROM temp.v_evidence_profile v WHERE v.subject=p.id AND {read}) AND NOT EXISTS(SELECT 1 FROM temp.v_evidence_profile v WHERE v.subject=p.id AND {read} AND v.relation='supports')"),
-      joined_by_us=one('SELECT COUNT(*) FROM (SELECT person_id FROM redirects GROUP BY person_id HAVING COUNT(*)>1)'),perhaps_also_another_record=one("SELECT COUNT(DISTINCT subject) FROM temp.v_evidence_profile WHERE identity='perhaps_also_another_record'"))
+      joined_by_us=one('SELECT COUNT(*) FROM (SELECT person_id FROM redirects WHERE person_id IS NOT NULL GROUP BY person_id HAVING COUNT(*)>1)'),perhaps_also_another_record=one("SELECT COUNT(DISTINCT subject) FROM temp.v_evidence_profile WHERE identity='perhaps_also_another_record'"))
     kin="k.standing=1 AND k.predicate IN ('father_of','mother_of','spouse_of','sibling_of','relative_of','partner_of')"
     D['family_ties']=dict(written=one(f"SELECT COUNT(*) FROM claims k WHERE {kin} AND k.basis='written'"),proposed_by_us=one(f"SELECT COUNT(*) FROM claims k WHERE {kin} AND k.basis='inferred'"),basis_assumed_by_the_program=one(f"SELECT COUNT(*) FROM claims k WHERE {kin} AND instr(COALESCE(k.assumed,''),'\"basis\"')"))
     D['places']=dict(all=one('SELECT COUNT(*) FROM places'),gazetteer=one('SELECT COUNT(*) FROM places WHERE checked=1'))

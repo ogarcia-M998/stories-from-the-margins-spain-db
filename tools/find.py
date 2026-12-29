@@ -32,6 +32,7 @@ def db():
 def q(s,*a): return db().execute(s,a).fetchall()
 def cols(t): return {r[1] for r in q(f'PRAGMA table_info({t})')}
 def cut(s,n=150): s=re.sub(r'\s+',' ',str(s or '')); return s if len(s)<=n else s[:n-1]+'…'
+REDIRECTS='SELECT record_id,'+('entity_id' if any(r[1]=='entity_id' for r in q('PRAGMA table_info(redirects)')) else 'person_id')+' FROM redirects'   # up to 6.0.93 only people were there
 def identifiers(): return {r[0] for t in('persons','events','collectives','sources','claims','passages') for r in q(f'SELECT id FROM {t}')}|{r[0] for r in q('SELECT record_id FROM redirects')}   # somebody joined to another is still somebody
 def loose(s):   # b/v, c/z/s, g/j/x, i/y and h sound alike; small words do not count
     s=norm(s)
@@ -62,8 +63,8 @@ def matching(sql,text,fields):
 def show(i):
     t={'P':'persons','E':'events','C':'collectives','F':'sources','L':'places','H':'claims'}.get(i[:1]); r=t and q(f'SELECT * FROM {t} WHERE id=?',i)
     if not r:
-        z=q('SELECT person_id FROM redirects WHERE record_id=? AND person_id<>record_id',i) if i[:1]=='P' else []
-        if z: print(f'{i} was joined to {z[0][0]}'); return show(z[0][0])
+        z=[r for r in q('SELECT record_id,'+REDIRECTS.split(',')[1]+' WHERE record_id=?',i) if r[1]!=i]
+        if z: print(f'{i} was joined to {z[0][1]}'); return show(z[0][1])
         if i in JOINED_PLACES: print(f'{i} was joined to {JOINED_PLACES[i]}'); return show(JOINED_PLACES[i])
         print(i+' is not here'); return 1
     for k in r[0].keys():

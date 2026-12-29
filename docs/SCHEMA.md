@@ -144,7 +144,7 @@ So a person tried for sodomy is a person with a charge. The database does not tu
 
 ## Joining people can be undone
 
-The same man may appear in three papers, or two men may share a name. Each appearance is a `record`. A `person` gathers the records that we judge to be the same human being. Each joining is a decision, with a probability and a reason. It can be cancelled, and nothing of it remains. `redirects` in the public copy, and `records` here, lead from every old identifier to the present one.
+The same man may appear in three papers, or two men may share a name. Each appearance is a `record`. A `person` gathers the records that we judge to be the same human being. Each joining is a decision, with a probability and a reason. It can be cancelled, and nothing of it remains. `redirects` in the public copy, and `records` here, lead from every old identifier to the present one. Two events, two collectives or two places found to be one are joined in the same way: the old identifier stays in `redirects`, with the one in use in `entity_id` and what it is in `kind`.
 
 Records are joined only at 95 out of 100 or more, and never on a name alone. Lower cases stay apart, linked by `possibly_same`.
 
@@ -180,7 +180,7 @@ An argument is always somebody's. It is never a fact, it gives nobody a group, a
 
 Every table and every join is drawn in the diagram. These have not been named yet on this page:
 
-- `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier of a person to the one in use.
+- `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier, of a person, an event, a collective or a place, to the one in use.
 - `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one, and `place_wordings` every name that the claims give to a place, with how many times, where we put it and why we could not when we could not.
 - `page_numbers` says what the number in `page` counts: the page printed on the paper, the order of the page inside the file, an image or a leaf. The *Gaceta de Madrid* is entered in both ways, and there "4" may be the fourth page of a file that holds the printed pages 532 to 537. The names of those files give the printed pages, so the program works out one number from the other, and `in_file` opens the page: the link of the document and `#page=4`. Where nothing says which it is, `counts` is `page`. It joins every other table by `source_id` and `page`.
 - `sources` is one list for documents of every kind, and `passages` one list for the words copied from them. `type` says what sort of thing a document is. `role` says what it is to us: a paper of the time, literature, a modern study, a finding aid or a report of ours. A program works the role out where the type leaves no doubt (`role_from` = `rule`). A book may be old or modern, so its role is empty until a reader judges it. Before you count documents, say which roles you count. A new kind of document, such as a map or a recording, is a new `type` and not a new table.

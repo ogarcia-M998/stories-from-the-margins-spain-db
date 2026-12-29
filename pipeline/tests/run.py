@@ -688,11 +688,33 @@ def a_loss_without_a_reason_fails_the_release():
     from lib import JOINED_PLACES as JP; from itertools import islice
     def pl(*ids): x=db(A); x.execute('create table places(id,lat,lon)'); x.executemany('insert into places values(?,0,0)',[(i,) for i in ids]); return x
     old,kept=next(islice(JP.items(),1)); gone=lambda i:[l for l in NW.compare(pl(i,kept),pl(kept),{}) if l[:7]=='places:']; assert gone(old)==[] and gone('L-x')==['places: L-x is gone']   # a place joined to another may go, and no other
+    def co(ids,red): x=db(A); x.execute('create table collectives(id,description_es,place_id)'); x.execute('create table institutions(collective_id)'); x.execute('create table redirects(record_id,person_id,entity_id,kind)'); x.executemany("insert into collectives values(?,'a',null)",[(i,) for i in ids]); x.executemany('insert into institutions values(?)',[(i,) for i in ids]); x.executemany("insert into redirects values(?,null,?,'collective')",red); return x
+    two=co(('C-1','C-2'),()); assert NW.compare(two,co(('C-1',),[('C-2','C-1')]),{})==[]; k=NW.compare(two,co(('C-1',),()),{}); assert any('C-2 is gone' in l for l in k) and any('institutions went from 2 to 1' in l for l in k),k   # two bodies found to be one: the old identifier leads to the new one
     import release_files as RF; T_=M+'/rel/'; os.makedirs(T_+'data',exist_ok=True); os.makedirs(T_+'releases/9.9.9',exist_ok=True); os.makedirs(T_+'c',exist_ok=True); json.dump(dict(release='9.9.9',previous=None),open(T_+'data/manifest.json','w')); w=lambda n,s:open(T_+'c/'+n,'w').write(s); w('t1.txt','ok    a\n'); w('verify.txt','ok    b\n'); w('contributions.txt','ok c\n')
     def all_pass():
         with contextlib.redirect_stdout(io.StringIO()): RF.tests(T_,T_+'c')
         return json.load(open(T_+'releases/9.9.9/tests.json'))['all_pass']
     assert not all_pass(); w('losses.json','[]'); assert all_pass(); w('losses.json','[{"loss":"x","reason":null}]'); assert not all_pass(); w('losses.json','[{"loss":"x","reason":"y"}]'); assert all_pass()
+@test
+def whatever_is_joined_leaves_its_old_identifier_in_redirects():
+    reset(); build(); again(lambda d:(d.update(collectives=dict(a=dict(description_es='Cárcel de Toledo',type='office',level='background',source='s1'),b=dict(description_es='Cárceles, en Toledo',type='office',level='background',source='s1'))),d['events'].update(t2=dict({k:v for k,v in d['events']['trial'].items() if k!='id'},title_es='Causa de Inés')),d['persons'].update(j2=P('Pedro Juez','male')))); build()
+    a,b=I('one','a','C'),I('one','b','C'); e,f=I('one','trial','E'),I('one','t2','E'); j,k=I('one','judge'),I('one','j2')
+    look="import sys,json;sys.path.insert(0,sys.argv[1]);import export_public as X;print(X.make(sys.argv[2])[0]['tables/redirects.jsonl'])"
+    def red(): r=subprocess.run([sys.executable,'-c',look,B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert not r.returncode,r.stderr[-400:]; return {x['record_id']:x for x in map(json.loads,filter(None,r.stdout.splitlines()))}
+    L=red(); assert {x['kind'] for x in L.values()}<={'person','place'} and L[j]==dict(record_id=j,person_id=j,entity_id=j,kind='person'),L
+    dec(dict(id='c',type='same_collective',ids=[a,b],probability=97),dict(id='e',type='same_event',ids=[e,f],probability=97),dict(id='p',type='same_person',ids=[j,k],probability=97)); build(); L=red()
+    for u,v,kind in((a,b,'collective'),(e,f,'event')):
+        old=[x for x in(u,v) if x in L]; assert len(old)==1 and L[old[0]]==dict(record_id=old[0],entity_id=({u,v}-set(old)).pop(),kind=kind),L
+    assert L[j]['person_id']==L[k]['person_id']==L[k]['entity_id'],L
+@test
+def two_folders_that_repeat_or_contradict_each_other_are_seen_before_the_build():
+    K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R); sys.path.append(K+'/tools'); import check_together as CT,collections as C_
+    D=lambda:({},C_.defaultdict(set),C_.defaultdict(set)); v=dict(source='F-1',speaker='the clerk'); out=lambda *i:dict(texts=[dict(left_out=[dict(passages=list(i))])]); s=lambda *i,**k:dict(k,texts=[dict(passages=list(i))])
+    def go(L,**k):
+        T=D(); [CT.add(n,a,b,T) for n,a,b in L]; return CT.clashes(T,**k)
+    fine=[('x',s('T-1',voices=[v]),out('T-2')),('y',s('T-3',voices=[dict(v,speaker='Ana')]),out('T-4'))]; assert go(fine)==([],[])
+    bad=[('x',s('T-1',voices=[v]),out('T-2')),('y',s('T-2',voices=[v]),out('T-5')),('z',None,out('T-5'))]; E,A=go(bad); assert len(E)==3 and not A,E
+    assert [len(z) for z in go(bad,only={'x'})]==[2,0] and [len(z) for z in go(bad,done={'x','y'})]==[1,2]
 @test
 def a_signature_in_a_new_batch_does_not_draw_a_statement_away_from_its_page():
     open(M+'/t/sig1.md','w').write('# One\n\nPRUEBA, Inquisición, leg. 1, f. 5: «Doctor Mendoza manda que Inés Prova quede presa en esta villa»\n')

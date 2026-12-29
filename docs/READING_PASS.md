@@ -15,7 +15,7 @@ Whoever reads a text fills everything that the text has something to say about, 
 
        python3 tools/check_pass.py --start contributions/<area>-<topic>-NN > contributions/<area>-<topic>-NN/pass.json
 
-5. Run `python3 tools/check_batch.py contributions/<area>-<topic>-NN`, which also checks the pass. For a folder that has only `works.json`, run `python3 tools/check_pass.py` on it.
+5. Run `python3 tools/check_batch.py contributions/<area>-<topic>-NN`, which also checks the pass. For a folder that has only `works.json`, run `python3 tools/check_pass.py` on it. It also says when another folder has taken apart, or left out, the same passage.
 
 **An answer is given after looking, and never to satisfy the program.** Do not turn every "?" into "nothing" at once. The check sees whether an answer is there. It cannot see whether it is true.
 
