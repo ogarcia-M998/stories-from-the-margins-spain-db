@@ -336,6 +336,8 @@ Debe dar 0 errores. `--show` escribe cada texto en líneas sencillas: hay que le
 
 **Un valor mal puesto se cambia donde está**, en el archivo que lo dio, y `corrections`, en el mismo archivo, guarda el anterior: `{"table": "voice", "id": "VO-…", "field": "stands", "before": "for_them", "after": "own", "reason_es": "…", "on": "2026-12-27"}`. Lo mismo vale para `profile` (`PF-…`) y `judgement` (`JD-…`). Para la idea de un rasgo (`trait_ideas`): `"table": "trait"`, el `id` de su registro (`PO-…`, `AG-…`), sus `words`, `"field": "idea"`, y la idea de antes y la de después. Si después no hay idea, la entrada sale de `trait_ideas`. La comprobación compara las dos con el archivo.
 
+**Cada cosa se dice en una sola carpeta.** Un documento se puede leer en varias carpetas. Entonces cada voz, con su lado, su persona, su perfil y sus juicios, va solo en una de ellas, y un pasaje se descompone en una o se deja fuera en una, nunca las dos cosas. La comprobación compara la carpeta con todas las demás y nombra las dos cuando chocan. `python3 tools/check_together.py` las mira todas a la vez.
+
 ## Lo que todavía no está
 
 - **La orden que es ella misma un hecho.** Una carta real no cuenta la orden: la da. Ningún campo une un dicho con el hecho que realiza.

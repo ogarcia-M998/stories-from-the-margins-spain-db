@@ -58,7 +58,7 @@ def check(folder):
         key=lambda r:r.get('id') or (r['voice_id'],r['who_id'])
         def has(t): own={key(r) for r in T[t]}; return [dict(r,batch='the database') for r in map(dict,find.q(f'SELECT * FROM {t}')) if key(r) not in own] if find.q(f"SELECT 1 FROM sqlite_master WHERE name='{t}'") else []   # a table may be newer than this copy, and this file may already be in it
         V_={r['id']:r for r in has('voices')+T['voices']}; ties=has('voice_people')+T['voice_people']
-        now=dict(map(tuple,find.q('SELECT record_id,person_id FROM redirects'))); mine={(r['voice_id'],now.get(r['who_id'],r['who_id'])):r['who_id'] for r in T['voice_people']}
+        now=dict(map(tuple,find.q(find.REDIRECTS))); mine={(r['voice_id'],now.get(r['who_id'],r['who_id'])):r['who_id'] for r in T['voice_people']}
         ties=[r for r in ties if r in T['voice_people'] or mine.get((r['voice_id'],r['who_id'])) in (None,r['who_id'])]   # a person who was joined to another after this file was written is still one person
         E+=SY.nobody(ties,{i:r['work_id'] for i,r in V_.items()},ch)
         E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works','works','read'),sexes=two('SELECT id,sex FROM persons'),
@@ -78,6 +78,7 @@ def check(folder):
     for r in j.get('reports') or []:
         if not os.path.isfile(os.path.join(BASE,'contributions',str(r))): E.append(f'the report {r} is not there')
     if os.path.basename(p)=='sayings.json' and j.get('batch')!=os.path.basename(os.path.dirname(os.path.abspath(p))): E.append('"batch" is the name of the folder')
+    if os.path.basename(p)=='sayings.json': import check_together; e,n=check_together.of(os.path.dirname(os.path.abspath(p))); E+=e; A+=n   # another folder may say the same, or the contrary
     return E,A,T,j
 def show(T):
     S={s['id']:s for s in SY.join([T])['statements']}; say={y['id']:y for y in T['sayings']}; mark={}; also={}

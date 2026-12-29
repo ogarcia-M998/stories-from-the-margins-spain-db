@@ -334,6 +334,8 @@ It must report 0 errors. `--show` prints each text in plain lines: read them bes
 
 **A value that was put wrong is changed where it is**, in the file that gave it, and `corrections` in the same file keeps the earlier one: `{"table": "voice", "id": "VO-…", "field": "stands", "before": "for_them", "after": "own", "reason_es": "…", "on": "2026-12-27"}`. The same goes for `profile` (`PF-…`) and `judgement` (`JD-…`). For the idea of a trait (`trait_ideas`): `"table": "trait"`, the `id` of its record (`PO-…`, `AG-…`), its `words`, `"field": "idea"`, and the idea before and after. With no idea after, the entry goes from `trait_ideas`. The check compares both with the file.
 
+**One thing is said in one folder.** A document may be read in several folders. Then each voice, with its side, its person, its profile and its judgements, goes in one of them only, and a passage is taken apart in one or left out in one, never both. The check compares the folder with all the others and names both when they clash. `python3 tools/check_together.py` looks at all of them at once.
+
 ## What is not here yet
 
 - **The order that is itself an event.** A royal letter does not tell the order: it gives it. No field ties a saying to the event that it carries out.

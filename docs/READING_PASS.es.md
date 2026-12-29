@@ -15,7 +15,7 @@ Quien lee un texto rellena, en la misma pasada, todo aquello sobre lo que el tex
 
        python3 tools/check_pass.py --start contributions/<area>-<tema>-NN > contributions/<area>-<tema>-NN/pass.json
 
-5. Ejecuta `python3 tools/check_batch.py contributions/<area>-<tema>-NN`, que comprueba también la pasada. Si la carpeta solo tiene `works.json`, ejecuta `python3 tools/check_pass.py` sobre ella.
+5. Ejecuta `python3 tools/check_batch.py contributions/<area>-<tema>-NN`, que comprueba también la pasada. Si la carpeta solo tiene `works.json`, ejecuta `python3 tools/check_pass.py` sobre ella. También avisa cuando otra carpeta ha descompuesto, o ha dejado fuera, el mismo pasaje.
 
 **Se responde después de mirar, y nunca para contentar al programa.** No conviertas todos los "?" en "nothing" de una vez. La comprobación ve si hay respuesta. No puede ver si es verdad.
 
