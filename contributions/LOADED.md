@@ -1374,3 +1374,39 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [toledo-eleno-cespedes-1587-03](toledo-eleno-cespedes-1587-03/report.md) | 6.0.85 | Eleno de Céspedes, part 3: the wedding papers, the goods and the witnesses, 1587-1588 |
 | [toledo-eleno-cespedes-1587-04](toledo-eleno-cespedes-1587-04/report.md) | 6.0.85 | Eleno de Céspedes, part 4: the defence, the sentence and the hospitals, 1587-1589 |
 | [toledo-palabras-ya-copiadas-01](toledo-palabras-ya-copiadas-01/report.md) | 6.0.85 | 548 statements of eight Toledo trials tied to the words already copied |
+| [dichos-gaceta-01](dichos-gaceta-01/report.md) | 6.0.86 | 180 pieces of the Gazette taken apart (1): who speaks inside whom |
+| [dichos-gaceta-02](dichos-gaceta-02/report.md) | 6.0.86 | 180 pieces of the Gazette taken apart (2): who speaks inside whom |
+| [dichos-gaceta-03](dichos-gaceta-03/report.md) | 6.0.86 | 180 pieces of the Gazette taken apart (3): who speaks inside whom |
+| [dichos-gaceta-04](dichos-gaceta-04/report.md) | 6.0.86 | 181 pieces of the Gazette taken apart (4): who speaks inside whom |
+| [dichos-gaceta-05](dichos-gaceta-05/report.md) | 6.0.86 | 181 pieces of the Gazette taken apart (5): who speaks inside whom |
+| [dichos-gaceta-06](dichos-gaceta-06/report.md) | 6.0.86 | 180 pieces of the Gazette taken apart (6): who speaks inside whom |
+| [dichos-gaceta-07](dichos-gaceta-07/report.md) | 6.0.86 | 180 pieces of the Gazette taken apart (7): who speaks inside whom |
+| [dichos-gaceta-08](dichos-gaceta-08/report.md) | 6.0.86 | 145 pieces of the Gazette taken apart (8): who speaks inside whom |
+| [dichos-gaceta-09](dichos-gaceta-09/report.md) | 6.0.86 | 33 pieces of the Gazette taken apart (9): who speaks inside whom |
+| [dichos-gaceta-10](dichos-gaceta-10/report.md) | 6.0.86 | 29 pieces of the Gazette taken apart (10): who speaks inside whom |
+| [dichos-gaceta-11](dichos-gaceta-11/report.md) | 6.0.86 | 33 pieces of the Gazette taken apart (11): who speaks inside whom |
+| [dichos-gaceta-12](dichos-gaceta-12/report.md) | 6.0.86 | 35 pieces of the Gazette taken apart (12): who speaks inside whom |
+| [dichos-gaceta-13](dichos-gaceta-13/report.md) | 6.0.86 | 36 pieces of the Gazette taken apart (13): who speaks inside whom |
+| [dichos-gaceta-14](dichos-gaceta-14/report.md) | 6.0.86 | 40 pieces of the Gazette taken apart (14): who speaks inside whom |
+| [dichos-gaceta-15](dichos-gaceta-15/report.md) | 6.0.86 | 45 pieces of the Gazette taken apart (15): who speaks inside whom |
+| [dichos-gaceta-16](dichos-gaceta-16/report.md) | 6.0.86 | 50 pieces of the Gazette taken apart (16): who speaks inside whom |
+| [dichos-gaceta-17](dichos-gaceta-17/report.md) | 6.0.86 | 39 pieces of the Gazette taken apart (17): who speaks inside whom |
+| [dichos-gaceta-18](dichos-gaceta-18/report.md) | 6.0.86 | 53 pieces of the Gazette taken apart (18): who speaks inside whom |
+| [dichos-gaceta-19](dichos-gaceta-19/report.md) | 6.0.86 | 53 pieces of the Gazette taken apart (19): who speaks inside whom |
+| [dichos-gaceta-20](dichos-gaceta-20/report.md) | 6.0.86 | 61 pieces of the Gazette taken apart (20): who speaks inside whom |
+| [dichos-gaceta-21](dichos-gaceta-21/report.md) | 6.0.86 | 64 pieces of the Gazette taken apart (21): who speaks inside whom |
+| [dichos-gaceta-22](dichos-gaceta-22/report.md) | 6.0.86 | 59 pieces of the Gazette taken apart (22): who speaks inside whom |
+| [dichos-gaceta-23](dichos-gaceta-23/report.md) | 6.0.86 | 60 pieces of the Gazette taken apart (23): who speaks inside whom |
+| [dichos-gaceta-24](dichos-gaceta-24/report.md) | 6.0.86 | 58 pieces of the Gazette taken apart (24): who speaks inside whom |
+| [dichos-gaceta-25](dichos-gaceta-25/report.md) | 6.0.86 | 55 pieces of the Gazette taken apart (25): who speaks inside whom |
+| [dichos-gaceta-26](dichos-gaceta-26/report.md) | 6.0.86 | 18 pieces of the Gazette taken apart (26): who speaks inside whom |
+| [literatura-quinquilleros-01](literatura-quinquilleros-01/report.md) | 6.0.86 | Tomás el quinquillero (printed in 1865), completed: 34 more passages, and all its texts taken apart |
+| [literatura-locos-de-leganes-01](literatura-locos-de-leganes-01/report.md) | 6.0.86 | Los locos de Leganés, by Enrique Zumel (1872), read whole and taken apart |
+| [literatura-mulato-san-jorge-01](literatura-mulato-san-jorge-01/report.md) | 6.0.86 | El mulato, o el caballero de San Jorge (Madrid, 1840), read whole and taken apart |
+| [literatura-la-nodriza-01](literatura-la-nodriza-01/report.md) | 6.0.86 | La nodriza, by Bretón de los Herreros (1843), read whole and taken apart |
+| [literatura-francisco-inclusero-01](literatura-francisco-inclusero-01/report.md) | 6.0.86 | Francisco el inclusero, a Spanish version of a play by George Sand (1850), read whole and taken apart |
+| [literatura-villava-alumbrados-01](literatura-villava-alumbrados-01/report.md) | 6.0.86 | Villava against the alumbrados, in Empresas espirituales y morales (1613), chosen chapters taken apart |
+| [toledo-ana-ruiz-la-paba-1768-01](toledo-ana-ruiz-la-paba-1768-01/report.md) | 6.0.86 | Ana Ruiz, «la Paba», said to be a witch in Toledo, 1768 |
+| [toledo-ines-diaz-borox-1624-01](toledo-ines-diaz-borox-1624-01/report.md) | 6.0.86 | Inés Díaz of Borox, who took communion twice in one day, 1624 |
+| [toledo-joaquin-santa-teresa-1758-01](toledo-joaquin-santa-teresa-1758-01/report.md) | 6.0.86 | Fray Joaquín de Santa Teresa before the Inquisition, 1758-1760 |
+| [toledo-juan-de-herrera-madrid-1539-01](toledo-juan-de-herrera-madrid-1539-01/report.md) | 6.0.86 | Juan de Herrera, born at sea of a captive mother and freed in Madrid, tried for blasphemy in Toledo, 1539 |
