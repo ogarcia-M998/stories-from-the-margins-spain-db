@@ -243,6 +243,7 @@ Many phrases speak of somebody and name no group: «declaramos al dicho diego mo
 
 - `record` and `words` are those of a row of `v_words_said`, letter by letter. The view gives the group in `shown_under`.
 - `about`: `group`, also for what is tied to it, such as its goods or what is done to it; `these`, several people; `person`. **What is said of one person is not said of the group.**
+- **A phrase whose words name the group needs its row too**, with `about`: «Juan Perez su esclavo» names a group and speaks of one person. Until somebody judges it, `about` is empty in the view, and nobody should count it as said of the group. The check writes the row for each one, and you choose.
 - It is for showing and finding, and puts nobody in a group. If it is not clear where a phrase goes, leave it out. First file: [red-de-palabras-02](../contributions/red-de-palabras-02/report.md).
 
 ### Interpretations

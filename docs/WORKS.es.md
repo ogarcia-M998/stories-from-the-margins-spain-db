@@ -2,7 +2,7 @@
 
 *[In English](WORKS.md)*
 
-Una novela, una comedia o una canción puede hablar de gitanos, judíos o chuetas, inventar a algunos y contar lo que se les hace. Esta página explica cómo guarda la base esas obras, sus personajes y sus palabras, en un nivel propio.
+Una novela, una comedia o una canción puede hablar de gitanos, judíos o chuetas, inventar a algunos y contar lo que se les hace. El libro es un documento de la base como cualquier otro. Sus personajes y sus escenas no son personas ni sucesos, y esta página explica cómo se guardan, en un nivel propio.
 
 *Lo pidió Óscar, dueño del proyecto, el 26 de diciembre de 2026. El primer archivo es [literatura-gitanos-judios-chuetas-01](../contributions/literatura-gitanos-judios-chuetas-01/report.md).*
 
@@ -49,7 +49,9 @@ Es el ámbito de las palabras. No es el oficio de quien habla ni el tipo de libr
 
 El ejemplar que se abrió: lugar, imprenta, año, enlace y cómo se encuentra una página entre las imágenes. `edition_kind` es `first`, `later`, `collected`, `facsimile`, `modern` o `unknown`. Un pasaje da la página (`page`), la imagen (`image`) y el texto (`text`). `read_from` es `image` u `ocr`, y `ocr` quiere decir que nadie ha mirado todavía la imagen. Si de una edición solo se usó el texto, `image` es 0.
 
-En las tablas públicas se llaman `work_editions` y `work_passages`. No son `sources`, así que no aumentan el número de documentos.
+El programa hace un documento de cada edición, por su enlace: una fila de `sources`, con el `type` que da `form` y con `role` = `literature`. Los pasajes van a `passages`, con todos los demás. Así un libro cuenta una vez, aunque se lean en él varias obras, y una obra leída en dos libros es una obra en dos documentos. No hay que hacer nada para esto: las obras se entregan como dice esta página. En las tablas públicas la edición es `work_editions`, con `source_id` para su libro, y `work_passages` es una vista.
+
+**Un libro también puede ser fuente de hechos**, como las notas de quien recogió las canciones. Entonces se nombra en los `sources` de un lote, con el mismo enlace, y esas palabras se copian allí como `passages`. Si la obra se presenta como inventada, ninguna afirmación puede apoyarse en sus palabras, y la construcción se detiene. Si es `presented_as_true` o `mixed`, quien lee puede unir una afirmación a uno de sus pasajes (`WP-…`) con un `link` que dé la razón.
 
 ### `characters`: los personajes
 
@@ -109,7 +111,7 @@ Cada entrada lleva `basis` (un código de `grounds`), `words` (exactas, dentro d
 
 ## En la base de datos
 
-Desde la versión 6.0.55 cada archivo llena seis tablas: `works`, `work_editions`, `work_passages`, `characters`, `episodes` y `portrayals`. Los campos se llaman como en esta página, con estas diferencias: una clave pasa a ser un identificador (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), una lista de claves pasa a ser una lista de identificadores (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), y `order` es `story_order`. `leads` se queda en el archivo. Si un personaje tiene `real_person_id`, en la ficha de esa persona no cambia nada.
+Cada archivo llena `works`, `work_editions`, `characters`, `episodes` y `portrayals`, y pone sus libros en `sources` y sus palabras en `passages` y `passage_locations`. Los campos se llaman como en esta página, con estas diferencias: una clave pasa a ser un identificador (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), una lista de claves pasa a ser una lista de identificadores (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), y `order` es `story_order`. `leads` se queda en el archivo. Si un personaje tiene `real_person_id`, en la ficha de esa persona no cambia nada.
 
 ## Cómo se añade un archivo
 

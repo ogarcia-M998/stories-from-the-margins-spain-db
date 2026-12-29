@@ -771,6 +771,8 @@
    "languages",
    "words_by",
    "read_from",
+   "edition_id",
+   "file_order",
    "text_state"
   ],
   "passages_left_out": [
@@ -1123,7 +1125,9 @@
    "variants",
    "reuse",
    "credit",
-   "found_by"
+   "found_by",
+   "role",
+   "role_from"
   ],
   "stance_markers": [
    "id",
@@ -1302,17 +1306,8 @@
    "read_from",
    "reuse",
    "holder",
-   "note_es"
-  ],
-  "work_passages": [
-   "id",
-   "batch",
-   "position",
-   "edition_id",
-   "page",
-   "image",
-   "text",
-   "read_from"
+   "note_es",
+   "source_id"
   ],
   "works": [
    "id",
@@ -1398,7 +1393,8 @@
   "v_to_transcribe",
   "v_untranslated",
   "v_voices",
-  "v_words_said"
+  "v_words_said",
+  "work_passages"
  ],
  "codes": [
   "access:catalogue_only",
@@ -2691,20 +2687,33 @@
   "sex:male",
   "sex:mixed",
   "sex:other_stated",
+  "source_role:finding_aid",
+  "source_role:literature",
+  "source_role:of_the_time",
+  "source_role:ours",
+  "source_role:study",
   "source_type:article",
   "source_type:book",
   "source_type:case_file",
   "source_type:catalogue",
   "source_type:database",
   "source_type:early_print",
+  "source_type:essay",
   "source_type:gazette",
   "source_type:letter",
+  "source_type:novel",
   "source_type:other",
   "source_type:own_report",
   "source_type:parish_entry",
+  "source_type:play",
+  "source_type:poem",
   "source_type:press",
   "source_type:register",
   "source_type:royal_order",
+  "source_type:short_novel",
+  "source_type:sketch",
+  "source_type:song",
+  "source_type:tale",
   "speaker:administration",
   "speaker:cataloguer",
   "speaker:clergy",

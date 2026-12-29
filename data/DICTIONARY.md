@@ -342,7 +342,7 @@ What happens in a work, in order. Never events of the database.
 - `place_id`: The place in our list, only if it is real. For a map of its own
 - `story_time`: Time inside the story. Never a date of history
 - `pages`: Where in the edition
-- `passage_ids`: Passages of work_passages that tell it
+- `passage_ids`: Passages that tell it
 
 ## event_groups
 
@@ -943,7 +943,7 @@ Where in the document the words stand. The same words on two folios have two row
 
 ## passages
 
-Words copied from a source, and nothing else: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn.
+Words copied from a document of any kind, from a lawsuit to a novel, and nothing else. If edition_id is filled, they are the words of a work, and no claim may rest on them if the work presents itself as invented: no summary, no score, no judgement. Never changed. A better reading is another passage; one that turns out to hold words of ours is withdrawn, with a reason, to the table withdrawn.
 
 - `id`: Identifier T-…; depends on the source and the words, so any change of a letter would give another
 - `source_id`: The document the words belong to
@@ -952,6 +952,8 @@ Words copied from a source, and nothing else: no summary, no score, no judgement
 - `languages`: Languages (ISO codes); empty = not recorded
 - `words_by`: Whose words they are
 - `read_from`: What was looked at to read them
+- `edition_id`: For the words of a novel, a play, a song and the like: the copy of the work that they belong to. Empty for any other document
+- `file_order`: Order in the file it came in, for the words of a work
 - `text_state`
 
 ## passages_left_out
@@ -1289,8 +1291,8 @@ A text that a reader has broken down into who says what: one or more passages re
 - `id`: Identifier ST-…
 - `batch`: File it came in
 - `position`: Order in the file
-- `source_id`: The document. Empty for a literary work
-- `edition_id`: The edition of a literary work. Empty for a document
+- `source_id`: The document, of any kind. For a literary work, the book that carries it
+- `edition_id`: The copy of a literary work. Empty for any other document: this, and not source_id, tells them apart
 - `passage_ids`: Passages of the document, in order
 - `work_passage_ids`: Passages of the edition, in order
 - `readers`: How many readers broke it down separately before it was agreed
@@ -1368,7 +1370,7 @@ What somebody, or we, say about a document: that it is forged, misdated, a copy 
 
 ## sources
 
-One document, book or notice, by its reference. Nothing here is a judgement of ours except where said.
+Every text that somebody opened or that we know of: a lawsuit, a letter, a newspaper, a novel, a play, a study, a catalogue. type says what sort of thing it is, and role what it is to us. One row for each copy, so a book that carries three plays is one row, and the plays are in works. Nothing here is a judgement of ours except where said.
 
 - `id`: Identifier F-…. Given once and never changed, even if the reference is corrected
 - `shelfmark`: Archive reference
@@ -1383,6 +1385,8 @@ One document, book or notice, by its reference. Nothing here is a judgement of o
 - `reuse`: On what terms its words may be published
 - `credit`: The credit line the archive or publisher asks for
 - `found_by`: The search that led to it. Empty = nobody noted it
+- `role`: What it is to us: a paper of the time, literature, a modern study, a finding aid or a report of ours. Empty = nobody has judged it, as with a book that may be old or modern
+- `role_from`: Whether a rule took the role from the type, or a reader judged it
 
 ## stance_markers
 
@@ -1589,7 +1593,7 @@ A name in both languages for each voice in the network of words, and where it st
 
 ## work_editions
 
-The copy of a work that was opened.
+The copy of a work that was opened: which document carries which work. A book with three plays has three rows with one source_id, and a work read in two books has two rows.
 
 - `id`: Identifier WE-…
 - `batch`: File it came in
@@ -1607,23 +1611,11 @@ The copy of a work that was opened.
 - `reuse`: Whether its text may be copied
 - `holder`: Who keeps the copy
 - `note_es`: Note, in Spanish
-
-## work_passages
-
-Words copied from an edition of a work.
-
-- `id`: Identifier WP-…
-- `batch`: File it came in
-- `position`: Order in the file
-- `edition_id`: The edition
-- `page`: Page or folio
-- `image`: Image. 0 if the edition is known only by its text
-- `text`: The words, letter by letter
-- `read_from`: ocr means that nobody has looked at the image yet
+- `source_id`: The document: the book, among all the others
 
 ## works
 
-Novels, tales, plays, songs and the like that speak of a group. A work shows what was written, and not what happened. Nobody and nothing in these six tables is a person, an event, a claim or a source of the database, and no figure or network may mix them.
+Novels, tales, plays, songs and the like that speak of a group. A work shows what was written, and not what happened. The book that carries it is one of the documents (sources), and its words are among the passages. Its characters and scenes are not persons or events of the database, and no figure or network may mix them.
 
 - `id`: Identifier WK-…
 - `batch`: File it came in
@@ -1647,6 +1639,7 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 
 ## Views
 
+- `work_passages`: The words copied from literary works, with their page: the rows of passages that have an edition_id. It was a table until all documents were put together, and keeps its columns.
 - `v_life`: One person, everything in order: what, when, where, who says it and from which source. ORDER BY position. Rows with standing = 0 are shown so that nobody is surprised; leave them out to count. (denied) before what means that the speaker says it is NOT so. A place where nobody says they were is named for what it was: barred_from, sent_to, bound_for, sought_in or not_there, never was_in; was_there says it for every place, as in v_stops.
 - `v_stops`: SAVED also as the table stops, the same rows: use that one to count over everybody. EVERY PLACE in the record of a person, a collective or an event, one row each, for drawing it on a map and following it through time. meaning says what the place was for them; was_there says whether that puts them there: stated, implied (nobody says it in so many words, but something shows it: they married or took part in something that happened there, the text of the event shows them there, or we deduce it from what the source tells), origin, legal (a domicile in law), after_death, unknown or no. The seat of a court, the town where a notice was printed, a destination nobody says was reached and a place of banishment are "no"; so are a place somebody denies, an event held after the person had died or in their absence, and any place where another claim says that they were not_there on those dates (a wedding by proxy). The steps of one journey keep their own order, whatever paper tells each of them. The seat of a court is implied only for somebody whom the text brings before it, in an event with no other place. When only a program worked out what the place was (meaning_assumed = 1), was_there is unknown and no line is drawn. ORDER BY position; order_from says where the order comes from. began_by = the latest day on which it can have begun; for somebody who took part in a long event on an unknown day, its last day. A stop that WE deduced has no source_id: place_claim_id leads to the source of the place.
 - `v_route_steps`: From one stop to the next, for drawing lines. how says what joins them: recorded_journey (the source tells the journey), told_order (one speaker, or one document whose voices agree, gives the order), from_origin (from the only birthplace anybody states to the stop that is certainly the first of all we know), date_order (joined only by us, because one is known to have begun before the other, or they had left the one by the day they were in the other), maybe_not_first (from the birthplace to a stop that may not be the first) or order_unknown. draw = 0 where no line should be drawn: the last two, or an end with no place on the map. another_stop_may_fall_between = 1: the order of these two is known, but another recorded stop, dated less closely or not at all, may belong between them: draw it as a broken line. No line leaves a place of death, and none leaves a birthplace when two are stated. Witnesses or papers that tell the same journey differently have a track each. A line is never the road they took. track keeps apart where they were (dated) and where they were domiciled in law (domicile): being a vecino of a town does not prove being in it. SAVED also as the table route_steps, the same rows: use that one to count over everybody. Rival places and stops where nobody puts them there are left out: see v_stops.
@@ -1680,7 +1673,7 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_sex_as_reason`: Where a speaker gives being a woman or a man as a reason, with the other reasons beside it; and where somebody argues that it was one (gender_reading). found_in tells them apart. case_id groups rows from one case.
 - `v_claim_evidence`: Each claim beside the words it rests on, in the whole passage and in the part that matters, with where they stand, whether they were read again and which reading is preferred. Start here to check a claim.
 - `v_to_transcribe`: What is missing in the source layer, document by document: claims whose words nobody has copied, quotations to confirm, and claims read in an image with no page. Those with most claims first.
-- `v_sources`: Each document with how close we have come to it, whether somebody contests it, and what rests on it. A source with no claims was read and gave nothing.
+- `v_sources`: Each document with how close we have come to it, whether somebody contests it, and what rests on it: papers, literature, studies and catalogues alike, told apart by role and type. work_ids: the literary works that it carries, and work_written when they were written or first printed, for date is the year of the copy that we opened. A document with no claims and no work was read and gave nothing.
 - `v_untranslated`: Free Spanish texts that a page would show and that have no English yet, by field. n = different texts.
 - `v_six_questions`: One row for each event, question and answer: 1 set_apart_by_institution, 2 set_apart_by_community, 3 own_name (a participant accepts a name, in the paper that puts them in the event), 4 name_refused (the same, denying it or its grounds), 5 took_part_or_let_in (admitted, recognised, exempted, or a wage, trade, loan, rent, dowry or annuity), 6 neither. Every event has at least six rows, so count events with COUNT(DISTINCT event_id), never rows. not_stated means that nothing here answers the question, and never no. In 1 and 2, either (a guild or confraternity), other_author (an owner, an employer, other) and author_not_stated stand under both questions: do not add 1 and 2. yes_under_constraint: coercion is filled. In 6 there is no yes, because a program cannot tell: nothing_recorded (concerns = life) or only_a_name (only a name and no effect: somebody has to read it). found_in and ref_id lead to the row that answers
 - `v_group_reading`: For each group and each voice that gives the name (named_by): how many sources give it, how each was read at best (on image, in automatic text, or sources_not_opened = known only through a study, a catalogue, an index or a search), and how many people and collectives carry it. NEVER add rows: one source and one person can stand under several voices. Sources, passages, people and collectives are four measures. passages_in_those_sources counts all their copied passages, not only those with the name. first_date and last_date are the dates of the names, not the span of the group. More sources for one group may only mean that more was kept, put online or read. Always show named_by
@@ -1703,7 +1696,7 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_idea_words`: The words used for each idea, of whom they are said and with what stance. The stance is towards the statement. If against is 1, whoever denies the statement says the idea by it, and v_words_said gives the stance towards the idea.
 - `v_reading_pass`: For each document and each literary work whose words we hold, every question of the one pass and its answer: filled, nothing, not_done, or not_asked if nobody has answered. not_asked does not say that the table is empty for that text: it may have been filled before the question was put in the list. If two readings answer, the one that found something comes first.
 - `v_passages_apart`: How much of each document and each literary work has been taken apart into who says what: passages with words of the text, those taken apart, those left out with a reason, and those still to do. It says what is left of our work, and nothing about the past. The words of an archivist or a scholar are not counted.
-- `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. The stance is towards the idea: if against is 1, the words say the contrary of the idea, and affirms and denies, or calls_for and forbids, have already been turned round. The other stances have not, so read them together with against. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. voice_es and voice_en are the name to show, year when it spoke, and carried_by whose text brings the words to us: for a work of literature, its author. stands: own if one of those whom the paper sets apart speaks, for_them if somebody speaks on their behalf, other, or unclear. An own voice in a novel is still the work of its author. If voice_en is empty, nobody has looked at that voice yet. who_id is the person, body or character that the voice is (voice_people, how = is). It is empty if several speak, or if nobody has joined it. stands_here: the side of the voice for the group in shown_under. side_judged is 1 if a reader judged that group apart (voice_sides), and 0 if stands_here only repeats stands, the side in the whole paper, which may be another for this group. shown_under is the group to show it under: group_code, or if the words name none, the group where a reader put it (phrase_groups). It is empty if nobody has. about: whether the phrase speaks of the group, of these people or of one person. What is said of one person is not said of the group. A phrase put under two groups has two rows. power: what the speaker is to those spoken of. favour: whether these words favour them, as two readers judged it (judgements). Both are empty if nobody has judged the phrase. The ideas are ours, the texts are chosen, and this is no count of anything.
+- `v_words_said`: THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. The stance is towards the idea: if against is 1, the words say the contrary of the idea, and affirms and denies, or calls_for and forbids, have already been turned round. The other stances have not, so read them together with against. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. voice_es and voice_en are the name to show, year when it spoke, and carried_by whose text brings the words to us: for a work of literature, its author. stands: own if one of those whom the paper sets apart speaks, for_them if somebody speaks on their behalf, other, or unclear. An own voice in a novel is still the work of its author. If voice_en is empty, nobody has looked at that voice yet. who_id is the person, body or character that the voice is (voice_people, how = is). It is empty if several speak, or if nobody has joined it. stands_here: the side of the voice for the group in shown_under. side_judged is 1 if a reader judged that group apart (voice_sides), and 0 if stands_here only repeats stands, the side in the whole paper, which may be another for this group. shown_under is the group to show it under: group_code, or if the words name none, the group where a reader put it (phrase_groups). It is empty if nobody has. about: whether the phrase speaks of the group, of these people or of one person, as a reader judged it. It is empty if nobody has, also when the words name the group: «Juan Perez su esclavo» names one and speaks of one person. What is said of one person is not said of the group. A phrase put under two groups has two rows. power: what the speaker is to those spoken of. favour: whether these words favour them, as two readers judged it (judgements). Both are empty if nobody has judged the phrase. The ideas are ours, the texts are chosen, and this is no count of anything.
 - `v_voices`: Each voice of the network of words, with what is known of whoever speaks: one row for each. A voice that is a character takes the values of the character. rank_at_end and living_at_end are filled only if they change in the story. rank_words and living_words are the words that show it: if they are empty, the value rests on our summary. not_stated means that somebody looked and the text does not say. An empty value means that nobody has looked. level tells documents from literature: never add them. The voices were chosen, and this is no count of anything.
 - `v_characters_shown`: How each character of a work is shown: sex, rank and living, and how the work treats them. Apart from that, how others and they themselves speak of them: the number of phrases that favour them or not. The two may disagree, and that is worth looking at. treated_covers says whether the work was read whole. The characters are nobody real, and the works were chosen: this is no count of anything.
 - `v_life_stops`: SAVED also as the table life_stops. The stops of every joined life in one order: who_id is the life (V-…) and person_id says which of its persons each stop belongs to. The rest as in v_stops. Each person keeps the order of its own stops: one without a date stays right after the stop it follows there. On one same day, what had already happened by then (..date) comes before what happened on it. A person without a life is only in v_stops.
@@ -1826,10 +1819,10 @@ SELECT term,voice,n,sources,first_applied_here,last_applied_here FROM v_terms WH
 
 ### The first time a word is seen, in the words we have copied
 
-It searches the passages themselves, whoever the word is applied to, and whether it is applied or denied. It is the first time **in what we have copied**, never the first time in history. Change the word: `%` stands for anything.
+It searches the passages themselves, whoever the word is applied to, and whether it is applied or denied. It is the first time **in what we have copied**, never the first time in history. Change the word: `%` stands for anything. `role` tells papers from novels and studies.
 
 ```sql
-SELECT s.shelfmark,COALESCE(s.date,'date unknown') AS date_of_the_document,p.words_by,p.read_from,substr(p.text,MAX(1,instr(lower(p.text),'quinquill')-60),150) AS around_the_word FROM passages p JOIN sources s ON s.id=p.source_id WHERE lower(p.text) LIKE '%quinquill%' ORDER BY s.date IS NULL,s.date,p.id
+SELECT COALESCE(s.shelfmark,s.title) AS document,s.role,COALESCE(s.date,'date unknown') AS date_of_the_document,p.words_by,p.read_from,substr(p.text,MAX(1,instr(lower(p.text),'quinquill')-60),150) AS around_the_word FROM passages p JOIN sources s ON s.id=p.source_id WHERE lower(p.text) LIKE '%quinquill%' ORDER BY s.date IS NULL,s.date,p.id
 ```
 
 ### The other words that class a person

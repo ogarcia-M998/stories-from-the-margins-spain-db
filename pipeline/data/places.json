@@ -2964,6 +2964,20 @@
    "note": "Lista oficial de municipios de Francia (geo.api.gouv.fr, paquete communes-lonlat 1.1.0), municipio 64032. El punto es el centro del término municipal y no la iglesia."
   },
   {
+   "id": "L-aravaca-madrid",
+   "name": "Aravaca",
+   "type": "village",
+   "province": "Madrid",
+   "region": "Comunidad de Madrid",
+   "country": "España",
+   "lat": 40.45772,
+   "lon": -3.78282,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames, paquete cities.json 1.1.67. Hoy es un barrio de Madrid."
+  },
+  {
    "id": "L-arbancon-guadalajara",
    "name": "Arbancón",
    "type": "village",
@@ -4846,6 +4860,20 @@
    "coordinate_origin": "gazetteer",
    "checked": 1,
    "note": "Coordenadas de GeoNames, paquete cities.json 1.1.67."
+  },
+  {
+   "id": "L-bargas-toledo",
+   "name": "Bargas",
+   "type": "village",
+   "province": "Toledo",
+   "region": "Castilla-La Mancha",
+   "country": "España",
+   "lat": 39.94113,
+   "lon": -4.01979,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames, paquete cities.json 1.1.67. Los papeles de 1569 escriben «vargas»."
   },
   {
    "id": "L-barillas-navarra",
@@ -18812,6 +18840,20 @@
    "note": ""
   },
   {
+   "id": "L-la-iglesuela-toledo",
+   "name": "La Iglesuela",
+   "type": "village",
+   "province": "Toledo",
+   "region": "Castilla-La Mancha",
+   "country": "España",
+   "lat": 40.233,
+   "lon": -4.749,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de Wikipedia, La Iglesuela del Tiétar, vista el 29 de diciembre de 2026. GeoNames, paquete cities.json, no lo tiene."
+  },
+  {
    "id": "L-la-iruela-jaen",
    "name": "La Iruela",
    "type": "town",
@@ -24758,6 +24800,20 @@
    "note": ""
   },
   {
+   "id": "L-narbona-aude",
+   "name": "Narbona",
+   "type": "city",
+   "province": "Aude",
+   "region": "Occitania",
+   "country": "Francia",
+   "lat": 43.18396,
+   "lon": 3.00141,
+   "radius_km": 3,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames, paquete cities.json 1.1.67."
+  },
+  {
    "id": "L-narcastet-francia",
    "name": "Narcastet",
    "type": "village",
@@ -28350,6 +28406,20 @@
    "coordinate_origin": "model_knowledge",
    "checked": 1,
    "note": "GeoNames, package cities.json 1.1.67, compared on 26 December 2026: same name and province, 0.2 km from the point that we had (38.38, -4.85)."
+  },
+  {
+   "id": "L-pozuelo-de-alarcon-madrid",
+   "name": "Pozuelo de Alarcón",
+   "type": "village",
+   "province": "Madrid",
+   "region": "Comunidad de Madrid",
+   "country": "España",
+   "lat": 40.43293,
+   "lon": -3.81338,
+   "radius_km": 2,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames, paquete cities.json 1.1.67. El papel de 1636 lo llama Pozuelo de Aravaca."
   },
   {
    "id": "L-pradanos-de-bureba-burgos",
@@ -32584,6 +32654,20 @@
    "coordinate_origin": "gazetteer",
    "checked": 1,
    "note": "Coordenadas de GeoNames, paquete cities.json 1.1.67"
+  },
+  {
+   "id": "L-sarlat-dordogne",
+   "name": "Sarlat",
+   "type": "town",
+   "province": "Dordogne",
+   "region": "Nueva Aquitania",
+   "country": "Francia",
+   "lat": 44.88902,
+   "lon": 1.21656,
+   "radius_km": 3,
+   "coordinate_origin": "gazetteer",
+   "checked": 1,
+   "note": "Coordenadas de GeoNames, paquete cities.json 1.1.67. Hoy Sarlat-la-Canéda."
   },
   {
    "id": "L-sarria-barcelona",
@@ -40174,6 +40258,10 @@
    "id": "L-araujuzon-francia",
    "confidence": 95
   },
+  "Aravaca (Madrid)": {
+   "id": "L-aravaca-madrid",
+   "confidence": 95
+  },
   "Arbonne (Francia)": "L-arbonne-francia",
   "Arbouet (Baja Navarra)": {
    "id": "L-arbouet-francia",
@@ -41335,7 +41423,7 @@
   },
   "Cabanillas (Guadalajara)": {
    "id": "L-cabanillas-del-campo-guadalajara",
-   "confidence": 92
+   "confidence": 85
   },
   "Cabanillas de la Sierra (Madrid)": "L-cabanillas-de-la-sierra-madrid",
   "Cabañales": "L-cabanales-zamora",
@@ -43599,6 +43687,10 @@
   },
   "Jarafuel (Valencia)": "L-jarafuel-valencia",
   "Jarandilla": "L-jarandilla-de-la-vera-caceres",
+  "Jarandilla (Cáceres)": {
+   "id": "L-jarandilla-de-la-vera-caceres",
+   "confidence": 95
+  },
   "Jayena (Granada)": "L-jayena-granada",
   "Jaén": {
    "id": "L-jaen-jaen",
@@ -43817,6 +43909,10 @@
    "confidence": 98
   },
   "La Habana (Cuba)": "L-la-habana-cuba",
+  "La Iglesuela (Toledo)": {
+   "id": "L-la-iglesuela-toledo",
+   "confidence": 95
+  },
   "La Iniesta": {
    "id": "L-la-hiniesta-zamora",
    "confidence": 90
@@ -45219,6 +45315,10 @@
   },
   "Naraval, Tineo (Asturias)": "L-naraval-asturias",
   "Narbarte (Navarra)": "L-narbarte-navarra",
+  "Narbona (Francia)": {
+   "id": "L-narbona-aude",
+   "confidence": 95
+  },
   "Narcastet (Francia)": {
    "id": "L-narcastet-francia",
    "confidence": 95
@@ -45833,6 +45933,10 @@
    "confidence": 75
   },
   "Peñalsordo (Badajoz)": "L-penalsordo-badajoz",
+  "Peñaranda (Salamanca)": {
+   "id": "L-penaranda-de-bracamonte-salamanca",
+   "confidence": 90
+  },
   "Peñaranda de Bracamonte": "L-penaranda-de-bracamonte-salamanca",
   "Peñaranda de Bracamonte (Salamanca)": {
    "id": "L-penaranda-de-bracamonte-salamanca",
@@ -46050,6 +46154,10 @@
   "Pozoblanco (Córdoba)": {
    "id": "L-pozoblanco-cordoba",
    "confidence": 95
+  },
+  "Pozuelo de Aravaca (Madrid)": {
+   "id": "L-pozuelo-de-alarcon-madrid",
+   "confidence": 90
   },
   "Prado de la Magdalena, Móstoles (Madrid)": "L-mostoles-madrid",
   "Prado del Rey": {
@@ -47054,6 +47162,10 @@
    "id": "L-sarinena-huesca",
    "confidence": 95
   },
+  "Sarlat (Francia)": {
+   "id": "L-sarlat-dordogne",
+   "confidence": 95
+  },
   "Sarrià (Barcelona)": {
    "id": "L-sarria-barcelona",
    "confidence": 95
@@ -48012,6 +48124,10 @@
    "id": "L-valverde-del-camino-huelva"
   },
   "Valverde del Júcar": "L-valverde-de-jucar-cuenca",
+  "Vargas (Toledo)": {
+   "id": "L-bargas-toledo",
+   "confidence": 90
+  },
   "Vega Alta": {
    "id": "L-vega-alta-puerto-rico",
    "confidence": 95
