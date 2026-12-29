@@ -1656,4 +1656,4 @@ ONLY_SUMMARY={'reality':{'versions_differ'},'sex':{'disputed'}}   # codes the bu
 RENAMED={'level':{'core':'main','borderline':'connected','context':'background'}}
 # value of one unit in the smallest unit of its system. Ratios without a sourced check are marked in schema/SCHEMA.md
 UNITS={'TOURNOIS':('denier',{'denier':1,'sou':12,'livre':240}),'PARISIS':('denier',{'denier':1,'sou':12,'livre':240}),'FRANC':('centime',{'centime':1,'franc':100}),'CAS':('maravedi',{'maravedi':1,'real':34,'ducado':375}),'CAS.PLATA':('maravedi',{'maravedi':1,'real':34}),'CAS.VELLON':('maravedi',{'maravedi':1,'real':34}),
- **{s:('dinero',{'dinero':1,'sueldo':12,'libra':240}) for s in('MALL','BCN','VAL','JAQ','SAR')},'PESO':('tomin',{'tomin':1,'peso':8})}
+ **{s:('dinero',{'dinero':1,'sueldo':12,'libra':240}) for s in('MALL','BCN','VAL','JAQ','SAR')},'PESO':('tomin',{'tomin':1,'peso':8}),'NAP':('grano',{'grano':1,'tarin':20,'ducado':100})}

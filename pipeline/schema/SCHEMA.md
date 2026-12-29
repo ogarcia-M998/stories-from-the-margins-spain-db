@@ -249,7 +249,8 @@ The amount is kept as the source counts it. The builder also works out a figure 
 | Indies (`PESO`) | 1 peso = 8 tomines | **no** |
 | France, of Tours and of Paris (`TOURNOIS`, `PARISIS`) | 1 livre = 20 sous = 240 deniers. The two are not added together | **no** |
 | France since 1795 (`FRANC`) | 1 franc = 100 centimes | **no** |
-| Naples, Sicily, Navarre, Portugal (`NAP`, `SIC`, `NAV`, `POR`) | none: the amount stays as written | not applicable |
+| Naples (`NAP`) | 1 ducado = 5 tarines = 100 granos | yes: the accounts of the Marquis of Santa Cruz in Naples (AHNOB, Santa Cruz, C.84, D.1, img 14 and 36) write «3264 dus ½» as 3264.2.10 and «quatro ducados y medio» as 4.2.10, and no sum copied from them reaches five tarines |
+| Sicily, Navarre, Portugal (`SIC`, `NAV`, `POR`) | none: the amount stays as written | not applicable |
 
 Castilian sums in reales or ducados before 1497 are not converted. Sums in reales from 1620 on are marked uncertain.
 

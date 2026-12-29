@@ -721,6 +721,14 @@ def two_folders_that_repeat_or_contradict_each_other_are_seen_before_the_build()
     bad=[('x',s('T-1',voices=[v]),out('T-2')),('y',s('T-2',voices=[v]),out('T-5')),('z',None,out('T-5'))]; E,A=go(bad); assert len(E)==3 and not A,E
     assert [len(z) for z in go(bad,only={'x'})]==[2,0] and [len(z) for z in go(bad,done={'x','y'})]==[1,2]
 @test
+def a_body_with_powers_and_no_description_is_seen_before_the_build():
+    K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R)
+    look="import sys,json;sys.path.insert(0,sys.argv[1]);import check_batch as C;p=[dict(institution=i) for i in('ours','kept','C-000000000000')];d=dict(batch='x-01',collectives={k:{} for k in('ours','kept')},institutions=[dict(collective='ours')],institution_powers=p,institution_acts=p[2:]);print(json.dumps([C.undescribed(d),C.undescribed(d,[dict(batch='x-01',institutions=[dict(collective='kept')]),dict(batch='x-02',institutions=[dict(collective='C-000000000000')])])]))"
+    r=subprocess.run([sys.executable,'-c',look,K+'/tools'],capture_output=True,text=True); assert not r.returncode,r.stderr[-400:]; a,b=json.loads(r.stdout); assert len(a)==2 and a[0].startswith('kept is in institution_powers and not') and 'institution_acts, institution_powers' in a[1] and b==[],(a,b)
+@test
+def a_sum_of_naples_in_several_coins_has_one_figure():
+    from lib import parse_amount as A; import vocabulary as V; assert A('4 ducado 2 tarin 10 grano','NAP',V.UNITS)[:3]==A('4.5 ducado','NAP',V.UNITS)[:3]==(450,450,'grano') and A('4 ducado 2 tarin',None,V.UNITS)[0] is None
+@test
 def a_signature_in_a_new_batch_does_not_draw_a_statement_away_from_its_page():
     open(M+'/t/sig1.md','w').write('# One\n\nPRUEBA, Inquisición, leg. 1, f. 5: «Doctor Mendoza manda que Inés Prova quede presa en esta villa»\n')
     open(M+'/t/sig2.md','w').write('# Two\n\nPRUEBA, Inquisición, leg. 1, f. 90: «firmó el Doctor Mendoza»\n')
