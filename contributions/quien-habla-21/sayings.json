@@ -1,0 +1,4063 @@
+{
+ "schema": 1,
+ "batch": "quien-habla-21",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "quien-habla-21/report.md"
+ ],
+ "notes": "De qué lado está cada voz en cada grupo del que habla, qué ideas dice quien niega una afirmación, y desde dónde habla cada persona en tres procesos nuevos de Toledo.",
+ "sides": [
+  {
+   "source": "F-944066401671",
+   "speaker": "Bernard de Navalles and other neighbours of Monzón",
+   "group": "COM.AGOTE",
+   "stands": "own",
+   "why_en": "The neighbours of Monzón called \"xpistians apartats\" speak of what was said of them."
+  },
+  {
+   "source": "F-68fa1cbf0c9c",
+   "speaker": "Eça",
+   "group": "REL.MUDEJAR",
+   "stands": "own",
+   "why_en": "The paper gives this as the plea made for the Muslim party itself."
+  },
+  {
+   "source": "F-496912a6dd11",
+   "speaker": "Bonjua Jona, Yento de Palencia, Benvenist Cohen and five more",
+   "group": "REL.JEW",
+   "stands": "own",
+   "why_en": "Jews of the aljama speak of their own aljama."
+  },
+  {
+   "source": "F-496912a6dd11",
+   "speaker": "the heads of the aljama",
+   "group": "REL.JEW",
+   "stands": "own",
+   "why_en": "The heads of the aljama speak of members of it. Own does not mean in favour: they complain of other Jews."
+  },
+  {
+   "source": "F-dff871d7f266",
+   "speaker": "Juan de Guzmán, a Canarian, for Juana",
+   "group": "LEG.ENSLAVED",
+   "stands": "for_them",
+   "why_en": "A Canarian speaks for Juana, who was sold. Nothing here says that he was enslaved himself at that time. He is of the Canarians, not of the enslaved."
+  },
+  {
+   "source": "F-d484b49680bd",
+   "speaker": "the mother",
+   "group": "REL.JEW",
+   "stands": "own",
+   "why_en": "A Jewish mother speaks of her own child and of the expulsion."
+  },
+  {
+   "source": "F-f1a22bab0b7f",
+   "speaker": "Pedro, a Canarian",
+   "group": "LEG.ENSLAVED",
+   "stands": "for_them",
+   "why_en": "A Canarian speaks for his wife, who is free and is treated as a slave. Nothing here says that he was enslaved himself."
+  },
+  {
+   "source": "F-7ef456b07710",
+   "speaker": "Andrés Caranza, captain and guide of some Greeks",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "The captain of some Greeks speaks of the Turks as cruel enemies."
+  },
+  {
+   "source": "F-cf2142042584",
+   "speaker": "Álvaro Platero, a Greek",
+   "group": "LEG.FOREIGNER",
+   "stands": "own",
+   "why_en": "A Greek speaks of what was taken from him in the kingdom, as a foreigner."
+  },
+  {
+   "source": "F-58675eb3357f",
+   "speaker": "Inquisitor Joan de Loaysa, the city and the new Christians, 1 April 1504",
+   "group": "REL.MUDEJAR",
+   "stands": "other",
+   "why_en": "The inquisitor, the city and the new Christians speak of the Moors who left or fled. The new Christians had been Muslims, but here they speak of those who remained so as others."
+  },
+  {
+   "source": "F-6bc4093cc7d5",
+   "speaker": "Pedro de Aben Alel, a new convert of Berja",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A new convert tells that the Moors from across the sea carried off his father. He speaks of others, not of himself."
+  },
+  {
+   "source": "F-6964fc3bd1f9",
+   "speaker": "Amet de Muça, Amer Benzale and Mahomet Abenzatal, envoys of Algiers",
+   "group": "LEG.CAPTIVE",
+   "stands": "for_them",
+   "why_en": "The envoys of Algiers ask that the Moors and Jews who flee be free. They are not the captives."
+  },
+  {
+   "source": "F-7102a5715425",
+   "speaker": "Joan Pineda, for himself and the other captives",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Francisco Ferrer of Valencia",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Leonor de Belvís",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian woman speaks of those who hold her husband or kin captive. She is not one of the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Alfonso Moreno of Alicante",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Valenciano of Valencia",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juana, wife of Bernardo Gil",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian woman speaks of those who hold her husband or kin captive. She is not one of the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Francisco de Valladolid of Granada",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Bernardo de Torres of Ibiza",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Diego Ortiz of Badalona",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Ramos of Zaragoza",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Pedro Barceló of Tarragona",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Granada",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Rodríguez of Zaragoza",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Gonzalo de la Cueva of Alicante",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Catalina de Torres of Alicante",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian woman speaks of those who hold her husband or kin captive. She is not one of the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Martínez de la Fuente of Valencia",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Cristóbal Jiménez of Mogente",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Ferrández of Guardamar",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Navarro of Alicante",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Narcís Nadal, sailor of Sant Feliu de Guíxols",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Pedro de Carrasco of Daroca",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Juan Castelló",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-d0a592f4f682",
+   "speaker": "Francisco Valenciano",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-ef5c946c91fc",
+   "speaker": "Francisco de Frías of Almuñécar",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "A Christian held captive speaks of those who hold him. The paper sets the captives apart, not the Muslims."
+  },
+  {
+   "source": "F-e857a010b750",
+   "speaker": "Miquel Valls and Rafael Bartomeu, monks",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Two monks ask for a ransom and speak of those who demand it."
+  },
+  {
+   "source": "F-db649bb6b59f",
+   "speaker": "Quiteria de Villanueva and María de Egipto",
+   "group": "COM.GITANO",
+   "stands": "for_them",
+   "why_en": "Two women speak for their husbands, who are called gitanos in the paper. They are not called so themselves."
+  },
+  {
+   "source": "F-8e9fd45815e8",
+   "speaker": "Sebastián de Quesada, New Christian",
+   "group": "REL.MORISCO",
+   "stands": "own",
+   "why_en": "A new Christian of the kingdom of Granada speaks of his own wife."
+  },
+  {
+   "source": "F-8e9fd45815e8",
+   "speaker": "María de Benavides, widow of Hernando el Habaquí",
+   "group": "REL.MORISCO",
+   "stands": "own",
+   "why_en": "The widow of El Habaquí speaks of her husband and of what they lost."
+  },
+  {
+   "source": "F-8e9fd45815e8",
+   "speaker": "Baltasar Hernández and his sister",
+   "group": "REL.MORISCO",
+   "stands": "own",
+   "why_en": "One of the natives of the kingdom of Granada speaks of his mother and sister."
+  },
+  {
+   "source": "F-8e9fd45815e8",
+   "speaker": "Diego de Quesada",
+   "group": "REL.MORISCO",
+   "stands": "own",
+   "why_en": "He is called morisco in the paper and speaks of his own wife and kin."
+  },
+  {
+   "source": "F-8e9fd45815e8",
+   "speaker": "Gerónima Despín, widow of Gerónimo de Aponte",
+   "group": "REL.MORISCO",
+   "stands": "other",
+   "why_en": "The widow of a man who died in the king's service tells that the Moors robbed her. She is not called morisca."
+  },
+  {
+   "source": "F-87e47ad6b8fe",
+   "speaker": "Gaspar Gutiérrez",
+   "group": "REL.MORISCO",
+   "stands": "own",
+   "why_en": "A native of Granada speaks of others like him."
+  },
+  {
+   "source": "F-8ad730719c12",
+   "speaker": "García de Montoya and Catalina Hernández",
+   "group": "COM.GITANO",
+   "stands": "own",
+   "why_en": "The two speak of themselves and ask to be let go."
+  },
+  {
+   "source": "F-43428ce6a802",
+   "speaker": "one of the parties",
+   "group": "POV.POOR",
+   "stands": "unclear",
+   "why_en": "The paper does not say whether this party was poor."
+  },
+  {
+   "source": "F-5bc99ca125a9",
+   "speaker": "Gabriel Melchor Martí, 22 March 1678",
+   "group": "REL.JUDAIZER",
+   "stands": "own",
+   "why_en": "He is tried for judaizing himself and tells what was done."
+  },
+  {
+   "source": "F-13e1410943df",
+   "speaker": "Juan Bautista Diego Martí, in 1679",
+   "group": "REL.JEW",
+   "stands": "unclear",
+   "why_en": "He is of the same families, but calls those who keep the law barbarous and blind. By birth he would be one of them, by his words he sets himself apart."
+  },
+  {
+   "source": "F-203bf2563f8c",
+   "speaker": "Pedro Mayorga",
+   "group": "OCC.SERVANT",
+   "stands": "for_them",
+   "why_en": "He speaks in favour of a maid. He is not one."
+  },
+  {
+   "source": "F-2c100dfa8308",
+   "speaker": "Rafael Valls, his brother",
+   "group": "COM.XUETA",
+   "stands": "own",
+   "why_en": "He is of the families of the Sagell and speaks of their danger."
+  },
+  {
+   "source": "F-20ad8a35a1ce",
+   "speaker": "Isabel Cortés, her sister, after the failed flight of March 1688",
+   "group": "REL.PENANCED",
+   "stands": "unclear",
+   "why_en": "She is of the same families, but calls those who tried to flee \"that bad people\". The paper does not say that she had been penanced."
+  },
+  {
+   "source": "F-8d899e53a5da",
+   "speaker": "Francisca Cortés, or one who tells it of her",
+   "group": "COM.XUETA",
+   "stands": "own",
+   "why_en": "She is of the families of the Sagell and speaks of her own fear."
+  },
+  {
+   "source": "F-8d899e53a5da",
+   "speaker": "people in the street of the Sagell",
+   "group": "COM.XUETA",
+   "stands": "own",
+   "why_en": "People of the street of the Sagell speak of why they leave."
+  },
+  {
+   "source": "F-abe1b988a538",
+   "speaker": "Rafael Benito Tarongí, his uncle",
+   "group": "REL.JUDAIZER",
+   "stands": "own",
+   "why_en": "He is of those tried for judaizing and tells of one who kept the law in secret."
+  },
+  {
+   "source": "F-bb1c73ad1765",
+   "speaker": "a prisoner who changed his law",
+   "group": "REL.JEW",
+   "stands": "unclear",
+   "why_en": "The paper says that he changed his law. It does not make plain on which side he stands when he calls the Jews few and ignorant."
+  },
+  {
+   "source": "F-079907df5d4b",
+   "speaker": "Pedro Juan Fuster, his son-in-law, November 1693",
+   "group": "REL.PENANCED",
+   "stands": "other",
+   "why_en": "He defends his kin, but these words are about the witnesses, whom he calls false."
+  },
+  {
+   "source": "F-4990e4c1abf3",
+   "speaker": "Melchora and María Fernández Jiménez",
+   "group": "REL.MUSLIM",
+   "stands": "own",
+   "why_en": "The two sisters were punished for Islam in 1729, and one of them speaks of \"our nation\". They tell a tale of Moorish knights."
+  },
+  {
+   "source": "F-da97fde848db",
+   "speaker": "the paper hung from the beggar's neck",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "The beggar's paper accuses the rebels who, it says, cut out his tongue."
+  },
+  {
+   "source": "F-76d15332a560",
+   "speaker": "Julia, 7 July 1880",
+   "group": "LEG.ENSLAVED",
+   "stands": "own",
+   "why_en": "She is held under patronage herself and speaks of her son."
+  },
+  {
+   "source": "F-d3bde7310c17",
+   "speaker": "some quincalleros at the fair",
+   "group": "OCC.QUINCALLERO",
+   "stands": "own",
+   "why_en": "Quincalleros accuse two others of the same trade. Own does not mean in favour."
+  },
+  {
+   "source": "F-6d93ba3161b0",
+   "speaker": "the singer, whose husband is a quinaor",
+   "group": "OCC.QUINCALLERO",
+   "stands": "for_them",
+   "why_en": "She speaks of her husband's trade. The song does not say that it is hers."
+  },
+  {
+   "work": "WK-07bce1a2503d",
+   "speaker": "El negro que guarda a Yusuf",
+   "group": "LEG.ENSLAVED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Lagartija, después fray Antonio",
+   "group": "HEA.LEPROSY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Cristóbal de Lugo, después fray Cristóbal de la Cruz",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Cristóbal de Lugo, después fray Cristóbal de la Cruz",
+   "group": "ORI.INDIGENOUS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Ganchoso",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Cristóbal de Lugo, después fray Cristóbal de la Cruz",
+   "group": "HEA.DISABILITY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Lagartija, después fray Antonio",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Lagartija, después fray Antonio",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Cristóbal de Lugo, después fray Cristóbal de la Cruz",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-0eaf143ea1f6",
+   "speaker": "Cristóbal de Lugo, después fray Cristóbal de la Cruz",
+   "group": "GEN.PROCURESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-11fdc72d1105",
+   "speaker": "Juan de Mérida, luego Juan de Alba",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-175ef93a7844",
+   "speaker": "Benina (Benigna de Casia)",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "She is a Christian from Castile and speaks to a man of another faith."
+  },
+  {
+   "work": "WK-175ef93a7844",
+   "speaker": "Benina (Benigna de Casia)",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "She speaks as a Christian, against other religions."
+  },
+  {
+   "work": "WK-175ef93a7844",
+   "speaker": "Benina (Benigna de Casia)",
+   "group": "MOV.BEGGAR",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-1782b16a624d",
+   "speaker": "Alonso Cisneros",
+   "group": "REL.PENANCED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-1782b16a624d",
+   "speaker": "Alonso Cisneros",
+   "group": "DIS.REBEL",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-1782b16a624d",
+   "speaker": "Alonso Cisneros",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-1782b16a624d",
+   "speaker": "El Marqués de Berghén",
+   "group": "REL.HERETIC",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-183d595396b7",
+   "speaker": "la gitanilla",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-1d40308fa09b",
+   "speaker": "don Juan de Alba, el Negro Valiente",
+   "group": "LEG.ENSLAVED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-22eda3637f2c",
+   "speaker": "Catalina",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-2503bfb1ab4e",
+   "speaker": "El señor de Boulogne",
+   "group": "ORI.MULATO",
+   "stands": "other",
+   "why_en": "The words are what the one of the group says that others say or would say. This voice is of those others."
+  },
+  {
+   "work": "WK-25bdad2586bd",
+   "speaker": "Ben Afar",
+   "group": "REL.MORISCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "Tomás el quinquillero",
+   "group": "OCC.PLAYER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-2d21d7a8df7f",
+   "speaker": "the people whom Tomás imagines",
+   "group": "OCC.QUINCALLERO",
+   "stands": "other",
+   "why_en": "The words are what the one of the group says that others say or would say. This voice is of those others."
+  },
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "Samuel Leví",
+   "group": "COM.AGOTE",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "Jimeno",
+   "group": "COM.AGOTE",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-2e94c2d2939e",
+   "speaker": "Jimeno",
+   "group": "REL.CONVERSO",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-3bec5e144563",
+   "speaker": "Preciosa",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5297af8163ad",
+   "speaker": "Melchor",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "Alcaraván",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "Alcaraván",
+   "group": "LEG.PRISONER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "El ciego que vende coplas",
+   "group": "LEG.PRISONER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "El estudiante",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "El embustero alcahuete",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "El ciego que vende coplas",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "Alcaraván",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-5c7fcb06ebe4",
+   "speaker": "Don Juan de Serrallonga",
+   "group": "OCC.SOLDIER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-67d42e1f1f26",
+   "speaker": "some poor devout women",
+   "group": "DIS.ALUMBRADO",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-692713e7eaa8",
+   "speaker": "El cochero",
+   "group": "POV.POOR",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-692713e7eaa8",
+   "speaker": "Diego Corrientes",
+   "group": "OCC.PEDLAR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-692713e7eaa8",
+   "speaker": "Consuelo",
+   "group": "LEG.PRISONER",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-692713e7eaa8",
+   "speaker": "those who call Diego a thief",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "The words are what the one of the group says that others say or would say. This voice is of those others."
+  },
+  {
+   "work": "WK-6c98f5571201",
+   "speaker": "Don Enrique Manrique de Ribera",
+   "group": "DIS.COMUNERO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-6c98f5571201",
+   "speaker": "Juan de Bilbao",
+   "group": "DIS.COMUNERO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-6c98f5571201",
+   "speaker": "Don Enrique Manrique de Ribera",
+   "group": "LEG.FOREIGNER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-6c98f5571201",
+   "speaker": "Don Enrique Manrique de Ribera",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-74c0a11b0c83",
+   "speaker": "Andrés Caballero",
+   "group": "COM.GITANO",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-74c0a11b0c83",
+   "speaker": "a character (not said which)",
+   "group": "COM.GITANO",
+   "stands": "unclear",
+   "why_en": "The work does not make plain in this passage who says it."
+  },
+  {
+   "work": "WK-77b7be139253",
+   "speaker": "Margarita",
+   "group": "ORI.MULATO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 4353",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 8156",
+   "group": "COM.GITANO",
+   "stands": "unclear",
+   "why_en": "A song addressed to a gitano. The singer may be one too."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 6525",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "The song insults the Jews from outside."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 7750",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "The song mocks a gitano and sees him from outside."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 1210",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "The Moors of Algiers are named as others, for a comparison."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta el romance copiado en la nota 57",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "The ballad insults a father as Moor from outside."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "el estribillo de la copla 6494, copiado en la nota 26",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "The refrain insults the gitanos."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 6",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 6494",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "The song tells of the gitanos as others, and as thieves."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 2053",
+   "group": "COM.GITANO",
+   "stands": "unclear",
+   "why_en": "He loves a gitana. Nothing says whether he is a gitano."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 4620",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "A black woman is only the lowest term of a comparison."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 3823",
+   "group": "COM.GITANO",
+   "stands": "unclear",
+   "why_en": "He reproaches a gitana. He may be a gitano himself."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 4352",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 6374",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "The song insults a Jew from outside."
+  },
+  {
+   "work": "WK-7a760edfaa42",
+   "speaker": "quien canta la copla 6346",
+   "group": "COM.GITANO",
+   "stands": "unclear",
+   "why_en": "\"What a good gitana!\" is said of the singer's mother. That would make the singer one of them, if the word is meant as a name and not as praise."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Sancho Panza",
+   "group": "DIS.SORCERY",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Sancho Panza",
+   "group": "HEA.SIMPLE",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Sancho Panza",
+   "group": "OCC.SERVANT",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Don Quijote",
+   "group": "OCC.SERVANT",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Don Quijote",
+   "group": "POV.POOR",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Sancho Panza",
+   "group": "POV.POOR",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Don Quijote",
+   "group": "DIS.BANDIT",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Don Quijote",
+   "group": "LEG.PRISONER",
+   "stands": "other",
+   "why_en": "He speaks of the chained men whom he freed. He is shut in a cage later, but says that he is enchanted and not a prisoner."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Dorotea",
+   "group": "POV.ORPHAN",
+   "stands": "other",
+   "why_en": "Dorotea speaks as a feigned princess. The orphan is the one she pretends to be."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Don Quijote",
+   "group": "OCC.SOLDIER",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El renegado de Murcia",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El cautivo, capitán Viedma",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Cardenio",
+   "group": "OCC.SHEPHERD",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Agimorato",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El cabrero anciano",
+   "group": "HEA.MADNESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Dorotea",
+   "group": "LEG.ENSLAVED",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Sancho Panza",
+   "group": "OCC.SHEPHERD",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "the captives who sign the papers",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El cautivo, capitán Viedma",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Cardenio",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El cabrero anciano",
+   "group": "MOV.BEGGAR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Pedro el cabrero",
+   "group": "POV.ORPHAN",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Zoraida",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Sancho Panza",
+   "group": "DIS.BANDIT",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El cautivo, capitán Viedma",
+   "group": "ORI.TURCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "one of the goatherds",
+   "group": "OCC.SHEPHERD",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Cardenio",
+   "group": "GEN.CONCUBINAGE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Eugenio, el cabrero",
+   "group": "HEA.MADNESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "Agimorato",
+   "group": "ORI.TURCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "the Turks",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El ama de don Quijote",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7a8db8831ca0",
+   "speaker": "El ama de don Quijote",
+   "group": "HEA.MADNESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-7c34cda04974",
+   "speaker": "Luis, passing for an old gitano",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "Luis is in disguise and is not a gitano."
+  },
+  {
+   "work": "WK-7c34cda04974",
+   "speaker": "Luis, passing for a madman who says he is king",
+   "group": "HEA.MADNESS",
+   "stands": "other",
+   "why_en": "Luis feigns to be mad."
+  },
+  {
+   "work": "WK-7c34cda04974",
+   "speaker": "Luis, passing for a raving madman",
+   "group": "HEA.MADNESS",
+   "stands": "other",
+   "why_en": "Luis feigns to be mad."
+  },
+  {
+   "work": "WK-7c955f680af3",
+   "speaker": "Tomás",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-81eafa125e1a",
+   "speaker": "Aurora",
+   "group": "COM.GITANO",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Sempronio",
+   "group": "GEN.SODOMY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Pármeno",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Pármeno",
+   "group": "GEN.PROCURESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Pármeno",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Celestina",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Sosia",
+   "group": "OCC.EXECUTIONER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Sempronio",
+   "group": "GEN.PROCURESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Tristán",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Lucrecia",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character only passes for one of this group.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Pármeno",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Sempronio",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Lucrecia",
+   "group": "GEN.PROCURESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character only passes for one of this group.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Celestina",
+   "group": "OCC.MIDWIFE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Tristán",
+   "group": "HEA.DISABILITY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Los pobres de Roma",
+   "group": "LEG.FOREIGNER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Guzmán de Alfarache",
+   "group": "HEA.DISABILITY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Guzmán de Alfarache",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Guzmán de Alfarache",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Guzmán de Alfarache",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Ozmín",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Guzmán de Alfarache",
+   "group": "REL.MORISCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Guzmán de Alfarache",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Vivanco",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "El padre de los niños",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "El sacristán Tristán",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "El sacristán Tristán",
+   "group": "ORI.TURCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Halima",
+   "group": "REL.MUSLIM",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "El sacristán Tristán",
+   "group": "GEN.SODOMY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "El sacristán Tristán",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Osorio",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "El padre de los niños",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Hazén",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Zara",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "El judío de la cazuela",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Zara",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Don Lope",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Costanza",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "a captive who brings the news",
+   "group": "LEG.CAPTIVE",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Osorio",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-9f39b551739a",
+   "speaker": "Vivanco",
+   "group": "REL.RENEGADE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Periandro",
+   "group": "DIS.BANDIT",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Antonio el padre",
+   "group": "OCC.PLAYER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El italiano de Noruega",
+   "group": "OCC.PLAYER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El falso cautivo que más habla",
+   "group": "ORI.BERBERISCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Soldino",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Rutilio",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Hipólita",
+   "group": "LEG.FOREIGNER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Zabulón",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "the Turks of the galley",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El antiguo hechicero de la isla",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El falso cautivo que más habla",
+   "group": "ORI.TURCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El falso cautivo que más habla",
+   "group": "OCC.DAY_LABOURER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Taurisa",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Rutilio",
+   "group": "LEG.BANISHED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "one of the prisoners of the dungeon",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Cloelia",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Zabulón",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El peregrino de los aforismos",
+   "group": "OCC.SOLDIER",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El poeta de los comediantes",
+   "group": "OCC.PLAYER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Cenotia",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Antonio el padre",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El italiano de Noruega",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Los bárbaros de la isla",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El primer alcalde",
+   "group": "MOV.BEGGAR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Rutilio",
+   "group": "OCC.HEALER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Feliciana de la Voz",
+   "group": "POV.POOR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Clodio",
+   "group": "GEN.CONCUBINAGE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Rosamunda",
+   "group": "LEG.BANISHED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Bartolomé",
+   "group": "LEG.FOREIGNER",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El falso cautivo que más habla",
+   "group": "MOV.VAGRANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El primer alcalde",
+   "group": "OCC.EXECUTIONER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Transila",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El peregrino de los aforismos",
+   "group": "MOV.BEGGAR",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-a860e485e0f4",
+   "speaker": "Cosme",
+   "group": "OCC.EXECUTIONER",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-a860e485e0f4",
+   "speaker": "Alejandro Salviati",
+   "group": "OCC.EXECUTIONER",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Trampagos",
+   "group": "ORI.INDIGENOUS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Trampagos",
+   "group": "HEA.BUBAS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Trampagos",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Juan Claros",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "the musicians",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Chiquiznaque",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "La Pizpita",
+   "group": "REL.MORISCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Trampagos",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "the musicians",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Vademecum",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Chiquiznaque",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Vademecum",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "La Pizpita",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "La Repulida",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "La Mostrenca",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Chiquiznaque",
+   "group": "HEA.BUBAS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Vademecum",
+   "group": "POV.ORPHAN",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a981bdab6cfd",
+   "speaker": "Trampagos",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-ad1757dae1aa",
+   "speaker": "el niño",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "The boy warns the moon that the gitanos will come, and speaks of them as others."
+  },
+  {
+   "work": "WK-aec65169ddee",
+   "speaker": "Los pasiegos y las pasiegas",
+   "group": "HEA.MADNESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-b950f5711a4f",
+   "speaker": "Teófilo",
+   "group": "MOV.BEGGAR",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Rampín",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "LEG.ENSLAVED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "La cortesana parida",
+   "group": "LEG.ENSLAVED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Divicia",
+   "group": "HEA.LEPROSY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Beatriz de Baeza",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Teresa Hernández de Córdoba",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Trigo",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "OCC.SALUDADOR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Rampín",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Doméstica",
+   "group": "POV.POOR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Teresa Narváez y sus compañeras",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "La camisera",
+   "group": "OCC.TANNER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c212d20f854d",
+   "speaker": "Mariquita",
+   "group": "LEG.FOUNDLING",
+   "stands": "other",
+   "why_en": "The words are what the one of the group says that others say or would say. This voice is of those others."
+  },
+  {
+   "work": "WK-c212d20f854d",
+   "speaker": "Francisco el inclusero",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-cba302ce4b7c",
+   "speaker": "La Viuda de Padilla",
+   "group": "POV.ORPHAN",
+   "stands": "for_them",
+   "why_en": "She speaks of her own child, whose father was killed. She is the mother, not the orphan."
+  },
+  {
+   "work": "WK-cba302ce4b7c",
+   "speaker": "Mendoza",
+   "group": "LEG.FOREIGNER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-d0c67e9a6584",
+   "speaker": "don Miguel",
+   "group": "COM.MARAGATO",
+   "stands": "unclear",
+   "why_en": "He tells what the maragatos hold of themselves. Nothing we have read says whether the priest is one of them."
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "HEA.DISABILITY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "LEG.ENSLAVED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Antona Pérez",
+   "group": "LEG.BANISHED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Antona Pérez",
+   "group": "POV.ORPHAN",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "POV.POOR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "LEG.BANISHED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "OCC.COPPERSMITH",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-da0f113763d8",
+   "speaker": "Lázaro de Tormes",
+   "group": "OCC.LAUNDRESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-e7038d907d27",
+   "speaker": "Chanfalla",
+   "group": "REL.CONVERSO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "HEA.DISABILITY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "COM.BAD_BLOOD",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "OCC.EXECUTIONER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "GEN.SODOMY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "REL.MORISCO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "REL.JEW",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "El marido de la bailarina",
+   "group": "OCC.PLAYER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "OCC.SOLDIER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Alonso Ramplón",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "ORI.MULATO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Doña Ana Moráez",
+   "group": "REL.PENANCED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "HEA.MADNESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "LEG.ENSLAVED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "POV.ORPHAN",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "COM.BAD_BLOOD",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "COM.GITANO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "REL.CONVERSO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "people in the street",
+   "group": "LEG.FOUNDLING",
+   "stands": "other",
+   "why_en": "The words are what the one of the group says that others say or would say. This voice is of those others."
+  },
+  {
+   "work": "WK-f38a050ada1e",
+   "speaker": "Tomasa",
+   "group": "LEG.FOUNDLING",
+   "stands": "own",
+   "why_en": "At least one phrase about this group is about the speaker themselves."
+  },
+  {
+   "work": "WK-fab2f776f990",
+   "speaker": "Don Santo",
+   "group": "POV.POOR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-8d0b8d3e7c57",
+   "speaker": "Celestina",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "She had the profit and speaks of the women who did the work."
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Los dos españoles",
+   "group": "COM.BAD_BLOOD",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Daraxa",
+   "group": "LEG.CAPTIVE",
+   "stands": "own",
+   "why_en": "Daraxa is held captive herself, and speaks for another captive."
+  },
+  {
+   "work": "WK-902ed2aaf84a",
+   "speaker": "Guzmán de Alfarache",
+   "group": "GEN.SODOMY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Clodio",
+   "group": "LEG.ENSLAVED",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Antonio",
+   "group": "DIS.BANDIT",
+   "stands": "other",
+   "why_en": "He says that none of them is a thief and that they are enemies of those who are."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Bartolomé",
+   "group": "OCC.SERVANT",
+   "stands": "own",
+   "why_en": "He is the servant who carries the baggage, and he speaks of himself."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Clodio",
+   "group": "LEG.CAPTIVE",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Bartolomé",
+   "group": "HEA.SIMPLE",
+   "stands": "unclear",
+   "why_en": "He says of himself that he knows little. It is an excuse, and he does not call himself simple."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Luisa de Talavera, la Talaverana",
+   "group": "LEG.BANISHED",
+   "stands": "own",
+   "why_en": "She owns to the name herself: she is condemned to ten years of banishment."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Luisa de Talavera, la Talaverana",
+   "group": "LEG.PRISONER",
+   "stands": "own",
+   "why_en": "She owns to the name herself: she is the prisoner."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Periandro",
+   "group": "ORI.OTHER",
+   "stands": "unclear",
+   "why_en": "Two peoples stand under this one group: the islanders, of whom he speaks as others, and the pilgrims themselves, whom people follow for their clothes."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "La mujer del hombre vendido",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "for_them",
+   "why_en": "She pleads for her husband, who has sold himself to the galleys."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Clodio",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Clodio",
+   "group": "MOV.VAGRANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "La peregrina vieja",
+   "group": "MOV.VAGRANT",
+   "stands": "own",
+   "why_en": "She says of herself that she goes on pilgrimage to excuse her idleness, though she also condemns the bad pilgrims."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "La mujer del hombre vendido",
+   "group": "POV.POOR",
+   "stands": "for_them",
+   "why_en": "She pleads for her husband, who sold himself out of need. She calls the need his."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Renato",
+   "group": "LEG.BANISHED",
+   "stands": "own",
+   "why_en": "He left his land of his own will and calls it banishing himself. Nobody condemned him to it."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "La peregrina vieja",
+   "group": "MOV.BEGGAR",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Luisa de Talavera, la Talaverana",
+   "group": "OCC.SOLDIER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "El hombre que vende su libertad",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "other",
+   "why_en": "He only says that his arms would suit the oar. He is not condemned to the galleys."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Bartolomé",
+   "group": "POV.POOR",
+   "stands": "own",
+   "why_en": "He says that the clerks of the court have left him and his companion with nothing. He also speaks of another poor man."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Antonio el padre",
+   "group": "OCC.SOLDIER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Auristela",
+   "group": "LEG.CAPTIVE",
+   "stands": "own",
+   "why_en": "The pirates seized her and shared her out. She tells it of herself."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Ortel Banedre",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Soldino",
+   "group": "REL.MUSLIM",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Clodio",
+   "group": "LEG.FOREIGNER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Auristela",
+   "group": "ORI.OTHER",
+   "stands": "own",
+   "why_en": "She comes from the north and tells how she became a full Christian in Rome."
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Ortel Banedre",
+   "group": "LEG.PRISONER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-a467880ee6ff",
+   "speaker": "Rosanio",
+   "group": "MOV.FUGITIVE",
+   "stands": "own",
+   "why_en": "He is fleeing and says so."
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Sagüeso",
+   "group": "GEN.PROCURESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-c1764f1a444e",
+   "speaker": "Lozana",
+   "group": "DIS.SORCERY",
+   "stands": "own",
+   "why_en": "She works spells for money and says that they are false. In one phrase she speaks of other women."
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "ORI.OTHER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f177ab187a79",
+   "speaker": "Pablos",
+   "group": "DIS.SORCERY",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "LEG.PRISONER",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "ORI.INDIGENOUS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "OCC.SEX_SELLER",
+   "stands": "other",
+   "why_en": "He is the husband who sells her, and not the woman."
+  },
+  {
+   "work": "WK-f23cafa2a84f",
+   "speaker": "Guzmán de Alfarache",
+   "group": "GEN.PROCURESS",
+   "stands": "other",
+   "why_en": "Decided by a rule, checked only in outline: the character is not known to be of this group, and no phrase about it is about themselves.",
+   "reader": "rule, not a reader"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "SC-3fad71ce9c6f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He says it to the man himself, and it orders nothing"
+  },
+  {
+   "record": "SC-3fad71ce9c6f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-5781fe7e4a88",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-5781fe7e4a88",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "The prosecutor says it as part of the charge"
+  },
+  {
+   "record": "SC-e9bec55783ad",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-e9bec55783ad",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-42812a99772b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-42812a99772b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-1177c33dc3d8",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-1177c33dc3d8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-c7eea99c29a5",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-c7eea99c29a5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0419c99c2761",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-0419c99c2761",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3405f524624c",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-3405f524624c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-986a10466e07",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-986a10466e07",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-a9ae7f89ef3f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-a9ae7f89ef3f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-d202a0a03aed",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-d202a0a03aed",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-dce1283d945e",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-dce1283d945e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-74d75c1d3a45",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-74d75c1d3a45",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-a661a45a83f6",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-a661a45a83f6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a314ae2eaf3c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-a314ae2eaf3c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-bb05319de211",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-bb05319de211",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-fdc7e304c262",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-fdc7e304c262",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-0232e3e33332",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-0232e3e33332",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9e4955301e71",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-9e4955301e71",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-13dee9b92f3a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-13dee9b92f3a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b203be185719",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-b203be185719",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c7abaa99b648",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c7abaa99b648",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-5730fe86d57b",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-5730fe86d57b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-635ca959ea26",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-635ca959ea26",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-7a95bada90d6",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-7a95bada90d6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-045f7c0b1dfb",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-045f7c0b1dfb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a1b176859998",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-a1b176859998",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-cfaf530f0bfa",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-cfaf530f0bfa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0e93e7772296",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-0e93e7772296",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c13e009bd885",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-c13e009bd885",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9dbf9bd9b879",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-9dbf9bd9b879",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9dfcd7786b08",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-9dfcd7786b08",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c6d6746e8b08",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-c6d6746e8b08",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-dd14d9b7e534",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-dd14d9b7e534",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-6a300ea93090",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6a300ea93090",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-2b7815d638de",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-2b7815d638de",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-ab3324488b92",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-ab3324488b92",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-f112ce7c5284",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-f112ce7c5284",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-383b28071e6a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-383b28071e6a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-04fea7cbdc1d",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-04fea7cbdc1d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "The prosecutor says it as part of the charge"
+  },
+  {
+   "record": "SC-58a8e5db2c40",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-58a8e5db2c40",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2032fe98dc69",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-2032fe98dc69",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ea21b4794248",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-ea21b4794248",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-da3ec516593f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-da3ec516593f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-9bf8c5e225cd",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-9bf8c5e225cd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-19a5a07d0340",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-19a5a07d0340",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-1e23979356c6",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-1e23979356c6",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-4988b484d56a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-4988b484d56a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-2f0c50f47158",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-2f0c50f47158",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6ac767e0d75c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6ac767e0d75c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-b574781ad99e",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-b574781ad99e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-cfacac98df56",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-cfacac98df56",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a917d406e1fa",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-a917d406e1fa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b80d87b1c45a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-b80d87b1c45a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-c555f2fad9c7",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-c555f2fad9c7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "The prosecutor says it as part of the charge"
+  },
+  {
+   "record": "SC-099d3cd78735",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-099d3cd78735",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6d4bc82c047a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-6d4bc82c047a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a635197317a5",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-a635197317a5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3614f507f302",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-3614f507f302",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-5b702abeffc9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-5b702abeffc9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-0fe3e5fcac8c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-0fe3e5fcac8c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-29834aaa44a5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-29834aaa44a5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8b9cf40745d4",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "She is not yet held. He tells the Council and waits for its orders"
+  },
+  {
+   "record": "SC-8b9cf40745d4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-999a41051433",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "She is not yet held. He tells the Council and waits for its orders"
+  },
+  {
+   "record": "SC-999a41051433",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b8ede642e3c3",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-b8ede642e3c3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0b71d46af53f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-0b71d46af53f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-a42dc2193f02",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-a42dc2193f02",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-ae5571e83de4",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ae5571e83de4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-6fa97fa4ecb6",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-6fa97fa4ecb6",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-fc110ff00bed",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-fc110ff00bed",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-4e92584f9c87",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-4e92584f9c87",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-4fd75f91f79a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-4fd75f91f79a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-ccd19f292927",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-ccd19f292927",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The court sums up the facts for the theologian and does not name her"
+  },
+  {
+   "record": "SC-4706b1a97576",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-4706b1a97576",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-14893e78e6ea",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "She is not yet held. He tells the Council and waits for its orders"
+  },
+  {
+   "record": "SC-14893e78e6ea",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6b231297897b",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "She is not yet held. He tells the Council and waits for its orders"
+  },
+  {
+   "record": "SC-6b231297897b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-42fc68eda2e3",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "She is not yet held. He tells the Council and waits for its orders"
+  },
+  {
+   "record": "SC-42fc68eda2e3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b19f577ee888",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-b19f577ee888",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-8efbf5d1c72c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-8efbf5d1c72c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-6f44b9509d38",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6f44b9509d38",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-9486e6ab86fa",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-9486e6ab86fa",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-bc050774021f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-bc050774021f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-302f73984e8b",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-302f73984e8b",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-3dcf439fa326",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-3dcf439fa326",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6359b56c6f19",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-6359b56c6f19",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0ead2af5af8a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-0ead2af5af8a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6a34412f9b28",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-6a34412f9b28",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-37923c108f34",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-37923c108f34",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-26d47b542e66",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-26d47b542e66",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-94221d683c1a",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-94221d683c1a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-cafd717dfeaa",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-cafd717dfeaa",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-8a2933134673",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-8a2933134673",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5011d75464a4",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-5011d75464a4",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-cf5cc69fe17d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-cf5cc69fe17d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-5d6d9b27230d",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "Her lawyer gives her advice, and it is not said to the court"
+  },
+  {
+   "record": "SC-5d6d9b27230d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-cb656a08bb39",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-cb656a08bb39",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-902f41d4becd",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-902f41d4becd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-c2a43b066671",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-c2a43b066671",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-9c1b39367e2f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-9c1b39367e2f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-b520c2c4b88d",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-b520c2c4b88d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-293cf2bf3e26",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-293cf2bf3e26",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-874235e554d7",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-874235e554d7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ec655c717fa7",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-ec655c717fa7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-50c97bff53a1",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-50c97bff53a1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-cf94a462d18f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-cf94a462d18f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-36f23e554ebf",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-36f23e554ebf",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b0cc2678d81f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "SC-b0cc2678d81f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-3a97714698b0",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-3a97714698b0",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-b328159fc327",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "SC-b328159fc327",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  }
+ ]
+}
