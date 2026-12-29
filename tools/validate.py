@@ -8,7 +8,7 @@ VO=V.VOCAB; ENTER={k:[c for c in v if c not in V.ONLY_SUMMARY.get(k,())] for k,v
 # key: type. t text, n number, % 0 to 100, b true or false, d date, L list of texts, r reference to a key or identifier, w reference or plain words, #list code, #list* list of codes, @kind list of objects. ! = required
 SPEC=dict(
 root='schema:n! batch:t! study:#study! created_on:t! created_by:t! model:t reports:L! notes:t sources:x persons:x collectives:x events:x claims:x corrections:x novelty:x discarded:x not_same:x passages:x links:x checks:x readings:x source_remarks:x primary_sources:x leads:x objections:x searches:x rules_invoked:x group_bases:x group_consequences:x group_attributes:x basis_readings:x place_names:x place_relations:x institutions:x institution_relations:x institution_powers:x institution_acts:x source_makers:x',
-source='id:t shelfmark:t title:t type:#source_type date:d url:t pares_id:t method:#method! page:t note:t copy_of:r reuse:#reuse credit:t found_by:t',
+source='id:t shelfmark:t title:t type:#source_type date:d url:t pares_id:t method:#method! page:t note:t copy_of:r read_in:L reuse:#reuse credit:t found_by:t',
 person='id:t name:t descriptor:t sex:#sex level:#level! reason:t study:#study* spellings:L aliases:L names:@name summary_es:t summary_en:t life_story_es:t life_story_en:t translation_status:t not_to_confuse_with:t note:t',
 name='wording:t! type:#name_type! source:r speaker:#speaker date:d doubtful:b',
 collective='id:t description_es:t! description_en:t type:#collective_type sex:#sex place:t date:d groups:#group* level:#level source:r page:t speaker:#speaker speaker_id:w note:t',
@@ -170,6 +170,10 @@ def validate(d,path='',known=None,new=False):
         if not(o.get('shelfmark') or o.get('title')): e(w,'missing shelfmark or title'); continue
         if re.search(r'\b(ff?|fols?|folios?|imgs?|imagen|p[áa]gs?|pp?)\b\.? ?\d',str(o.get('shelfmark') or ''),re.I): a(w,'folio, page or image inside the shelfmark: they go in "page"')
         if o.get('copy_of') and o['copy_of'] not in F: e(w,'copy_of does not exist')
+        for y in o.get('read_in') if isinstance(o.get('read_in'),list) else []:
+            if y not in F and not(re.fullmatch(r'F-[0-9a-f]{12}',str(y)) and (known is None or y in known)): e(w,f'read_in: {y} is no source of this batch and no identifier of one')
+            elif y==k or y==o.get('id') or y in F and F[y].get('id') and F[y]['id']==o.get('id'): e(w,'read_in is another source: the study where you read of this document')
+        if o.get('method')=='study' and not o.get('read_in') and o.get('type') not in('book','article','catalogue','database','own_report'): a(w,'known through a study, and "read_in" does not say which')
         q=shelf.setdefault(source_key(o),(k,o))
         if q[0]!=k and q[1].get('type')!=o.get('type'): a(w,f'the same reference as {q[0]}, with another type')
     if len(P)>60: a('root',f'{len(P)} persons: the maximum is 60 per batch')

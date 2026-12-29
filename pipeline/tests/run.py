@@ -75,6 +75,13 @@ def the_public_recipes_and_the_public_example_are_valid():
 def a_doubtful_place_keeps_its_coordinates():
     reset(); build(); again(lambda d:d['claims'].append(c('judge','was_in','Toledo',place_confidence=50))); build(); assert q("select place_id,place_confidence from claims where value='Toledo' and place_confidence=50")==[('L-toledo-toledo',50.0)]
 @test
+def a_page_number_says_what_it_counts_only_if_something_shows_it():
+    sys.path.insert(0,B+'/tools'); import page_numbers as PG; g='https://www.boe.es/datos/pdfs/BOE//1908/311/A00532-00537.pdf'; one='https://www.boe.es/datos/pdfs/BOE//1874/182/A00005-00012.pdf'
+    for p,u,want in(('4',g,('file','file_name',535,4)),('pp. 533-534',g,('printed','file_name',533,2)),('932 ó 935',g,('page',None,None,None)),('p. 12 del PDF',g,('file','words',None,12)),('p. 2 del PDF',g,('file','words',533,2)),('p. 7 of the issue',g,('issue','words',None,None)),
+        ('7',one,('page',None,None,None)),('p. 1','https://www.boe.es/datos/pdfs/BOE//1863/201/A00001-00001.pdf',('printed','file_name',1,1)),('p. 171','https://dialnet.unirioja.es/descarga/articulo/2921613.pdf',('page',None,None,None)),('journal pp. 73-77',None,('printed','words',73,None)),
+        ('img 131, f. 68',None,('image','words',None,None)),('fols. 36-37; article, pp. 24-26 of the PDF',None,('file','words',None,24)),('ff. 69v-71r',None,('leaf','words',None,None)),('ficha del catálogo',None,('entry','words',None,None)),('n.º 69',None,('other',None,None,None)),('fragmento 3',None,('other',None,None,None))): assert tuple(PG.of(p,u)[k] for k in('counts','how','printed','in_file'))==want,(p,PG.of(p,u))
+    reset(); build(); assert q('select count(*) from claims c left join page_numbers n on n.source_id=c.source_id and n.page=c.page where c.page is not null and n.page is null')==[(0,)] and q('select count(*) from page_numbers')[0][0]
+@test
 def a_place_has_its_english_name_only_if_it_is_another():
     reset(); build(); E=json.load(open(B+'/schema/place-names-en.json')); Z=json.load(open(B+'/data/places.json'))['places']
     assert q("select name_en,country_en from places where name in('Burdeos','Sevilla','Teruel') order by name")==[('Bordeaux','France'),('Seville','Spain'),(None,'Spain')]
@@ -667,6 +674,21 @@ def english_from_the_translations_fills_only_what_is_empty_and_only_the_very_tex
     L={s:(a,b) for s,a,b in q('select summary_es,summary_en,translation_status from persons where summary_es is not null')}
     assert L['Tejedora de Granada.']==('A weaver from Granada.','machine') and L['Hijo de Inés.']==('Son of Inés.','reviewed') and L['Juez de Toledo.']==(None,None),L
     assert q("select title_en,translation_status from events where title_es='Proceso de Inés'")==[('Trial of Inés','machine')]
+@test
+def the_english_of_a_quotation_is_never_taken_for_a_text_of_ours():
+    reset(); build(); again(lambda d:(d['persons']['ines'].update(summary_es='Tejedora.'),d['persons']['judge'].update(summary_es='Vino a Sevilla')))
+    put('data/translations/one.json',[dict(es='Tejedora.',en='Weaver in Sevilla.')]); put('data/translations/quotes-one.json',[dict(es='Vino a Sevilla',en='Came to Sevilla'),dict(es='Tejedora.',en='A weaving woman.')]); build()
+    assert q('select text_es,kind,text_en from translations order by 1,2')==[('Tejedora.','ours','Weaver in Seville.'),('Tejedora.','quotation','A weaving woman.'),('Vino a Sevilla','quotation','Came to Sevilla')],q('select * from translations')
+    assert dict(q('select summary_es,summary_en from persons where summary_es<>"x"'))=={'Tejedora.':'Weaver in Seville.','Vino a Sevilla':None}
+    r,_=export(); assert not r.returncode,r.stderr[-400:]
+@test
+def a_document_known_through_a_study_says_which():
+    import validate as VA
+    reset(); build(); again(lambda d:(d['sources'].update(st=dict(title='A study',type='article',method='study')),next(o for k,o in d['sources'].items() if k!='st').update(read_in=['st']))); build()
+    assert q("select s.title from source_read_in r join sources s on s.id=r.read_in_source_id")==[('A study',)] and len(q('select 1 from source_read_in'))==1
+    d=dict(schema=3,batch='x',study='none',created_on='2026-12-29',created_by='t',reports=['t/r.md'],sources=dict(a=dict(shelfmark='AHN, 1',type='letter',method='study'),b=dict(title='B',type='article',method='study')))
+    E=lambda **x:(d['sources']['a'].update(x),VA.validate(d))[1]
+    assert any('does not say which' in x for x in E()[1]); assert not any('read_in' in x for L in E(read_in=['b']) for x in L); assert any('another source' in x for x in E(read_in=['a'])[0]); assert any('is no source' in x for x in E(read_in=['zz'])[0])
 @test
 def our_english_says_places_as_the_map_does_and_leaves_names_and_quotations():
     import place_names as PN
