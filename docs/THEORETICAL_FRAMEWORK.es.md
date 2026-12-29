@@ -1,6 +1,6 @@
 # Marco teórico: marginalidad, exclusión y diferencia en España
 
-**Versión 1.4, diciembre de 2026.** Acompaña a una base de datos de encuentros, etiquetas y medidas con los que se apartó o se admitió a personas, y de cómo vivieron, en la historia de España y su imperio.
+**Versión 1.5, 29 de diciembre de 2026.** Acompaña a una base de datos de encuentros, etiquetas y medidas con los que se apartó o se admitió a personas, y de cómo vivieron, en la historia de España y su imperio.
 
 *Traducción del original inglés, `THEORETICAL_FRAMEWORK.md`, hecha por un sistema de IA y sin revisar por una persona. Si las dos versiones difieren, vale la inglesa. Las citas de documentos españoles conservan su grafía. Las de Foucault y otros autores que vimos en inglés están traducidas por nosotros.*
 
@@ -19,6 +19,8 @@ Tres marcas indican hasta qué punto se ha comprobado una afirmación.
 **Que una afirmación no lleve marca no significa que esté verificada.** Las afirmaciones sobre libros y especialistas se vieron en al menos un resultado de búsqueda, por lo general un resumen o una reseña. Las que tratan de documentos o sucesos históricos vienen de informes del proyecto que se apoyan en trabajos publicados. Nuestras propias propuestas dicen «nosotros», o aparecen como *postura*, *pregunta* o *precaución*.
 
 **Para esta versión no se leyó entero ningún libro de teoría.** El 23 de diciembre de 2026 se cotejaron tres citas con reproducciones de los textos (véase el Apéndice A). Desde entonces se ha leído un libro, el 25 de diciembre de 2026: Jesús Ibáñez, *Más allá de la sociología* (1979). Lo leyeron lectores de IA en el texto automático de un escaneo al que le faltan dos páginas. La sección 11 enumera lo que hay que leer antes de que alguien cite este documento como autoridad.
+
+**Qué hay de nuevo en la versión 1.5.** El proyecto tiene ahora procesos leídos enteros, obras de literatura y textos descompuestos en quién dice qué. Traen casos que le faltaban a este documento (§§3.1, 3.2, 3.6, 3.7, 3.8, 4.3, 4.5, 4.7, 4.9 y 6.4), dos partes nuevas (§§7.3 y 7.4), cinco reglas nuevas (§8, de la 18 a la 22) y cifras nuevas (§9). Las dos pruebas de la sección 10 se han hecho por primera vez. Las cifras sin otra fecha son de la versión 6.0.92, del 29 de diciembre de 2026.
 
 Los nombres de los campos de la base de datos van en `código` y se explican en su diccionario de datos. Las abreviaturas de los archivos se explican al final de la sección 12. El Apéndice A, con entradas breves sobre autores y términos técnicos, es un archivo aparte, `AUTHORS_AND_TERMS.es.md`, en la misma carpeta.
 
@@ -109,6 +111,8 @@ El sociólogo español Jesús Ibáñez ayuda con la misma pregunta. Mira lo que 
 
 **¿Se hace al decirlo, o lo hace después otra persona?** Ibáñez toma una distinción del filósofo J. L. Austin (1979, pp. 160-161 y nota 59). Una promesa obliga porque se dice. Otros efectos necesitan que actúe otra persona: a quien grita por una causa prohibida lo pueden castigar, pero ese efecto lo cumple quien castiga. En 1595 la Chancillería de Valladolid mandó a Jorge de Soto tomar vecindad y guardarla, o ir seis años a galeras (ARCHV, Registro de Ejecutorias, caja 1794,35) [R]. La orden le impuso esa obligación en el acto. Si se quedó, o si llegaron a mandarlo, tiene que decirlo otro papel. También unas palabras suaves pueden llevar dentro un acto grave: Ibáñez recuerda a los clérigos que entregaban al reo «de palabra» al brazo secular, que era quien ejercía la violencia (p. 155, nota 42). Por eso hay que guardar la fórmula, y nombrar tanto a quien la pronunció como a quien la ejecutó.
 
+**Una frase, y lo que vino después.** En marzo de 1644 la Inquisición de Toledo reprendió a Isabel de la Peña y la soltó. En agosto la criada de unas vecinas llamó a la sobrina de Isabel, una niña de seis o siete años, «sobrina de la que estubo presa en la ynquisicion». Isabel abofeteó a la criada. La señora de la criada se quejó a la Inquisición, e Isabel volvió a estar presa treinta y siete días (AHN, Inquisición, 118, exp. 7) [R]. Aquí los efectos los muestra el propio papel. Un caso cerrado se había vuelto un nombre, el nombre pasó a una niña y llevó a otro caso.
+
 - *Pregunta.* ¿Quién dice la palabra, a quién y para qué? ¿Qué ley o qué formulario anterior se repite? ¿A la necesidad de quién respondía la medida?
 - *El riesgo aquí* es ver un cambio donde un escribano solo repite una frase vieja de un libro de modelos.
 
@@ -117,6 +121,8 @@ El sociólogo español Jesús Ibáñez ayuda con la misma pregunta. Mira lo que 
 En diciembre de 1682 la Inquisición de Mallorca permitió que un matrimonio al que había condenado se mudara a Barcelona, y avisó a Barcelona de quién llegaba (§7.2). Pudo hacerlo porque tenía un expediente sobre ellos.
 
 Foucault estudió cómo una persona interrogada y puesta por escrito se convierte en un *caso*, al que se puede describir, comparar y volver a encontrar. Pensaba que era una técnica moderna. Las genealogías y los relatos de vida que tomaba la Inquisición parecen un pariente anterior. O su fecha es demasiado tardía, o aquellos expedientes hacían otra cosa: establecían culpa y ascendencia, sin medir a nadie con una idea de lo normal.
+
+Querer volver a encontrar a alguien no demuestra que se consiguiera. En 1759 el fiscal de Toledo pidió la edad, el origen y las señas del carmelita fray Joaquín de Santa Teresa, y que se buscara en los registros de todas las Inquisiciones. Durante veinte meses no se hizo nada. En los registros de Toledo no había nada, y el caso se suspendió por su corta edad. A él nunca se le oyó (AHN, Inquisición, 75, exp. 6) [R].
 
 - *Pregunta.* ¿Qué tenía que saber esta oficina para actuar? ¿Qué sabía después? ¿Podía volver a encontrar a esta persona gracias a este papel, y lo hizo?
 
@@ -160,6 +166,8 @@ Desde el siglo XV algunos colegios, órdenes religiosas y catedrales de España 
 
 Puede ser cierta más de una. La tercera se acerca a la respuesta del propio Foucault. La cuarta viene del filósofo Santiago Castro-Gómez, que estudió la Nueva Granada (hoy Colombia).‡ Este marco no elige. Hay otras posturas en el Apéndice A.
 
+**La ascendencia también puede servir de indicio de otra cosa.** En 1645 dos calificadores de la Inquisición de Toledo juzgaron a Flora Valentín, acusada de hechicería. Contaron en su contra «ser de sangre in feita pues es berberisca» (de sangre infecta). El fiscal sostuvo que eso hacía más creíbles los cargos. Solo una testigo la había llamado así, una mujer que había perdido una amistad por ella. Cuando le leyeron a Flora los testimonios, esa palabra se dejó fuera. Ella respondió al fiscal que había nacido en Cartagena, hija de cristianos, y que su madre lo fue, «aunque Auia sido esclaua» (AHN, Inquisición, 97, exp. 2) [R]. Aquí nadie pidió una prueba de sangre. La ascendencia se tomó de la palabra de una vecina y se usó como razón para creer lo demás.
+
 - *Pregunta.* ¿Quién exige la prueba, y qué vale como prueba? ¿La buscó alguien sin que se le acusara, y qué ganó? ¿Pueden el tiempo, una licencia, el dinero o el silencio quitar la mancha?
 - *El riesgo aquí* es trazar una línea recta de Toledo en 1449 al siglo XX.
 
@@ -168,6 +176,8 @@ Puede ser cierta más de una. La tercera se acerca a la respuesta del propio Fou
 En 1489 un griego se quejó de que lo tomaran por «egiciano» (AGS, RGS, 1489-01, 98) [R]. Diez años después una ley real trató de *egicianos* y *grecianos*. Un perdón real de 1644 repite la palabra *jitano* de una petición. En 1783 una ley habla de quienes se llaman gitanos.
 
 Puede que sean un mismo pueblo, un mismo insulto o un mismo hueco en la ley que ocuparon personas distintas en momentos distintos.
+
+El archivo añade nombres por su cuenta. El catálogo dice que a Juan de Nigroponte lo procesaron en 1486-87 «por morisco». El expediente no lo dice nunca. Era un judío bautizado de viejo, procesado por volver al judaísmo (AHN, Inquisición, 196, exp. 7) [R]. Así que el nombre de un catálogo es un uso más de la palabra, con su autor y su fecha.
 
 Foucault llamó *genealogía* a su manera de trabajar. En lugar de un solo origen, busca con paciencia en los papeles los pleitos, las leyes y los accidentes con los que se fue armando una cosa.
 
@@ -183,6 +193,7 @@ Algunos procedimientos piden que la persona admita un acto; otros, que diga «so
 - *A la fuerza.* María de Arana, morisca, fue procesada en Toledo en 1596-97. Al principio dijo que había puesto una camisa limpia a una cuñada muerta porque la vieja estaba manchada. Tres meses después dijo que lo había hecho «por hazer lo que hazian los moros». Solo cuando se iba a ordenar el tormento dijo que lo había tenido por bueno para salvarse (AHN, Inquisición, 191, exp. 17; caso ya conocido por los especialistas) [R].
 - *Fingida.* Entre 1739 y 1748 Ginés Antonio Ramírez, bautizado en Almería, se hizo pasar por un turco que pedía el bautismo. Dijo que esperaba que un buen padrino aliviara su pobreza (AHN, Inquisición, 3721, exp. 34; caso ya publicado) [R].
 - *Estratégica.* Rafael Joaquín Valls, preso en Mallorca en 1723, escribió su «Discurso de mi vida» como defensa (AHN, Inquisición, 1715, exp. 5) [R].
+- *Una respuesta para cada oyente.* A Antonio de Santa María, nacido en Argel y bautizado en Sevilla, lo capturaron en el mar unos turcos hacia 1620. Les dijo que era moro y que se llamaba Amete. En 1623 dijo a la Inquisición de Toledo que era cristiano, y que lo otro lo había dicho para salvar la vida. Ante los instrumentos del tormento dijo que se había ido para hacerse moro, enfadado con el mayordomo que le pegaba y lo llamaba perro (AHN, Inquisición, 195, exp. 16) [R]. No elegimos cuál era verdad. Anotamos a quién dijo cada cosa y qué se jugaba.
 
 Foucault llamó a este acto *aveu* (confesión o reconocimiento). Tal como lo describe, dices quién eres; quedas atado a lo que has dicho; pasas a depender de quien lo oyó, y cambia tu relación contigo.†
 
@@ -279,6 +290,10 @@ En abril de 1678 Francisca Cortés pidió audiencia al tribunal de la Inquisici�
 
 **¿Quién preguntó?** Mucho de lo que la gente dice en estos expedientes responde a una pregunta que eligió otro. Ibáñez, siguiendo a Foucault, ve en la Inquisición el modelo acabado de la encuesta judicial (1979, p. 115). La respuesta es, pues, de la persona, dentro de un marco que pone quien pregunta. La forma condiciona la respuesta, y no por eso la inventa.
 
+**¿De quién es la frase hermosa?** Las palabras más citables del proceso de Antonio de Santa María (§3.8) son «la libertad como es natural la amamos todos». Son de su abogado. En el proceso de Isabel de la Peña (§3.1) pasa lo contrario con el formulario: por tener menos de veinticinco años se le dio un curador, en una hoja impresa para hombres. Una voz que conmueve y un formulario que no encaja piden la misma pregunta: ¿de quién son estas palabras?
+
+**Lo que añade una máquina.** Desde diciembre de 2026 unos sistemas de IA pasan al inglés nuestros textos en español y las glosas de los documentos. Es una mano más entre la persona y quien lee. Las palabras del documento se quedan como se escribieron, y la traducción dice que lo es (§8, regla 21).
+
 **Postura.** Guardar las palabras con quien las dice, el escribano y el copista, la coacción si la hubo y el propósito del papel. Preguntar por medio de quién viajó una petición, y quién no tenía a nadie en el mismo expediente.
 
 ### 4.4 ¿Moverse es una libertad, un modo de vida o un castigo?
@@ -294,6 +309,8 @@ En 1573 la Corona eximió de galeras a tres oficiales de herrero gitanos que lle
 Una orden real de 1641 confirmó la regla de los torcedores de seda de Granada contra los esclavos y los que lo habían sido. Nombra la condición, no el color (AGS, CCA, CED, 214, f. 155) [R]. Un inventario posterior de los papeles del gremio parece describir la misma orden como una exclusión de «Mulatos»†. Si se confirma, una regla sobre la esclavitud se recordó después como una regla sobre el color.
 
 **Es fácil confundir dos preguntas.** Cuándo *empieza* la raza depende de cómo se defina. Lo que *hacen* la ascendencia o el color en un documento concreto se puede estudiar.
+
+**Que te traten como propiedad no es lo mismo que que te llamen animal.** Entre 1479 y 1482 un rey regaló a dos esclavas: «ferem gracia e merce» (haremos gracia y merced) (ACA, Cancillería, reg. 3615) [R]. Las palabras son corteses. No comparan a nadie con nada, y disponen de dos personas como de un bien. En 1623 el antiguo amo de Antonio de Santa María (§3.8) escribió que la Inquisición debía quemarlo, «que es gran perro» [R]. Eso es un insulto por comparación, y no vende a nadie. Nuestra base había puesto las dos cosas bajo una misma idea, «animal o cosa». Lo notó el dueño del proyecto, y se están separando (§7.4). Un tercer uso muestra por qué importa quién habla: el *defensor* de Juan de Nigroponte (§3.7) lo llamó «ome bestial» para que no se le pudiera juzgar como hereje.
 
 **¿Hay una sola historia larga detrás de los casos sueltos?** Helios F. Garcés e Ismael Cortés relacionan las leyes contra los gitanos, desde 1499, con un racismo incorporado a las instituciones y una especie de dominio colonial dentro de la propia España. Si miramos solo pueblo a pueblo, tres siglos de leyes pueden parecer una coincidencia. Una línea recta de 1499 al presente, que quizá estos autores no pretenden, sería difícil de poner a prueba.
 
@@ -318,6 +335,8 @@ En 1525 varias mujeres que ganaban dinero con el sexo en una calle de Valladolid
 **Compartir una etiqueta no prueba que se actúe como uno solo.** Para el sociólogo Rogers Brubaker, ser un grupo es algo que ocurre en ciertos momentos.
 
 **¿Importa que una etiqueta pase en la familia?** Algunas etiquetas pasan de padres a hijos, como converso o agote. Otras siguen a un acto, una enfermedad, un oficio o una casa: sodomita, leproso, bandido, mujer pública. Estas no necesitan árbol genealógico. Así que quizá acaben antes, y quizá las personas se conozcan menos entre sí, o quizá no. Hay que comprobarlo: las mujeres de Valladolid actuaron juntas.
+
+**Del grupo y de su gente no se habla igual.** En los papeles que hemos leído, los demás hablan peor de un grupo entero que de personas concretas de ese grupo. Pasa con los gitanos, los musulmanes, los moriscos y los judíos, también cuando solo se comparan papeles de la misma clase. Con los gitanos, en 39 papeles sobre todo el grupo y 68 sobre personas concretas, el saldo medio entre frases a favor y en contra es de -0,90 y -0,35, en una escala de -1 a 1. Los papeles no son una muestra justa, y las frases las juzgaron lectores de IA. La orden de 1592 enseña las dos caras a la vez: la ley contra los gitanos seguía en pie, y tres hermanos de Quirós podían quedarse (§3.1). Por eso de cada frase preguntamos si habla del grupo, de estas personas o de una sola.
 
 **A veces buena parte del trabajo la hacen otros.** Los autores Lucassen y Willems dieron a la policía un papel principal en la creación de la categoría «gitano». Sus críticos responden que eso hace desaparecer a un pueblo real y da poco peso a las pruebas de la lengua. Cayetano Fernández va más lejos, sobre la historia romaní: la dominación europea dio forma a la propia disciplina de la historia, y unos datos mejores no pueden reparar su relato. Si es así, nuestra costumbre de preguntar «¿es de verdad un grupo?» no es inocente.
 
@@ -347,7 +366,7 @@ A María de Arana, morisca, la interrogaron por la ropa interior limpia que hab�
 
 **¿Actuaba el poder de otra manera sobre las mujeres y sobre los hombres?** La filósofa Sandra Bartky, que escribía sobre la feminidad moderna, sostuvo que sí, y que Foucault lo pasó por alto.† Así que hay que preguntar qué quería saber una oficina de una mujer que no preguntara a un hombre, y al revés.
 
-**¿Un acto, o una clase de persona?** Foucault escribió que el derecho antiguo veía en el sodomita a alguien que había hecho un acto prohibido, y que el siglo XIX convirtió al homosexual en una clase de persona.‡ El historiador David Halperin entiende que eso describe lo que escribieron juristas y médicos, y no cómo vivía la gente.† Por eso *sodomita* queda en nuestros registros como un cargo. Usamos *queer* solo para preguntar qué esperaba de hombres y mujeres esta familia, este pueblo o este tribunal, y quién no encajaba. Hasta el sexo de una persona podía discutirse, como en el proceso de Eleno o Elena de Céspedes, de profesión cirujano (Toledo, 1587).†
+**¿Un acto, o una clase de persona?** Foucault escribió que el derecho antiguo veía en el sodomita a alguien que había hecho un acto prohibido, y que el siglo XIX convirtió al homosexual en una clase de persona.‡ El historiador David Halperin entiende que eso describe lo que escribieron juristas y médicos, y no cómo vivía la gente.† Por eso *sodomita* queda en nuestros registros como un cargo. Usamos *queer* solo para preguntar qué esperaba de hombres y mujeres esta familia, este pueblo o este tribunal, y quién no encajaba. Hasta el sexo de una persona podía discutirse, como en el proceso de Eleno o Elena de Céspedes, de profesión cirujano (Toledo, 1587-89), que el proyecto ha leído ya entero (AHN, Inquisición, 234, exp. 24) [R]. El archivo guarda el caso con el nombre de Elena. La persona firmaba Eleno, se había casado con un hombre y después con una mujer, y una de sus defensas dice: «No son contra naturaleza los hermafroditos como yo lo E sido». El tribunal mandó doscientos azotes y diez años de servicio a los enfermos en un hospital. Allí acudió tanta gente a curarse que el administrador pidió que se llevaran al preso. El tribunal condenó a esta persona, y los enfermos seguían buscando a la misma persona como cirujano.
 
 **Postura.** Registrar el sexo y el género como algo que alguien dice, en un momento dado. Anotar si la propia fuente nombra el sexo como motivo, como hizo una ley de 1593 que prohibió a las mujeres tener botica (ARCHV, Registro de Ejecutorias, caja 2072,7) [R]. Si solo lo vemos nosotros, es un argumento nuestro.
 
@@ -530,6 +549,8 @@ En 1502, a petición de los propios convertidos, la Corona castigó a quien los 
 - La regulación del vestido, la lengua y las costumbres, hasta 1567; la guerra de Granada y la deportación (1568-71).
 - La expulsión (1609-14), o la literatura y los estudios posteriores.
 
+*Un caso de esos años.* Una noche del invierno de 1537-38 varias personas tocaron, bailaron y cantaron en árabe a puerta cerrada en Guadalajara. La Inquisición de Toledo no declaró herejes a los cinco acusados. Les prohibió bailar la *zambra*, usar nombres de moros, hablar en arábigo o juntarse para esas cosas, bajo pena de cien azotes a cada uno (AHN, Inquisición, 191, exp. 24) [R]. Así que aquí la regla trataba de música, nombres y lengua, y llegó casi treinta años antes de la prohibición general de 1567.
+
 *¿Qué lo complica?* Se discute cuántos se quedaron o volvieron después de 1614.
 
 *Qué preguntar.* ¿Qué decide que alguien es morisco: el nacimiento, el bautismo, la lengua, el vestido, la vecindad o un registro? ¿Es lo mismo para mujeres y hombres?
@@ -620,6 +641,8 @@ A algunas personas se las apartó por un acto, una enfermedad, un oficio o su ca
 - *Sodomía.* En 1495-96 Isabel de Medina ganó un pleito contra los magistrados de Medina del Campo, después de que su marido, acusado de sodomía, muriera en el tormento (Caselli). Berco estudió más de 600 procesos posteriores en la Corona de Aragón.†
 - *Mujeres que vendían sexo.* En algunas poblaciones era a la vez un oficio con licencia y una deshonra (§4.8).
 - *Hechicería y brujería.* En 1734-35 a Francisca Sanz, criada de 19 años en Barcelona, la acusaron de convertir pelo en sapos. Dijo que lo había probado y que no salió nada. La encarcelaron, pero los propios calificadores de la Inquisición no vieron en ello materia para su tribunal (AHN, Inquisición, 3724, exp. 105) [R].
+- *Curar.* Ambrosio Montes curaba tocando y decía «yo te toco y dios te sana». La cubierta de su proceso de 1648 lo llama *saludador*. En sus propias audiencias él no usa nunca la palabra: dice que tiene «grazia de sanidad», por ser séptimo hijo. En 1646 el Consejo de la Inquisición había respondido que dar licencias no le tocaba, y el vicario de Madrid le había dado dos (AHN, Inquisición, 91, exp. 12) [R]. Una oficina autorizó lo que otra procesó.
+- *Mendigar.* En 1636 Juan González, que pedía limosna de puerta en puerta en Mora, maldijo a un rico que no le dio nada, y habló de Dios y del bautismo. La Inquisición había escrito que se le soltara si estaba borracho. Primero dijo que estaba sereno, y después que borracho. Lo condenaron a cien azotes y seis años de destierro (AHN, Inquisición, 37, exp. 8) [R].
 - *Herejías.* *Alumbrado* y *luterano* eran muchas veces palabras del tribunal.‡ Compartir una no prueba una creencia compartida.
 - *Locura.* Que a alguien se le llamara loco podía encerrarlo o librarlo de un cargo (§5.2).
 - *Lepra.* A los leprosos los nombraba un diagnóstico, que se podía discutir. Sus casas tenían bienes y privilegios.
@@ -753,6 +776,30 @@ El registro del hospital de Arahal, cerca de Sevilla, tiene esta entrada: «Jose
 
 *Fuente:* Hospital de la Misericordia de Arahal, Libro 16, imagen n150 [R].
 
+### 7.3 Las obras de literatura
+
+Desde diciembre de 2026 la base guarda también obras de literatura: 112 en la versión 6.0.92, 81 de ellas leídas enteras ([cómo](WORKS.es.md)). Una comedia es un documento como otro cualquiera en un sentido: alguien la escribió, en algún sitio, para alguien. No es testigo de lo que hicieron sus personajes.
+
+*Ejemplo.* *La gitanilla* de Cervantes (1613) se abre con el narrador: «PARECE Que los Gitanos, y Gitanas solamente nacieron en el mundo para ser ladrones». Más adelante Preciosa, la muchacha del título, dice: «en verdad que no somos ladronas, ni rogamos a nadie». Un mismo libro dice la idea y la niega, con dos voces. Y la trama descubre que Preciosa nació noble, así que quien lo niega resulta no ser gitana de nacimiento.
+
+*Qué preguntar.*
+- ¿Quién habla: el autor, el narrador o un personaje? ¿Qué hace después la trama con esas palabras?
+- ¿La obra trata bien a un personaje por ser del grupo, o porque resulta que no lo es?
+- ¿El elogio es irónico? Entonces se anota de qué lado está el personaje y, aparte, cómo lo trata la obra.
+- ¿Cuándo se escribió, y cuándo se imprimió? De algunas obras solo conocemos impresos muy posteriores.
+
+*Lo que no puede decir.* Ni lo que hacían los gitanos, ni lo que pensaba la mayoría. Elegimos estas obras porque hablan de un grupo, así que su número no mide nada. Si una ley y una comedia comparten una idea, eso no demuestra que una la tomara de la otra. Para eso hacen falta la fecha de las dos y unas palabras claramente tomadas.
+
+### 7.4 Descomponer un texto
+
+Un resumen dice «lo llamaron perro». El papel quizá diga que un testigo cuenta que el amo lo decía, y que el preso contesta. Por eso desde el 27 de diciembre de 2026 los textos se descomponen ([cómo](SAYINGS.es.md)): quién dice algo, dentro de las palabras de quién, a quién, y si lo afirma, lo niega, lo pregunta o lo manda. En la versión 6.0.92 hay 7.333 textos así, 1.789 de ellos de literatura.
+
+Después viene un segundo paso, que es nuestro. Un lector pone una frase bajo una idea, como *ladrón* o *pobre*, y dos lectores juzgan si quien habla favorece a la gente de quien habla. **Las palabras son del documento. La idea y el juicio son lecturas**, y pueden estar mal.
+
+*Lo estaban.* El 29 de diciembre de 2026 se volvieron a leer dos veces las 249 frases puestas bajo «animal o cosa». Unas 200 sí llamaban o comparaban a alguien con un animal o una cosa, 38 hablaban de personas vendidas, regaladas o tasadas, y 5 de ninguna de las dos cosas. Eso deshizo un resultado: parecía que en los documentos a la gente esclavizada y a la gente negra se la llamaba animal más que a otras. Lo que destaca es que se la trataba como propiedad. En una muestra de 394 frases de las demás ideas, unas 3 de cada 100 estaban mal y 8 de cada 100 flojas. Algunas ponían *bueno* a los moriscos donde el papel alababa su castigo.
+
+*Por tanto:* antes de apoyarse en una idea, volver a leer sus frases; decir en cuántos papeles se apoya; y recordar que quien dice «no soy ladrón» también usa la idea del ladrón.
+
 ---
 
 ## 8. Precauciones de método
@@ -787,6 +834,14 @@ Las reglas se agrupan por tema. Sus números son fijos, para que otros archivos 
 - **16. Los datos se hacen, no se recogen.** Ibáñez critica la palabra «recogida»: observar es intervenir, y lo que sale es un producto de la observación. Vale también para los datos que ya existían, porque antes alguien los pidió (1979, pp. 38-39). Nuestros registros se hacen dos veces: los hace la oficina que escribió y los hacemos nosotros al buscar y leer. *Ejemplo:* de los 1.113 sucesos de quincalleros fechados entre 1850 y 1909, 1.106 salen de una sola fuente, la Gaceta de Madrid, que imprimía requisitorias de los juzgados y donde las buscamos (versión 6.0.41). La subida muestra dónde miramos y qué se imprimía allí. No muestra que hubiera más quincalleros, ni más causas. [Una muestra al azar de 942 números](https://github.com/ogarcia-M998/stories-from-the-margins-spain-db/pull/121) de 1850 a 1908, contada por un programa en su texto automático, ayuda a separar las dos cosas. Los avisos de causas criminales pasaron de unos 2,5 por número en 1850-1872 a 17,0 en 1873-1908 (márgenes del 95%: 2,1-3,1 y 15,9-18,1). Los que nombran a un quincallero pasaron de 4,4 a 7,4 de cada 1.000 (1,0-9,3 y 5,7-9,1). Así que la subida de avisos impresos es clara y un cambio en la proporción no lo es, lo que no quiere decir que no lo hubiera: la muestra solo tiene 4 de esos avisos antes de 1873. También cuenta el formulario: la ley de enjuiciamiento criminal de 1882 mandaba imprimir estas requisitorias en la Gaceta (artículo 512) y poner en ellas el oficio, si constaba (artículo 513). Y el bajón de la década de 1890 es nuestro: la base solo tenía 3 de los 16 números de la muestra de esos años que nombran a un quincallero (versión 6.0.40). Por eso, con cada recuento hay que decir qué se buscó, cuánto se leyó y qué pedía el formulario.
 - **17. Antes de contar, decir quién hizo las unidades.** Solo se puede contar cuando alguien ha decidido ya qué es igual y qué es distinto (1979, p. 43). Un gráfico por grupos cuenta nombres que alguien aplicó. Hay que decir quién los aplicó, y qué deja fuera la cuenta.
 
+**Textos descompuestos, obras y traducciones** (añadidas el 29 de diciembre de 2026)
+
+- **18. Lo que se dice de una persona no se dice del grupo, y lo que se dice de un grupo no se sabe de nadie.** Anotar cuál de las dos cosas es (§4.7).
+- **19. Una idea sobre un grupo es algo que alguien dijo.** Escribir «los documentos los llaman ladrones», con quién lo dice, y nunca «eran ladrones». Negar una idea también la trae.
+- **20. Si la página no sostiene la afirmación, decirlo.** De nuestras afirmaciones, 9.842 no tienen aquí palabras que las apoyen, y cada una lleva su razón en `support_gaps`: deducción nuestra, palabras que no llegan, sin copia, sin comprobar, o una página que dice otra cosa.
+- **21. Una traducción es una lectura.** Citar el documento con sus propias palabras, y marcar la versión inglesa que hizo una máquina.
+- **22. No mezclar los recuentos de personas inventadas y reales.** La literatura va aparte de los documentos en toda cifra, y solo se comparan una al lado de otra (§7.3).
+
 **Los nombres**
 
 - **14. Registrar los nombres completos.** A todo el mundo se le registra con los nombres que dan las fuentes: acusados, víctimas, testigos y niños por igual. No se tapa ni se omite nada.
@@ -803,6 +858,8 @@ Las reglas se agrupan por tema. Sus números son fijos, para que otros archivos 
 
 **Un paso entre las dos: las razones que da un documento.** Desde la versión 6.0.41 las guardan cuatro tablas ([cómo](ARGUMENTS.es.md)). La palabra «argumento» tiene aquí dos usos, y no hay que confundirlos. Los *argumentos* de esas tablas pertenecen a la capa 1: son razones que alguien da en un papel, con sus palabras exactas. Una *lectura* de lo que hace una de esas razones pertenece a la capa 2: va firmada, dice qué habla en su contra y qué la desmentiría, y solo una persona puede aceptarla.
 
+**La misma frontera cruza los textos descompuestos.** Quién dice qué y a quién (`sayings`, `statements`, `stances`) pertenece a la capa 1. La idea bajo la que ponemos una frase (`idea_words`, `trait_ideas`), el juicio sobre el poder y el favor (`judgements`) y las interpretaciones pertenecen a la capa 2. Las lee una IA, van firmadas, y se guardan con sus dos lecturas donde hubo dos.
+
 Ibáñez ayuda a ver por qué hacen falta las dos cosas. Cada región de un texto tiene su propia lógica, y hay que seguirla desde dentro (1979, p. 343). Pero un análisis que se queda ahí «disipa toda la fuerza», y hay que recuperar la situación (p. 344). Dicho a nuestra manera: razonar desde las palabras es un paso necesario, y lo que las palabras hicieron a alguien necesita una huella fuera de ellas.
 
 El vocabulario de Foucault pertenece casi por entero a la capa 2. Si tuviéramos un campo llamado *biopolítica*, lo llenaríamos con nuestra teoría y luego la encontraríamos allí.
@@ -815,6 +872,11 @@ El vocabulario de Foucault pertenece casi por entero a la capa 2. Si tuviéramos
 | Citar una palabra no es adoptarla | La postura: la refiere de otros (`reports`), la afirma (`affirms`), la niega (`denies`), la duda (`doubts`), o acepta la palabra pero discute sus motivos (`disputes_grounds`) |
 | La gente habla bajo presión | Si estaba coaccionada (`coercion`), cuándo se dijeron las palabras (`date_said`) y a quién se lo había oído (`heard_from`) |
 | Las palabras hacen cosas | La razón con sus palabras exactas, quién la da, a quién, y a qué responde (`arguments`, `argument_texts`, `argument_links`); si se dice solo como suposición (`even_if`); y, aparte, lo que hace (`argument_readings`), con un `level`: lo cuenta el documento, lo muestran las palabras, o no se puede saber |
+| Alguien lo dice dentro de las palabras de otro | El texto descompuesto: cada dicho con quien lo dice, a quién y dentro de qué dicho va (`sayings`, `saying_roles`), y cada afirmación con quien la afirma, la niega, la pregunta o la manda (`stances`) |
+| Quién habla, y desde dónde | `voices`, con el lado en que está cada una para cada grupo (`voice_sides`), y `judgements`: el poder de quien habla sobre aquellos de quienes habla, y si las palabras los favorecen |
+| El grupo no es cada una de sus personas | `phrase_groups`, con `about`: el grupo, estas personas o una sola |
+| Qué hace a alguien uno del grupo | El fundamento que da un texto (`group_bases`: ascendencia, conducta, religión, lugar de nacimiento, vecindad y otros), y `basis_readings` para los textos leídos que no dan ninguno |
+| Lo inventado no es real | Las obras, los personajes, los episodios y los retratos tienen tablas propias (`works`, `characters`, `episodes`, `portrayals`) |
 | Ordenado no es hecho | En las afirmaciones, su carácter (`modality`): consta, alegado, cargo, pedido, sentenciado, ordenado o deducido. En los sucesos (`reality`): entre otros, establecido, alegado, ordenado, intentado o discutido |
 | ¿Excluido *de qué*, y *por quién*? | Para cada efecto en una persona (un «impacto»): el lado de la vida (`domain`), el medio (`mechanism`), lo que se negó o se concedió (`target`), quién lo hizo (`agent`) y el motivo que se da (`grounds`) |
 | Cómo vivía la gente, le pusieran o no una etiqueta | Sumas debidas, pagadas o poseídas (`money`: salario, renta, préstamo, dote, impuesto, limosna y otras), con la cantidad y la unidad como las cuenta la fuente; vivienda, casa, alfabetización y hambre (`claim_codes`) |
@@ -833,13 +895,13 @@ El vocabulario de Foucault pertenece casi por entero a la capa 2. Si tuviéramos
 
 ### 9.3 Lo que la base de datos aún no puede hacer
 
-Las cifras son las de la versión 6.0.2, de diciembre de 2026.
+Las primeras cifras son las de la versión 6.0.2, de diciembre de 2026. Las de la versión 6.0.92, del 29 de diciembre de 2026, van detrás de cada una.
 
-- *Las tablas más nuevas están llenas solo en parte.* El dinero, la casa, los delitos, los finales de los casos, los daños, el género y los lazos de otro tipo se añadieron el 23 de diciembre de 2026. Ahora contienen, por ejemplo, 2.127 sumas de dinero, 3.182 delitos, 894 finales y 841 daños. La mayoría de los delitos los sacó un programa de resúmenes de requisitorias, y nadie los ha comprobado.
+- *Las tablas más nuevas están llenas solo en parte.* El dinero, la casa, los delitos, los finales de los casos, los daños, el género y los lazos de otro tipo se añadieron el 23 de diciembre de 2026. Ahora contienen, por ejemplo, 2.127 sumas de dinero, 3.182 delitos, 894 finales y 841 daños. La mayoría de los delitos los sacó un programa de resúmenes de requisitorias, y nadie los ha comprobado. *En la 6.0.92:* 2.761 sumas, 7.694 delitos, 4.184 finales y 2.404 daños.
 - *Los impactos* no tienen un campo para su final. Por ahora va en la cita y en la nota. Quién puso en marcha un documento (`started_by`) y el motivo de un viaje (`why`) tienen su sitio, y sigue vacío. Los papeles `petitioner` y `complainant` ayudan en parte con lo primero.
-- *La respuesta a una petición* tiene un campo (`response`, con el valor `no_known_answer`), lleno hasta ahora en 608 de 4.529 sucesos.
-- *El motivo de una etiqueta* (`grounds`) sigue casi siempre vacío: lo tienen 180 de 7.619 etiquetas de grupo. Así que todavía no podemos decir en qué motivos se apoyan las etiquetas.
-- *Lo que hacen las palabras.* En una afirmación, ningún campo une una palabra con lo que vino después, ni dice a quién se dijo. La marca de que algo se preguntó (`modality: asked`) existe y ninguna afirmación la usaba entonces, y solo 137 de 80.043 afirmaciones nombran el acto en que se dijo algo (`said_in`). Se puede nombrar al escribano de un suceso, pero no unirlo a las palabras. Estas cifras son de la versión 6.0.38. El 26 de diciembre de 2026 se unieron las primeras preguntas a sus respuestas, en la [declaración de la familia Días](../contributions/preguntas-respuestas-castellon-1739-01/report.md) (Castellón, 1739). La versión 6.0.41 trajo las tablas de argumentos, que sí dicen a quién habla alguien, quién eligió las palabras y a qué responden. De momento solo cubren ocho documentos: 398 argumentos y 15 lecturas, todas aceptadas por el dueño del proyecto. En todo lo demás el hueco sigue: en esa versión 161 de 86.101 afirmaciones nombran el acto, y ninguna está marcada como pregunta.
+- *La respuesta a una petición* tiene un campo (`response`, con el valor `no_known_answer`), lleno hasta ahora en 608 de 4.529 sucesos. *En la 6.0.92:* 1.090 de 8.399.
+- *El motivo de una etiqueta* (`grounds`) sigue casi siempre vacío: lo tienen 180 de 7.619 etiquetas de grupo. Así que todavía no podemos decir en qué motivos se apoyan las etiquetas. *En la 6.0.92:* 505 de 21.738. Desde entonces los motivos tienen una tabla propia, `group_bases`, con 1.101 filas, y 5.783 lecturas dicen qué se encontró y dónde no se daba ninguno. Los primeros son la ascendencia (125) y la conducta (113). Estos números dicen qué textos hemos leído, y no qué pesaba más en el pasado.
+- *Lo que hacen las palabras.* En una afirmación, ningún campo une una palabra con lo que vino después, ni dice a quién se dijo. La marca de que algo se preguntó (`modality: asked`) existe y ninguna afirmación la usaba entonces, y solo 137 de 80.043 afirmaciones nombran el acto en que se dijo algo (`said_in`). Se puede nombrar al escribano de un suceso, pero no unirlo a las palabras. Estas cifras son de la versión 6.0.38. El 26 de diciembre de 2026 se unieron las primeras preguntas a sus respuestas, en la [declaración de la familia Días](../contributions/preguntas-respuestas-castellon-1739-01/report.md) (Castellón, 1739). La versión 6.0.41 trajo las tablas de argumentos, que sí dicen a quién habla alguien, quién eligió las palabras y a qué responden. De momento solo cubren ocho documentos: 398 argumentos y 15 lecturas, todas aceptadas por el dueño del proyecto. En todo lo demás el hueco sigue: en esa versión 161 de 86.101 afirmaciones nombran el acto, y ninguna está marcada como pregunta. *En la 6.0.92:* 1.783 argumentos y 18 lecturas. Los textos descompuestos (§7.4) ya dicen a quién habla alguien, quién preguntó y quién lo escribió, en 7.333 textos. En las afirmaciones solas el hueco sigue: 190 de 166.711 nombran el acto, y 57 están marcadas como preguntas. Lo que vino después de una palabra sigue sin tener campo.
 - *La lista de grupos* del registro de una persona no nombra a ningún hablante. Hay que leerla como un índice y no como una atribución. En los sucesos, `named_by` dice de quién es la palabra.
 
 Cada registro tiene además un nivel (`level`: principal, relacionado o contexto). Es una decisión nuestra sobre el alcance, y ahí es la propia base de datos la que traza una línea entre lo marginal y lo demás.
@@ -863,6 +925,8 @@ La base de datos se auditó el 23 de diciembre de 2026, al cerrarse su primera c
 - **Rompimos nuestras propias reglas.** A algunas personas se las había etiquetado como agotes por un apellido, un oficio o un lugar de origen, y a muchos chuetas sin una razón escrita. Toda etiqueta que ponga un investigador debe decir por qué, y un apellido no es una razón.
 - **Contar personas exagera.** Los vaqueiros parecían el grupo que más se nombra a sí mismo. Todas esas etiquetas vienen de dos documentos. Junto a cualquier recuento hay que dar el número de fuentes.
 - **El registro filtra las respuestas.** Constan diez veces más peticiones concedidas que negadas. Los registros de cédulas reales guardan sobre todo concesiones.
+
+*Visto otra vez en la versión 6.0.92.* Quien habla es la persona afectada en 608 de 21.738 etiquetas de grupo, unas 3 de cada 100. Vienen de 231 fuentes, y ya no de un puñado. La administración y los jueces ponen más de la mitad de todas las etiquetas. Las peticiones concedidas son 758 y las negadas 47, así que el registro filtra las respuestas aún más de lo que parecía.
 
 ### 9.6 Lo que no hay que construir
 
@@ -895,6 +959,10 @@ Eso no convierte los 912 en vida corriente. Algunos son pleitos de libertad, don
 
 **Desde la versión 6.0.45 los motivos se distinguen.** `concerns_because` dice si un hecho está bajo `marginalisation` por un cargo, por una medida contra un grupo, por un nombre que da una fuente o por un nombre que solo ponemos nosotros. De 4.267 hechos así, 2.093 tienen solo un nombre: de una fuente en 1.511, nuestro en 399 y de ambos en 183. La cifra es mayor que 912 porque aquí «cargo» significa solo los 17 cargos por lo que la gente creía, era o por cómo vivía. Un hecho con un nombre y un robo tiene en esta columna solo un nombre, y no estaba entre los 912. La vista `v_six_questions` hace las seis preguntas a cada hecho y responde `not_stated` donde nada de lo que hay aquí responde. Eso nunca significa «no».
 
+**En la versión 6.0.92** hay 6.487 de 8.399 sucesos bajo `marginalisation`, y 3.174 de ellos solo llevan un nombre: de una fuente en 2.587, nuestro en 393, de ambos en 194. De los 665 sucesos de tipo `EVERYDAY`, 561 están ahí. Así que el aviso sigue en pie.
+
+**Lo que las seis preguntas dejan fuera.** Dos lectores las respondieron para veinte sucesos sacados a suerte (§10, objeción 11). La venta privada de una persona no obtuvo respuesta a ninguna de las seis. Un amo no es ni una oficina ni una comunidad, y sin embargo dispone de personas. Hasta que esto se resuelva, hay que anotar un acto así con quien lo hizo, y no leer seis silencios como «no pasó nada».
+
 **Un ejemplo con varias respuestas.** En diciembre de 1572 prendieron en Vélez Málaga a siete personas en una leva de gitanos. Preguntadas una a una, todas negaron ser gitanas y dijeron ser «grecianos» (griegos) (M. Martínez Martínez, *Chronica Nova* 30, p. 417, n. 49). La captura responde a la pregunta 1. Lo que contestaron, ya presas, corresponde a la 3 y a la primera parte de la 4: rechazaron un nombre y dieron otro. Si era verdad, prudencia o ambas cosas, el papel no lo dice, y nosotros no elegimos.
 
 ---
@@ -905,7 +973,9 @@ Estas son las objeciones más fuertes que conocemos.
 
 1. **Puede que la primera pregunta esté mal elegida.** Para gitanos, buhoneros y vaqueiros, la vecindad, los pastos, los impuestos y la jurisdicción quizá expliquen más que el interés de Foucault por el saber y la clasificación. Sus conceptos vienen además de Francia y casi siempre de siglos posteriores. *Dos pruebas.* La primera: en cada revisión, tomar diez registros ya trabajados y preguntar si una pregunta de la sección 3 nos mostró algo que el §5.3 o una lectura económica habrían pasado por alto. Si lo hizo en menos de la mitad (es nuestra convención), tratar a Foucault como un autor entre otros. La segunda: si la mayoría de los usos de sus conceptos fuera de su tiempo y su lugar no se pueden justificar como exige el §3.12, retirarlos.
 
-   *La primera prueba no se ha hecho.* Hasta que se haga, para estos grupos hay que empezar por la vecindad, los pastos, los impuestos y la jurisdicción.
+   *La primera prueba se hizo el 29 de diciembre de 2026*, con diez papeles sacados a suerte (cuatro pleitos, dos expedientes de la Inquisición, dos asientos de un registro real y dos registros parroquiales). Dos lectores de IA, por separado, leyeron cada papel primero con las preguntas llanas y después con las de la sección 3. Para uno las preguntas de Foucault mostraron algo importante que la lectura llana no había visto en cuatro papeles, y para el otro en tres. Coincidieron en tres: lo que una morisca tenía que decir para que su caso terminara (AHN, Inquisición, 196, exp. 5), los dos trabajos de la palabra *vaqueros* en un pleito de pastos (ARCHV, Registro de Ejecutorias, caja 3216,15) y lo que la Inquisición admitía como prueba de ascendencia (AHN, Inquisición, 1331, exp. 8). No añadieron nada sobre tributos de pasto, un pleito de tenderos o dos registros parroquiales. *Límites:* diez papeles, dos lectores de la misma clase de IA, y dos papeles en los que no se nombra a ningún grupo.
+
+   Son menos de la mitad. Qué se saca de ello para este documento lo decide el dueño del proyecto, y estaba abierto al escribirse esta versión. La segunda prueba no se ha hecho.
 
 2. **Puede que siga dando demasiado peso a las palabras y poco al sustento.** Los salarios, las rentas, el hambre, la violencia y la enfermedad no se producen por poner nombres. El sustento es ahora un punto de partida propio (§4.8), y la base de datos tiene campos para él, que solo ahora se están llenando. Faltará la mayor parte. Se conservan cuentas y pleitos de instituciones y de gente que tenía algo que perder. El hambre, la amistad, la fe y el aburrimiento dejan menos papeles, y un hueco en los registros no prueba nada.
 
@@ -921,13 +991,13 @@ Estas son las objeciones más fuertes que conocemos.
 
 8. **Negarse a concluir también es una postura.** La neutralidad puede favorecer a quien se benefició del silencio. El proyecto evita conclusiones sobre *orígenes y causas*, pero no debe dudar en decir lo que muestra un documento: que la Inquisición azotó a un mendigo en 1569, o que a tres hermanos se les permitió quedarse. Y al etiquetar a la gente con más cuidado quizá solo estemos perfeccionando el tipo de registro que la señaló. Nuestra única respuesta es mantener nuestras etiquetas a la vista y abiertas a discusión.
 
-9. **Lo redactaron sistemas de IA a partir de búsquedas.** Esos sistemas reproducen la versión más conocida de cada autor y aplanan los desacuerdos. También tienden a dar la razón a quien encarga el trabajo. Hasta ahora sus críticos también han sido sistemas de IA. Hacen falta lectores humanos hostiles. Ibáñez da otra razón: para él ningún procedimiento como los que usa un ordenador puede producir la unidad de un discurso. Una persona tiene que intuirla, y después hay que poner a prueba esa intuición (1979, p. 320). Por eso aquí una IA propone una lectura y no la da por cerrada.
+9. **Lo redactaron sistemas de IA a partir de búsquedas.** Esos sistemas reproducen la versión más conocida de cada autor y aplanan los desacuerdos. También tienden a dar la razón a quien encarga el trabajo. Hasta ahora sus críticos también han sido sistemas de IA. Hacen falta lectores humanos hostiles. Ibáñez da otra razón: para él ningún procedimiento como los que usa un ordenador puede producir la unidad de un discurso. Una persona tiene que intuirla, y después hay que poner a prueba esa intuición (1979, p. 320). Por eso aquí una IA propone una lectura y no la da por cerrada. Desde entonces la IA también ha descompuesto los textos, juzgado las frases y traducido nuestros textos. Cuando se probó con los primeros registros, dos codificadores de IA coincidieron en entre el 26% y el 68% de los códigos ([cifras](UNCERTAINTY.es.md)). Un error que comparten los dos lectores no se ve en una prueba así. La confusión del §7.4 la encontró una persona.
 
 10. **Buscar la verdad sobre la gente puede ser repetir al inquisidor.** Ibáñez termina su libro de 1979 diciendo que toda persecución del bien y la verdad es inquisitorial, y que la encuesta, el examen y la confesión pertenecen a esa estrategia (pp. 360-361). Nosotros buscamos a personas a las que buscaron unas oficinas, con los papeles de esas mismas oficinas, y preguntamos cómo de segura es cada cosa. *No lo seguimos hasta el final.* Sin preguntar qué es seguro, un cargo y un hecho parecerían iguales, y eso favorecería a quien acusa. Pero la objeción pone límites: la ficha de una persona no es un veredicto, una duda se queda escrita, y a nadie se le da un grupo para completar una tabla.
 
 11. **Si buscamos marginalidad, la encontraremos en todas partes.** Es un peligro distinto del tercero. La lente puede acertar con una orden de expulsión y deformar, sin embargo, un cortejo, una deuda o una comida, que se vuelven episodios de exclusión solo porque alguno de los presentes lleva un nombre. Nuestros propios datos lo muestran: un nombre bastó para clasificar 912 hechos como marginación (§9.8). *Qué hacemos.* Preguntamos por separado las seis cosas del §9.8, y dejamos que «ni lo uno ni lo otro» sea una respuesta.
 
-    *El remedio tiene su propio peligro.* El historiador Walter Johnson, que escribe sobre la esclavitud en Estados Unidos, advierte contra el propósito de devolver a la gente su «agencia». La palabra trae consigo una idea liberal del individuo libre que elige, y tiende a confundir ser humano, actuar y resistir («On Agency», 2003, pp. 114-116; lo conocemos por un resumen automático del texto). Él pregunta, en cambio, por las condiciones en que vivía la gente. Por eso aquí un acto corriente no se registra como prueba de libertad, ni una negativa como resistencia. *Una prueba.* Tomar veinte hechos que solo lleven un nombre y pedir a dos lectores que respondan a las seis preguntas sin ver el trabajo del otro. Si no coinciden en más de una cuarta parte (es nuestra convención), las preguntas están mal planteadas y hay que reescribirlas. No se ha hecho.
+    *El remedio tiene su propio peligro.* El historiador Walter Johnson, que escribe sobre la esclavitud en Estados Unidos, advierte contra el propósito de devolver a la gente su «agencia». La palabra trae consigo una idea liberal del individuo libre que elige, y tiende a confundir ser humano, actuar y resistir («On Agency», 2003, pp. 114-116; lo conocemos por un resumen automático del texto). Él pregunta, en cambio, por las condiciones en que vivía la gente. Por eso aquí un acto corriente no se registra como prueba de libertad, ni una negativa como resistencia. *Una prueba.* Tomar veinte hechos que solo lleven un nombre y pedir a dos lectores que respondan a las seis preguntas sin ver el trabajo del otro. Si no coinciden en más de una cuarta parte (es nuestra convención), las preguntas están mal planteadas y hay que reescribirlas. *Se hizo el 29 de diciembre de 2026.* Los dos lectores dieron la misma respuesta en los 120 casos. Eso muestra que las preguntas se pueden responder igual, y poco más: los dos eran la misma clase de IA, y leyeron nuestros resúmenes, no los documentos. Deberían repetirla personas. Un suceso no tuvo respuesta a ninguna pregunta (§9.8).
 
 ### Cómo cambiar este documento
 
