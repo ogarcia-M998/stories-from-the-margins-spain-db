@@ -34,10 +34,12 @@ jobs:
         run: python3 pipeline/tools/demo.py
       - name: Every contribution
         run: |
-          # one check for each processor at a time: every contribution is still checked, and one failure fails the step
+          # 25 folders in each run and one run for each processor: every contribution is still checked, and one failure fails the step.
+          # Opening the database anew for each folder took 24 minutes; this takes about one
           check() {
-            n=$(basename "$1"); [ -e "$1$n.json" ] || return 0
-            out=$(python3 tools/check_batch.py "contributions/$n") || { printf 'FAILS %s\n%s\n' "$n" "$(head -20 <<<"$out")"; return 1; }
+            f=(); for d in "$@"; do n=$(basename "$d"); [ ! -e "$d$n.json" ] || f+=("contributions/$n"); done
+            [ ${#f[@]} -gt 0 ] || return 0
+            out=$(python3 tools/check_batch.py "${f[@]}") || { printf 'FAILS, among %s folders\n' "${#f[@]}"; grep -E '^contributions/.*: ([1-9][0-9]* errors|unreadable|no batch)|^  ERROR|the one pass: [1-9]' <<<"$out" | head -40; return 1; }
           }
           export -f check
           python3 -c 'import sys; sys.path.insert(0, "tools"); import find; find.identifiers()'   # opens the database once, before the checks share it
@@ -47,7 +49,7 @@ jobs:
             mapfile -t all < <(cut -d/ -f1,2 <<<"$changed" | sort -u | sed 's#$#/#')
           fi
           echo "${#all[@]} folders to check"
-          printf '%s\0' "${all[@]}" | xargs -0 -P "$(nproc)" -I{} bash -c 'check "$1"' _ {}
+          printf '%s\0' "${all[@]}" | xargs -0 -n 25 -P "$(nproc)" bash -c 'check "$@"' _
       - name: Every record of literary works
         run: python3 tools/check_works.py contributions/*/works.json
       - name: Every text broken down into who says what
