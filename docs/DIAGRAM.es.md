@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 100 tablas, 1285 campos y 307 uniones. De las tablas, 89 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 101 tablas, 1293 campos y 309 uniones. De las tablas, 90 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -25,7 +25,7 @@ flowchart TB
   places["<b>Lugares y recorridos</b><br/>7 tablas"]
   institutions["<b>Las instituciones: juzgados, consejos, tribunales, parroquias</b><br/>7 tablas"]
   groups["<b>Los nombres de los grupos y las razones que se dan</b><br/>7 tablas"]
-  sayings["<b>Quién dice qué, y si lo afirma</b><br/>18 tablas"]
+  sayings["<b>Quién dice qué, y si lo afirma</b><br/>19 tablas"]
   arguments["<b>Los argumentos</b><br/>4 tablas"]
   works["<b>Las obras literarias, aparte de la gente real</b><br/>6 tablas"]
   codes["<b>Códigos, traducciones y datos de la versión</b><br/>3 tablas"]
@@ -64,7 +64,7 @@ flowchart TB
   sayings -->|6| sources
   sayings -->|16| works
   sayings -->|5| people
-  sayings -->|4| groups
+  sayings -->|5| groups
   sayings -->|3| claims
   sayings -->|3| arguments
   sayings -->|3| events
@@ -1293,7 +1293,7 @@ erDiagram
 
 ### Quién dice qué, y si lo afirma
 
-- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns), [`reading_pass`](data-dictionary.md#reading_pass), [`passages_left_out`](data-dictionary.md#passages_left_out).
+- [`saying_texts`](data-dictionary.md#saying_texts), [`sayings`](data-dictionary.md#sayings), [`saying_roles`](data-dictionary.md#saying_roles), [`statements`](data-dictionary.md#statements), [`stances`](data-dictionary.md#stances), [`stance_records`](data-dictionary.md#stance_records), [`stance_markers`](data-dictionary.md#stance_markers), [`idea_words`](data-dictionary.md#idea_words), [`interpretations`](data-dictionary.md#interpretations), [`question_replies`](data-dictionary.md#question_replies), [`voices`](data-dictionary.md#voices), [`voice_sides`](data-dictionary.md#voice_sides), [`voice_people`](data-dictionary.md#voice_people), [`profiles`](data-dictionary.md#profiles), [`judgements`](data-dictionary.md#judgements), [`phrase_groups`](data-dictionary.md#phrase_groups), [`unknowns`](data-dictionary.md#unknowns), [`reading_pass`](data-dictionary.md#reading_pass), [`passages_left_out`](data-dictionary.md#passages_left_out).
 
 ```mermaid
 erDiagram
@@ -1343,6 +1343,8 @@ erDiagram
   sayings |o--o{ question_replies : "answer_id"
   sources |o--o{ voices : "source_id"
   works |o--o{ voices : "work_id"
+  voices ||--o{ voice_sides : "voice_id"
+  groups ||--o{ voice_sides : "group_code"
   voices ||--o{ voice_people : "voice_id"
   entities |o..o{ voice_people : "who_id"
   characters |o..o{ voice_people : "who_id"
@@ -1455,6 +1457,7 @@ erDiagram
     text statement_id PK, FK
     text idea PK
     text word PK
+    bool against "required"
   }
   interpretations {
     text id PK
@@ -1503,6 +1506,15 @@ erDiagram
     text through_es
     text through_en
     text why_en
+    text reader "required"
+    date read_on "required"
+    text batch "not published, required"
+  }
+  voice_sides {
+    text voice_id PK, FK
+    text group_code PK, FK
+    text stands "required"
+    text why_en "required"
     text reader "required"
     date read_on "required"
     text batch "not published, required"

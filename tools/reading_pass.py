@@ -40,7 +40,7 @@ arguments | document | Which reasons are given for or against, and who answers t
 sayings | both | Taken apart: who says what to whom, inside whose words, and do they affirm it, deny it, ask it or order it? | Descompuesto: ¿quién dice qué a quién, dentro de las palabras de quién, y lo afirma, lo niega, lo pregunta o lo ordena? | saying_texts sayings saying_roles statements stances stance_records stance_markers idea_words | S:texts
 questions | both | Which questions are asked, and how is each one met? Is there a silence? | ¿Qué preguntas se hacen y cómo se responde a cada una? ¿Hay algún silencio? | question_replies | S:texts.replies
 implied | both | What do the words hint at without saying it? What do they leave open? | ¿Qué dan a entender las palabras sin decirlo? ¿Qué dejan abierto? | interpretations unknowns | S:texts.interpretations S:texts.unknowns
-voices | both | Who is each voice, in both languages? Their sex, rank and living? | ¿Quién es cada voz, en las dos lenguas? ¿Su sexo, rango y medio de vida? | voices voice_people profiles | S:voices S:voice_people S:profiles
+voices | both | Who is each voice, in both languages? If it speaks of several groups, on which side is it for each? Their sex, rank and living? | ¿Quién es cada voz, en las dos lenguas? Si habla de varios grupos, ¿de qué lado está en cada uno? ¿Su sexo, rango y medio de vida? | voices voice_sides voice_people profiles | S:voices S:sides S:voice_people S:profiles
 judged | both | Does the speaker have power over those spoken of? Do the words favour them? Under which group and idea does each phrase go? | ¿Tiene quien habla poder sobre aquellos de quienes habla? ¿Les favorecen las palabras? ¿Bajo qué grupo e idea va cada frase? | judgements phrase_groups trait_ideas | S:judgements S:placed S:trait_ideas | second
 doubts | document | Who may be the same person? Which place, tie or reading is doubtful, and what else could it be? | ¿Quién puede ser la misma persona? ¿Qué lugar, lazo o lectura es dudoso, y qué otra cosa podría ser? | claims place_readings | c:possibly_same c.places c.probability c.alternative_reading c.place_confidence
 no_field | document | What does the text tell that has no field? | ¿Qué cuenta el texto que no tiene campo? | claims | c:other
@@ -123,7 +123,7 @@ def sayings_in(sayings,note,home,of_record={}):
         h=next((home[i] for i in (t.get('passages') or t.get('work_passages') or []) if i in home),None); note('S:texts',h)
         for f,v in t.items():
             if v not in(None,'',[]): note('S:texts.'+f,h)
-    for z in('voices','voice_people','profiles','judgements','placed','trait_ideas'):
+    for z in('voices','sides','voice_people','profiles','judgements','placed','trait_ideas'):
         for r in (sayings or {}).get(z) or []: note('S:'+z,r.get('source') or r.get('work') or of_record.get(r.get('record') or r.get('character')))
 def rows_of(j,home,name='pass'):
     """One file -> ({table: rows}, errors). home: {passage of a document or of a work: its document or work}"""

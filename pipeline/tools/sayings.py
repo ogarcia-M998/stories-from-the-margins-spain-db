@@ -5,18 +5,19 @@ Identifiers depend on the batch and the keys, except those of statements, which 
 import collections,glob,json,os,re
 from lib import hid
 import vocabulary as V
-TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_people','profiles','judgements','phrase_groups')
+TABLES=('saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups')
 # (required, optional)
 FIELDS={
- 'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','voices','voice_people','profiles','judgements','placed','model','notes','corrections')),
+ 'file':(('schema','batch','created_by','created_on','reports'),('texts','trait_ideas','voices','sides','voice_people','profiles','judgements','placed','model','notes','corrections')),
  'text':(('key','readers','read_on','sayings'),('passages','work_passages','reader','note_en','statements','stances','markers','interpretations','unknowns','left_apart','replies')),
  'saying':(('key','inside','force','roles'),('words','obtained','voice','answers')),
  'role':(('role','who'),('id','group')),
  'statement':(('key','relation','kind','holds'),('subject','subject_ids','subject_group','subject_statement','object','object_ids','object_group','object_statement','norm','amount','pieces','ideas')),
  'link':(('key','kind','relation','from','to'),('from_denied','to_denied')),
- 'idea':(('idea','word'),()),
+ 'idea':(('idea','word'),('against',)),
  'trait':(('record','words','idea'),('against','reader','read_on')),
  'voice':(('speaker','name_es','name_en','stands'),('source','work','year','through_es','through_en','why_en','reader','read_on')),
+ 'side':(('speaker','group','stands','why_en'),('source','work','reader','read_on')),
  'voice_person':(('speaker','id','how'),('source','work','why_en','reader','read_on')),
  'profile':(('rank','living'),('character','source','work','speaker','sex','end','words','why_en','reader','read_on')),
  'judgement':(('record','matter','reading_1'),('words','reading_2','settled','covers','why_en','reader','read_on')),
@@ -29,8 +30,9 @@ FIELDS={
  'reply':(('met','told_by'),('question','asked_en','asker','asked','asked_id','answer','words','reader','read_on','note_en')),
  'unknown':(('about','what_en','mark'),('note_en',))}
 CODE={('saying','force'):'saying_force',('saying','obtained'):'obtained',('saying','voice'):'grammatical_voice',('role','role'):'saying_role',('role','group'):None,('statement','kind'):'statement_kind',('statement','holds'):'holds',('statement','norm'):'norm',
- ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark',('reply','met'):'question_met',('reply','told_by'):'met_told_by',('voice','stands'):'voice_stands',('voice_person','how'):'voice_person',('profile','rank'):'profile_rank',('profile','living'):'profile_living',('profile','sex'):'profile_sex',('judgement','matter'):'judgement_matter',('judgement','covers'):'judgement_covers',('placed','about'):'phrase_about'}
-PARTS=('texts','trait_ideas','voices','voice_people','profiles','judgements','placed')   # a file has one of them at least
+ ('link','relation'):'statement_link',('idea','idea'):'idea',('trait','idea'):'idea',('stance','stance'):'statement_stance',('marker','effect'):'marker_effect',('reach','sure'):'marker_reach',('interpretation','response'):'rule_response',('interpretation','state'):'reading_state',('unknown','mark'):'unknown_mark',('reply','met'):'question_met',('reply','told_by'):'met_told_by',('voice','stands'):'voice_stands',('side','stands'):'voice_stands',('voice_person','how'):'voice_person',('profile','rank'):'profile_rank',('profile','living'):'profile_living',('profile','sex'):'profile_sex',('judgement','matter'):'judgement_matter',('judgement','covers'):'judgement_covers',('placed','about'):'phrase_about'}
+PARTS=('texts','trait_ideas','voices','sides','voice_people','profiles','judgements','placed')   # a file has one of them at least
+AGAINST_FROM='2026-12-30'   # from this day a file says of each idea of a statement that somebody denies whether they deny the idea too, or say it by denying the statement
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
 def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
 def kept(passages,work_passages,arguments,portrayals):
@@ -89,6 +91,14 @@ def rows_of(j,entity,passages,work_passages,claim,kept={}):
         home=x.get('source') or x['work']; q=(home,x['speaker'])
         if q in seen: E.append(f'{w}: this speaker of {home} is here twice')
         seen.add(q); T['voices'].append(dict(id=hid('VO',home,x['speaker']),source_id=x.get('source'),work_id=x.get('work'),speaker=x['speaker'],name_es=x['name_es'],name_en=x['name_en'],stands=x['stands'],year=x.get('year'),through_es=x.get('through_es'),through_en=x.get('through_en'),why_en=x.get('why_en'),reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
+    seen=set()
+    for n,x in enumerate(j.get('sides') or [],1):   # on which side a voice stands for one of the groups it speaks of. The voice may be in another file
+        w=f'{b}, side {n}'
+        if not shape('side',x,w): continue
+        if bool(x.get('source'))==bool(x.get('work')): E.append(f'{w}: "source", a document, or "work", a literary work: one of the two'); continue
+        v=hid('VO',x.get('source') or x['work'],x['speaker'])
+        if (v,x['group']) in seen: E.append(f'{w}: the side of this voice for {x["group"]} is here twice')
+        seen.add((v,x['group'])); T['voice_sides'].append(dict(voice_id=v,group_code=x['group'],stands=x['stands'],why_en=x['why_en'],reader=x.get('reader') or j['created_by'],read_on=x.get('read_on') or j['created_on'],batch=b))
     seen=set()
     for n,x in enumerate(j.get('voice_people') or [],1):   # who a voice is, among the people or the characters that have a record. The voice may be in another file
         w=f'{b}, person {n} of a voice'
@@ -224,7 +234,10 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim,kept):
                     y=make(other,path); f[e+'_statement_id']=y and y['id']; wide=wide and bool(y) and not y['scope']
                 elif not f[e] and e=='subject': E.append(f'{v}: of whom or what? "subject"')
             L=[i for i in o.get('ideas') or [] if shape('idea',i,v)]; f['ideas']=sorted({i['idea'] for i in L})
-            for i in L: there(i['word'],v)
+            for i in L:
+                there(i['word'],v)
+                if i.get('against') not in(None,True,False): E.append(f'{v}: "against" is true or false')
+                elif 'against' not in i and any(c.get('statement')==k and c.get('stance')=='denies' for c in x.get('stances') or [] if isinstance(c,dict)): (E if j['created_on']>=AGAINST_FROM else A).append(f'{v}: somebody denies this statement. Do they deny the idea "{i["idea"]}" too ("against": false), or say it by denying ("against": true)?')
             # what may be shared by several documents: somebody identified, and something that can be compared
             wide=wide and bool(f['subject_ids'] or f['subject_group'] or f.get('subject_statement_id')) and not f['pieces'] and bool(f['ideas'] or f['object_ids'] or f['object_group'] or f.get('object_statement_id') or not f['object'])
         f['scope']=None if wide else home
@@ -238,7 +251,7 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim,kept):
     E.extend(f'{w}: {" and ".join(L)} say the same. Keep one, with a stance for each voice' for L in same.values() if len(L)>1)
     T['statements'].extend(made.values())
     for k,o in S.items():
-        for i in (o.get('ideas') or []) if k in made else []: T['idea_words'].append(dict(text_id=tid,statement_id=made[k]['id'],idea=i.get('idea'),word=i.get('word')))
+        for i in (o.get('ideas') or []) if k in made else []: T['idea_words'].append(dict(text_id=tid,statement_id=made[k]['id'],idea=i.get('idea'),word=i.get('word'),against=int(bool(i.get('against')))))
     # --- stances
     once=set(); old={r[0]:r for i in P or Q for r in kept.get(i,[])}; tied=collections.defaultdict(list); read=lambda a,b:bool(blind) or meet(a,b,given)
     for m,(k,o) in enumerate(C.items(),1):
@@ -332,11 +345,12 @@ def text(j,n,x,w,shape,T,E,A,entity,passages,work_passages,claim,kept):
         once.add((k,a)); T['question_replies'].append(dict(id=hid('SQ',b,x['key'],*([q] if q else k),a or ''),text_id=tid,position=m,question_id=hid('SY',b,x['key'],q) if q else None,asked_en=o.get('asked_en'),asker=o.get('asker'),asked=o.get('asked'),asked_who_id=real(o['asked_id'],v) if o.get('asked_id') else None,answer_id=hid('SY',b,x['key'],a) if a else None,met=o['met'],told_by=o['told_by'],words=o.get('words'),reader=o.get('reader') or who_reads,read_on=o.get('read_on') or x['read_on'],note_en=o.get('note_en')))
     for q in {q for q,_ in once}:
         if (q,None) in once and len([1 for y,_ in once if y==q])>1: E.append(f'{w}: "{q}" has an answer and has none')
-def speakers(T,work_of):
-    """Who speaks in the texts broken down, as v_stances names them: {(document or work, name)}. work_of: {edition: work}"""
+def told(T,work_of):
+    """Who speaks in each saying of the texts broken down, as v_stances names them: {saying: (document or work, name)}. work_of: {edition: work}"""
     home={t['id']:t['source_id'] or work_of.get(t['edition_id']) for t in T['saying_texts']}; of={y['id']:home.get(y['text_id']) for y in T['sayings']}; who=collections.defaultdict(list)
     for r in sorted(T['saying_roles'],key=lambda r:r['position']): who[r['saying_id'],r['role']].append(r['who'])
-    return {(of[y],'; '.join(who.get((y,'speaker')) or who.get((y,'writer')) or [])) for y in of}
+    return {y:(of[y],'; '.join(who.get((y,'speaker')) or who.get((y,'writer')) or [])) for y in of}
+def speakers(T,work_of): return set(told(T,work_of).values())
 def tellers(attributes,portrayals):
     """The same for the traits that other tables keep, as v_group_attributes names them. portrayals: with "name", that of the character"""
     return {(a['source_id'],a['speaker_name'] or a['speaker']) for a in attributes}|{(a['work_id'],a.get('name') or a.get('speaker_es') or a['voice_in_work']) for a in portrayals}
@@ -353,6 +367,23 @@ def nobody(L,voices,work_of_character):
         seen.add((v,w)); how[v].append(r['how'])
         if w[:2]=='CH' and work_of_character.get(w)!=voices[v]: E.append(f'{at}: this character is not of the work where the voice speaks')
     return E+[f'the voice {v} is one person ("is"), or several ("one_of"): not both, and "is" only once' for v,h in how.items() if h.count('is')>1 or ('is' in h and 'one_of' in h)]
+def lost_sides(L,voices):
+    """What is wrong between the sides and the voices. L: rows of voice_sides. voices: their identifiers"""
+    E=[]; once=set()
+    for r in L:
+        q=(r['voice_id'],r['group_code']); at=f'{r["batch"]}, the side of {q[0]} for {q[1]}'
+        if q[0] not in voices: E.append(f'{at}: this voice is not in "voices" with exactly that name')
+        if q in once: E.append(f'{at}: it is in two files')
+        once.add(q)
+    return E
+def many_sided(T,work_of,judged=()):
+    """Voices of these texts that speak of more than one group, with nobody saying where they stand for each: [(document or work, speaker, groups)]. judged: {(voice, group)} that the database keeps"""
+    S={s['id']:s.get('subject_group') for s in T['statements']}; idea={i['statement_id'] for i in T['idea_words']}; said=told(T,work_of); G=collections.defaultdict(set)
+    for c in T['stances']:
+        g=S.get(c['statement_id'])
+        if g and c['statement_id'] in idea and c['saying_id'] in said: G[said[c['saying_id']]].add(g)
+    done={(r['voice_id'],r['group_code']) for r in T['voice_sides']}|set(judged)
+    return [(h,s,sorted(L)) for (h,s),L in sorted(G.items(),key=str) if h and s and len(L)>1 and any((hid('VO',h,s),g) not in done for g in L)]
 def passages_of(passages,work_passages,work_of):
     """{document or work: the text of each of its passages}. passages, work_passages: {id: (document or edition, text)}"""
     L=collections.defaultdict(list)
@@ -400,6 +431,7 @@ def rows(base,entity,passages,work_passages,claim,kept={}):
         if r['id'] in once: E.append(f'sayings, {r["batch"]}: the voice "{r["speaker"]}" of {r["source_id"] or r["work_id"]} is in two files. Change it where it is, with a correction')
         once.add(r['id'])
         if known is not None and (r['source_id'] or r['work_id'],r['speaker']) not in known: E.append(f'sayings, {r["batch"]}: nobody called "{r["speaker"]}" speaks in {r["source_id"] or r["work_id"]}')
+    E+=['sayings, '+m for m in lost_sides(T['voice_sides'],{r['id'] for r in T['voices']})]
     if 'characters' in kept:
         E+=['sayings, '+m for m in nobody(T['voice_people'],{r['id']:r['work_id'] for r in T['voices']},kept['characters'])]
         E+=['sayings, '+m for m in unfounded(T['profiles'],T['judgements'],dict(kept,voices={r['id']:r['source_id'] or r['work_id'] for r in T['voices']},joined={r['voice_id']:r['who_id'] for r in T['voice_people'] if r['how']=='is'},said=passages_of(passages,work_passages,kept['work_of']),stances={a['id'] for a in T['stances']}))]
