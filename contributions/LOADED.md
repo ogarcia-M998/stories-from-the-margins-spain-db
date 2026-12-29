@@ -1430,3 +1430,12 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-rufian-dichoso-01](literatura-rufian-dichoso-01/report.md) | 6.0.88 | El rufián dichoso, by Cervantes, read whole and taken apart |
 | [literatura-serrallonga-01](literatura-serrallonga-01/report.md) | 6.0.88 | El catalán Serrallonga, by Coello, Rojas and Vélez de Guevara, read whole and taken apart |
 | [correcciones-enlaces-22](correcciones-enlaces-22/report.md) | 6.0.88 | Corrections: one record that was two papers, one judge who was four records, and two family ties |
+| [toledo-antonio-de-cochin-guadalupe-1569-01](toledo-antonio-de-cochin-guadalupe-1569-01/report.md) | 6.0.89 | Antonio, a slave born in Cochin, before the Inquisition of Toledo, 1569 |
+| [toledo-juan-bautista-hazman-almaden-1697-01](toledo-juan-bautista-hazman-almaden-1697-01/report.md) | 6.0.89 | Juan Bautista, called Hazmán, royal slave in the mines of Almadén, 1697 |
+| [toledo-maria-y-magdalena-gitanas-madrid-1623-01](toledo-maria-y-magdalena-gitanas-madrid-1623-01/report.md) | 6.0.89 | María and Magdalena, called gitanas, Madrid, 1623 |
+| [toledo-valentina-polonia-madrid-1624-01](toledo-valentina-polonia-madrid-1624-01/report.md) | 6.0.89 | Valentina Polonia, called mulata, Madrid, 1624 |
+| [toledo-juan-gonzalez-mendigo-mora-1636-01](toledo-juan-gonzalez-mendigo-mora-1636-01/report.md) | 6.0.89 | Juan González, a poor man from Tenerife, Mora, 1636 |
+| [literatura-quijote-primera-01](literatura-quijote-primera-01/report.md) | 6.0.89 | Don Quixote, part one, read whole and taken apart |
+| [literatura-persiles-01](literatura-persiles-01/report.md) | 6.0.89 | Persiles, read whole and taken apart |
+| [quien-habla-19](quien-habla-19/report.md) | 6.0.89 | Who has power, and who is for or against, in six Toledo trials |
+| [correcciones-enlaces-23](correcciones-enlaces-23/report.md) | 6.0.89 | Corrections: which tribunal made 134 papers of the Inquisition |
