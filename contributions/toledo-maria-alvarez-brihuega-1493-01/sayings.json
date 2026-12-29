@@ -1,0 +1,3173 @@
+{
+ "schema": 1,
+ "batch": "toledo-maria-alvarez-brihuega-1493-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-maria-alvarez-brihuega-1493-01/report.md"
+ ],
+ "notes": "The trial of María Álvarez, wife of a minstrel of Brihuega, held after her death in 1493 and 1494, taken apart text by text: cover, edict, accusation, contempt and proof, the list of witnesses, her three children, publication and conclusion, vote and sentence.",
+ "texts": [
+  {
+   "key": "maria-alvarez-cubierta",
+   "passages": [
+    "T-682336d92fe8",
+    "T-ede6a51d58ea",
+    "T-e4cfec6ead8d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The old cover. Title, and short notes by later hands.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fernand aluares, minstrel",
+     "object_ids": [
+      "P-d19266d688ff"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernand aluares, minstrel",
+     "subject_ids": [
+      "P-d19266d688ff"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "burnt"
+    },
+    {
+     "key": "s5",
+     "relation": "is declared",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a heretic"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Maria aluares muger de fernand aluares",
+     "claim": "H-7fe565840237"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fernand aluares Jublar",
+     "claim": "H-c5f5613d6420"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "d(efunt)a",
+     "claim": "H-1e837fe7ec4d"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "q(uema)da"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "declaretur"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "«Declaretur» is the vote of img 8, that she be declared a heretic",
+     "why_en": "It is one Latin word, and the vote says «que se declare»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether «q.da» means burnt",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-edicto-1493",
+   "passages": [
+    "T-7625d6f381c0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The notary tells of the letter that called the family, and that nobody came.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "[blas] [velazques], notary",
+       "id": "P-b493035e29db"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      },
+      {
+       "role": "addressee",
+       "who": "the children, grandchildren, heirs and relatives of maria aluares",
+       "id": "C-7680c736f258"
+      }
+     ],
+     "words": "dio vna carta de edicto e çitaçio(n) e llamamy(ent)o cont(r)a sus fijos e nietos"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego martines de ortega, prosecutor",
+       "id": "P-c035b52ca156"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "acuso la R(ebeldi)a alos d(ic)hos fijos e nietos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "come",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the children, grandchildren, heirs and relatives of maria aluares",
+     "subject_ids": [
+      "C-7680c736f258"
+     ],
+     "object": "to see her accused and to answer"
+    },
+    {
+     "key": "s2",
+     "relation": "is accused of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "heresy and apostasy"
+    },
+    {
+     "key": "s3",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fernand aluares, minstrel",
+     "object_ids": [
+      "P-d19266d688ff"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernand aluares, minstrel",
+     "subject_ids": [
+      "P-d19266d688ff"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s6",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "brihuega"
+    },
+    {
+     "key": "s7",
+     "relation": "was read",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the letter",
+     "object": "in santa maria dela fuente, and cried in the square"
+    },
+    {
+     "key": "s8",
+     "relation": "was posted",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the letter",
+     "object": "for fifteen days"
+    },
+    {
+     "key": "s9",
+     "relation": "have not",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the children, grandchildren, heirs and relatives of maria aluares",
+     "subject_ids": [
+      "C-7680c736f258"
+     ],
+     "object": "come"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "paresçiesen sy q(ui)siesen ante su Reue(ren)çia",
+     "tells": [
+      "E-1a7d05c862da"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ala v(er) acusar e denunçiar sobre el d(ic)ho crimen de heregia"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "m(ari)a aluares muger de f(er)nand aluares",
+     "claim": "H-7fe565840237"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "f(er)nand aluares Jublar",
+     "claim": "H-c5f5613d6420"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Jublar defunta",
+     "claim": "H-1e837fe7ec4d"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "v(ezin)a dela villa de brihuega",
+     "claim": "H-b2ffc266831c"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "fue leyda pu(bli)camente enla yglesia de santa m(ari)a dela fuente"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "estouo por espaçio de quinze dias"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "acuso la R(ebeldi)a"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "They may come if they wish, and are blamed for not coming",
+     "why_en": "«sy q(ui)siesen», and then «acuso la R(ebeldi)a»",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "The call was made in Guadalajara, and her children lived in Brihuega",
+     "why_en": "The notary names only a church and the square of Guadalajara",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Where the letter was posted",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-acusacion-1493",
+   "passages": [
+    "T-c0446fefaa1a",
+    "T-e642513eefb7",
+    "T-951ff39617f2",
+    "T-7facf6adaffc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The accusation, in the hand of the office of the prosecutor.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego martines de ortega, prosecutor",
+       "id": "P-c035b52ca156"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fernand aluares, minstrel",
+     "object_ids": [
+      "P-d19266d688ff"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernand aluares, minstrel",
+     "subject_ids": [
+      "P-d19266d688ff"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "brihuega"
+    },
+    {
+     "key": "s4",
+     "relation": "has received",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the holy sacrament"
+    },
+    {
+     "key": "s5",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the name and possession of a Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xpistiana"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "enjoyed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the liberties of Christians"
+    },
+    {
+     "key": "s7",
+     "relation": "forgot",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the fear of God",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "oluidando el temor de dios"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the law of Moses",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "guardando la ley de moysen"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s10",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a lamp early on Friday nights"
+    },
+    {
+     "key": "s11",
+     "relation": "rests",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "on Friday nights"
+    },
+    {
+     "key": "s12",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s13",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "nothing until night, and then meat"
+    },
+    {
+     "key": "s14",
+     "relation": "believes",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "that her sins are forgiven that day"
+    },
+    {
+     "key": "s15",
+     "relation": "makes others",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fast and light the lamps"
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a heretic",
+     "object_group": "REL.HERETIC",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "hereje Apostota"
+      }
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "an apostate",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Apostota"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "died",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a heretic"
+    },
+    {
+     "key": "s19",
+     "relation": "has fallen into",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "major excommunication"
+    },
+    {
+     "key": "s20",
+     "relation": "declare",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "her a heretic and apostate"
+    },
+    {
+     "key": "s21",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "her goods",
+     "object": "confiscated"
+    },
+    {
+     "key": "s22",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "her body and bones",
+     "object": "taken out of the grave and burnt"
+    },
+    {
+     "key": "s23",
+     "relation": "accuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego martines de ortega, prosecutor",
+     "subject_ids": [
+      "P-c035b52ca156"
+     ],
+     "object": "out of malice"
+    },
+    {
+     "key": "s24",
+     "relation": "has denounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "her to the prosecutor"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "mari aluares muger de fernand aluares"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fernand aluares Juglar"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "v(ezin)a de brivega"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "aviendo Reçebydo el s(an)to sacramento"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "biuiendo en nonbre e posesyon de xpistiana"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "gozando delos preuillejos e libertades"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "oluidando el temor de dios"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "syguiendo e guardando la ley de moysen"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "muerta"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "Ençendia candiles los viernes en las noches tenprano"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "folgava Aquellas noches por honrra del sabado"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "Ayuno el Ayuno delos Judios"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "no comiendo fasta la noche e estonçes çenando carne"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "creyendo q(ue)le avian de ser perdonados sus pecados"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "domatizava e ynponia A otras personas"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "fue hereje Apostota"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "fue hereje Apostota"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "E tal murio"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "yncurrio en s(entenci)a de excom(uni)on mayor"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "calls_for",
+     "words": "pronunçieys e declareys Ala d(ic)ha mari aluares por tal hereje"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "calls_for",
+     "words": "confiscaçion de sus bienes"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "calls_for",
+     "words": "mandeys desenterrar su cuerpo e q(ue)mar sus hue sos"
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "denies",
+     "words": "no la pongo maliçiosa mente"
+    },
+    {
+     "key": "c24",
+     "saying": "n0",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "me es denunçiado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The crime is to do it under the name of a Christian",
+     "why_en": "He first says that she had received the sacrament and enjoyed the liberties of Christians",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "He already knows what the witnesses will say, and more",
+     "why_en": "They speak eleven days later, and none of them tells of the meat or of the forgiveness",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who denounced her",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-rebeldias-1493",
+   "passages": [
+    "T-9f0dc16bc7fe",
+    "T-ea54ed6f7bec",
+    "T-03e2c3ead017",
+    "T-ff4606405374",
+    "T-5a53b11e24f8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Nobody answers. The inquisitor gives nine days more, the prosecutor protests, and on 6 November the case goes to proof.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "[blas] [velazques], notary",
+       "id": "P-b493035e29db"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      },
+      {
+       "role": "addressee",
+       "who": "the children, grandchildren, heirs and relatives of maria aluares",
+       "id": "C-7680c736f258"
+      }
+     ],
+     "words": "por m(ay)or Justificaçio(n) deste p(ro)çeso"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego martines de ortega, prosecutor",
+       "id": "P-c035b52ca156"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "El d(ic)ho pr(omot)or fiscal no consintio"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego martines de ortega, prosecutor",
+       "id": "P-c035b52ca156"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "acusaua e acuso la R(ebeldi)a"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "Resçibio la d(ic)ha R(ebeldi)a e dixo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "takes up",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "anybody",
+     "object": "her voice"
+    },
+    {
+     "key": "s2",
+     "relation": "answer",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the children, grandchildren, heirs and relatives of maria aluares",
+     "subject_ids": [
+      "C-7680c736f258"
+     ],
+     "object": "within nine days"
+    },
+    {
+     "key": "s3",
+     "relation": "may have",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the children, grandchildren, heirs and relatives of maria aluares",
+     "subject_ids": [
+      "C-7680c736f258"
+     ],
+     "object": "nine days more",
+     "norm": "may"
+    },
+    {
+     "key": "s4",
+     "relation": "holds",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernando de maçuecos, inquisitor",
+     "subject_ids": [
+      "P-1633410440e0"
+     ],
+     "object": "the family to be in contempt"
+    },
+    {
+     "key": "s5",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the children, grandchildren, heirs and relatives of maria aluares",
+     "subject_ids": [
+      "C-7680c736f258"
+     ],
+     "object": "in contempt",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "r Rebeldes"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "prove",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "both sides",
+     "object": "what suits them"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no paresçio ende p(er)sona alguna q(ue) su boz thomase"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "t(er)mi(n)o de nueve dias alos d(ic)hos fijos e nietos"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no consintio enel d(ic)ho t(er)mi(n)o"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "los oviese por Rebeldes"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "avya e ovo por Rebeldes e contumaçes"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "ala prueva de aq(ue)llo q(ue) p(ro)uar les convenga",
+     "tells": [
+      "E-80fba7b5e730"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "Both sides are called to prove, though there is only one",
+     "why_en": "«amas las dichas partes», when nobody has come for her",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-presentacion-testigos-1493",
+   "passages": [
+    "T-00599f92e64b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The prosecutor brings his three witnesses. The notary does not say here that they are her children.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "[blas] [velazques], notary",
+       "id": "P-b493035e29db"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "presents",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego martines de ortega, prosecutor",
+     "subject_ids": [
+      "P-c035b52ca156"
+     ],
+     "object": "costança, [garci] aluares and leonor as witnesses"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "[garci] aluares, minstrel",
+     "subject_ids": [
+      "P-777cb4f04b94"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "costança, daughter of maria aluares",
+     "subject_ids": [
+      "P-e0a6f2b11509"
+     ],
+     "object": "Juan gonçales de budia",
+     "object_ids": [
+      "P-1a0e77e46792"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "leonor, daughter of maria aluares",
+     "subject_ids": [
+      "P-7de0198d14bc"
+     ],
+     "object": "diego de pastrana",
+     "object_ids": [
+      "P-4e5bb10318fe"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the three",
+     "object": "to tell the truth"
+    },
+    {
+     "key": "s6",
+     "relation": "live in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the three",
+     "object": "brihuega"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "presentaua e presento por t(estig)os A costança",
+     "tells": [
+      "E-a66850c93a01"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aluares Jublar"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "costança muger q(ue) fue de Juan gonçales de budia",
+     "claim": "H-2e18ca886223"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "leonor muger q(ue) fue de di(eg)o de p(a)strana",
+     "claim": "H-8641748eb0be"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Juraro(n) en forma de vyda de dezir de v(er)dad"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "v(ezin)os de brihuega"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The list does not say that the witnesses are the children of the accused",
+     "why_en": "It gives husbands, a trade and a town. Each one says «su madre» afterwards",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-costanza-1493",
+   "passages": [
+    "T-96cee5cd2c3b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Costanza speaks of what she saw her mother do.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "[blas] [velazques], notary",
+       "id": "P-b493035e29db"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "costança, daughter of maria aluares",
+       "id": "P-e0a6f2b11509"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "dixo q(ue) vido A m(ari)a aluares su madre",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "costança, daughter of maria aluares",
+     "object_ids": [
+      "P-e0a6f2b11509"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fernand aluares, minstrel",
+     "object_ids": [
+      "P-d19266d688ff"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernand aluares, minstrel",
+     "subject_ids": [
+      "P-d19266d688ff"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "brihuega"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s6",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a lamp early on Friday nights"
+    },
+    {
+     "key": "s7",
+     "relation": "rests",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "on Friday nights"
+    },
+    {
+     "key": "s8",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s9",
+     "relation": "is buried in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the church of santa maria de brihuega"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "m(ari)a aluares su madre",
+     "claim": "H-aa99bca59a80"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "muger q(ue) fue de f(er)nand aluares Joblar",
+     "claim": "H-1c7308488786"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "f(er)nand aluares Joblar",
+     "claim": "H-4d765f440ea9"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "v(ezin)a de brihuega"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "defunta"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ençendio candil el viernes enla [tarde] tenprano",
+     "tells": [
+      "E-6e16701626fe"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "folgar aquellas noches Al gund Rato"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "la vido ayunar el A yuno mayor delos Judios",
+     "tells": [
+      "E-c905949bb570"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "la q(ua)l esta enterrada enla yglesia de santa m(ari)a de brihuega",
+     "tells": [
+      "E-2970d642dbcc"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "Asked, it seems, where the body lies, she answers",
+     "why_en": "Nothing else in what she tells needs the grave, and the prosecutor had asked to dig it up",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Whether she came of her own will",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-hijo-juglar-1493",
+   "passages": [
+    "T-b085dde2fe05"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The son who is a minstrel. He speaks only of the fast.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "[blas] [velazques], notary",
+       "id": "P-b493035e29db"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "[garci] aluares, minstrel",
+       "id": "P-777cb4f04b94"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "dixo q(ue) vido a m(ari)a aluares su madre",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "[garci] aluares, minstrel",
+     "subject_ids": [
+      "P-777cb4f04b94"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "[garci] aluares, minstrel",
+     "object_ids": [
+      "P-777cb4f04b94"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fernand aluares, minstrel",
+     "object_ids": [
+      "P-d19266d688ff"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernand aluares, minstrel",
+     "subject_ids": [
+      "P-d19266d688ff"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s6",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "brihuega"
+    },
+    {
+     "key": "s7",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s8",
+     "relation": "made",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "him fast the great fast"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "[g(arci)] aluares Joblar",
+     "claim": "H-7084ae9c6865"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "m(ari)a aluares su madre",
+     "claim": "H-6a71520878c3"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "muger q(ue) fue de f(er)nand aluares Joblar",
+     "claim": "H-1c7308488786"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "q(ue) fue de f(er)nand aluares Joblar",
+     "claim": "H-4d765f440ea9"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "defunta"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "v(ezin)a de brihuega"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "ayunaua el ayuno mayor delos Judios al gunas vezes"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Inpuso a este t(estig)o a q(ue)lo ayunase",
+     "tells": [
+      "E-8c163dd1f276"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He puts his own fast on his mother",
+     "why_en": "«Inpuso»: she made him do it. He does not say in so many words that he did it",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-leonor-1493",
+   "passages": [
+    "T-2313ed6a9c13"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Leonor goes back thirty years, to when she was a maiden at home.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "[blas] [velazques], notary",
+       "id": "P-b493035e29db"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor, daughter of maria aluares",
+       "id": "P-7de0198d14bc"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "dixo q(ue) puede aver xxx años",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "leonor, daughter of maria aluares",
+     "object_ids": [
+      "P-7de0198d14bc"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fernand aluares, minstrel",
+     "object_ids": [
+      "P-d19266d688ff"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernand aluares, minstrel",
+     "subject_ids": [
+      "P-d19266d688ff"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s5",
+     "relation": "lived in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "leonor, daughter of maria aluares",
+     "subject_ids": [
+      "P-7de0198d14bc"
+     ],
+     "object": "the house of her mother, a maiden"
+    },
+    {
+     "key": "s6",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the Friday nights"
+    },
+    {
+     "key": "s7",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a lamp early on Friday nights"
+    },
+    {
+     "key": "s8",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s9",
+     "relation": "made",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "her do the same"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "su madre m(ari)a aluares",
+     "claim": "H-9bbea8c88e9d"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "m(ari)a aluares muger q(ue) fue de f(er)nand aluares Jublar",
+     "claim": "H-96edcb4ce026"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "f(er)nand aluares Jublar",
+     "claim": "H-c16cd627d520"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "defunta"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "syendo este t(estig)o donzella estando en casa de su madre"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "g(ua)rdaua los viernes enlas noches"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "ençendio candil tenprano"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ayunaua los ayunos mayores delos Judios"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "Inpuso a este t(estig)o a haser las cosas suso d(ic)has",
+     "tells": [
+      "E-513d387970fb"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "What she did, she did young and under her mother",
+     "why_en": "She dates it when she was a maiden in that house, and says «inpuso»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-publicacion-conclusion-1493",
+   "passages": [
+    "T-50228a49a444",
+    "T-96510f810626",
+    "T-e24499df4345",
+    "T-b1e356a2c9d8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The statements are published, and on 11 December the case is closed.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "[blas] [velazques], notary",
+       "id": "P-b493035e29db"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego martines de ortega, prosecutor",
+       "id": "P-c035b52ca156"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "pidio pu(bli)caçio(n) de t(estig)os"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "daua e dio los d(ic)hos [dichos delos] t(estig)os"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego martines de ortega, prosecutor",
+       "id": "P-c035b52ca156"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "concluyo e pidio sen(tenci)a"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      }
+     ],
+     "words": "dixo q(ue) los avya e ovo por contumaçes"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the statements",
+     "object": "published"
+    },
+    {
+     "key": "s2",
+     "relation": "receives",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the other side",
+     "object": "a copy, if it wants one"
+    },
+    {
+     "key": "s3",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "sentence"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the children, grandchildren, heirs and relatives of maria aluares",
+     "subject_ids": [
+      "C-7680c736f258"
+     ],
+     "object": "in contempt",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "r Rebeldes"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case",
+     "object": "closed"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "pidio pu(bli)caçio(n) de t(estig)os"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por publicados",
+     "tells": [
+      "E-01bcbc63be8b"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dar copia e traslado dellos ala p(ar)te q(ue)lo q(ui)siese"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "pidio sen(tenci)a"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "los avya e ovo por contumaçes"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por concluso e çerrado",
+     "tells": [
+      "E-0ed688b9b0c2"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-votos-1494",
+   "passages": [
+    "T-d4fffa6a22de",
+    "T-60041054731f",
+    "T-08da06b8d58d",
+    "T-a5343c759fd2",
+    "T-7e74f490cd57",
+    "T-8d9db42db3de",
+    "T-fd87188b9c1b",
+    "T-d2ace26e950e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The vote in Toledo. Six names, and one opinion.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition in Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Johan Aluares guerrero",
+       "id": "P-7b16781efca9"
+      },
+      {
+       "role": "speaker",
+       "who": "frey Juan [diarça]",
+       "id": "P-e4cd5591e9b4"
+      },
+      {
+       "role": "speaker",
+       "who": "maestro Juan del puerto",
+       "id": "P-f3ee0af589f6"
+      },
+      {
+       "role": "speaker",
+       "who": "don Juan dela çerda de quintanapalla",
+       "id": "P-954712de7f91"
+      },
+      {
+       "role": "speaker",
+       "who": "fernando de maçuecos, inquisitor",
+       "id": "P-1633410440e0"
+      },
+      {
+       "role": "speaker",
+       "who": "ferrand rodrigues del varco, inquisitor",
+       "id": "P-2ef1d8aeeb2c"
+      }
+     ],
+     "words": "todos estos señores de Concordia votaro(n)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is declared",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a heretic and apostate",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "ereje Apostota"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Johan Aluares guerrero",
+     "subject_ids": [
+      "P-7b16781efca9"
+     ],
+     "object": "alcalde mayor of Toledo"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "frey Juan [diarça]",
+     "subject_ids": [
+      "P-e4cd5591e9b4"
+     ],
+     "object": "prior of San Pedro Mártir"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maestro Juan del puerto",
+     "subject_ids": [
+      "P-f3ee0af589f6"
+     ],
+     "object": "ministro of the Trinity"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "don Juan dela çerda de quintanapalla",
+     "subject_ids": [
+      "P-954712de7f91"
+     ],
+     "object": "a canon of Toledo"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "fernando de maçuecos, inquisitor",
+     "subject_ids": [
+      "P-1633410440e0"
+     ],
+     "object": "an inquisitor"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "ferrand rodrigues del varco, inquisitor",
+     "subject_ids": [
+      "P-2ef1d8aeeb2c"
+     ],
+     "object": "a canon of Granada and inquisitor"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "q(ue) se declare por ereje Apostota",
+     "tells": [
+      "E-9246abc135bc"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "bachiller Joh(a)n Aluares guerrero Allcalde mayor de toledo",
+     "claim": "H-d20831c45fa6"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "frey Juan [diarça] p(ri)or del monesterio de sant pedro m(art)yr",
+     "claim": "H-29039a6f2b63"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "maestro Juan del puerto ministro dela trinidad",
+     "claim": "H-2e9829a362d3"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "don Juan dela çerda de quintanapalla Canonigo de toledo",
+     "claim": "H-ffa5ec29a355"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ferrando de maçuecos ynquisidor",
+     "claim": "H-3c744d1f74f2"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "ferrand R(odrigue)s del varco Canonigo de granada ynquisidor",
+     "claim": "H-5ba46fe35993"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "No reason and no doubt was written down",
+     "why_en": "The leaf has the names, and one line for all",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "maria-alvarez-sentencia-1494",
+   "passages": [
+    "T-4d91f8c92995",
+    "T-5f123962ef9d",
+    "T-18890415293e",
+    "T-31dbb1f1fab0",
+    "T-67b2fbc24b8d",
+    "T-627cd2898dde"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The sentence, read aloud in the square of Zocodover on 30 June 1494. It repeats the accusation, and then rules.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego martines de ortega, prosecutor",
+       "id": "P-c035b52ca156"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "en q(ue) en efecto dixo q(ue)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the name and possession of a Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xpistiana"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "calls herself",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s3",
+     "relation": "left",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the holy faith",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "hereticado e apostotado"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the law of Moses",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "guardando la ley de moysen"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a lamp early on Friday nights"
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the lamps",
+     "object": "clean"
+    },
+    {
+     "key": "s7",
+     "relation": "rests",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "on Friday nights"
+    },
+    {
+     "key": "s8",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s9",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "nothing until night, and then meat"
+    },
+    {
+     "key": "s10",
+     "relation": "believes",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "that her sins are forgiven that day"
+    },
+    {
+     "key": "s11",
+     "relation": "makes others",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fast and light the lamps"
+    },
+    {
+     "key": "s12",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "fernand aluares, minstrel",
+     "object_ids": [
+      "P-d19266d688ff"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernand aluares, minstrel",
+     "subject_ids": [
+      "P-d19266d688ff"
+     ],
+     "object": "a minstrel",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s15",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "brihuega"
+    },
+    {
+     "key": "s16",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "anybody",
+     "object": "to defend her"
+    },
+    {
+     "key": "s17",
+     "relation": "agree with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the learned men",
+     "object": "the sentence"
+    },
+    {
+     "key": "s18",
+     "relation": "has proved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego martines de ortega, prosecutor",
+     "subject_ids": [
+      "P-c035b52ca156"
+     ],
+     "object": "his charge"
+    },
+    {
+     "key": "s19",
+     "relation": "excuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "anything",
+     "object": "the children, grandchildren, heirs and relatives of maria aluares",
+     "object_ids": [
+      "C-7680c736f258"
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "a heretic",
+     "object_group": "REL.HERETIC",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "erege Apostota"
+      }
+     ]
+    },
+    {
+     "key": "s21",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "an apostate",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "apostota"
+      }
+     ]
+    },
+    {
+     "key": "s22",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "judaized",
+     "object_group": "REL.JUDAIZER"
+    },
+    {
+     "key": "s23",
+     "relation": "committed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "the crime of heresy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "crime(n) e delicto de eregia"
+      }
+     ]
+    },
+    {
+     "key": "s24",
+     "relation": "has fallen into",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria aluares",
+     "subject_ids": [
+      "P-ec3c9e0ef35e"
+     ],
+     "object": "major excommunication"
+    },
+    {
+     "key": "s25",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "her goods",
+     "object": "confiscated"
+    },
+    {
+     "key": "s26",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "her body and bones",
+     "object": "taken out of the grave and burnt"
+    },
+    {
+     "key": "s27",
+     "relation": "was read",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the sentence",
+     "object": "aloud, on a wooden scaffold in the square of çocadouer"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estando en nonbre e posesyon de xpistiana"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Asy se llamando"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "avia hereticado e apostotado"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Syguiendo e guardando la ley de moysen"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "ençendia Candiles linpios"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Candiles linpios"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "holgaua Aq(ue)llas noches por onrra del Sabado"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Ayuno el Ayuno delos Judios"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "no Comiendo fasta la noche e entonçes çenando Carne"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "creyendo q(ue)le avien de ser perdonados Sus / pecados"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "ynponia. a otras personas"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "mary Aluares muger de ferrand Aluares",
+     "claim": "H-265696b3c372"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "ferrand Aluares Juglar",
+     "claim": "H-f18cc7943261"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "Juglar defunta"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "vezina de briuega",
+     "claim": "H-d07a0c245afc"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no paresçiero(n) p(er)sona Alguna"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "Con Acuerdo voto e paresçer. de muchos letrados"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "prouo su entençio(n) bien e conplida mente"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "cosa q(ue) escusar"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "declaramos por erege Apostota",
+     "claim": "H-14e590b28fea"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "declaramos por erege Apostota"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "erege Apostota Judaysada",
+     "claim": "H-5433d3751028"
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "cometydo e p(er)petrado crime(n) e delicto de eregia"
+    },
+    {
+     "key": "c24",
+     "saying": "n0",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "aver Caydo e yncurrido. en sentençia de escomunio(n) mayor"
+    },
+    {
+     "key": "c25",
+     "saying": "n0",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "confiscaçio(n) e perdimi(ent)o de todos Sus bienes"
+    },
+    {
+     "key": "c26",
+     "saying": "n0",
+     "statement": "s26",
+     "stance": "calls_for",
+     "words": "su cuerpo e huesos. Sean Sacados dela Sepoltura eclesiastica",
+     "tells": [
+      "E-708d1fbf1b95"
+     ]
+    },
+    {
+     "key": "c27",
+     "saying": "n0",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "fue leyda a altas bozes"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The words of the children are never named: the court speaks only of proof",
+     "why_en": "«la p(ro)uança fecha por el dicho promutor fiscal», without saying who spoke",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "The dead woman is punished in what is left of her: goods, name and bones",
+     "why_en": "She can no longer be handed over, so the order falls on the grave",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether and when the bones were dug up and burnt",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "the inquisitors of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1494
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "fernando de maçuecos, inquisitor",
+   "name_es": "El inquisidor Fernando de Mazuecos",
+   "name_en": "The inquisitor Fernando de Mazuecos",
+   "stands": "other",
+   "year": 1493
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "diego martines de ortega, prosecutor",
+   "name_es": "El promotor Diego Martínez de Ortega",
+   "name_en": "The prosecutor Diego Martínez de Ortega",
+   "stands": "other",
+   "year": 1493
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "[blas] [velazques], notary",
+   "name_es": "El notario [Blas Velázquez]",
+   "name_en": "The notary [Blas Velázquez]",
+   "stands": "other",
+   "year": 1493
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "the clerk of the Inquisition in Toledo",
+   "name_es": "El escribano de la Inquisición en Toledo",
+   "name_en": "The clerk of the Inquisition in Toledo",
+   "stands": "other",
+   "year": 1494
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "costança, daughter of maria aluares",
+   "name_es": "Costanza, hija de María Álvarez",
+   "name_en": "Costanza, daughter of María Álvarez",
+   "stands": "other",
+   "year": 1493,
+   "through_es": "según el notario del tribunal",
+   "through_en": "as written by the notary of the court"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "[garci] aluares, minstrel",
+   "name_es": "[García] Álvarez, juglar, hijo de María Álvarez",
+   "name_en": "[García] Álvarez, minstrel, son of María Álvarez",
+   "stands": "other",
+   "year": 1493,
+   "through_es": "según el notario del tribunal",
+   "through_en": "as written by the notary of the court"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "leonor, daughter of maria aluares",
+   "name_es": "Leonor, hija de María Álvarez",
+   "name_en": "Leonor, daughter of María Álvarez",
+   "stands": "other",
+   "year": 1493,
+   "through_es": "según el notario del tribunal",
+   "through_en": "as written by the notary of the court"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "Johan Aluares guerrero; frey Juan [diarça]; maestro Juan del puerto; don Juan dela çerda de quintanapalla; fernando de maçuecos, inquisitor; ferrand rodrigues del varco, inquisitor",
+   "name_es": "Los seis que votan en Toledo",
+   "name_en": "The six who vote in Toledo",
+   "stands": "other",
+   "year": 1494
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "the inquisitors of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "fernando de maçuecos, inquisitor",
+   "id": "P-1633410440e0",
+   "how": "is"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "diego martines de ortega, prosecutor",
+   "id": "P-c035b52ca156",
+   "how": "is"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "[blas] [velazques], notary",
+   "id": "P-b493035e29db",
+   "how": "is"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "costança, daughter of maria aluares",
+   "id": "P-e0a6f2b11509",
+   "how": "is"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "[garci] aluares, minstrel",
+   "id": "P-777cb4f04b94",
+   "how": "is"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "leonor, daughter of maria aluares",
+   "id": "P-7de0198d14bc",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "the inquisitors of Toledo",
+   "sex": "group",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "fernando de maçuecos, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "diego martines de ortega, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "[blas] [velazques], notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "the clerk of the Inquisition in Toledo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "costança, daughter of maria aluares",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "[garci] aluares, minstrel",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "leonor, daughter of maria aluares",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-6a844ebad736",
+   "speaker": "Johan Aluares guerrero; frey Juan [diarça]; maestro Juan del puerto; don Juan dela çerda de quintanapalla; fernando de maçuecos, inquisitor; ferrand rodrigues del varco, inquisitor",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}

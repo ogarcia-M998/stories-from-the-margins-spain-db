@@ -1,0 +1,2420 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-roge-jugador-de-manos-1655-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-roge-jugador-de-manos-1655-01/report.md"
+ ],
+ "notes": "The papers of Juan Roge, conjuror, Toledo 1655, taken apart text by text: the covers, the petition of the prosecutor and the order, the printed sheet and the hearing.",
+ "texts": [
+  {
+   "key": "portada-moderna-de-juan-roge",
+   "passages": [
+    "T-b4c582c1260e",
+    "T-6c69ae7dfe78",
+    "T-cb030fd3c15d",
+    "T-f47f6abdfe92"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The modern cover. The only place that says sorcery.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the hand on the modern cover"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is tried for",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "Hechiceria",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "Hechiceria"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is the subject of",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "an accusation and proof"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Hechiceria."
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Acusacion y provanza de:"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The cover says more than the file has",
+     "why_en": "There is a petition of the prosecutor and one hearing, and no formal accusation or proof",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "cubierta-antigua-de-juan-roge-1655",
+   "passages": [
+    "T-458c32e3ab4c",
+    "T-2636cf39fe55"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The clerk of 1655 files the petition and the sheet.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo, in 1655"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "proceeds against",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the prosecutor",
+     "object": "Juan roge",
+     "object_ids": [
+      "P-0567c1190cd8"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "flamenco"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "jugador de manos",
+     "object_group": "OCC.PLAYER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el s(eñ)or fiscal a C(ontra) Juan roge"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Juan roge flamenco",
+     "claim": "H-a62008935812"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Jugador de manos",
+     "claim": "H-49d01dff74a6"
+    }
+   ]
+  },
+  {
+   "key": "peticion-del-fiscal-contra-juan-roge-8-noviembre-1655",
+   "passages": [
+    "T-76c9d069ba40",
+    "T-1354d48a2e90"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The prosecutor argues from nature: nobody can turn water into wine in his stomach, so the devil helps him. He does not know his name.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "don Joseph Paniagua, prosecutor",
+       "id": "P-59fa6ed7d5de"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has come to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "toledo"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "estrangero",
+     "object_group": "LEG.FOREIGNER"
+    },
+    {
+     "key": "s3",
+     "relation": "uses",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "many superstitions",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "supersticiones"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "a pact with the devil",
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "demonio"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "drinks",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "much water"
+    },
+    {
+     "key": "s6",
+     "relation": "throws up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "wines, waters and salads"
+    },
+    {
+     "key": "s7",
+     "relation": "are against",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the things he does",
+     "object": "the natural order"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s7",
+     "to": "s4",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s8",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the paper that he carries",
+     "norm": "must"
+    },
+    {
+     "key": "s9",
+     "relation": "tells",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the paper",
+     "object": "the superstitions that he does",
+     "ideas": [
+      {
+       "idea": "sorcerer",
+       "word": "supersticiones"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "finds out",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "how he does it"
+    },
+    {
+     "key": "s11",
+     "relation": "gets",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the prosecutor",
+     "object": "a copy, to allege"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "a llegado a esta ciudad"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cierto honbre estrangero"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "usa de muchas supersticiones"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "pacto q(ue) tiene con el demonio"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "bebiendo mucha cantidad de agua"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "echar por la boca muchos jeneros de vinos y aguas y ensaladas"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "es contra el orden natural"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no pudiendo ser menos q(ue) con pacto q(ue) tenga con el demonio"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "exiba un papel q(ue) trae"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "en q(ue) refiere las supersticiones q(ue) ace"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "se proceda a acer aberi guacion del modo de obrar"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "se me de traslado"
+    }
+   ],
+   "markers": [
+    {
+     "words": "a mi noticia a benido",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He takes what he has been told as a fact, and has not seen the show",
+     "why_en": "He says that it has come to his notice, and asks that the paper be shown",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who told him",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "decreto-de-busca-de-juan-roge-8-noviembre-1655",
+   "passages": [
+    "T-b48ce7abff34",
+    "T-0f6e12a36276",
+    "T-6f2ec5f47a97",
+    "T-a490977fefed"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The answer to the petition, written on it.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo, in 1655"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "speaker",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      },
+      {
+       "role": "addressee",
+       "who": "matias alfonso",
+       "id": "P-a1f3f82d822b"
+      }
+     ],
+     "words": "que se busque este onbre"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is presented",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the petition",
+     "object": "on 8 November 1655"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "looked for"
+    },
+    {
+     "key": "s3",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "a statement"
+    },
+    {
+     "key": "s4",
+     "relation": "owns to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the printed paper"
+    },
+    {
+     "key": "s5",
+     "relation": "is ordered to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "matias alfonso",
+     "subject_ids": [
+      "P-a1f3f82d822b"
+     ],
+     "object": "find him and bring him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Press(enta)da en 8 de n(oviembr)e 1655"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "que se busque este onbre"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "se le tome una declaracion"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "reconozca el papel ynpreso"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "diose orden a matias alfonso para que le busque y trayga"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether the day is 8 or 3",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "cartel-del-bebedor-de-agua-granada-1655",
+   "passages": [
+    "T-5ffb1aac9adb",
+    "T-3abe0076daf8",
+    "T-68bbd5b8e01b",
+    "T-878734c644d2",
+    "T-947b01914bac",
+    "T-c6baa9e56141"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The bill that he puts up in each town. It sells wonder, and never says that it is a trick.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the printed sheet"
+      },
+      {
+       "role": "addressee",
+       "who": "the people of the town"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has come to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "this town"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "a marvellous drinker of water",
+     "object_group": "OCC.PLAYER",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "marauilloso"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "has amazed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the emperor and other rulers",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "marauillar"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "rare virtues",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "raras virtudes"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "has got",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "very ample privileges from them"
+    },
+    {
+     "key": "s6",
+     "relation": "drinks",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "two arrobas of water"
+    },
+    {
+     "key": "s7",
+     "relation": "throws up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "wines of many kinds, cider and beer"
+    },
+    {
+     "key": "s8",
+     "relation": "throws up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "brandy that is seen to burn"
+    },
+    {
+     "key": "s9",
+     "relation": "throws up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "scented waters that everyone can take home"
+    },
+    {
+     "key": "s10",
+     "relation": "throws up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "sweets"
+    },
+    {
+     "key": "s11",
+     "relation": "throws up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "fresh salad, as high as a pike"
+    },
+    {
+     "key": "s12",
+     "relation": "call him",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "the eighth wonder of the world",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "marauilla"
+      }
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "many other secrets"
+    },
+    {
+     "key": "s14",
+     "relation": "comes to see",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the public",
+     "object": "this curiosity"
+    },
+    {
+     "key": "s15",
+     "relation": "will be",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "the public",
+     "object": "pleased and amazed"
+    },
+    {
+     "key": "s16",
+     "relation": "printed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Baltasar de Bolibar, printer",
+     "subject_ids": [
+      "P-164701302a03"
+     ],
+     "object": "the sheet in granada in 1655"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ha llegado a esta Ciudad"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el marauilloso Bebedor de agua"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ha hecho marauillar a su Magestad Cessarea, y otros Potentados"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por tan raras virtudes"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "ha obteni do amplissimos preuilegios"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "bebe dos arrobas de agua"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "la haze salir de su cuerpo en diferentes vinos, tintos, y blancos"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ta(n) gallardo, y con tanta fuerça que se veran quemar"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "en tanta cantidad, que cada vno puede tomar por curiosidad, y guardarla"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "harà salir de su boca de todas suertes de confites"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "la echa alta vna pica"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la octaua marauilla de el mundo"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "muchissimos otros secretos que tiene"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "les combidamos a ver esta curiosidad"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "quedaran gustosos, y marauillados"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "Impresso en Granada, En la Imprenta Real, Por Baltasar de Bolibar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The sheet speaks as if the water really became wine",
+     "why_en": "«la haze salir de su cuerpo en diferentes vinos»; and he himself says that he pretends (img 9)",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The name of the man, the price and the hour",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "Where he lodges: the space is blank",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "audiencia-de-juan-roge-8-noviembre-1655",
+   "passages": [
+    "T-bc30d2873fff",
+    "T-70bb006ab4bf",
+    "T-1c5334a699be",
+    "T-c1f1eae518ec",
+    "T-0ffb57fe9098",
+    "T-347ffd2982ae",
+    "T-cdf789a5b9dd",
+    "T-684211ffe7ea",
+    "T-4586da73b402",
+    "T-9a7a82690690",
+    "T-3c75ebb161c1",
+    "T-9f917aa33228"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He is asked how he does it, and explains his tricks one by one. Nobody tells him that he is charged with a pact.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo, in 1655"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "un onbre que dijo llamarse",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "Juan roge. y ser natural. de lila en flandes. de edad de treynta y dos años",
+     "obtained": "examination"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "speaker",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      }
+     ],
+     "words": "si sabe o presume la causa para que es llamado"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "dijo que presume sera para que de raçon",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "speaker",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      }
+     ],
+     "words": "le fue dicho. si es el dicho papel"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "dijo ser el dicho papel",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "el mismo que este fija en todos los lugares",
+     "obtained": "examination"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "speaker",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      }
+     ],
+     "words": "fuele mandado declarar. la forma con que haçe las cosas"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "dijo que no es façil. dar a entender",
+     "obtained": "examination",
+     "answers": "w8"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "sirbien dose de faborecerle. con alguna ayuda de costa"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "speaker",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      }
+     ],
+     "words": "le mandaron. manifestar. los pasaportes"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "speaker",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      }
+     ],
+     "words": "se le ordeno al dicho Juan roge. que para mañana martes"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan roge",
+       "id": "P-0567c1190cd8"
+      },
+      {
+       "role": "addressee",
+       "who": "don lorenço de Chacon y fajardo, inquisitor",
+       "id": "P-ba6c6f154e64"
+      },
+      {
+       "role": "addressee",
+       "who": "don alonso portocarrero, inquisitor",
+       "id": "P-7b113f65b19e"
+      }
+     ],
+     "words": "estaba presto de obedeçer lo que se le mandaba",
+     "answers": "w12"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "because he was called"
+    },
+    {
+     "key": "s2",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "to tell the truth and keep the secret"
+    },
+    {
+     "key": "s3",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "his name"
+    },
+    {
+     "key": "s4",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "lila en flandes"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "thirty-two years old"
+    },
+    {
+     "key": "s6",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "why he is called"
+    },
+    {
+     "key": "s7",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "juegos de manos",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s8",
+     "relation": "puts up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "printed papers where he performs"
+    },
+    {
+     "key": "s9",
+     "relation": "is called",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "for any other thing"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the printed paper",
+     "object": "the one that he puts up"
+    },
+    {
+     "key": "s11",
+     "relation": "performed in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the public playhouse of seville"
+    },
+    {
+     "key": "s12",
+     "relation": "performed in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "granada"
+    },
+    {
+     "key": "s13",
+     "relation": "performed in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "cordoba"
+    },
+    {
+     "key": "s14",
+     "relation": "gives account to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the Inquisition first, everywhere"
+    },
+    {
+     "key": "s15",
+     "relation": "has told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the tribunals how he does it"
+    },
+    {
+     "key": "s16",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "madrid, by order of the King"
+    },
+    {
+     "key": "s17",
+     "relation": "carries",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "a passport of the duke of medina çeli"
+    },
+    {
+     "key": "s18",
+     "relation": "will show",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "his passports"
+    },
+    {
+     "key": "s19",
+     "relation": "performs in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "toledo"
+    },
+    {
+     "key": "s20",
+     "relation": "comes first to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the Inquisition of Toledo"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s19",
+     "to": "s20",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s21",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "how he does it"
+    },
+    {
+     "key": "s22",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what he does",
+     "object": "easy to explain in words"
+    },
+    {
+     "key": "s23",
+     "relation": "is made of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what he does",
+     "object": "many secrets"
+    },
+    {
+     "key": "s24",
+     "relation": "drinks",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "much water"
+    },
+    {
+     "key": "s25",
+     "relation": "uses",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "different vessels"
+    },
+    {
+     "key": "s26",
+     "relation": "colours the water with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "brazil-wood, campeche and other things"
+    },
+    {
+     "key": "s27",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "brandy and scented waters as they are"
+    },
+    {
+     "key": "s28",
+     "relation": "pretends",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "that all is clear water",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "finjien do"
+      }
+     ]
+    },
+    {
+     "key": "s29",
+     "relation": "takes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "a little quintessence of rose-water"
+    },
+    {
+     "key": "s30",
+     "relation": "swallows and throws up",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the salad, brought ready"
+    },
+    {
+     "key": "s31",
+     "relation": "keeps in his mouth and throws out",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the sweets"
+    },
+    {
+     "key": "s32",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "skill and habit",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "destreça"
+      }
+     ]
+    },
+    {
+     "key": "s33",
+     "relation": "will show it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "in this court"
+    },
+    {
+     "key": "s34",
+     "relation": "will do",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "what he is ordered"
+    },
+    {
+     "key": "s35",
+     "relation": "helps him with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "some money"
+    },
+    {
+     "key": "s36",
+     "relation": "brings",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "his wife and many people"
+    },
+    {
+     "key": "s37",
+     "relation": "costs him",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the carriage",
+     "object": "four or six reales de a ocho a day"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s37",
+     "to": "s35",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s38",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "his passports"
+    },
+    {
+     "key": "s39",
+     "relation": "showed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "many papers"
+    },
+    {
+     "key": "s40",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the duke of medina çeli",
+     "subject_ids": [
+      "P-ef5ec5ca3a49"
+     ],
+     "object": "Juan roge a passport"
+    },
+    {
+     "key": "s41",
+     "relation": "allowed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the count of villaunbrosa",
+     "subject_ids": [
+      "P-f432703b689c"
+     ],
+     "object": "Juan roge to use his skills in the corral de la monteria",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "abilidades"
+      }
+     ]
+    },
+    {
+     "key": "s42",
+     "relation": "allowed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don francisco de luçon, corregidor",
+     "subject_ids": [
+      "P-3d84a1848ce1"
+     ],
+     "object": "the same in granada"
+    },
+    {
+     "key": "s43",
+     "relation": "allowed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doctor don francisco de balderama y haro, oidor",
+     "subject_ids": [
+      "P-72cc26aed8d3"
+     ],
+     "object": "Juan roge to use his skills, as judge of the players",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "abilidades"
+      }
+     ]
+    },
+    {
+     "key": "s44",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the other papers",
+     "object": "noted down"
+    },
+    {
+     "key": "s45",
+     "relation": "were given back to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the papers",
+     "object": "Juan roge",
+     "object_ids": [
+      "P-0567c1190cd8"
+     ]
+    },
+    {
+     "key": "s46",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "the ingredients that he uses"
+    },
+    {
+     "key": "s47",
+     "relation": "does it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan roge",
+     "subject_ids": [
+      "P-0567c1190cd8"
+     ],
+     "object": "before the inquisitors, on Tuesday at three"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pa reçio siendo llamado"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "juro en forma que dira verdad y guardara secreto"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dijo llamarse"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "ser natural. de lila en flandes"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "de edad de treynta y dos años",
+     "claim": "H-83631800a681"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "presume sera para que de raçon. de como obra. çiertas cosas"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "como de juegos de manos",
+     "claim": "H-be29a0e99d72"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "tray ynpresos para fijarlos en los lugares"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no sabe ni presume pueda ser para otra cosa"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s10",
+     "stance": "questions",
+     "words": "si es el dicho papel. el que refiere"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "dijo ser el dicho papel",
+     "tells": [
+      "E-27082a553697"
+     ]
+    },
+    {
+     "key": "c13",
+     "saying": "w7",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "el mismo que este fija en todos los lugares"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "en sebilla en el coral publico de las comedias",
+     "tells": [
+      "E-2d252515e92d"
+     ]
+    },
+    {
+     "key": "c15",
+     "saying": "w7",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "en granada",
+     "tells": [
+      "E-b76a97098122"
+     ]
+    },
+    {
+     "key": "c16",
+     "saying": "w7",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "en cordoba",
+     "tells": [
+      "E-7db6d5b6bc60"
+     ]
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "en todas partes a dado quenta an tes. a los tribunales del s(an)to off(ici)o"
+    },
+    {
+     "key": "c18",
+     "saying": "w7",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "declaradoles la forma con que haçe las dichas cosas"
+    },
+    {
+     "key": "c19",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "ba de paso a madrid. con orden de su mag(esta)d"
+    },
+    {
+     "key": "c20",
+     "saying": "w7",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "lleba pasa porte del duque de medina çeli"
+    },
+    {
+     "key": "c21",
+     "saying": "w7",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "esta presto de manifestarlos"
+    },
+    {
+     "key": "c22",
+     "saying": "w7",
+     "statement": "l1",
+     "stance": "conditional",
+     "words": "si ubiera de obrar. lo suso dicho en esta ciudad. primero viniera a dar q(uen)ta"
+    },
+    {
+     "key": "c23",
+     "saying": "w8",
+     "statement": "s21",
+     "stance": "calls_for",
+     "words": "fuele mandado declarar. la forma"
+    },
+    {
+     "key": "c24",
+     "saying": "w9",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "no es façil. dar a entender. por rela çion"
+    },
+    {
+     "key": "c25",
+     "saying": "w9",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "se conpone de muchos secretos"
+    },
+    {
+     "key": "c26",
+     "saying": "w9",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "el bebe. mucha agua"
+    },
+    {
+     "key": "c27",
+     "saying": "w9",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "con basos diferentes que tiene"
+    },
+    {
+     "key": "c28",
+     "saying": "w9",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "con brasil. y canpeche y otras cosas. açe las diferençias. de las colores"
+    },
+    {
+     "key": "c29",
+     "saying": "w9",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "las toma. en ser"
+    },
+    {
+     "key": "c30",
+     "saying": "w9",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "finjien do que todo es agua clara"
+    },
+    {
+     "key": "c31",
+     "saying": "w9",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "toma un poco de quinta esençia"
+    },
+    {
+     "key": "c32",
+     "saying": "w9",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "la ensalada la tray dispuesta y la toma. como que es agua y con agua la traga y des pues la echa"
+    },
+    {
+     "key": "c33",
+     "saying": "w9",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "se queda con ello. en la boca y despues con el agua lo echa. muy reçio"
+    },
+    {
+     "key": "c34",
+     "saying": "w9",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "con la destreça y costunbre que tiene para obrar dichas cosas"
+    },
+    {
+     "key": "c35",
+     "saying": "w9",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "lo manifestara. en este tribunal"
+    },
+    {
+     "key": "c36",
+     "saying": "w9",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "esta presto de obedeçer lo que se le mandare"
+    },
+    {
+     "key": "c37",
+     "saying": "w10",
+     "statement": "s35",
+     "stance": "calls_for",
+     "words": "faborecerle. con alguna ayuda de costa"
+    },
+    {
+     "key": "c38",
+     "saying": "w10",
+     "statement": "s36",
+     "stance": "affirms",
+     "words": "tray su mujer. y jente mucha"
+    },
+    {
+     "key": "c39",
+     "saying": "w10",
+     "statement": "s37",
+     "stance": "affirms",
+     "words": "el carruaje le questa cada dia. quatro o seis reales de a ocho"
+    },
+    {
+     "key": "c40",
+     "saying": "w10",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "porque tray su mujer. y jente mucha y el carruaje le questa cada dia"
+    },
+    {
+     "key": "c41",
+     "saying": "w11",
+     "statement": "s38",
+     "stance": "calls_for",
+     "words": "manifestar. los pasaportes"
+    },
+    {
+     "key": "c42",
+     "saying": "n0",
+     "statement": "s39",
+     "stance": "affirms",
+     "words": "abiendo mostrado. muchos que traya"
+    },
+    {
+     "key": "c43",
+     "saying": "n0",
+     "statement": "s40",
+     "stance": "affirms",
+     "words": "el referido. del duque de medina çeli. su fecha en el puerto de s(an)ta maria a treçe de setienbre deste presente año",
+     "tells": [
+      "E-0de00b96f157"
+     ]
+    },
+    {
+     "key": "c44",
+     "saying": "n0",
+     "statement": "s41",
+     "stance": "affirms",
+     "words": "el dicho Juan roge sus abilidades. en el coral de la mon teria de sebilla",
+     "tells": [
+      "E-e1ead4267267"
+     ]
+    },
+    {
+     "key": "c45",
+     "saying": "n0",
+     "statement": "s42",
+     "stance": "affirms",
+     "words": "de don fran(cis)co de luçon coregidor de granada su fecha en dicha ciudad a beinte y siete de julio de dicho año",
+     "tells": [
+      "E-2890b9c3d269"
+     ]
+    },
+    {
+     "key": "c46",
+     "saying": "n0",
+     "statement": "s43",
+     "stance": "affirms",
+     "words": "como juez de los comediantes da liçençia al dicho Juan roge para que use de sus abilidades",
+     "tells": [
+      "E-c13101e331f0"
+     ]
+    },
+    {
+     "key": "c47",
+     "saying": "n0",
+     "statement": "s44",
+     "stance": "denies",
+     "words": "no se tomo la raçon de otros mu chos. papeles"
+    },
+    {
+     "key": "c48",
+     "saying": "n0",
+     "statement": "s45",
+     "stance": "affirms",
+     "words": "se le entregaron sus pasa portes y liçençias"
+    },
+    {
+     "key": "c49",
+     "saying": "w12",
+     "statement": "s46",
+     "stance": "calls_for",
+     "words": "prebenga los yngre dientes. de que usa"
+    },
+    {
+     "key": "c50",
+     "saying": "w12",
+     "statement": "s47",
+     "stance": "calls_for",
+     "words": "para que lo ejecute. en presencia de los dichos S(eño)res Inq(uisido)res",
+     "tells": [
+      "E-78528b42458e"
+     ]
+    },
+    {
+     "key": "c51",
+     "saying": "w13",
+     "statement": "s34",
+     "stance": "affirms",
+     "words": "estaba presto de obedeçer lo que se le mandaba"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w9",
+     "says_en": "He tells the tricks to be taken for a conjuror and not for a sorcerer",
+     "why_en": "He gives vessels, colours and habit as the cause, and never names the devil",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "w12",
+     "says_en": "They want to see it before they decide",
+     "why_en": "They give the papers back and set a day and an hour",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What was decided: the text stops at «y»",
+     "mark": "not_stated"
+    },
+    {
+     "about": "w9",
+     "what_en": "What the «otras cosas» for the colours are",
+     "mark": "not_stated"
+    },
+    {
+     "about": "w9",
+     "what_en": "Whether he is told that he is charged with a pact",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w8",
+     "answer": "w9",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w12",
+     "answer": "w13",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "Juan roge",
+   "name_es": "Juan Roge, que hace juegos de manos",
+   "name_en": "Juan Roge, who does conjuring tricks",
+   "stands": "own",
+   "year": 1655,
+   "through_es": "según el secretario de la Inquisición",
+   "through_en": "as told by the clerk of the Inquisition"
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "don Joseph Paniagua, prosecutor",
+   "name_es": "Joseph Paniagua, fiscal de la Inquisición",
+   "name_en": "Joseph Paniagua, prosecutor of the Inquisition",
+   "stands": "other",
+   "year": 1655
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "don lorenço de Chacon y fajardo, inquisitor; don alonso portocarrero, inquisitor",
+   "name_es": "Los inquisidores Chacón y Fajardo y Portocarrero",
+   "name_en": "The inquisitors Chacón y Fajardo and Portocarrero",
+   "stands": "other",
+   "year": 1655
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "the clerk of the Inquisition of Toledo, in 1655",
+   "name_es": "El secretario de la Inquisición de Toledo",
+   "name_en": "The clerk of the Inquisition of Toledo",
+   "stands": "other",
+   "year": 1655
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "the hand on the modern cover",
+   "name_es": "Quien escribió la cubierta moderna",
+   "name_en": "Whoever wrote the modern cover",
+   "stands": "other",
+   "year": 1655
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "the printed sheet",
+   "name_es": "El cartel que anunciaba a Juan Roge",
+   "name_en": "The sheet that announced Juan Roge",
+   "stands": "for_them",
+   "year": 1655
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "Juan roge",
+   "id": "P-0567c1190cd8",
+   "how": "is"
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "don Joseph Paniagua, prosecutor",
+   "id": "P-59fa6ed7d5de",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "Juan roge",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "don Joseph Paniagua, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "don lorenço de Chacon y fajardo, inquisitor; don alonso portocarrero, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "the clerk of the Inquisition of Toledo, in 1655",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "the hand on the modern cover",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-4a5d6fff3591",
+   "speaker": "the printed sheet",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "show"
+  }
+ ]
+}
