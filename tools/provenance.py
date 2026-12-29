@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """python3 tools/provenance.py [--json | --es]   Where everything in this database comes from, how it was read and who has checked it.
 Counts the public database and nothing else, so anybody can make docs/PROVENANCE.md again and compare."""
-import sys,os,json,gzip,sqlite3,tempfile,re,collections
+import sys,os,json,sqlite3,tempfile,re,collections
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import packed
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 # The first words of a shelfmark, for the archives and series that appear most. The database has no field yet for the archive that holds a document.
 HOUSES=[('Gaceta de Madrid (BOE, historical collection)',r'(gaceta|gazeta) de madrid'),('Archivo General de Simancas',r'ags\b|archivo general de simancas'),('Archivo Histórico Nacional',r'ahn\b|archivo hist[oó]rico nacional'),('Real Chancillería de Valladolid',r'archv\b|real chanciller[ií]a de valladolid|archivo de la real chanciller'),('Archivo de la Corona de Aragón',r'aca\b|archivo de la corona de arag'),('Archivo General de Indias',r'agi\b|archivo general de indias'),('Archivo General de Navarra',r'agn\b|archivo general de navarra|archivo real y general de navarra'),('Archivo Histórico de la Nobleza',r'ahnob\b'),('Archivo Histórico Diocesano de San Sebastián, and the parish index of Euskadi',r'ahdss\b|registros sacramentales de euskadi|[ií]ndice sacramental'),('Diocesan archive of Palencia',r'adpalencia\b'),('Archives départementales, France',r'ad ?64\b|ad gers\b|ad ?\d\d\b'),('Municipal archive of Errenteria',r'archivo municipal de errenteria'),('Provincial historical archives',r'archivo hist[oó]rico provincial|ahp'),('Boletines Oficiales de provincia',r'bop\b|bolet[ií]n oficial de la provincia')]
@@ -83,7 +84,7 @@ def text_es(D):
     o+=['## Lo que este informe no puede decir','',f'- **Lo que no leímos.** `searches` tiene {D["searches"]["all"]} búsquedas, y de ellas dicen cuántas unidades se leyeron: {D["searches"]["with the number of units read"]}. Ninguna cuenta de aquí dice si algo era frecuente.','- **Cuántos errores hay.** Nadie lo ha medido frente a los documentos. [BLANK_SPACES.es.md](BLANK_SPACES.es.md) dice qué falta y por qué.','- **Qué modelo exacto leyó cada uno de los primeros lotes.** Ver [AI_METHOD.es.md](AI_METHOD.es.md).','']
     return '\n'.join(o)
 def load():
-    t=tempfile.NamedTemporaryFile(suffix='.sqlite',delete=False); t.write(gzip.decompress(open(R+'data/marginalia-public.sqlite.gz','rb').read())); t.close()
+    t=tempfile.NamedTemporaryFile(suffix='.sqlite',delete=False); t.write(packed.content(R)); t.close()
     try: return count(sqlite3.connect(t.name))
     finally: os.unlink(t.name)
 if __name__=='__main__': D=load(); print(json.dumps(D,ensure_ascii=False,indent=1) if '--json' in sys.argv else text_es(D) if '--es' in sys.argv else text(D),end='' if '--json' not in sys.argv else '\n')

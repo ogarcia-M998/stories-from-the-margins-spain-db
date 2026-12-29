@@ -1086,10 +1086,14 @@ Places, located. All coordinates come from the memory of an AI model unless chec
 
 - `id`: Identifier L-…
 - `name`: Name today
+- `name_en`: The usual name of today in English, if it is another. Empty: the same as name
 - `type`: Kind
 - `province`: Province
+- `province_en`: The same in English, if it is another
 - `region`: Region
+- `region_en`: The same in English, if it is another
 - `country`: Country
+- `country_en`: The same in English, if it is another
 - `lat`: Latitude
 - `lon`: Longitude
 - `radius_km`: How far the point may be from the truth, or from the edge of a large place

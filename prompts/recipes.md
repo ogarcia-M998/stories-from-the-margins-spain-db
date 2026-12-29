@@ -148,6 +148,8 @@ A place that `find.py place` does not know: write it all the same, and add it to
  "not_located":{"El Villar":"Hay muchos y la ficha no da pista"}}
 ```
 
+If the place has another usual name in English today ("Burdeos", Bordeaux), add `"name_en":"Bordeaux"`. Leave it out if the name is the same. It is never the name in a document: that goes in `place_names`.
+
 ### What a place was called, and who ruled it
 
 Two lists of the batch. The date is the one that the document allows: `1625` says that it was so in 1625, `1625..` that it was so from then on. Enter what a document says of a whole territory on the territory, and join each town to it with `part_of`, if a document says that too.

@@ -75,6 +75,13 @@ def the_public_recipes_and_the_public_example_are_valid():
 def a_doubtful_place_keeps_its_coordinates():
     reset(); build(); again(lambda d:d['claims'].append(c('judge','was_in','Toledo',place_confidence=50))); build(); assert q("select place_id,place_confidence from claims where value='Toledo' and place_confidence=50")==[('L-toledo-toledo',50.0)]
 @test
+def a_place_has_its_english_name_only_if_it_is_another():
+    reset(); build(); E=json.load(open(B+'/schema/place-names-en.json')); Z=json.load(open(B+'/data/places.json'))['places']
+    assert q("select name_en,country_en from places where name in('Burdeos','Sevilla','Teruel') order by name")==[('Bordeaux','France'),('Seville','Spain'),(None,'Spain')]
+    assert not q('select id from places where name_en=name or province_en=province or region_en=region or country_en=country'); gone=set(E['places'])-{x['id'] for x in Z}; assert not gone,gone
+    left={x['country'] for x in Z if x.get('country')}-set(E['areas']); assert not left,f'countries without an English name in place-names-en.json, also if it is the same: {left}'
+    both=[x['id'] for x in Z if E['areas'].get(x['name'],x['name'])!=x['name'] and x['id'] not in E['places'] and not x.get('name_en')]; assert not both,f'their name has another in English when it is an area, and none as a place: {both}'
+@test
 def two_builds_are_identical():
     reset(); build(); build(); a=dump(()); build(); b=dump(()); assert a==b,[(t,[x for x in a[t] if x not in b[t]][:2],[x for x in b[t] if x not in a[t]][:2]) for t in a if a[t]!=b[t]]
 @test
@@ -268,6 +275,11 @@ def who_says_what_is_no_claim():
     r,_=export(); assert not r.returncode,r.stderr[-400:]
     for L in([dict(pl_,words='nunca dicho')],[dict(pl_,about='somebody')],[dict(pl_,group='NO.GROUP')],[pl_,pl_],[dict(pl_,record='SC-000000000000')]): pf(*L); assert build(ok=False).returncode,L
     pf(pl_)
+    # a trait gives way to a phrase that says the same only while that phrase is shown: it has a group, and its word is in its quotation. If not, the idea would be in no list
+    build(); c=sqlite3.connect(f'{B}/generated/marginalia.sqlite'); sc=w[0][0]; ref,tx=c.execute("select s.claim_id,s.text_id from stances s where s.claim_id is not null").fetchone(); idea=c.execute("select idea from v_words_said where record_id=? and made_from='text'",(sc,)).fetchone()[0]; add=lambda t,**x:c.execute(f"insert into {t}({','.join(x)}) values({','.join('?'*len(x))})",tuple(x.values()))
+    add('group_attributes',claim_id=ref,source_id=src,group_code='LEG.ENSLAVED',what_es='x',what_en='x',words='sin casa',told='stated',stance='affirmed',speaker='clerk',sure=3,found_by=1,batch='one'); add('trait_ideas',record_id=ref,words='sin casa',idea=idea,against=0,reader='t',read_on='2026-12-29',batch='one'); seen=lambda:c.execute("select count(*) from v_words_said where made_from='trait' and record_id=?",(ref,)).fetchone()[0]
+    assert seen()==1,'nothing else says it'; add('stance_records',stance_id=sc,record_id=ref,how='same',text_id=tx); assert seen()==0,'the phrase says it'
+    c.execute('savepoint a'); c.execute('delete from phrase_groups'); assert seen()==1,'the phrase has no group'; c.execute('rollback to a'); assert seen()==0; c.execute("update group_attributes set group_code=null"); c.execute('delete from phrase_groups'); assert seen()==0,'neither has a group: once is enough'; c.execute('rollback to a'); c.execute("update idea_words set word='otra palabra'"); assert seen()==1,'the word is not in the quotation'; c.rollback(); c.close()
     # a phrase that was put under a group by mistake can be taken out, with the reason, and never in silence
     build(); pg=q('select id from phrase_groups')[0][0]; os.remove(B+'/data/sayings/placed.json'); assert build(ok=False).returncode; dec(dict(id='w',type='withdraw',targets=[pg])); build(); assert q('select kind from withdrawn where id=?',pg)==[('reading',)]; dec(); pf(pl_)
     # who a voice is: joined to a person who has a record. Two of them cannot be the voice, and neither can a character of another work
@@ -620,6 +632,9 @@ def a_loss_without_a_reason_fails_the_release():
     assert [len(z) for z in f((A[0],None))]==[1,0]; assert [len(z) for z in f((A[0],None),('H-1','date','(quitado)','the date is that of the paper'))]==[0,1]
     k=f((('Bautista','Bautista',None),A[1]),('P-1','name','Bautista','the page says it')); assert len(k[0])==1 and 'sargent' in k[0][0],k
     assert f((('Bautista','Bautista','Sargento de Mallorca.'),A[1]))==([],[])
+    from lib import JOINED_PLACES as JP; from itertools import islice
+    def pl(*ids): x=db(A); x.execute('create table places(id,lat,lon)'); x.executemany('insert into places values(?,0,0)',[(i,) for i in ids]); return x
+    old,kept=next(islice(JP.items(),1)); gone=lambda i:[l for l in NW.compare(pl(i,kept),pl(kept),{}) if l[:7]=='places:']; assert gone(old)==[] and gone('L-x')==['places: L-x is gone']   # a place joined to another may go, and no other
     import release_files as RF; T_=M+'/rel/'; os.makedirs(T_+'data',exist_ok=True); os.makedirs(T_+'releases/9.9.9',exist_ok=True); os.makedirs(T_+'c',exist_ok=True); json.dump(dict(release='9.9.9',previous=None),open(T_+'data/manifest.json','w')); w=lambda n,s:open(T_+'c/'+n,'w').write(s); w('t1.txt','ok    a\n'); w('verify.txt','ok    b\n'); w('contributions.txt','ok c\n')
     def all_pass():
         with contextlib.redirect_stdout(io.StringIO()): RF.tests(T_,T_+'c')

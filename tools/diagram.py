@@ -6,7 +6,8 @@
                                       and whether every join drawn leads somewhere in the data
 It reads the definition of the tables (pipeline/tools/schema_def.py) and the list of what is published (PUBLIC in export_public.py). Nothing is
 drawn by hand but two things, and the program stops if they fall behind: the THEME of each table, and the joins that SQLite cannot declare (SOFT)."""
-import sys,os,re,json,gzip,sqlite3,tempfile,collections
+import sys,os,re,json,sqlite3,tempfile,collections
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import packed
 from xml.sax.saxutils import escape
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 sys.path.insert(0,R+'pipeline/tools'); sys.dont_write_bytecode=True
@@ -145,7 +146,7 @@ def check(O,F):
     say('the diagram is the one the definition gives (if not, run python3 tools/diagram.py)',[p for p,b in F.items() if text(p)!=b])
     guide=text('docs/SCHEMA.md'); say('docs/SCHEMA.md leads to the diagram and names every published table',['no link to DIAGRAM.md']*('](DIAGRAM.md)' not in guide)+[t for t in O if O[t]['public'] and not re.search(rf'`{t}[`.]',guide)])
     with tempfile.TemporaryDirectory() as tmp:
-        with open(tmp+'/a','wb') as f: f.write(gzip.decompress(open(R+'data/marginalia-public.sqlite.gz','rb').read()))
+        with open(tmp+'/a','wb') as f: f.write(packed.content(R))
         c=sqlite3.connect(tmp+'/a'); have={t:[r[1] for r in c.execute(f'PRAGMA table_info("{t}")')] for t, in c.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'").fetchall()}
         say('every table and field of this release is drawn',[f'{t}.{k}' for t in have for k in have[t] if t not in O or k not in {f['name'] for f in O[t]['fields'] if f['public']}])
         part={s.split('\n',1)[0]:s for s in text('docs/data-dictionary.md').split('\n### ')[1:]}

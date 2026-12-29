@@ -365,7 +365,8 @@ def compute(batches,today,known_ledger,public,av):
         if h.get('object') and h['object']==h['subject'] and h['predicate']!='possibly_same': av.append(['tie_with_oneself_after_joining',h['id'],h['subject']])
         h['money']=[dict(m,**{k:R(m[k]) for k in('counterpart','collected_by') if m.get(k)}) for m in h.get('money') or []]; h['measures']=[dict(m,**{k:R(m[k]) for k in('out_of_id',) if m.get(k)}) for m in h.get('measures') or []]
     # --- places
-    pl=read_json(BASE+'data/places.json') if os.path.exists(BASE+'data/places.json') else {'places':[],'wordings':{}}; LG={x['id']:x for x in pl['places']}; LIT={norm(k):v if isinstance(v,dict) else {'id':v} for k,v in pl['wordings'].items()}
+    pl=read_json(BASE+'data/places.json') if os.path.exists(BASE+'data/places.json') else {'places':[],'wordings':{}}; EN_=read_json(BASE+'schema/place-names-en.json'); other_=lambda a,b:b if b!=a else None; pl['places']=[dict(x,name_en=other_(x['name'],x.get('name_en') or EN_['places'].get(x['id'])),**{k+'_en':other_(x.get(k),EN_['areas'].get(x.get(k))) for k in('province','region','country')}) for x in pl['places']]   # the English names of today: only where they differ
+    LG={x['id']:x for x in pl['places']}; LIT={norm(k):v if isinstance(v,dict) else {'id':v} for k,v in pl['wordings'].items()}
     for k,v in LIT.items():
         if v.get('id') and v['id'] not in LG: stop(f'places.json: "{k}" goes to {v["id"]}, which does not exist')
     UNSURE={norm(k) for k in pl.get('not_located') or {}}

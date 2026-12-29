@@ -2,6 +2,7 @@
 import hashlib,json,re,unicodedata,calendar,os,datetime
 BASE=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; ROOT=(os.environ.get('PROJECT_ROOT') or os.path.dirname(BASE[:-1])).rstrip('/')+'/'   # the reports live beside the database folder
 def hid(pref,*partes): return pref+'-'+hashlib.sha256('/'.join(str(p) for p in partes).encode()).hexdigest()[:12]
+JOINED_PLACES={'L-salvatierra-alava':'L-agurain-alava','L-el-puente-del-arzobispo-toledo':'L-puente-del-arzobispo-toledo','L-la-rochelle-francia':'L-la-rochela-francia'}   # two records of one place: the identifier that is no longer used, and the one that is
 def norm(s):
     s=unicodedata.normalize('NFD',str(s or ''));s=''.join(c for c in s if unicodedata.category(c)!='Mn').lower()
     return re.sub(r'\s+',' ',re.sub(r'[^a-z0-9]+',' ',s)).strip()
