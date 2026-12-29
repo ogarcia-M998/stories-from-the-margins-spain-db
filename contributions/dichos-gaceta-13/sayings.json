@@ -1,0 +1,4782 @@
+{
+ "schema": 1,
+ "batch": "dichos-gaceta-13",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "dichos-gaceta-13/report.md"
+ ],
+ "notes": "Every document of the list, in a random order (seed 20261228), taken apart whole.",
+ "texts": [
+  {
+   "key": "dichos-gaceta-13-346",
+   "passages": [
+    "T-4a2c2f4d5a92",
+    "T-5343bf36f1bd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two judges, of Campillos and of Murcia, call three gitanos to make statements in cases against others. Each is named with the word gitano.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "ha mandado se cite a los gitanos llamados Juan Carrillo Reyes y Diego Vargas Granado",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge of Campillos, 8 February 1926, and the judge of San Juan, Murcia"
+      },
+      {
+       "role": "addressee",
+       "who": "the three gitanos",
+       "group": "COM.GITANO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Juan Carrillo Reyes and Diego Vargas Granado",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "gitanos",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s2",
+     "subject": "the home of Juan Carrillo and Diego Vargas",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "not known",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "Juan Moreno Fernández, “Cachage”",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "gitano",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s4",
+     "subject": "Juan Carrillo and Diego Vargas",
+     "relation": "make before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "when": "within ten days"
+     }
+    },
+    {
+     "key": "s5",
+     "subject": "Juan Moreno Fernández",
+     "relation": "makes before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "COM.GITANO",
+     "pieces": {
+      "when": "within ten days"
+     }
+    },
+    {
+     "key": "s6",
+     "subject": "Juan Carrillo and Diego Vargas",
+     "relation": "suffer",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the harm that the law sets",
+     "subject_group": "COM.GITANO"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s4",
+     "to": "s6",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los gitanos llamados Juan Carrillo Reyes y Diego Vargas Granado"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cuyo domicilio se ignora"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de veintiún años de edad, gitano"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "comparezcan ante este Juzgado a prestar declaración"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "al objeto de prestar declaración en el sumario instruído"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "conditional",
+     "words": "les parará el perjuicio que hubiere lugar"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "de no comparecer"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "de no comparecer"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-350a",
+   "passages": [
+    "T-02fec26f48e8",
+    "T-538bb026c0a5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Food for the \"dark workers and krumanes\" of the public works of Fernando Póo, put out to tender. A ration is rice, salt meat and rum. Only those who ask may have oil in place of the rum.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Pliego de condiciones",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the government of Fernando Póo, February 1901"
+      },
+      {
+       "role": "addressee",
+       "who": "the bidders",
+       "group": "ORI.NEGRO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "dark workers and krumanes",
+     "relation": "work under contract for",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the public works of the colony",
+     "subject_group": "ORI.NEGRO",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "trabajadores"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "each worker",
+     "relation": "is given 700 grams of rice, 300 of salt meat and",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "92 millilitres of rum",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s3",
+     "subject": "workers who do not ask",
+     "relation": "are given other food in place of",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the set ration",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s4",
+     "subject": "the daily rations",
+     "relation": "are about",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "a hundred",
+     "object_group": "ORI.NEGRO",
+     "amount": "100"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los trabajadores morenos, operarios y krumanes contratados por el Negociado de Obras públicas"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Cada ración se compondrá de 700 gramos de arroz rangoón, más 300 de carne salada y 92 mililitros de ron común"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "esta sustitución no podrá ser hecha más que á los trabajadores que lo solicitaren"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Como término medio se señalan cien raciones diarias"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-350b",
+   "passages": [
+    "T-0bcf929c265f",
+    "T-ce2a8118c60d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "María González, \"the Big One\", and her daughter Carmen, travelling quincalleros with no fixed home, are called over a robbery in the village of Henche.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "acordando se cite en forma legal",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge of Cifuentes, 23 January 1901"
+      },
+      {
+       "role": "addressee",
+       "who": "María González and her daughter Carmen, and Alberto Lara",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "María González and her daughter Carmen",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quincalleros ambulantes",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "María González",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "the Big One",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "Sergia Ramos Sanz, “Ramona”, and others",
+     "relation": "are on trial for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "robbery",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "robo"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "those called",
+     "relation": "make before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quincalleros ambulantes y sin domicilio fijo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "María González, alias la Grande"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "contra Sergia Ramos Sanz, alias Ramona, y otros sujetos, por robo de dinero"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "comparezcan ante este Juzgado á prestar declaración"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-357",
+   "passages": [
+    "T-75e9a099918f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The freeing of the slave Manuel Kessel, 1821. His owner, Colonel Keene, was said to have quarrelled with him. The Gazette denies it: he was always well treated and had teachers, for he longed to learn. He was freed for half of what the colonel had paid.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Para mayor aclaracion del asunto relativo á la libertad del esclavo Manuel Kessel",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette, 30 April 1821"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers",
+       "group": "LEG.ENSLAVED"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "mandó á este buscar colocacion fuera de su casa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Colonel Ricardo Rainal Keene, his owner"
+      },
+      {
+       "role": "addressee",
+       "who": "Manuel Kessel",
+       "group": "LEG.ENSLAVED"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Manuel Kessel",
+     "relation": "was helped to be free by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the king, the queen and others",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "subject": "Manuel Kessel",
+     "relation": "looks for work outside",
+     "kind": "acts",
+     "holds": "once",
+     "object": "his owner's house",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "Kessel and his owner",
+     "relation": "had",
+     "kind": "acts",
+     "holds": "once",
+     "object": "quarrelled",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s4",
+     "subject": "Manuel Kessel",
+     "relation": "was always",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "well treated",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s5",
+     "subject": "Manuel Kessel",
+     "relation": "longed to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "learn",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "inclinacion á instruirse"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "Manuel Kessel",
+     "relation": "was taught by paid teachers to",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "read, write and count",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s6"
+    },
+    {
+     "key": "s8",
+     "subject": "the freedom of Manuel Kessel",
+     "relation": "cost",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "5,000 reales",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s9",
+     "subject": "Colonel Keene",
+     "relation": "gave up in Kessel's favour",
+     "kind": "acts",
+     "holds": "once",
+     "object": "half of the price",
+     "object_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "renunciada voluntariamente"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "á cuyo favor se dignaron empeñarse SS. MM. y AA."
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "buscar colocacion fuera de su casa"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "mas no porque hubiese ocurrido desavenencia entre los dos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "el esclavo fue siempre bien tratado"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por conocer que era extremada su inclinacion á instruirse"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "pagándole ademas maestros para enseñarle á leer, escribir y contar"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por conocer que era extremada su inclinacion á instruirse"
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "valor de la libertad de dicho esclavo"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "la otra mitad fue renunciada voluntariamente por este en favor de Kessel"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-361",
+   "passages": [
+    "T-08350dc24722",
+    "T-41895bc0cd83",
+    "T-4e3ac9cd955a",
+    "T-c021a54d8973",
+    "T-f2be8df28abd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The poorhouse of San Fernando in Seville, 1847. Those who enter are shaved, washed and put to work. The newspaper says that 140 men once in misery are now at peace. It says that some beggars with \"a mean and disloyal soul\" spread rumours against the house.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Daremos tambien el estado de las mugeres",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a newspaper of Seville, in the Gazette of 6 January 1847"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers",
+       "group": "POV.POOR"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "A la entrada del individuo lo conducirá un portero",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the rules of the house"
+      },
+      {
+       "role": "addressee",
+       "who": "the staff",
+       "group": "POV.POOR"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "many young women",
+     "relation": "were on the edge of",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "selling sex",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "at_risk",
+       "word": "al borde"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the young women",
+     "relation": "had little schooling and no",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "means",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "falta de recursos"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s4",
+     "subject": "society",
+     "relation": "had met",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "such urgent needs",
+     "object_group": "POV.POOR"
+    },
+    {
+     "key": "s5",
+     "subject": "140 men",
+     "relation": "came from misery to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "peace, with nothing lacking",
+     "subject_group": "POV.POOR",
+     "amount": "140",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "miseria"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "some people dressed as beggars",
+     "relation": "spread",
+     "kind": "acts",
+     "holds": "once",
+     "object": "rumours",
+     "subject_group": "MOV.BEGGAR",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "mezquina"
+      },
+      {
+       "idea": "beggar",
+       "word": "mendigo"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "whoever enters",
+     "relation": "is shaved, washed and given",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "clothes",
+     "subject_group": "POV.POOR"
+    },
+    {
+     "key": "s8",
+     "subject": "the inmates",
+     "relation": "work until noon in",
+     "kind": "acts",
+     "holds": "often",
+     "object": "the workshops",
+     "subject_group": "POV.POOR"
+    },
+    {
+     "key": "s9",
+     "subject": "the inmates",
+     "relation": "waste time in",
+     "kind": "acts",
+     "holds": "often",
+     "object": "any amusement",
+     "subject_group": "POV.POOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "las ponia al borde de la prostitucion"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la escasa educacion y falta de recursos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la escasa educacion y falta de recursos las ponia"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "con mengua de la sociedad que no habia atendido á tan urgentes necesidades"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "140 hombres que antes estaban entregados á la mas deplorable miseria, hoy se encuentran tranquilos"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "bajo el hábito del mendigo, envuelven un alma mezquina y desleal, han propalado ciertas voces"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "quien inmediatamente lo mandará pelar, afeitar y asear"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "permanecerá hasta las doce"
+    },
+    {
+     "key": "c9",
+     "saying": "y2",
+     "statement": "s9",
+     "stance": "forbids",
+     "words": "no permitiendo el encargado de él que los operarios inviertan tiempo en ninguna clase de distraccion"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-362",
+   "passages": [
+    "T-198b3374b1b8",
+    "T-3a759267aa44",
+    "T-9892bc5cc662"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Felipe Ojeda López, quinquillero, is tried for wounding. One transcription gives him 46 years and another 16.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "de esta residencia, soltero",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a court, January 1874"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Felipe Ojeda López",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "Felipe Ojeda López",
+     "relation": "is on trial for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "wounding",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de 46 años de edad, quinquillero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quinquillero, sobre lesiones"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-363",
+   "passages": [
+    "T-03c0fc170285",
+    "T-05d58e349525",
+    "T-5b8f4b30485f",
+    "T-5d8491292e2b",
+    "T-5ddd0abc7918",
+    "T-967f5a926908"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The visit to the town gaol of Madrid, December 1820. Groups are held for plotting against the Constitution. A Portuguese is held for \"suspicious conduct\" and another man's passport, and a woman for bringing knives and powder to the prisoners. Six lines stand for the list.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Audiencia de Madrid. Continúa la visita general de cárceles de la de Villa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the high court of Madrid, December 1820"
+      },
+      {
+       "role": "addressee",
+       "who": "the government and the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Felipe Reiriz Dominguez and three others",
+     "relation": "are in prison for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "robbery at an inn",
+     "subject_group": "LEG.PRISONER",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "robo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Magin Mora, Felipa Aguirre and four others",
+     "relation": "are in prison for trying to conspire against",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the present system",
+     "subject_group": "LEG.PRISONER",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "conspirar"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Juan Ferreira",
+     "relation": "is in prison for suspicious conduct and",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "another man's passport",
+     "subject_group": "LEG.PRISONER",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "sospechoso"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "Victoriano Juarez, Victoria del Pozo and three others",
+     "relation": "are in prison for plotting to pull down",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the stone of the Constitution",
+     "subject_group": "LEG.PRISONER",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "conspiracion"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Francisca Romo",
+     "relation": "is in prison for taking to the prisoners",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "knives and powder",
+     "subject_group": "LEG.PRISONER"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por robo hecho á D. Simon Plaza en la fonda de Malta"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por intentar formar una partida de caballería para conspirar contra el actual sistema"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por sospechoso en su conducta, y caminar con pasaporte expedido á Josef Monforte"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por intentar formar una conspiracion para derribar la lápida de la Constitucion"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "por haber introducido navajas y pólvora á los presos con comunicacion"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-365",
+   "passages": [
+    "T-40c324354075"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A judge seeks a man whom nobody knows: a pedlar, perfume seller or quinquillero who in 1873 swapped a horse stolen a few nights before.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "words": "os exhorto y requiero, y de la mía os suplico",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rafael García Crespo, judge of Mota del Marqués, 9 December 1874"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "an unknown man",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "pedlar, perfume seller or quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "the unknown man",
+     "relation": "stole",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a horse and a mule",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "robado"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the unknown man",
+     "relation": "swapped the stolen horse with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Santos Rueda Lorenzo",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "the unknown man",
+     "relation": "is seized and taken to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the court",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Un buhonero, perfumista ó quinquillero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "había robado con un macho del pertenecido del Bartolomé Santa María y Tomasa Domínguez"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cambió á Santos Rueda Lorenzo, alias Moño"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "la prisión y conducción á este Juzgado del desconocido quinquillero"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-366",
+   "passages": [
+    "T-103d0710186f",
+    "T-1e48d7c4bf28"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two widows look for a child to nurse. Ana Cabello, 24, has a girl of one year herself.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "words": "solicita una cria para su casa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ana Montejo and Ana Cabello, through the Gazette of 7 July 1808"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Ana Montejo",
+     "relation": "is given for her own house",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a child to nurse"
+    },
+    {
+     "key": "s2",
+     "subject": "Ana Montejo",
+     "relation": "has people who",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "vouch for her",
+     "ideas": [
+      {
+       "idea": "trustworthy",
+       "word": "abonen"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "Ana Cabello",
+     "relation": "is given in the parents' house",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a child to nurse"
+    },
+    {
+     "key": "s4",
+     "subject": "Ana Cabello",
+     "relation": "has a daughter of",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "one year"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "solicita una cria para su casa: tiene leche de 2 meses"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "personas que la abonen"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "solicita una cria para la casa de los padres, en Madrid ó fuera de él"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tiene una niña de un año, y es primeriza"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-368",
+   "passages": [
+    "T-d132a7e8f72c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A military prosecutor calls five men for Carlist rebellion. Four have names. The fifth is known only as \"the Quinquillero\", who joined a band in Malagón.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se les cita, en uso de las facultades que concede la Ordenanza",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Andrés Irigoen y Forní, military prosecutor, Ciudad Real, 25 August 1874"
+      },
+      {
+       "role": "addressee",
+       "who": "the five men",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "one of the accused",
+     "relation": "is known as",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "the Quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "the five men",
+     "relation": "are on trial for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "Carlist rebellion",
+     "subject_group": "OCC.QUINCALLERO",
+     "amount": "5",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "rebelión"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the Quinquillero",
+     "relation": "joined",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the band of Mergeliza",
+     "subject_group": "OCC.QUINCALLERO",
+     "ideas": [
+      {
+       "idea": "rebel",
+       "word": "partida"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the five men",
+     "relation": "come to the gaol to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "clear themselves",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "subject": "the five men",
+     "relation": "are tried as",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "rebels to the court",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "al conocido por el Quinquillero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por el delito de rebelión carlista"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "haberse incorporado en Malaguin á la partida de Mergeliza"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "comparezcan en las cárceles de esta ciudad á prestar su indagatoria y dar sus descargos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "serán juzgados en rebeldía"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "de no verificarlo"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "de no verificarlo"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-373",
+   "passages": [
+    "T-9d9482ce0ec3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The judge of Calatayud calls the travelling quinquillero Babil Álvarez for entering a house by force, and promises to hear him if he comes.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "llamo por primer edicto y pregón á Babil Alvarez",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Reverter, judge of Calatayud, 28 October 1871"
+      },
+      {
+       "role": "addressee",
+       "who": "Babil Álvarez",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "promises",
+     "words": "si se present ise sé ie oirá y guardárá justicia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pablo Reverter, judge of Calatayud"
+      },
+      {
+       "role": "addressee",
+       "who": "Babil Álvarez",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Babil Álvarez",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquillero ambulante",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "Babil Álvarez",
+     "relation": "is on trial for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "entering a house by force",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "Babil Álvarez",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the charges",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "Babil Álvarez",
+     "relation": "appears before",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the court",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "subject": "Babil Álvarez",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a hearing and justice",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s4",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Babil Alvarez, quinquillero ambulante"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sobre allanamiento dé morada"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "responder de los cargos que le resultan"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "si se present ise"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "sé ie oirá y guardárá justicia"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "si se present ise sé ie oirá"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-374",
+   "passages": [
+    "T-aa7e27df7399"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Abraham, a Hebrew of 47 from Jerusalem, taken in at the poorhouse of Madrid and taught there by its priests, is baptised with the names José María Rafael.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "fué bautizado por el señor Cura párroco de San José",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette, 1 September 1865"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Abraham",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "hebreo",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s2",
+     "subject": "Abraham",
+     "relation": "was taken in by",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "the poorhouse",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s3",
+     "subject": "Abraham",
+     "relation": "was taught the faith by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the priests of the house",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s4",
+     "subject": "Abraham",
+     "relation": "was baptised and is",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "a new Christian",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "cristiano"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Abraham",
+     "relation": "took the names",
+     "kind": "becomes",
+     "holds": "lasting",
+     "object": "José María Rafael",
+     "subject_group": "REL.JEW"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un hebreo de cuarenta y siete años de edad, natural de Jerusalen"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "acogido en el Hospicio"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "donde ha sido catequizado por los sacerdotes del establecimiento"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "recibió el nuevo cristiano la Sagrada Comunion"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Llamábase anteriormente Abraham, y ahora ha recibido los nombres de José María Rafaél"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-377",
+   "passages": [
+    "T-6e92339f7aad"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The Republic ends the monthly tax on brothels in 1932. It paid for the fight against venereal disease, and that was \"a stain on the dignity of a State\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Quedan suprimidos todos los ingresos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the government of the Republic, April 1932"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody",
+       "group": "OCC.SEX_SELLER"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the women who ran brothels",
+     "relation": "paid every month",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a fee",
+     "subject_group": "GEN.PROCURESS"
+    },
+    {
+     "key": "s2",
+     "subject": "such a tax",
+     "relation": "is for a State",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "a stain",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "baldón"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the brothels",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "taxed",
+     "subject_group": "GEN.PROCURESS"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la exacción de una cuota mensual a las dueñas de las casas de prostitución"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "constituía un baldón para la dignidad de un Estado"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "los ingresos que en forma de impuesto a las casas de prostitución"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "constituía un baldón para la dignidad de un Estado"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-379",
+   "passages": [
+    "T-261a2619e1a7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A text in the Gazette of 1844 says that foundlings are born ill because of their parents. There are \"powerful reasons to think\" that they come from debauchery.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "es de ordinario el amargo patrimonio",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette, 12 September 1844"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers",
+       "group": "LEG.FOUNDLING"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the foundlings",
+     "relation": "get from corrupt parents",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "venereal disease",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "afeccion"
+      },
+      {
+       "idea": "tainted",
+       "word": "impura"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the foundlings",
+     "relation": "are the fruit of",
+     "kind": "tied",
+     "holds": "not_said",
+     "object": "debauchery and prostitution",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "desgraciados"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the foundlings",
+     "relation": "bear in their bodies the mark of",
+     "kind": "like",
+     "holds": "often",
+     "object": "an impure origin",
+     "subject_group": "LEG.FOUNDLING"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "unos padres corrompidos legan al triste fruto de sus amores"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "estos desgraciados sean el fruto del libertinaje y la prostitucion"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ofrecen en su organismo el sello de su impura procedencia"
+    }
+   ],
+   "markers": [
+    {
+     "words": "razones para pensar",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-381",
+   "passages": [
+    "T-a0c9281ef3b9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The quincallero José Redondo of Ronda is the one robbed: somebody stole a pack saddle from him. The judge asks whether he wants to take part in the case.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se cita á José Redondo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge of Campillos, 4 January 1888"
+      },
+      {
+       "role": "addressee",
+       "who": "José Redondo",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "José Redondo",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quincallero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "José Redondo",
+     "relation": "was robbed of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a pack saddle",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "José Redondo",
+     "relation": "makes before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "José Redondo",
+     "relation": "wants to take part in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the case",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "subject": "José Redondo",
+     "relation": "gives up",
+     "kind": "acts",
+     "holds": "once",
+     "object": "his right to be paid",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "José Redondo, de oficio quincallero, vecino de Ronda"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sobre hurto de una albarda, propiedad de Redondo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "á fin de recibirle declaración"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "leaves_open",
+     "words": "por si quiere mostrarse parte en ella"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "leaves_open",
+     "words": "si renuncia ó no á la indemnización que pueda corresponderle"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-383",
+   "passages": [
+    "T-686a8c3b1b27"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Primo de Rivera's government, 1924. The board of Las Hurdes has done little for so great a task. It is given the public lands and waters of the five towns, and stations are to draw people to better land.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Pasarán a formar parte del patrimonio del Real Patronato de Las Hurdes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the military government, March 1924"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the work of the board",
+     "relation": "has matched",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "its efforts"
+    },
+    {
+     "key": "s2",
+     "subject": "the people of Las Hurdes",
+     "relation": "live where there is hardly",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "anything to live on",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "apenas tienen medios"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the three stations",
+     "relation": "draw the people to",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "better land"
+    },
+    {
+     "key": "s4",
+     "subject": "the public lands and waters of five towns",
+     "relation": "are given to",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the royal board"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "los resultados de su labor no han correspondido hasta ahora a los esfuerzos realizados"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aquellos españoles que hoy viven donde apenas tienen medios de subsistencia"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "como puntos de atracción hacia lugares más habitables"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Los terrenos de dominio público enclavados en aquella comarca"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-384",
+   "passages": [
+    "T-528515ab81c2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Schools for the hamlets of Las Hurdes, 1927. In that \"most wretched district\" the school dinner \"is the life of the school\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se entregará al Real Patronato de Las Hurdes el 75 por 100",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the king and the ministry of education, May 1927"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Las Hurdes",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "most wretched",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "misérrima"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the school dinner",
+     "relation": "is the life of",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the school"
+    },
+    {
+     "key": "s3",
+     "subject": "the board",
+     "relation": "is paid most of the cost of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the schools in 21 hamlets"
+    },
+    {
+     "key": "s4",
+     "subject": "the teacher's home",
+     "relation": "is cut off from",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "the school"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en aquella misérrima comarca"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el comedor escolar es vida de la Escuela"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "el 75 por 100 del importe total de las obras de adaptación de ocho locales para Escuelas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "siempre con entrada independiente e incomunicación absoluta"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-387",
+   "passages": [
+    "T-067dcf40983d",
+    "T-2abf5f3f2257",
+    "T-3ef4b5c914d9",
+    "T-a74bcc7a116c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Three tinsmiths of Ledesma are sought in Salamanca over a wounding: Antonio de la Iglesia, his son of twelve, and a brother-in-law whose name nobody knows.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se llama á un sujeto euyo nombre y circunstancias se ignoran",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Eugenio Carrera Bermúdez, judge of Salamanca, 12 October 1907"
+      },
+      {
+       "role": "addressee",
+       "who": "the brother-in-law of Antonio de la Iglesia",
+       "group": "OCC.TINSMITH"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antonio de la Iglesia",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "tinsmith",
+     "subject_group": "OCC.TINSMITH"
+    },
+    {
+     "key": "s2",
+     "subject": "Marceliano Fraile Rodríguez, aged twelve",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "tinsmith",
+     "subject_group": "OCC.TINSMITH"
+    },
+    {
+     "key": "s3",
+     "subject": "the man called",
+     "relation": "is brother-in-law of",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "Antonio de la Iglesia",
+     "subject_group": "OCC.TINSMITH"
+    },
+    {
+     "key": "s4",
+     "subject": "Antonio de la Iglesia and Marceliano Fraile",
+     "relation": "are looked for and",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "seized",
+     "subject_group": "OCC.TINSMITH"
+    },
+    {
+     "key": "s5",
+     "subject": "the brother-in-law",
+     "relation": "makes before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "OCC.TINSMITH"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de profesión hojalatero, vecino de Ledesma"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de doce años, soltero, hojalatero, hijo del anterior"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cuñado de un tal Antonio de la Iglesia, hojalatero"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Sujetos cuya busca y captura se interesa"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "á fin de que preste declaración en causa"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-388",
+   "passages": [
+    "T-bd3d235bde81"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "1814. A young Jewish soldier from Pisa, Merdakairs Monte Catini, is to be baptised. He had been forced to serve Napoleon, then went over to the Spanish side \"struck by the justice of our cause\". The Gazette says that there were two divisions of 14,000 Jews in that army.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Mañana será bautizado en la iglesia parroquial de S. Estéban",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette of the Regency, 1 January 1814"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "orders",
+     "words": "determinó admitirlo en el gremio de nuestra santa madre Iglesia",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the governor of the archbishopric"
+      },
+      {
+       "role": "addressee",
+       "who": "Merdakairs Monte Catini",
+       "group": "REL.JEW"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Merdakairs Monte Catini",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "israelita",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s2",
+     "subject": "Merdakairs",
+     "relation": "was forced by the draft to follow",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Bonaparte",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s3",
+     "subject": "the French army in Spain",
+     "relation": "had two divisions of",
+     "kind": "like",
+     "holds": "once",
+     "object": "14,000 Jews",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s4",
+     "subject": "Merdakairs",
+     "relation": "went over to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the Spanish bands",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "loyal",
+       "word": "penetrado de la justicia"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "Merdakairs, after an illness",
+     "relation": "chose to become",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Catholic",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s6",
+     "subject": "Merdakairs",
+     "relation": "is let into",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "the Church",
+     "subject_group": "REL.JEW"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el jóven israelita Merdakairs Monte Catini"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fue obligado por la conscripcion á seguir las sangrientas banderas de Bonaparte"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "en cuyo exército habia dos divisiones de 14[mil] hebreos"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "penetrado de la justicia de nuestra causa, pasarse á la partida patriótica"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "determinó convertirse á la santa religion católica apostólica romana"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "admitirlo en el gremio de nuestra santa madre Iglesia"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-389",
+   "passages": [
+    "T-144c8a7f99be"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A quinquillero known as Morito, who lives across the bridge of Salamanca.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "vecino del arrabal de Puente de Salamanca",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a court, April 1894"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the man",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquillero",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "the man",
+     "relation": "is known as",
+     "kind": "called",
+     "holds": "not_said",
+     "object": "Morito",
+     "subject_group": "OCC.QUINCALLERO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quinquillero conocido por Morito"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "conocido por Morito"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-391",
+   "passages": [
+    "T-a9f134f2a0a7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Antonia Altiverez, seventeen, has gone from Olmos de Pisuerga with a couple and their two children. They \"are believed\" to have escaped from prison.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "ha desaparecido del pueblo de Olmos de Pisuerga la jóven Antonia Altiverez",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the official bulletin of Palencia, 2 May 1881"
+      },
+      {
+       "role": "addressee",
+       "who": "the authorities"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "Segun manifiesta el Alcalde de Dehesa de Romanos",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the mayor of Dehesa de Romanos"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Antonia Altiverez, aged seventeen",
+     "relation": "was taken away by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "a man and a woman"
+    },
+    {
+     "key": "s2",
+     "subject": "the couple",
+     "relation": "escaped from",
+     "kind": "acts",
+     "holds": "once",
+     "object": "prison",
+     "subject_group": "LEG.PRISONER",
+     "ideas": [
+      {
+       "idea": "fugitive",
+       "word": "fugados"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the couple",
+     "relation": "go with two children",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "José and Angela Besorta"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "llevándosela consigo un hombre y una mujer"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cuyos sugetos se cree sean fugados de Cárceles"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con dos niños más, llamados José Besorta y Angela Besorta"
+    }
+   ],
+   "markers": [
+    {
+     "words": "se cree",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c2",
+       "sure": "stated"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-393",
+   "passages": [
+    "T-149b28af669d",
+    "T-e259e225439f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "1930. No more land is to be granted in Spanish Guinea until there are enough labourers. Nobody says who the labourers are or why they do not come.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se ha servido disponer que",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Alfonso XIII, through Dámaso Berenguer, 3 May 1930"
+      },
+      {
+       "role": "addressee",
+       "who": "the director general of Morocco and the colonies"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the estates of Guinea",
+     "relation": "lack",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "labourers",
+     "subject_group": "OCC.DAY_LABOURER"
+    },
+    {
+     "key": "s2",
+     "subject": "new land in Guinea",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "granted"
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "impiden el que ninguna finca disponga del cupo de braceros que necesita para su explotación"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "no se otorguen nuevas concesiones del terreno"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se hace preciso no aumentar la magnitud de estas dificultades"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-395",
+   "passages": [
+    "T-16c8585b9076"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Domingo Jiménez, his wife Carmen Romero and Josefa \"la Cana\", travelling quinquilleros, are called as witnesses. They were buying in Seville on 4 October.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se cita y llama á Domingo Jiménez, su esposa Carmen Romero, y Josefa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ricardo Salustiano Portal y Cantón, judge of Mérida, 10 December 1891"
+      },
+      {
+       "role": "addressee",
+       "who": "the three quinquilleros",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Domingo Jiménez, Carmen Romero and Josefa la Cana",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "object": "quinquilleros ambulantes",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "the three",
+     "relation": "were buying in",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Seville",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s3",
+     "subject": "Matilde Solís Sánchez",
+     "relation": "is on trial for",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "object": "theft",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "hurto"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the three",
+     "relation": "make before the court",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a statement",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "subject": "the three",
+     "relation": "suffer",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "object": "the harm that the law sets",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s6",
+     "kind": "link",
+     "relation": "condition_for",
+     "from": "s4",
+     "to": "s5",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cuñada de aquélla, quinquilleros ambulantes"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "los cuales se hallaron comprando en Sevilla el 4 de Octubre último"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por hurto contra Matilde Solís Sánchez"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "comparezcan en este Juzgado á prestar declaración"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "les parará el perjulcio á que haya lugar"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "de no verificarlo"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "de no verificarlo"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-399",
+   "passages": [
+    "T-a885ea3810f1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A ship takes Spanish missionaries and four young people \"of colour\" from Fernando Póo to Tenerife \"to be educated\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Han llegado á Plymouth noticias de las costas de Africa",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette, 19 December 1856"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "four young people of colour",
+     "relation": "were taken to Tenerife to be",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "educated",
+     "subject_group": "ORI.NEGRO",
+     "amount": "4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cuatro jóvenes de color para ser educados"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-404",
+   "passages": [
+    "T-1df9a1afc05f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "1886. Many Spaniards were deported from Cuba by order of the governor, with no trial. The minister asks the queen to let them all go home, for \"justice demands it\", and to pay the journey of the poor.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "podrán regresar libremente á dicha isla",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Queen María Cristina, January 1886"
+      },
+      {
+       "role": "addressee",
+       "who": "the deported of Cuba",
+       "group": "LEG.BANISHED"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "Señora: A L. R. P. de V. M., Germán Gamazo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the minister Germán Gamazo, 2 January 1886"
+      },
+      {
+       "role": "addressee",
+       "who": "Queen María Cristina",
+       "group": "LEG.BANISHED"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the deported of Cuba",
+     "relation": "were sent away by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "an order of government",
+     "subject_group": "LEG.BANISHED"
+    },
+    {
+     "key": "s2",
+     "subject": "the deported",
+     "relation": "had before it",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the steps that guard every right",
+     "subject_group": "LEG.BANISHED"
+    },
+    {
+     "key": "s3",
+     "subject": "the deported",
+     "relation": "are given back",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "all their rights",
+     "subject_group": "LEG.BANISHED"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3",
+     "from_denied": true
+    },
+    {
+     "key": "s5",
+     "subject": "many of the deported",
+     "relation": "live in",
+     "kind": "like",
+     "holds": "for_now",
+     "object": "want",
+     "subject_group": "LEG.BANISHED",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "precaria"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the deported with no other sentence",
+     "relation": "go back freely to",
+     "kind": "acts",
+     "holds": "once",
+     "object": "Cuba",
+     "subject_group": "LEG.BANISHED",
+     "norm": "may",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libremente"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "those who ask for the fare",
+     "relation": "prove",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their poverty",
+     "subject_group": "LEG.BANISHED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "que desde la isla de Cuba fueron gubernativamente deportados á la Península"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "á que no han precedido aquellos trámites que sirven de garantía á todos los derechos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "la justicia reclama que se reintegre en la plenitud de sus derechos constitucionales"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "á que no han precedido aquellos trámites"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la precaria situación en que se encuentran muchos de los deportados"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "podrán regresar libremente á dicha isla obteniendo del Ministro de Ultramar la correspondiente autorización"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "los documentos ó informaciones que acrediten su estado de pobreza"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-405",
+   "passages": [
+    "T-cfa11b989121"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The slave Rufino had lived for years in Spain and was then sold to Havana. The queen rules that whoever has been in Spain is free. Nobody can give that freedom up, not even by going back to a land of slavery.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "se ha servido resolver",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Queen Isabel, through O'Donnell, 2 August 1861"
+      },
+      {
+       "role": "addressee",
+       "who": "the captain general of Puerto Rico",
+       "group": "LEG.ENSLAVED"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "se solicitaba una declaracion explícita",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the captain general of Puerto Rico, 27 October 1858"
+      },
+      {
+       "role": "addressee",
+       "who": "the queen"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Rufino",
+     "relation": "was sold to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Havana",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "enslaved",
+       "word": "esclavo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "Rufino",
+     "relation": "had lived for years in",
+     "kind": "tied",
+     "holds": "for_now",
+     "object": "Spain",
+     "subject_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s3",
+     "subject": "slaves brought to Spain",
+     "relation": "become by staying there",
+     "kind": "becomes",
+     "holds": "lasting",
+     "object": "free",
+     "subject_group": "LEG.ENSLAVED",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libertad"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "slaves brought to Spain",
+     "relation": "give up",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "their right to be free",
+     "subject_group": "LEG.ENSLAVED",
+     "norm": "none"
+    },
+    {
+     "key": "s5",
+     "subject": "such people, back in a land of slavery",
+     "relation": "go on being",
+     "kind": "classed",
+     "holds": "lasting",
+     "object": "free",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s6",
+     "subject": "the ruling",
+     "relation": "is printed in the newspapers of",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Puerto Rico and Cuba",
+     "object_group": "LEG.ENSLAVED"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s6",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "haberse vendido para la Habana al esclavo Rufino"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que residió varios años en la Península"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "adquiriéndolo por efecto de su permanencia en la metrópoli"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "no es por su naturaleza renunciable"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "conservan su cualidad de hombres libres, aun cuando vuelvan á país donde la esclavitud se halle autorizada"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "se publique esta resolucion en los periódicos oficiales de esa isla y la de Cuba"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "aun cuando vuelvan á país donde la esclavitud se halle autorizada por las leyes"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-411",
+   "passages": [
+    "T-017d1eab93f0",
+    "T-39a0e0cf6448",
+    "T-58b73b48a1ee",
+    "T-614daed9b3c1",
+    "T-62ffdc788b0c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Another list of owners of Puerto Rico thanked by the king for freeing slaves. Six slaves of Margarita Alers have no name.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "ha dispuesto que se den las gracias en su Real nombre",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "King Amadeo, October 1872"
+      },
+      {
+       "role": "addressee",
+       "who": "the owners"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "ha participado á este Ministerio que",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the governor of Puerto Rico"
+      },
+      {
+       "role": "addressee",
+       "who": "the ministry"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the owners on the list",
+     "relation": "freed",
+     "kind": "acts",
+     "holds": "once",
+     "object": "their slaves",
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s2",
+     "subject": "Catalina, slave of Ambrosio Angleró",
+     "relation": "was",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "freed",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "subject": "José Dolores, slave of Miguel Rodríguez",
+     "relation": "was",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "freed",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s4",
+     "subject": "six slaves of Margarita Alers, with no name",
+     "relation": "were",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "freed",
+     "subject_group": "LEG.FREED",
+     "amount": "6"
+    },
+    {
+     "key": "s5",
+     "subject": "Angel and Ramón, slaves of Juan B. Isern",
+     "relation": "were",
+     "kind": "becomes",
+     "holds": "once",
+     "object": "freed",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s6",
+     "subject": "the owners",
+     "relation": "are thanked by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the king",
+     "object_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "gracias"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "han manumitido á los siervos que la misma indica"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "D. Ambrosio Angleró, vecino de San German, á su esclava Catalina"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "D. Miguel Rodriguez, vecino de Sabana la Grande, á su esclavo José Dolores"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "á seis esclavos de su propiedad"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "á sus esclavos Angel y Ramon"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "se den las gracias en su Real nombre á los expresados señores"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-412",
+   "passages": [
+    "T-8513cd99bb5a",
+    "T-f554975ecbf5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Can a mayor be tried for holding two quincalleros in his village? The mayor of Menasalbas found their sale of mules too cheap. He had them brought back, took their 2,000 reales and told them not to leave. A judge calls that arbitrary arrest. The governor, the council and the queen say that it was only prudence.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "habiéndose dignado la Reina (Q. D. G.) resolver de conformidad",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Queen Isabel, through the minister Vaamonde, 8 July 1863"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor of Toledo",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "ha consultado lo Slguiente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Council of State"
+      },
+      {
+       "role": "addressee",
+       "who": "the queen"
+      }
+     ]
+    },
+    {
+     "key": "y3",
+     "inside": "y2",
+     "force": "tells",
+     "words": "le infundió apechas",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Román Sánchez y Aceituno, mayor of Menasalbas"
+      },
+      {
+       "role": "addressee",
+       "who": "the mayors nearby and the governor",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    },
+    {
+     "key": "y4",
+     "inside": "y2",
+     "force": "orders",
+     "words": "encargó á los quincalleros que no se ausentasen del pueblo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the mayor"
+      },
+      {
+       "role": "addressee",
+       "who": "the quincalleros",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    },
+    {
+     "key": "y5",
+     "inside": "y2",
+     "force": "requests",
+     "words": "solicitó del Gobernador de la provincia la autorizacion",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the judge of Navahermosa"
+      },
+      {
+       "role": "addressee",
+       "who": "the governor of Toledo",
+       "group": "OCC.QUINCALLERO"
+      }
+     ]
+    },
+    {
+     "key": "y6",
+     "inside": "y2",
+     "force": "tells",
+     "words": "denegó la autorizacion, fundado en que",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the governor of Toledo"
+      },
+      {
+       "role": "addressee",
+       "who": "the judge"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "two quincalleros and their company",
+     "relation": "sold in Menasalbas",
+     "kind": "acts",
+     "holds": "once",
+     "object": "two mules for 2,000 reales",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s2",
+     "subject": "the quincalleros",
+     "relation": "swapped a mare for a mule with",
+     "kind": "acts",
+     "holds": "once",
+     "object": "a gitano of the village, José Iglesias",
+     "subject_group": "OCC.QUINCALLERO",
+     "object_group": "COM.GITANO"
+    },
+    {
+     "key": "s3",
+     "subject": "the quincalleros",
+     "relation": "sold the mules",
+     "kind": "acts",
+     "holds": "once",
+     "object": "too cheaply",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s4",
+     "subject": "the quincalleros",
+     "relation": "had done",
+     "kind": "acts",
+     "holds": "not_said",
+     "object": "any crime",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s5",
+     "subject": "the quincalleros",
+     "relation": "leave",
+     "kind": "acts",
+     "holds": "for_now",
+     "object": "the village",
+     "subject_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s6",
+     "subject": "the mayor",
+     "relation": "openly broke",
+     "kind": "acts",
+     "holds": "once",
+     "object": "the penal code",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s7",
+     "subject": "the mayor's step",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "once",
+     "object": "an arrest",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s8",
+     "subject": "the order to stay in the village",
+     "relation": "was strictly",
+     "kind": "classed",
+     "holds": "once",
+     "object": "an arrest",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s9",
+     "subject": "the mayor",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "put on trial",
+     "object_group": "OCC.QUINCALLERO"
+    },
+    {
+     "key": "s10",
+     "kind": "link",
+     "relation": "contradicts",
+     "from": "s7",
+     "to": "s6",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vendieron dos machos mulares á un vecino"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dando de iuisma manera á un gitano residente en el pueblo"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por parecerle que la de los machos habia sido en muy aJ° precio"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no ver datos que indujeran á creerles autores de delito alguno"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "que no se ausentasen del pueblo"
+    },
+    {
+     "key": "c6",
+     "saying": "y5",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "por reputar que habia infringido abiertamente las prescripciones del art. 298 del Código penal"
+    },
+    {
+     "key": "c7",
+     "saying": "y6",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "en manera alguna podia calificarse de detencion"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "en rigor no cabe calificar de detencion la órden"
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s9",
+     "stance": "forbids",
+     "words": "debe confirmarse la negativa del Gobernador"
+    },
+    {
+     "key": "c10",
+     "saying": "y2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "en rigor no cabe calificar de detencion la órden"
+    }
+   ],
+   "markers": [
+    {
+     "words": "parecerle",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c3",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "Two traders lost their money and their freedom to move for days, though their papers were in order. All the authorities argue about the name of it, and nobody asks them.",
+     "why_en": "\"corrientes las cédulas de vecindad\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-414",
+   "passages": [
+    "T-6850490aa3af"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Treaty of 1835 with Britain on Africans freed from slave ships. They are to be kept free, treated well, taught religion and a trade, so that they can live as craftsmen or servants. Each is written in a register, with the names \"given\" to them.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "promises",
+     "words": "el Gobierno español se obliga solemnemente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the governments of Spain and Britain, Martínez de la Rosa and Villiers, 28 June 1835"
+      },
+      {
+       "role": "addressee",
+       "who": "each other",
+       "group": "LEG.FREED"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the freed negros",
+     "relation": "are kept in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "their freedom",
+     "subject_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libertad"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "the freed negros",
+     "relation": "are taught Christian doctrine, morals, civilisation and",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a trade",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "subject": "the freed negros",
+     "relation": "live by their own work as",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "craftsmen or servants",
+     "subject_group": "LEG.FREED",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "artesanos"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s3",
+     "to": "s2"
+    },
+    {
+     "key": "s5",
+     "subject": "the freed negros",
+     "relation": "are written in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a register",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s6",
+     "subject": "the freed negros",
+     "relation": "are written down with",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the names given to them",
+     "subject_group": "LEG.FREED"
+    },
+    {
+     "key": "s7",
+     "subject": "their deaths and progress",
+     "relation": "are reported every six months to",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the mixed court",
+     "subject_group": "LEG.FREED"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "la conservacion de la libertad adquirida, el buen trato"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "el conocimiento de los dogmas de la religion cristiana y de la moral, la civilizacion"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "se hallen en estado de mantenerse por sí mismos, sea como artesanos, menestrales ó criados de servicio"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "para que dichos negros emancipados se hallen en estado de mantenerse"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "un registro de todos los negros emancipados"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "los nombres puestos á los negros"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "sus fallecimientos, las mejoras de su condicion y los progresos de su enseñanza"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-415",
+   "passages": [
+    "T-0f231a98909a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Gifts to the foundlings of Madrid, 1815. They cannot even ask for help, says the Gazette, so giving to them has more merit. The king heads the list. Some givers will not be named.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "Las limosnas son las siguientes",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette, 11 April 1815"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers",
+       "group": "LEG.FOUNDLING"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the foundlings",
+     "relation": "are unable even to",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "ask for help",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "desvalidos"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "helping them",
+     "relation": "has before God more",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "merit",
+     "object_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "meritoria"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s4",
+     "subject": "the foundlings",
+     "relation": "were given by the king",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "14,635 reales and cloth for the girls",
+     "subject_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s5",
+     "subject": "the foundlings",
+     "relation": "were given by a person who hid their name",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "linen for sheets",
+     "subject_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s6",
+     "subject": "four children",
+     "relation": "are kept by",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the Countess of Sástago",
+     "subject_group": "LEG.FOUNDLING",
+     "amount": "4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "aquellos desvalidos que carecen hasta de la facultad de implorar los auxîlios"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "todavía lo es mucho mas quando se socorre á aquellos desvalidos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "carecen hasta de la facultad de implorar los auxîlios que necesitan"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "El REY nuestro Señor 14635 rs. vn."
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Una persona que ha ocultado su nombre 718 varas de lienzo para sábanas"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ademas mantiene quatro niños"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-416",
+   "passages": [
+    "T-0c6b6ddb4eb3",
+    "T-7d1b6b82f596",
+    "T-945b8f0f7654"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Parliament, 1855, on Urbano Feijóo's company, which took poor Galicians to Cuba as workers in the famine of 1853. Two members want the state to take over 500 of those workers \"by transfer\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "requests",
+     "words": "disponga lo conveniente para que el Capitán General",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the members José Ordás and Juan Bautista Alonso, 20 June 1855"
+      },
+      {
+       "role": "addressee",
+       "who": "the government",
+       "group": "OCC.DAY_LABOURER"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "requests",
+     "words": "propuso, como medio mas eficaz de socorro",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a member of the relief board of Havana"
+      },
+      {
+       "role": "addressee",
+       "who": "the board",
+       "group": "POV.POOR"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Galicia",
+     "relation": "was emptied by",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "hunger and plague",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "hambre"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "poor settlers",
+     "relation": "are taken in great numbers to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "Cuba",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "500 workers",
+     "relation": "pass by transfer from the company to",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the authorities of Cuba",
+     "subject_group": "OCC.DAY_LABOURER",
+     "amount": "500"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El hambre y la peste despoblaban á Galicia en 1853"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "la idea de una grande importacion de colonos pobres"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "la adquisición por traspaso tan sábia y tan útilmente ensayada sobre la base de 500 trabajadores"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "y1",
+     "sure": 2,
+     "says_en": "The words are those of trade in goods: import, acquisition, transfer. They are said of people who had left Galicia out of hunger.",
+     "why_en": "\"la adquisición por traspaso\""
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-418",
+   "passages": [
+    "T-3f5d289926fd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The bishop of Calahorra opens a house for foundlings in 1800. In six years 324 have been saved. Before, nearly all died on the way to Zaragoza.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "tuvo el dia 9 de Mayo último la satisfaccion de recibirlos personalmente",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette, 24 June 1800"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers",
+       "group": "LEG.FOUNDLING"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "los seguros informes que tenia de que",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the bishop"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "117 boys and 207 girls",
+     "relation": "were",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "saved",
+     "subject_group": "LEG.FOUNDLING",
+     "amount": "324"
+    },
+    {
+     "key": "s2",
+     "subject": "nearly all the foundlings taken to Zaragoza",
+     "relation": "died of",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the long journey and the carriers' neglect",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "tristes víctimas"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the bishop",
+     "relation": "set up for the foundlings",
+     "kind": "acts",
+     "holds": "once",
+     "object": "five houses",
+     "object_group": "LEG.FOUNDLING",
+     "amount": "5"
+    },
+    {
+     "key": "s4",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se han salvado las vidas de 117 niños y 207 niñas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "eran tristes víctimas de las molestias de un viage tan dilatado, y del poco cuidado de los conductores"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "estableció las citadas 5 casas"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de cuyas resultas estableció las citadas 5 casas"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-422",
+   "passages": [
+    "T-01d21ef46182",
+    "T-13d878475bf6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Ballesteros opens the first school for the blind in Madrid, 1842. The blind are thought of as foreigners inside society and are born only for idleness and begging. The school will make not scholars but \"enlightened craftsmen\".",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "pronunció el Sr. D. Juan Manuel Ballesteros",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Gazette, 24 March 1842"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    },
+    {
+     "key": "y2",
+     "inside": "y1",
+     "force": "tells",
+     "words": "me glorío pertenecer",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Manuel Ballesteros, 20 February 1842"
+      },
+      {
+       "role": "addressee",
+       "who": "the public at the opening",
+       "group": "HEA.DISABILITY"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "a blind person",
+     "relation": "depends on",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "everybody",
+     "subject_group": "HEA.DISABILITY",
+     "ideas": [
+      {
+       "idea": "unprotected",
+       "word": "á merced"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "a blind person",
+     "relation": "is thought of inside society as",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a foreigner",
+     "subject_group": "HEA.DISABILITY",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "extrangero"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "a blind person",
+     "relation": "wakes only",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "shameful pity",
+     "subject_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "s4",
+     "subject": "the blind born poor",
+     "relation": "are born only to live in",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "idleness and begging",
+     "subject_group": "HEA.DISABILITY",
+     "ideas": [
+      {
+       "idea": "idle",
+       "word": "ocio"
+      },
+      {
+       "idea": "beggar",
+       "word": "mendicidad"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "subject": "the blind",
+     "relation": "are made into",
+     "kind": "becomes",
+     "holds": "lasting",
+     "object": "enlightened craftsmen",
+     "subject_group": "HEA.DISABILITY",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "artesanos"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "subject": "the blind",
+     "relation": "are made into",
+     "kind": "becomes",
+     "holds": "lasting",
+     "object": "scholars",
+     "subject_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "s7",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s5",
+     "to": "s6",
+     "to_denied": true
+    },
+    {
+     "key": "s8",
+     "subject": "what blind women make",
+     "relation": "is better finished and",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "sells better",
+     "subject_group": "HEA.DISABILITY",
+     "ideas": [
+      {
+       "idea": "able",
+       "word": "mas acabado"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Un ciego depende de todo el mundo, y nadie depende de él"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "se le ha llegado á considerar como extrangero en el mismo seno de la sociedad"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "donde solo inspira una piedad vergonzosa"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "nacieron solo para vivir en el ocio y la mendicidad"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "no á formar sabios, sino artesanos ilustrados"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "forbids",
+     "words": "no á formar sabios"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "no á formar sabios, sino artesanos ilustrados"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "lo que producen está mas acabado y se vende mejor"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-423",
+   "passages": [
+    "T-5da60125061a",
+    "T-8b62d188a4b8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The Republic's rules on leprosy, 1933. The infectious are shut away, or live apart at home. But their letters, books and newspapers may never be limited, and those who work are paid. Lepers who are foreigners may not enter Spain.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "orders",
+     "words": "Los enfermos del segundo grupo serán aislados en las leproserías",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the government of the Republic, 2 September 1933"
+      },
+      {
+       "role": "addressee",
+       "who": "everybody",
+       "group": "HEA.LEPROSY"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the ill of the second group",
+     "relation": "are shut away in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the leper colonies",
+     "subject_group": "HEA.LEPROSY",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "aislados"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "subject": "those who stay at home",
+     "relation": "work at what may be",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "a danger to others",
+     "subject_group": "HEA.LEPROSY",
+     "norm": "banned",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "peligro"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "their families",
+     "relation": "are watched by",
+     "kind": "undergoes",
+     "holds": "often",
+     "object": "the doctors",
+     "object_group": "HEA.LEPROSY"
+    },
+    {
+     "key": "s4",
+     "subject": "the ill in the colonies",
+     "relation": "are limited in",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "letters, books and newspapers",
+     "subject_group": "HEA.LEPROSY",
+     "norm": "banned"
+    },
+    {
+     "key": "s5",
+     "subject": "married couples with leprosy",
+     "relation": "live together and are taught",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "not to have children",
+     "subject_group": "HEA.LEPROSY",
+     "norm": "may"
+    },
+    {
+     "key": "s6",
+     "subject": "a leper who works",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "a wage",
+     "subject_group": "HEA.LEPROSY",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "trabaje"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "foreigners with leprosy",
+     "relation": "enter",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "Spain",
+     "subject_group": "HEA.LEPROSY",
+     "object_group": "LEG.FOREIGNER",
+     "norm": "banned"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Los enfermos del segundo grupo serán aislados en las leproserías"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "forbids",
+     "words": "les será prohibido el ejercicio de cualquier actividad que pueda suponer peligro para los demás"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "serán sometidos a vigilancia periódica"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "no podrán referirse nunca al recibo de correspondencia, libros, periódicos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "deberá instruirles debidamente en las prácticas anticoncepcionales"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "A todo leproso que trabaje se le abonará un salario en relación a su labor"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "forbids",
+     "words": "Queda prohibida la entrada en España de leprosos extranjeros"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-424",
+   "passages": [
+    "T-1f379588e89e",
+    "T-32eacf417a9f",
+    "T-3560ef48eb68",
+    "T-36a4d4f86768"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Seville, 1846. A house opens where unmarried mothers can give birth in secret. The newspaper pities them: branded for a \"first slip\", they had to sell sex to live. It also praises the poorhouse, which takes away the \"disgusting picture\" of naked misery.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "tuvo lugar la apertura del asilo de maternidad",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a newspaper of Seville, in the Gazette of 31 October 1846"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "the house",
+     "relation": "hides with charity",
+     "kind": "acts",
+     "holds": "lasting",
+     "object": "the effects of human weakness"
+    },
+    {
+     "key": "s2",
+     "subject": "the unwary women",
+     "relation": "committed out of despair",
+     "kind": "acts",
+     "holds": "often",
+     "object": "crimes",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "crímenes"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "subject": "the women",
+     "relation": "bore on their brow for a first slip",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "object": "the public curse",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "anatema público"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "subject": "the women",
+     "relation": "had in order to live to",
+     "kind": "acts",
+     "holds": "often",
+     "object": "sell sex",
+     "subject_group": "OCC.SEX_SELLER"
+    },
+    {
+     "key": "s5",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "subject": "countless beggars",
+     "relation": "are taken off the streets into",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "the poorhouse of San Fernando",
+     "subject_group": "MOV.BEGGAR",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "mendigos"
+      },
+      {
+       "idea": "wretched",
+       "word": "miseria"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "subject": "naked misery",
+     "relation": "is to look at",
+     "kind": "like",
+     "holds": "lasting",
+     "object": "disgusting",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "dirty",
+       "word": "inmunda"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "á mas de encubrir con solícita caridad los efectos de la humana flaqueza"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "los crímenes que la desesperacion hacia cometer á las incautas víctimas"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "impreso en su frente el anatema público por el primer desliz que cometieran"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "tenian que abandonarse para vivir á los excesos de un meretricio vergonzoso"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "tenian que abandonarse para vivir"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "recoger en su seno á infinitos mendigos que cruzaban las calles enmedio de la desnudez y miseria"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "el repugnante cuadro que ofrece la miseria en su inmunda desnudez"
+    }
+   ]
+  },
+  {
+   "key": "dichos-gaceta-13-425",
+   "passages": [
+    "T-9d7b2ba2a3e4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Aaron Pardo will be baptised in the cathedral tomorrow and take the name Salvador. A marquis and a marchioness are his godparents.",
+   "sayings": [
+    {
+     "key": "y1",
+     "inside": null,
+     "force": "tells",
+     "words": "se administrará el Sacramento del Bautismo al catecúmeno Aaron Pardo",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a newspaper, in the Gazette of 25 December 1849"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "subject": "Aaron Pardo",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "object": "baptised"
+    },
+    {
+     "key": "s2",
+     "subject": "Aaron Pardo",
+     "relation": "takes the name",
+     "kind": "becomes",
+     "holds": "lasting",
+     "object": "Salvador"
+    },
+    {
+     "key": "s3",
+     "subject": "Aaron Pardo",
+     "relation": "has as godparents",
+     "kind": "tied",
+     "holds": "lasting",
+     "object": "the Marchioness of San Joaquín and the Marquis of Cáceres"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se administrará el Sacramento del Bautismo al catecúmeno Aaron Pardo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el cual tomará el nombre de Salvador"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "siendo sus padrinos la Sra. Marquesa de San Joaquin y el señor Marques de Cáceres"
+    }
+   ]
+  }
+ ]
+}
