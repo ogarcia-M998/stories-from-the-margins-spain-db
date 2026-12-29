@@ -64,4 +64,4 @@ A release cannot name its own commit, because the commit is made after it. The n
 
 ## Going back to an old release
 
-`git checkout <commit>` with the commit in `releases/releases.json`, or `git show <commit>:data/marginalia-public.sqlite.xz > old.sqlite.xz` (`.gz` up to 6.0.89). Identifiers do not change between releases, and `redirects` leads from joined ones to the one in use.
+`git checkout <commit>` with the commit in `releases/releases.json`, or `git show <commit>:data/marginalia-public.sqlite.xz > old.sqlite.xz` (`.gz` up to 6.0.89). Identifiers do not change between releases, and `redirects` leads from joined ones (people, events, collectives and places) to the one in use.

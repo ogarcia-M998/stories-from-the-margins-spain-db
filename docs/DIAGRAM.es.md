@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 102 tablas, 1300 campos y 312 uniones. De las tablas, 91 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 102 tablas, 1302 campos y 315 uniones. De las tablas, 91 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -42,8 +42,8 @@ flowchart TB
   claims -->|2| sayings
   people -->|1| groups
   people -->|2| sources
+  people -->|2| places
   people -->|2| claims
-  people -->|1| places
   events -->|1| people
   events -->|2| places
   events -->|1| sources
@@ -564,7 +564,10 @@ erDiagram
   persons ||--o{ names : "person_id"
   sources |o--o{ names : "source_id"
   records |o..o{ redirects : "record_id"
+  versions |o..o{ redirects : "record_id"
   persons |o..o{ redirects : "person_id"
+  entities |o..o{ redirects : "entity_id"
+  places |o..o{ redirects : "entity_id"
   persons ||--o{ lives : "main_person_id"
   lives ||--o{ life_persons : "life_id"
   persons ||--o{ life_persons : "person_id"
@@ -629,6 +632,8 @@ erDiagram
   redirects {
     text record_id PK, FK
     text person_id FK
+    text entity_id FK
+    text kind
   }
   lives {
     text id PK
@@ -2012,8 +2017,9 @@ No se pueden declarar un campo con una lista de identificadores, uno que puede l
 | Campo | Lleva a |
 |---|---|
 | `institution_mentions.record_id` | `claims`, `event_impacts` |
-| `redirects.record_id` | `records` |
+| `redirects.record_id` | `records`, `versions` |
 | `redirects.person_id` | `persons` |
+| `redirects.entity_id` | `entities`, `places` |
 | `claim_links.other_id` | `claims` |
 | `claims.on_behalf_of` | `entities`, o palabras sueltas |
 | `claims.decided_by` | `entities`, o palabras sueltas |
@@ -2087,7 +2093,7 @@ Hay dos uniones más que van por el texto y no por un identificador. Un campo co
 
 ## Tablas que se guardan a partir de una vista
 
-- `redirects`: todos los identificadores que ha tenido una persona, sacados de la tabla de trabajo `records`.
+- `redirects`: todos los identificadores que ha tenido una persona, y los de los hechos, colectivos y lugares que se unieron a otro. Sale de las tablas de trabajo `records` y `versions` y de la lista de lugares unidos.
 - `cases`: la vista `v_cases`, guardada.
 - `event_sizes`: la vista `v_event_size_range`, guardada.
 - `stops`: la vista `v_stops`, guardada.
