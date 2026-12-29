@@ -1,0 +1,3199 @@
+{
+ "schema": 1,
+ "batch": "literatura-cuatro-judios-de-navarra-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-cuatro-judios-de-navarra-01/report.md"
+ ],
+ "notes": "The ballad of the four Jews of Navarre, taken apart: who says what of whom, and whether they affirm it. The accusation of ritual murder is false. What the ballad affirms is its own claim, and never a fact.",
+ "texts": [
+  {
+   "key": "a-marvellous-case-this-very-year",
+   "work_passages": [
+    "WP-b7d4842fa57b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A story sold as news.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "happened",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "a marvellous case",
+     "object": "this very year in a town of Navarre with four Jews",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s2",
+     "relation": "were arrested",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "and punished"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un maravilloso caso que ha sucedido en este presente año en un pueblo de la Navarra con quatro Judios",
+     "same_as": [
+      "PO-37b4533b06ee"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Refierese el prendimiento y el castigo que les dieron"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The accusation is false. It is told as a fresh event so that it can be sold and believed again any year",
+     "why_en": "«En este presente año», and the sheet carries no year",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "in-the-guise-of-merchants",
+   "work_passages": [
+    "WP-bd2d3d4f76c7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "They arrive.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "cause",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the case",
+     "object": "horror to mortals"
+    },
+    {
+     "key": "s2",
+     "relation": "came to live",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "there, from nobody knows where",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "outsider",
+       "word": "no se de donde",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "pass for",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "merchants",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "con capa de mercaderes",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "perverse",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "proterbos",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Horror cause á los mortales\noir caso tan orrendo"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "no se de donde\nalli á vivir se vinieron",
+     "same_as": [
+      "PO-9357f2816f6f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con capa de mercaderes\nquatro Judios",
+     "same_as": [
+      "PO-9357f2816f6f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "quatro Judios proterbos",
+     "same_as": [
+      "PO-9357f2816f6f"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The judgement comes before any deed",
+     "why_en": "«Proterbos» is said on their arrival",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "well-loved-in-the-town",
+   "work_passages": [
+    "WP-ce37ad424ee7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Good conduct as a mask.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "well loved in the town",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "muy queridos",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "alms to the poor",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "limosna",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "often to church, and were never among the last at Mass and sermons",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "frequentaban los Templos",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "were",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "three of them",
+     "object": "married"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se acreditaron y estaban\nmuy queridos en el pueblo",
+     "same_as": [
+      "PO-3441542de251"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "daban limosna á los pobres",
+     "same_as": [
+      "PO-3441542de251"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "frequentaban los Templos,\nen las Misas y Sermones\nnunca eran de los postreros",
+     "same_as": [
+      "PO-3441542de251"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Casados eran los tres"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Nothing that a Jew does can count in his favour: alms and Mass become proof of deceit",
+     "why_en": "It stands between «con capa de mercaderes» and the theft",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "stolen-i-do-not-know-how",
+   "work_passages": [
+    "WP-e4bb64d5c282"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first charge.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Olmedo and his wife",
+     "object": "a child under three months"
+    },
+    {
+     "key": "s2",
+     "relation": "stole",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "the child",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "robaron",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "understands",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the singer",
+     "object": "how it happened"
+    },
+    {
+     "key": "s4",
+     "relation": "were missed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "three other children",
+     "object": "that same day"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un niño de edad muy tierno\nque á tres meses no llegaba"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "lo robaron los Judios",
+     "same_as": [
+      "PO-0f55867b3054"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "de que suerte fue no entiendo",
+     "same_as": [
+      "PO-0f55867b3054"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "aquel dia\notros tres se echaron menos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He accuses without knowing how, and says so",
+     "why_en": "«De que suerte fue no entiendo» follows straight after the charge",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "he-needs-a-wet-nurse",
+   "work_passages": [
+    "WP-b0bec0e468a9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The trick.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "one of the four Jews"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Olmedo",
+       "id": "CH-790f19aba2f9"
+      }
+     ],
+     "words": "diciendo que su muger\ná parido, y por supuesto\nha de menester un ama"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La mujer de Olmedo",
+       "id": "CH-8bb47b9fcf07"
+      },
+      {
+       "role": "addressee",
+       "who": "one of the four Jews"
+      }
+     ],
+     "words": "dixo la muger que si"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has given birth",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "his wife",
+     "object": "-"
+    },
+    {
+     "key": "s2",
+     "relation": "needs",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "his wife",
+     "object": "a wet nurse"
+    },
+    {
+     "key": "s3",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Olmedo's wife",
+     "subject_ids": [
+      "CH-8bb47b9fcf07"
+     ],
+     "object": "with him, and soon"
+    },
+    {
+     "key": "s4",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a Jew",
+     "object": "to see Olmedo",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s5",
+     "relation": "agrees",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Olmedo's wife",
+     "subject_ids": [
+      "CH-8bb47b9fcf07"
+     ],
+     "object": "to go"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "su muger\ná parido",
+     "same_as": [
+      "PO-29e60b2f0876"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ha de menester un ama"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "si quiere de que su esposa\nvaya y que sea presto"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fue un Judio á ver á Olmedo",
+     "same_as": [
+      "PO-29e60b2f0876"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "dixo la muger que si"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The birth is a lie inside the story: the servants will know of no such woman",
+     "why_en": "«Aca no entendemos de eso», p. 3",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "gone-to-see-the-descent",
+   "work_passages": [
+    "WP-f31eb436c518"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Good Friday.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people of the house"
+      },
+      {
+       "role": "addressee",
+       "who": "Francisco de Olmedo",
+       "id": "CH-790f19aba2f9"
+      }
+     ],
+     "words": "ha salido con las amas\ná ver el descendimiento"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has gone out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Olmedo's wife",
+     "subject_ids": [
+      "CH-8bb47b9fcf07"
+     ],
+     "object": "to see the descent from the cross"
+    },
+    {
+     "key": "s2",
+     "relation": "are acting out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "the descent with her",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "lo estan haciendo",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ha salido con las amas\ná ver el descendimiento"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es verdad porque con ella\nentonces lo estan haciendo",
+     "same_as": [
+      "PO-17035a03d9fa"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The old charge that Jews killed Christ is told again with a neighbour in his place",
+     "why_en": "The days are Palm Sunday, Maundy Thursday and Good Friday",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nailed-by-feet-and-hands",
+   "work_passages": [
+    "WP-3e3f11db5e46"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What Olmedo hears.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La mujer de Olmedo",
+       "id": "CH-8bb47b9fcf07"
+      },
+      {
+       "role": "addressee",
+       "who": "Jesus"
+      }
+     ],
+     "words": "Jesus mio,\nPadre, Dios y Rey eterno,\nclavada de pies y manos\nhoy sin consuelo aqui muero"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La mujer de Olmedo",
+       "id": "CH-8bb47b9fcf07"
+      },
+      {
+       "role": "addressee",
+       "who": "Los cuatro judíos",
+       "id": "CH-312767163673"
+      }
+     ],
+     "words": "no lo enclaveis\nque es mi hijo ese angel bello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "allowed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Heaven",
+     "object": "Olmedo to lose his way"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Olmedo's wife",
+     "subject_ids": [
+      "CH-8bb47b9fcf07"
+     ],
+     "object": "nailed by her feet and hands"
+    },
+    {
+     "key": "s3",
+     "relation": "is dying",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "Olmedo's wife",
+     "subject_ids": [
+      "CH-8bb47b9fcf07"
+     ],
+     "object": "without confession, which is her greatest grief"
+    },
+    {
+     "key": "s4",
+     "relation": "nail",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "the child",
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "enclaveis",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the child",
+     "object": "her son, a fair angel"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "asi\nlo permitieron los Cielos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "clavada de pies y manos"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "hoy sin consuelo aqui muero\nsin confesion, Jesus mio,\nque es mi mayor sentimiento"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "forbids",
+     "words": "no lo enclaveis",
+     "same_as": [
+      "PO-533656de5365"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "es mi hijo ese angel bello",
+     "same_as": [
+      "PO-533656de5365"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "no lo enclaveis\nque es mi hijo ese angel bello",
+     "same_as": [
+      "PO-533656de5365"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "She is made to speak as Christ on the cross and as a good Christian",
+     "why_en": "«Padre, Dios y Rey eterno» and the lack of confession",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "let-the-earth-swallow-them",
+   "work_passages": [
+    "WP-5d7e1be10d34"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A curse, and a call to parents.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "opens",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the earth",
+     "object": "and swallows them",
+     "ideas": [
+      {
+       "idea": "cursed",
+       "word": "traga",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "there",
+     "object": "pity in human beings"
+    },
+    {
+     "key": "s3",
+     "relation": "consider",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "parents who have children",
+     "object": "this in their hearts"
+    },
+    {
+     "key": "s4",
+     "relation": "was left",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Olmedo",
+     "object": "more dead than alive"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "como no se abre la tierra\ny se los traga en su centro?",
+     "same_as": [
+      "PO-b8692c99b72a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No hay piedad en los humanos"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "los padres que tienen hijos\nconsiderenlo en su pecho"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "quedó si no vivo muerto"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The hatred is asked for by way of love for one's own children",
+     "why_en": "«Los padres que tienen hijos considerenlo»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s1",
+     "what_en": "whether the singer or the woman says it",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "to-see-the-inquisitor",
+   "work_passages": [
+    "WP-25a25220ba19"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The denunciation.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Francisco de Olmedo",
+     "subject_ids": [
+      "CH-790f19aba2f9"
+     ],
+     "object": "to see the Inquisitor"
+    },
+    {
+     "key": "s2",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Francisco de Olmedo",
+     "subject_ids": [
+      "CH-790f19aba2f9"
+     ],
+     "object": "him everything that he had heard and seen"
+    },
+    {
+     "key": "s3",
+     "relation": "will tell",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the singer",
+     "object": "of the arrest and the punishment in a second part"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "se fue á la calle ligero,\ná ver al Inquisidor"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le contó por estenso\nquanto ha oydo y visto"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "á mi auditorio prometo\nreferir de la prision,\ny el castigo que les dieron"
+    }
+   ]
+  },
+  {
+   "key": "twenty-men-in-disguise",
+   "work_passages": [
+    "WP-e5be0779e667"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The authorities also hide who they are.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "disguised themselves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisitor and the Gentlemen",
+     "subject_ids": [
+      "CH-8dea217370bc"
+     ],
+     "object": "and went armed",
+     "ideas": [
+      {
+       "idea": "armed",
+       "word": "armados",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "twenty men",
+     "object": "with them"
+    },
+    {
+     "key": "s3",
+     "relation": "posted",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisitor and the Gentlemen",
+     "subject_ids": [
+      "CH-8dea217370bc"
+     ],
+     "object": "a guard inside, so that passers-by should know nothing"
+    },
+    {
+     "key": "s4",
+     "relation": "opened",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a lad",
+     "object": "the door and was held",
+     "subject_ids": [
+      "CH-d208bc39a121"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "los Señores\nse disfrazaron y fueron\narmados de todas armas"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "veinte hombres van con ellos"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ponen la guardia por dentro\ná fin que los que pasasen\nno entendieran nada de esto"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "les salió á abrir un mozuelo,\nle mandaron á la guardia\nque lo aseguren"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The disguise of the four is a crime, and that of the judges is prudence",
+     "why_en": "«Con capa de mercaderes» and «se disfrazaron»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "we-know-nothing-of-that",
+   "work_passages": [
+    "WP-821caacb6059"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The servants are questioned.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      },
+      {
+       "role": "addressee",
+       "who": "Los criados que trajeron los judíos",
+       "id": "CH-373e5be6e41d"
+      }
+     ],
+     "words": "les preguntan por sus amos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los criados que trajeron los judíos",
+       "id": "CH-373e5be6e41d"
+      },
+      {
+       "role": "addressee",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      }
+     ],
+     "words": "estan fuera respondieron",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      },
+      {
+       "role": "addressee",
+       "who": "Los criados que trajeron los judíos",
+       "id": "CH-373e5be6e41d"
+      }
+     ],
+     "words": "preguntan por la parida"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Los criados que trajeron los judíos",
+       "id": "CH-373e5be6e41d"
+      },
+      {
+       "role": "addressee",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      }
+     ],
+     "words": "aca no entendemos de eso",
+     "answers": "y3"
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      }
+     ],
+     "words": "mandan que los maniaten"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "their masters",
+     "object": "in"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "their masters",
+     "object": "out"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "a woman who has given birth",
+     "object": "in the house"
+    },
+    {
+     "key": "s4",
+     "relation": "know",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the servants whom the Jews brought",
+     "subject_ids": [
+      "CH-373e5be6e41d"
+     ],
+     "object": "of any such woman"
+    },
+    {
+     "key": "s5",
+     "relation": "brought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "servants with them",
+     "subject_group": "REL.JEW"
+    },
+    {
+     "key": "s6",
+     "relation": "be tied",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the servants whom the Jews brought",
+     "subject_ids": [
+      "CH-373e5be6e41d"
+     ],
+     "object": "and locked in a room"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "les preguntan por sus amos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "estan fuera respondieron"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "preguntan por la parida"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "aca no entendemos de eso"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "los criados\nque los Judios traxeron",
+     "same_as": [
+      "PO-68834c13558e"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y5",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "mandan que los maniaten\ny en un cuarto los metieron"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "They say that their masters are out.",
+     "answer": "y2",
+     "words": "estan fuera respondieron"
+    },
+    {
+     "question": "y3",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "They say that they know nothing of it.",
+     "answer": "y4",
+     "words": "aca no entendemos de eso"
+    }
+   ]
+  },
+  {
+   "key": "the-synagogue-under-the-slab",
+   "work_passages": [
+    "WP-6fe8557e9999"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cellar.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the cellar",
+     "object": "the heart of the synagogue"
+    },
+    {
+     "key": "s2",
+     "relation": "fell",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "to the ground with fright",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "fearful",
+       "word": "susto",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de la sinagoga el centro",
+     "same_as": [
+      "PO-6bc93057b4b2"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quando los Judios los vieron\ntodos cayeron en tierra\nde aquel susto que tuvieron",
+     "same_as": [
+      "PO-d616f6e593c2"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A place of prayer is imagined as an underground place of killing",
+     "why_en": "The word comes with the slab, the rings and the stairs",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "on-a-post",
+   "work_passages": [
+    "WP-5ce87689efcd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What the men say they find.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Olmedo's wife",
+     "subject_ids": [
+      "CH-8bb47b9fcf07"
+     ],
+     "object": "on a post, tied by her feet and hands, with a kerchief at her mouth"
+    },
+    {
+     "key": "s2",
+     "relation": "were fastened",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "two mad and poisonous animals",
+     "object": "to her breasts"
+    },
+    {
+     "key": "s3",
+     "relation": "opened",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "the child's chest",
+     "ideas": [
+      {
+       "idea": "murderer",
+       "word": "abierto por el pecho",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "lay",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "two men",
+     "object": "dead face down, opened by the back"
+    },
+    {
+     "key": "s5",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Olmedo's wife",
+     "subject_ids": [
+      "CH-8bb47b9fcf07"
+     ],
+     "object": "alive"
+    },
+    {
+     "key": "s6",
+     "relation": "willed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "God",
+     "object": "that she should recover"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en un palo\nestá la muger de Olmedo\natada de pies y manos"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dos rabiosos animales\nde emponzoñado veneno\nagarrados los tenia\nde sus delicados pechos"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "lo han abierto por el pecho",
+     "same_as": [
+      "PO-45df6751aba1"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dos hombres\nboca abaxo en aquel suelo\nabiertos por las espaldas\nen su propia sangre envueltos"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "estaba viva\nla muger"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "quiso Dios que fue volviendo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The story does not agree with itself: nailed on p. 2, tied and gagged on p. 3",
+     "why_en": "«Clavada de pies y manos» and «atada de pies y manos»; she cries out, and has a kerchief at her mouth",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s4",
+     "what_en": "who the two men are",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "a-crucifix-under-the-door",
+   "work_passages": [
+    "WP-e68062569242"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second charge.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      },
+      {
+       "role": "addressee",
+       "who": "El mozuelo",
+       "id": "CH-d208bc39a121"
+      }
+     ],
+     "words": "á mucho que estás aqui?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mozuelo",
+       "id": "CH-d208bc39a121"
+      },
+      {
+       "role": "addressee",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      }
+     ],
+     "words": "ayer fue el dia primero",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      },
+      {
+       "role": "addressee",
+       "who": "El mozuelo",
+       "id": "CH-d208bc39a121"
+      }
+     ],
+     "words": "que te han mandado que hagas?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mozuelo",
+       "id": "CH-d208bc39a121"
+      },
+      {
+       "role": "addressee",
+       "who": "El Inquisidor y los Señores",
+       "id": "CH-8dea217370bc"
+      }
+     ],
+     "words": "anoche con gran secreto\nmandaronme hacer un hoyo\ná la puerta por adentro",
+     "answers": "y3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hid",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "the most atrocious sacrilege",
+     "subject_group": "REL.JEW",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "sacrilegio",
+       "against": false
+      },
+      {
+       "idea": "infamous",
+       "word": "infamemente",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the lad",
+     "object": "a son of the town",
+     "subject_ids": [
+      "CH-d208bc39a121"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "has been",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the lad",
+     "subject_ids": [
+      "CH-d208bc39a121"
+     ],
+     "object": "here long"
+    },
+    {
+     "key": "s4",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the lad",
+     "subject_ids": [
+      "CH-d208bc39a121"
+     ],
+     "object": "yesterday"
+    },
+    {
+     "key": "s5",
+     "relation": "ordered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "they",
+     "object": "him something"
+    },
+    {
+     "key": "s6",
+     "relation": "was ordered",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the lad",
+     "subject_ids": [
+      "CH-d208bc39a121"
+     ],
+     "object": "in great secret to dig a hole inside the door"
+    },
+    {
+     "key": "s7",
+     "relation": "found",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisitor and the Gentlemen",
+     "subject_ids": [
+      "CH-8dea217370bc"
+     ],
+     "object": "a crucifix face down"
+    },
+    {
+     "key": "s8",
+     "relation": "put",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "it there for people to tread on",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "pisasen",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el mas atroz sacrilegio\nque los Judios tenian\ninfamemente encubierto",
+     "same_as": [
+      "PO-f2e29a9b62eb"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "era hijo del pueblo"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "á mucho que estás aqui?"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "ayer fue el dia primero"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "que te han mandado que hagas?"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "anoche con gran secreto\nmandaronme hacer un hoyo\ná la puerta por adentro"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "hallaron un Crucifixo\ncon el rostro por el suelo"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "para que lo pisasen\nalli lo tenian puesto",
+     "same_as": [
+      "PO-411cd1887f40"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He has been there since yesterday.",
+     "answer": "y2",
+     "words": "ayer fue el dia primero"
+    },
+    {
+     "question": "y3",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "To dig a hole by the door.",
+     "answer": "y4",
+     "words": "mandaronme hacer un hoyo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Being born in the town is enough to be believed and set free; the servants from outside are tied up",
+     "why_en": "«Porque era hijo del pueblo» and «los criados que los Judios traxeron»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "vile-rabble",
+   "work_passages": [
+    "WP-bd463eab09b0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Prison, burial and thanksgiving.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "vile rabble",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "vil canalla",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "were put",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "in prison"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the lad",
+     "subject_ids": [
+      "CH-d208bc39a121"
+     ],
+     "object": "innocent",
+     "ideas": [
+      {
+       "idea": "innocent",
+       "word": "inocente",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "was set",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the lad",
+     "subject_ids": [
+      "CH-d208bc39a121"
+     ],
+     "object": "free",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "libertad",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "were buried",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the bodies",
+     "object": "in the church in sight of the whole town"
+    },
+    {
+     "key": "s6",
+     "relation": "was brought",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the crucifix",
+     "object": "in solemn procession, and the Te Deum sung"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la vil canalla",
+     "same_as": [
+      "PO-8c56c5e59efb"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en la carcel los pusieron",
+     "same_as": [
+      "PO-8c56c5e59efb"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "al inocente del mozo"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "al inocente del mozo\nluego la libertad dieron"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "fueron llevando los cuerpos\ná enterrarlos en la Iglesia\ná vista de todo el pueblo"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "en solemne procesion\nel Crucifixo trageron.\nlo colocan en la Iglesia\ny cantaron el Te Deum"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "The town comes together around the dead and against the four",
+     "why_en": "«Á vista de todo el pueblo»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "without-further-inquiry",
+   "work_passages": [
+    "WP-477356f0bfeb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Logroño.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "words": "pidamosle á Jesus\nnos de buenos pensamientos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "words": "aqui el poeta rendido\npide perdon de sus yerros"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisitor and the Gentlemen",
+     "subject_ids": [
+      "CH-8dea217370bc"
+     ],
+     "object": "the four to Logroño, arriving by night",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s2",
+     "relation": "handed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisitor and the Gentlemen",
+     "subject_ids": [
+      "CH-8dea217370bc"
+     ],
+     "object": "them over to the ordinary courts"
+    },
+    {
+     "key": "s3",
+     "relation": "read",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the judges",
+     "object": "them the sentence without further inquiry"
+    },
+    {
+     "key": "s4",
+     "relation": "died",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the four Jews",
+     "subject_ids": [
+      "CH-312767163673"
+     ],
+     "object": "by fire, all of them, as an example"
+    },
+    {
+     "key": "s5",
+     "relation": "received",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Olmedo",
+     "object": "half of their wealth",
+     "subject_ids": [
+      "CH-790f19aba2f9"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "ask",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "we",
+     "object": "Jesus for good thoughts"
+    },
+    {
+     "key": "s7",
+     "relation": "forgive",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the readers",
+     "object": "the poet his mistakes"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ir á llevar los Judios\ndonde el castigo les dieron,\ná la Ciudad de Logroño"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "à la Justicia ordinaria\nentregarlos dispusieron"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sin mas aberiguaciones\nla sentencia les leyeron",
+     "same_as": [
+      "PO-370fcffa3150"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "murieron todos quemados\npara que sirva de exemplo",
+     "same_as": [
+      "PO-370fcffa3150"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la mitad del caudal\nle dieron á dicho Olmedo",
+     "same_as": [
+      "PO-ee4efe0c23af"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "pidamosle á Jesus\nnos de buenos pensamientos"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "el poeta rendido\npide perdon de sus yerros"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Haste is told as justice",
+     "why_en": "«Sin mas aberiguaciones» carries no reproach",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c5",
+     "says_en": "Whoever accuses gains by it, and the ballad sees nothing in that",
+     "why_en": "Half the wealth goes to the only witness",
+     "sure": 3
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "the narrator",
+   "name_es": "El que canta el romance",
+   "name_en": "The narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "one of the four Jews",
+   "name_es": "Uno de los cuatro judíos, el que va a ver a Olmedo",
+   "name_en": "One of the four Jews",
+   "stands": "own"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "La mujer de Olmedo",
+   "name_es": "La mujer de Olmedo",
+   "name_en": "Olmedo's wife",
+   "stands": "other"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "people of the house",
+   "name_es": "La gente de la casa",
+   "name_en": "People of the house",
+   "stands": "other"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "El Inquisidor y los Señores",
+   "name_es": "El Inquisidor y los Señores",
+   "name_en": "The Inquisitor and the Gentlemen",
+   "stands": "other"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "Los criados que trajeron los judíos",
+   "name_es": "Los criados que trajeron los judíos",
+   "name_en": "The servants whom the Jews brought",
+   "stands": "own"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "El mozuelo",
+   "name_es": "El mozuelo",
+   "name_en": "The lad",
+   "stands": "own"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "La mujer de Olmedo",
+   "id": "CH-8bb47b9fcf07",
+   "how": "is"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "El Inquisidor y los Señores",
+   "id": "CH-8dea217370bc",
+   "how": "is"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "Los criados que trajeron los judíos",
+   "id": "CH-373e5be6e41d",
+   "how": "is"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "El mozuelo",
+   "id": "CH-d208bc39a121",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-312767163673",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "rank": "mercaderes",
+    "living": "con capa de mercaderes"
+   },
+   "why_en": "The ballad says that they pass for merchants, and names no other living"
+  },
+  {
+   "character": "CH-790f19aba2f9",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-8bb47b9fcf07",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "She goes once as a wet nurse, and nothing else is told of how she lives"
+  },
+  {
+   "character": "CH-25690c5affa2",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-8dea217370bc",
+   "rank": "not_stated",
+   "living": "office",
+   "words": {
+    "living": "Inquisidor"
+   },
+   "why_en": "The text does not show them as priests"
+  },
+  {
+   "character": "CH-373e5be6e41d",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "rank": "criados",
+    "living": "criados"
+   }
+  },
+  {
+   "character": "CH-d208bc39a121",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "rank": "un mozuelo",
+    "living": "que te han mandado que hagas?"
+   }
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "the narrator",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "one of the four Jews",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "trade"
+  },
+  {
+   "work": "WK-edf78a5c6bee",
+   "speaker": "people of the house",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-312767163673",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-790f19aba2f9",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-8bb47b9fcf07",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-25690c5affa2",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-8dea217370bc",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-373e5be6e41d",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-d208bc39a121",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "PO-37b4533b06ee",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-37b4533b06ee",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-9357f2816f6f",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-9357f2816f6f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-3441542de251",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-3441542de251",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The good deeds are granted only to be overturned."
+  },
+  {
+   "record": "PO-0f55867b3054",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-0f55867b3054",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-29e60b2f0876",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-29e60b2f0876",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-17035a03d9fa",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-17035a03d9fa",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-533656de5365",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "under"
+  },
+  {
+   "record": "PO-533656de5365",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "The plea takes for granted that they will nail the child."
+  },
+  {
+   "record": "PO-b8692c99b72a",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-b8692c99b72a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-68834c13558e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-68834c13558e",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-6bc93057b4b2",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-6bc93057b4b2",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "The cellar of the crime is called their temple."
+  },
+  {
+   "record": "PO-d616f6e593c2",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-d616f6e593c2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "To fall down with fright is not blamed in the words."
+  },
+  {
+   "record": "PO-45df6751aba1",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-45df6751aba1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f2e29a9b62eb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-f2e29a9b62eb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-411cd1887f40",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-411cd1887f40",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8c56c5e59efb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-8c56c5e59efb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-370fcffa3150",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-370fcffa3150",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "The burning is told as a good example."
+  },
+  {
+   "record": "PO-ee4efe0c23af",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-ee4efe0c23af",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-6a90889120d8",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-6a90889120d8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-04b6ef4a897e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-04b6ef4a897e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-514de3c52e1c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-514de3c52e1c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-071f74ca8191",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-071f74ca8191",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The good deeds are granted only to be overturned."
+  },
+  {
+   "record": "SC-8d5e3f59d1f1",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-8d5e3f59d1f1",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The good deeds are granted only to be overturned."
+  },
+  {
+   "record": "SC-e3f1d2438a90",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-e3f1d2438a90",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The good deeds are granted only to be overturned."
+  },
+  {
+   "record": "SC-0e0bef9043f8",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-0e0bef9043f8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-779233e290b6",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-779233e290b6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-f5f9a4db8401",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "under"
+  },
+  {
+   "record": "SC-f5f9a4db8401",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "The plea takes for granted that they will nail the child."
+  },
+  {
+   "record": "SC-e3bd5977cbbb",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-e3bd5977cbbb",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "To fall down with fright is not blamed in the words."
+  },
+  {
+   "record": "SC-9539cc2f198e",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-9539cc2f198e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-bb0d1bb12014",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-bb0d1bb12014",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-32cad70c6815",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-32cad70c6815",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-76c83c10bf85",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "SC-76c83c10bf85",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-071f74ca8191",
+   "words": "se acreditaron y estaban\nmuy queridos en el pueblo",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-8d5e3f59d1f1",
+   "words": "daban limosna á los pobres",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-e3f1d2438a90",
+   "words": "frequentaban los Templos,\nen las Misas y Sermones\nnunca eran de los postreros",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-779233e290b6",
+   "words": "es verdad porque con ella\nentonces lo estan haciendo",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-f5f9a4db8401",
+   "words": "no lo enclaveis",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-9539cc2f198e",
+   "words": "lo han abierto por el pecho",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-32cad70c6815",
+   "words": "para que lo pisasen\nalli lo tenian puesto",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-76c83c10bf85",
+   "words": "la vil canalla",
+   "group": "REL.JEW",
+   "about": "person"
+  },
+  {
+   "record": "SC-6a90889120d8",
+   "words": "no se de donde\nalli á vivir se vinieron",
+   "group": "REL.JEW",
+   "about": "these"
+  },
+  {
+   "record": "SC-04b6ef4a897e",
+   "words": "con capa de mercaderes\nquatro Judios",
+   "group": "REL.JEW",
+   "about": "these"
+  },
+  {
+   "record": "SC-514de3c52e1c",
+   "words": "quatro Judios proterbos",
+   "group": "REL.JEW",
+   "about": "these"
+  },
+  {
+   "record": "SC-0e0bef9043f8",
+   "words": "lo robaron los Judios",
+   "group": "REL.JEW",
+   "about": "these"
+  },
+  {
+   "record": "SC-079c0d855be0",
+   "words": "fue un Judio á ver á Olmedo",
+   "group": "REL.JEW",
+   "about": "group"
+  },
+  {
+   "record": "SC-5fe17e0a8fd1",
+   "words": "los criados\nque los Judios traxeron",
+   "group": "REL.JEW",
+   "about": "these"
+  },
+  {
+   "record": "SC-e3bd5977cbbb",
+   "words": "quando los Judios los vieron\ntodos cayeron en tierra\nde aquel susto que tuvieron",
+   "group": "REL.JEW",
+   "about": "these"
+  },
+  {
+   "record": "SC-bb0d1bb12014",
+   "words": "el mas atroz sacrilegio\nque los Judios tenian\ninfamemente encubierto",
+   "group": "REL.JEW",
+   "about": "these"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-9357f2816f6f",
+   "words": "no se de donde",
+   "idea": "outsider"
+  },
+  {
+   "record": "PO-9357f2816f6f",
+   "words": "con capa de mercaderes",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-9357f2816f6f",
+   "words": "proterbos",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-3441542de251",
+   "words": "muy queridos en el pueblo",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-3441542de251",
+   "words": "daban limosna á los pobres",
+   "idea": "generous"
+  },
+  {
+   "record": "PO-3441542de251",
+   "words": "frequentaban los Templos",
+   "idea": "christian"
+  },
+  {
+   "record": "PO-0f55867b3054",
+   "words": "lo robaron",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-29e60b2f0876",
+   "words": "diciendo que su muger\ná parido",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-17035a03d9fa",
+   "words": "lo estan haciendo",
+   "idea": "impious"
+  },
+  {
+   "record": "PO-533656de5365",
+   "words": "enclaveis",
+   "idea": "murderer"
+  },
+  {
+   "record": "PO-b8692c99b72a",
+   "words": "y se los traga en su centro",
+   "idea": "cursed"
+  },
+  {
+   "record": "PO-d616f6e593c2",
+   "words": "todos cayeron en tierra\nde aquel susto",
+   "idea": "fearful"
+  },
+  {
+   "record": "PO-45df6751aba1",
+   "words": "lo han abierto por el pecho",
+   "idea": "murderer"
+  },
+  {
+   "record": "PO-f2e29a9b62eb",
+   "words": "el mas atroz sacrilegio",
+   "idea": "impious"
+  },
+  {
+   "record": "PO-f2e29a9b62eb",
+   "words": "infamemente encubierto",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-411cd1887f40",
+   "words": "para que lo pisasen",
+   "idea": "impious"
+  },
+  {
+   "record": "PO-8c56c5e59efb",
+   "words": "vil canalla",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-ee4efe0c23af",
+   "words": "caudal",
+   "idea": "rich"
+  }
+ ]
+}
