@@ -5,11 +5,11 @@
 - **Qué hay:** la ficha de la obra en `works.json`, y cada pasaje desmontado en `sayings.json`: quién habla, qué dice, y si lo afirma, lo niega, lo pide o lo prohíbe ([docs/SAYINGS.es.md](../../docs/SAYINGS.es.md))
 - **Confianza:** 97 en las palabras copiadas; 99 en quién habla; 80 en los resúmenes y en las lecturas
 
-**El libro se ha leído en parte.** Nadie de aquí se ha unido a una persona de la base ([docs/WORKS.es.md](../../docs/WORKS.es.md)).
+**El libro se ha leído en parte: el emblema primero y la tercera parte entera.** Nadie de aquí se ha unido a una persona de la base ([docs/WORKS.es.md](../../docs/WORKS.es.md)).
 
 ## Lo que cuenta
 
-Libro de emblemas de un cura de Jabalquinto, en el obispado de Jaén. El primero lo dedica al Consejo de la Inquisición: dos zorras huyen de una viña al salir el sol. Las zorras son los alumbrados. La tercera parte del libro explica ese emblema en un tratado largo contra ellos. Dice que son hipócritas que con la oración, la confesión y la predicación se acercan a mujeres devotas; confiesa que no sabe por qué se los llama así; cuenta cinco especies; les da nombres de zorras, perros, animales sucios, peste y purga; pone de ejemplo a los de Llerena y a un zapatero que veía la Trinidad. A las mujeres las hace primero engañadas y luego cómplices, y explica sus arrobos por la naturaleza de todas las mujeres. Anuncia otros dos discursos, contra los judaizantes y contra los sarracenos.
+Libro de emblemas de un cura de Jabalquinto, en el obispado de Jaén. El primero lo dedica al Consejo de la Inquisición: dos zorras huyen de una viña al salir el sol. Las zorras son los alumbrados. La tercera parte del libro explica ese emblema en un tratado largo contra ellos. Dice que son hipócritas que con la oración, la confesión y la predicación se acercan a mujeres devotas; confiesa que no sabe por qué se los llama así; cuenta cinco especies; les da nombres de zorras, perros, animales sucios, peste y purga; pone de ejemplo a los de Llerena y a un zapatero que veía la Trinidad. A las mujeres las hace primero engañadas y luego cómplices, y explica sus arrobos por la naturaleza de todas las mujeres. Anuncia otros dos discursos, contra los judaizantes y contra los sarracenos, que no están en este tomo. Al leer la tercera parte entera se ve además una historia de la secta: desde los gnósticos y Prisciliano, pasando por un fraile de Durango y los quemados en la Calzada y Valladolid, hasta los de Llerena, castigados en 1579. El resto son señales para conocerlos y razones para apartar a las mujeres de ellos y tenerlas encerradas.
 
 ## Cómo define a los alumbrados
 
@@ -73,6 +73,34 @@ En `sayings.json` quedan las dos lecturas de los juicios y la razón de cada una
 
 El segundo lector desmontó además desde cero cuatro textos de treinta y siete, sacados a suerte. De ahí salieron cosas que faltaban: Satanás entra con el nombre de muerte, no se sabe si es Ricardo o el autor quien dice que el demonio los monta, es el propio hombre del Perú quien se dice más santo que los querubines, y no se dice quién lo tenía por milagro.
 
+### La segunda entrega: 59 textos más
+
+El segundo lector leyó del mismo modo lo que se añadió. Coincidieron menos que la primera vez, porque aquí entran más voces citadas.
+
+| Qué se juzga | Coinciden | De |
+| --- | --- | --- |
+| Sexo | 31 | 32 |
+| Rango | 31 | 32 |
+| De qué vive | 27 | 32 |
+| Si cambia a lo largo de la obra | 32 | 32 |
+| Cómo lo trata la obra | 12 | 13 |
+| Qué poder tiene quien habla sobre aquellos de quienes habla | 94 | 97 |
+| Si las palabras hablan a favor o en contra | 91 | 97 |
+| El poder, en las frases sueltas con una idea | 70 | 72 |
+| A favor o en contra, en las frases sueltas con una idea | 68 | 72 |
+
+Hubo 23 diferencias. En 20 quedó la segunda lectura y en 3 la primera.
+
+- **La lástima sola** («negocio intolerable») no va ni a favor ni en contra. Tampoco la suciedad de los parches de un enfermo.
+- **«Es pũto de santidad el ser idiotas»:** quienes lo dicen hablan bien de sí mismos. La burla la pone el autor.
+- **La mujer que se quejó a la reina:** sus palabras no van en contra de ella. La duda cae sobre ella con el tizón.
+- **La doncella del crucifijo** quedó ni bien ni mal tratada: se la ofende y no se la culpa, y el cuento trata del castigo de él. El segundo dudaba.
+- **Quién habla:** se corrigieron seis retratos. San Pablo, san Epifanio, san Juan Crisóstomo, Sulpicio Severo, san Antonino y Calderino van ahora como voces citadas.
+- **«Manadas de deuotas ricas»** se quitó de los alumbrados: el autor habla de confesores en general.
+- **Las mujeres ricas de Llerena** defendían a los maestros. No se dice que fueran de la secta, y se quitó.
+
+Se desmontaron otra vez cuatro textos de los cincuenta y nueve. De ahí salió que el autor da dos nombres a la mujer de Mahoma y no escoge, y que lo peor para él es que los confesores sepan lo que cuestan los regalos.
+
 ## Rango y modo de vida
 
 | Quién | Rango | De qué vive |
@@ -87,6 +115,13 @@ El segundo lector desmontó además desde cero cuatro textos de treinta y siete,
 | El hombre del Perú | no se dice | hombre de letras |
 | La religiosa del Perú | religiosa | convento |
 | Los inquisidores | no se dice | su cargo |
+| Prisciliano, Hermano de Ferrara | no se dice | no se dice |
+| El fraile de Durango | religioso | convento |
+| La mujer de Mahoma | no se dice | no se dice |
+| La religiosa del hospital | religiosa | convento |
+| El hombre docto | no se dice | letras |
+| La reina doña Isabel | reina | su cargo |
+| Los demás que aparecen una vez | no se dice | no se dice |
 | El autor | clérigo, prior de Jabalquinto | Iglesia |
 
 ## La ficha de la biblioteca digital, copiada (abierta el 29 de diciembre de 2026)
@@ -120,6 +155,14 @@ El segundo lector desmontó además desde cero cuatro textos de treinta y siete,
 4. **La devota de florida edad (III, ff. 51v-52r).** Una joven pobre suspira, habla tierno y predica. La visitan y la regalan, y con eso mantiene a sus padres.
 5. **El zapatero que veía la Trinidad (III, f. 91r).** Un zapatero dice que ve a la Trinidad desde su banqueta. Lo castigan.
 6. **Las hijas sacadas de casa (III, f. 141r).** Algunos alumbrados sacan a unas doncellas de casa de su padre con el nombre de beatas. El pueblo se escandaliza.
+7. **El fraile de Durango (III, f. 29r).** Un fraile renueva la secta en Durango. El rey don Juan hace quemar a muchos en la Calzada y en Valladolid. El fraile huye con algunas devotas a Granada. Los moros se las quitan y lo matan a cañazos.
+8. **Los maestros de Llerena, castigados en 1579 (III, ff. 30r-30v).** Confiesan a muchas mujeres y les dicen que la gracia les llega con besos y tocamientos. Los inquisidores de Llerena tardan años en descubrirlos. Los castigan el domingo de la Trinidad de 1579.
+9. **Hermano de Ferrara, quemado después de muerto (III, f. 18v).** Lo veneran como a un apóstol. Veinte años después de morir examinan su vida, lo condenan por hereje y queman sus huesos.
+10. **La religiosa y el enfermo (III, ff. 168r-168v).** Una religiosa que sirve en un hospital se va con un enfermo, con escándalo público.
+11. **El que se fingía enfermo (III, f. 185r).** Finge estar enfermo y hace entrar a las devotas una a una por la noche.
+12. **El que hacía desnudarse a las devotas (III, f. 192r).** Persuade a sus devotas de que se desnuden por humildad. La Inquisición lo castiga.
+13. **La doncella del crucifijo (III, f. 192v).** Uno de ellos lleva a su casa a una muchacha para que vea un crucifijo y la viola. Ella pare un niño que el autor llama monstruo.
+14. **El tizón de la reina (III, f. 194r).** Una mujer se queja a la reina Isabel de que la han forzado. La reina manda que la acometan con un tizón.
 
 ## Lo que no tiene campo todavía
 
@@ -135,11 +178,23 @@ El segundo lector desmontó además desde cero cuatro textos de treinta y siete,
 
 La historia de las palabras agape y agapetas (26r), Simón Mago y Selena (27r), las especies segunda, tercera y cuarta (37v-38r), la carta de san Jerónimo a Eustoquia (40r), san Gregorio sobre el predicador (45v), las cuatro causas del rapto según santo Tomás (46v-47r), las palabras de Gerson sobre las mujeres con revelaciones (51r-51v), la profetisa de Maguncia (52r), los herejes de Alemania (52v), Alberto Magno (53v), los errores de los begardos (90v), los masilianos (91r) y el argumento sobre los padres (141r-141v).
 
+## La segunda lectura del libro: la tercera parte entera
+
+La primera entrega leía capítulos escogidos. Después se leyó la tercera parte entera (ff. 1r-198v), primero en el texto de la máquina, que tiene muchas erratas, y luego en la imagen las páginas de las que se copia algo.
+
+- **De hoja en hoja** (los números son imágenes; folio recto = imagen menos 434, partido por dos): 448-476, la hipocresía en general; 477, los circunceliones y las reliquias falsas; 480-481, Simón Mago, primera zorra; 492, Durango; 494-495, Llerena; 501-505, los gnósticos y Prisciliano en España, con Marcos de Menfis, Ágape, Elpidio y Prócula; 550, begardos y devotas; 552, una chanzoneta del autor para la catedral de Baeza («Carillo, aquel pan de tomo / Mira bien como le tomas»); 552-553, abusos en la comunión; 570, señales de las zorrillas; 580, qué pueden regalar casadas, doncellas y criadas; 607-613, riquezas del templo y la viuda pobre; 636, las confesiones generales como cautiverio de mujeres; 643-644, perdices, gallinas y camisas de holanda para los devotos; 650, los concilios contra quien habla mal del matrimonio; 652, que no hagan voto las menores de veinticinco años; 653-654, diaconisas y presbíteras; 655-661, viudas, niñas y votos; 684, Petrarca, Dante y Boscán; 701-704, pueblos partidos en bandos y el escándalo; 720-721, hermanos que dejan al devoto gobernar a su hermana; 728-733, cánones de los concilios sobre clérigos y mujeres; 734, la Inquisición y la «manada de devotas»; 743-745, el gineceo de los griegos y los eunucos del serrallo; 754-755, san Jerónimo; 775-778, san Cipriano; 787-789, un cuento de san Gregorio; 795-798, san Bernardo contra los apostólicos; 805-806, monjas y devotos seglares; 807-811, el opúsculo 64 de santo Tomás; 814-815, devotas que no quieren otro sermón; 820-822, la fuerza y el consentimiento; 829-831, por la fe el hijo tiene que denunciar al padre.
+- **Los discursos contra los judaizantes y los sarracenos** no están en este tomo. La tercera parte acaba en el folio 198v y sigue la tabla.
+- **La historia de la secta,** según él: gnósticos, Prisciliano (18r), fratricelos (18v), Durango (29r), Llerena (30r-30v). La crónica le dice que en Durango y Granada hubo un fraile, y no da el nombre.
+- **El nombre, otra vez.** En el 25v no sabe por qué se llaman así. En el 114r lo adivina: «por vẽtura» porque presumen de «particular lũbre del cielo». En el 184v juega con él: «no son amigos de lumbre, sino đ obscuridad».
+- **Las mujeres:** «instrumentos viuos de Satanas» (31r), «mas peligroso animal que el Basilisco» (179r), fieras para «jualas de hierro» (154v-155r). La que se queja de que la forzaron queda bajo sospecha (193r-194r).
+- **El dinero:** devotas ricas y pobres despedidas (74v), padres que sudan para los regalos (74r), devotas pobres que quitan la limosna a los «verdaderos pobres» (153r).
+- **Una negra de Etiopía** (168v) le sirve de ejemplo de la mujer que menos podría tentar. Las esclavas y las fregonas van en la misma frase.
+- **El folio 169r** lleva impreso «173».
+- **Una nota al margen** del 168v dice «Doctor Peresius». Puede ser el doctor Pérez de Valdivia, a quien nombra en otro sitio. No se ha comprobado.
+- **«Alarabes, Sarracinos y Turcos»** (13v) se han puesto como musulmanes y turcos. Habla de otras tierras, y no de España.
+
 ## Lo que no se ha leído
 
-- **El resto de la tercera parte.** Son más de cien hojas. Se buscó en el texto que sacó la máquina y se escogieron los capítulos que definen a los alumbrados.
-- **Los discursos contra los judaizantes y los sarracenos.** El folio 1v los anuncia. En el texto que sacó la máquina de este tomo no aparecen: el tratado contra los alumbrados llega hasta la tabla del final. No se ha mirado hoja por hoja.
-- **Los alumbrados de Durango.** La tercera parte habla de un fraile de esa villa. Se ha visto solo en el texto de la máquina, sin comprobar en la imagen.
 - **Los demás emblemas,** el resto del prólogo y las licencias.
 - **El edicto de la Inquisición** y los papeles de Llerena.
 
@@ -379,9 +434,364 @@ Por lo qual se vera la razon que vuo, para castigar á vn çapatero alumbrado, q
 no se yo como se puede aprouen la costumbre que an querido introduzir algunos desta profession, de abstraher las donzellas, con apellido de beatas, de la compañia y obediencia de los padres, de quien no se puede presumir que las induziran â pecar, en la manera que se á dicho, traiendo alguna vez con esto escandalizadas las republicas, como lo anduuo alguna, y à pique de perturbarse cõ alguna desgracia, viendose cierto padre despojado de sus hijas por muy ligeros achaques
 ```
 
+**`vi-alarabes-hipocresia`**, III, f. 13v, imagen 461
+
+```
+De los Alarabes, Sarracinos, y Turcos se sabe que entre ellos ay mil Religiones, llenas de hipocresia, y por solo auer visitado la casa de Meca se venden por santos, trayendo ciertas Alcandoras blancas, ò turbantes diferenciados, como en efecto sean torpissimos por extremo.
+```
+
+**`vi-prisciliano-gnosticos`**, III, f. 18r, imagen 470
+
+```
+De Prisciliano, que picò en España en la seta de los Gnosticos, que son los que en este discurso, se llaman agapetas y alumbrados, quenta Seuero Sulpicio, como despues lo veremos, tantas demonstraciones, de fingida santidad, que despues de descubiertas sus hipocresias y errores, dize que no fiauan los Catolicos de aquellos que en algo imitauan su exterior.
+```
+
+**`vi-fratricelos`**, III, f. 18v, imagen 471
+
+```
+se halló auer sido heresiarca, y autor de la seta de los fratricelos, que tambien fueron agapetas y alumbrados. Y lo que ay mas que notar en este caso, porque se vea quan pegajosa es la heregia, y quan mala de extirpar, es, que con auer sido condenado por tal, y sus huessos quemados, quedaron algunos de sus sequaces, tan pertinaces y ciegos, que vinieron á dezir, que ni Bonifacio ni los successores suyos, auian sido legitimos Pontifices, y que ansi lo auian cõdenado injustamente, y durò por muchos años la mala semilla destas Zorras
+```
+
+**`vi-gallinas-y-perdizes`**, III, f. 22r, imagen 478
+
+```
+Desta especie son los que dizen, ò se persuaden, que por ser sieruos de nuestro Señor, son para ellos los pauos, las gallinas y perdizes, los exquisitos, y delicados manjares, y los mejores vinos, y no para la gente perdida, que no los merece. La qual doctrina, es propissima de agapetas y alumbrados, porque como se huelgan brabamente de ser regalados đ sus debotas, querrian santificar el negocio, y darle autoridad.
+```
+
+**`vi-durango`**, III, f. 29r, imagen 492
+
+```
+saltaron chispas en España, renouando esta seta, vn frayle en la Ciudad de Durango, como se refiere en la historia de don Iuan el segundo, diziendo tambien como de alli se cũdio por otras partes, y que auiendose hecho, grandes diligencias por el dicho Rey don Iuan, fueron quemados muchos, assi en la Calçada como en Valladolid, lo qual visto por el frayle docmatista, se huyó con algunas deuotas suyas al Reyno de granada, donde se las quitarõ los Moros, y el murio acañauereado en castigo de su maldad.
+```
+
+**`vi-contornos-de-llerena`**, III, ff. 30r-30v, imagen 494
+
+```
+saltaron en los contornos de Llerena, Villa famosa de la Estremadura, como es publico en España, por auer sucedido pocos años ha ciertos imitadores y Maestros falsos, los quales haziendo à los principios alarde de cierta particular y afectada santidad, mediante grandes y religiosas aparencias, y trayendo con esto, á su deuocion, mucho numero de mugeres, á quien confessauan y administruan sacramentos, se fueron poco à poco enfrascando en tan particures aficiones y correspondencias, que vinieron á enseñarles, y à dezirles que en ciertos ardores libidinosos, que ellos y ellas sentian, y en ciertos osculos y tactos de que vsauan, se les comunicaua gracia del Espiritu santo
+```
+
+**`vi-castigo-de-llerena`**, III, f. 30v, imagen 495
+
+```
+Y fue tan secreto á los principios, este negocio, y paliado con tantos exteriores, que en espacio de muchos años no se les pudo dar alcançe, hasta que por la singularissima vigilancia y solicitud que pusieron los señores Inquisidores Apostolicos, que en aquella villa residen, fueron caçadas estas dissimuladas zorrillas, y se les aueriguaron delictos estraños y particulares, en materia de mugeres, por donde fueron castigados, aunque con mucha bignidad, Domingo de la santissima Trinidad, Año de 1579.
+```
+
+**`vi-instrumentos-viuos`**, III, f. 31r, imagen 496
+
+```
+porque mugeres, de su cosecha se creen con facilidad, segun lo dize Tiraquello, y echase de ver, porque las que de ordinario dan en vanidades, sueños y supersticiones ellas son. Por dõde conociẽdo su facilidad, Epifanio dize las palabras que se siguen. Realmente el sexo femenino, es lubrico, facil de engañar, y de humilde entendimiento, por esto el demonio por su boca suele vomitar mil errores. Con esta facilidad, por otra parte son tan poderosas para el mal, que las llama san Chrisostomo instrumentos viuos de Satanas
+```
+
+**`vi-axa`**, III, f. 32r, imagen 498
+
+```
+De Axa se sabe, por los libros Alcoranicos, ô Cadiga, segun otros, muger del maldito Mahoma, que fue gran parte, para que su infame seta se estendiesse con tanta breuedad, dezir ella y pregonar a todos, q̃ quien podia saber mejor las virtudes de su marido, pues era testigo de los recaudos q̃ cada dia le venian del cielo
+```
+
+**`vi-mugeres-ricas`**, III, f. 32r, imagen 498
+
+```
+De los alũbrados de Llerena, se sabe que tenian mugeres ricas que defendian su partido, y Caçalla deuotas que enseñauan sus doctrinas.
+```
+
+**`vi-quan-antiguos`**, III, f. 33r, imagen 500
+
+```
+quan antiguos son en nr̃a España estos agapetas y alũbrados, cuya manera de tratar con sus deuotas, no le llamó S. Geronimo tanto heregia como cisma secta, ô diuision de las costũbres Catolicas y aprouadas. Verdad es q̃ à los agapetas, no falta quien los põga en el numero đ los hereges, pero estos son los q̃ contra la verdad Catolica quieren aprouar el vso mugeril fuera del matrimonio. Y los que se quedan con nombre de secta, ò cisma segun S. Geronimo, solos son aquellos q̃ tiniendo nimio y peligroso trato con mugeres, santifican los medios y adherencias del vicio, ó con aparencias de espiritu quieren gozar de los mugeriles gustos.
+```
+
+**`vi-grandes-predicadores`**, III, ff. 43v-44r, imagen 521
+
+```
+y ya se an visto en España grandes zorras, grandes predicadores. Quien oyo predicar á vn Egidio, y â vn Constantino, peritos y graduados en esta ciencia, que con su eloquencia, y facundia natural, dexauan los auditorios admirados. Quien no sabe tambien que Caçalla tuuo la prima en su tiempo, y que tambien predicaua con sentimiento y feruor? Pues ya los maestros falsos de Llerena no lo hazian menos, con tanto afecto de palabras deuotas y encendidas, que sacauan lagrimas quando querian?
+```
+
+**`vi-abusos-de-comunion`**, III, f. 59v, imagen 553
+
+```
+los ministros por estar las deuotas traspuestas, ordenadas por los rincones, les lleuan la Eucharistia por no recordarlas, ô las comulgan por fuerça, particularmente quando hazen visajes, y se ponen como muertas, que ya estas cosas son mas graues y de mayor irreuerencia
+```
+
+**`vi-sudando-en-sus-labores`**, III, f. 74r, imagen 582
+
+```
+Propissimo es esto de agapetas y alumbrados, conuiene â saber, que en lo exterior se muestran muy mortificados y penitentes, y de secreto quieren gozar de las delicias y regalos de los Principes. Y lo q̃ peor es, que alguna vez saben que las deuotas suias traen en esto competencias, y no las corrigen consintiendo que anden los padres de algunas sudando en sus labores, y oficios, y que de su sangre se hagan los potajes.
+```
+
+**`vi-manadas-de-deuotas-ricas`**, III, f. 74v, imagen 583
+
+```
+se quitaria la ocasion del escandalo q̃ alguna vez sucede de ver confessores, que hazen manadas de deuotas ricas, porque los regalan, y si llega vna pobre la despiden, ò la embian á otro confessor.
+```
+
+**`vi-mil-obiectos`**, III, f. 84r, imagen 602
+
+```
+se vera la vana escusa de algunos, que picando en esta secta, de alumbrados, se quieren defender y defienden, con poner â los que tratan de su correccion, mil obiectos en su vida para deshazer su autoridad.
+```
+
+**`vi-todo-genero-de-testigos`**, III, f. 84r, imagen 602
+
+```
+en detestacion del crimen de la heregia, se admiten en las causas del santo Oficio de la Inquisicion, todo genero de testigos, segun del derecho, lo alega Calderino, no reparando en su calidad, sean viles, sean ladrones, sean infames, solo se reprueuan los que se án conjurado, y se an mostrado ser enemigos capitales
+```
+
+**`vi-denunciar-sin-corregir`**, III, f. 84v, imagen 603
+
+```
+quando es cosa contra la fe, y Catolica doctrina, lo que alguno à dicho, ó hecho, quien lo sabe ò à venido á su noticia, no esta obligado a corregir, sino a denũciar al santo Oficio, por que en dando vno en ser herege, se á de tener por incorregible, pues no quiere obedecer â toda la Iglesia, y assi no obliga el precepto de la correccion fraterna, como lo prueua el doctissimo Castro, y en especial, lo sõ los desta secta, de agapetas y alumbrados, por los vehementes motiuos que tienen (como se a dicho) para seguir sus pretensiones.
+```
+
+**`vi-estrecha-captiuidad`**, III, f. 102r, imagen 638
+
+```
+La vltima y mas estrecha captiuidad, en que suelen poner agapetas y alumbrados â sus deuotas, es con tenerlas dentro de su casa, con titulos paliados
+```
+
+**`vi-mandan-que-callen`**, III, f. 102r, imagen 638
+
+```
+es doctrina del mismo Apostol, que de las mugeres, no es hablar en la Iglesia, pues antes manda que callen. Y el antiquissimo Tertuliano, dize que no les es licito ningun oficio, que sea propio de Sacerdotes, tambien no les es permitido el enseñar, pues dize el mismo Apostol, no permito que las mugeres enseñen, sino que aprendan en silencio
+```
+
+**`vi-muy-bachilleras`**, III, f. 103v, imagen 641
+
+```
+Y es cierto que por querer saber mas de loq̃ conuiene, se an visto mugeres desta profession, perdidas á remate, ya en el entendimiento, cayendo en mil peligrosos escrupulos, ya en la voluntad, porque con este achaque, quieren andarse ociosas, y hazerse muy bachilleras
+```
+
+**`vi-halcones-neblies`**, III, f. 107v, imagen 649
+
+```
+ninguna cosa pretẽden mas, los q̃ an seguido esta secta de agapetas y alũbrados, como encubrir su artificio, como zorras, en fin astutas y mañosas, q̃ no acometen sino a traicion, semejãtes á los halcones ineblies, los quales siguiendo la garça, no parece al principio, q̃ la siguen sino q̃ huiẽ della
+```
+
+**`vi-caudal-en-tocas`**, III, f. 108v, imagen 651
+
+```
+lo que consta es, que algunos desta profession, mostrarse de boca, tan enemigos de la carne, que aun en los casados, dizen que les huele mal, no es tanto por el amor que tienen à la castidad, quanto por sus particulares intereses, porque como estas gentes, tengan su caudal en tocas, y mongiles, pesales de que algunas se les vaian de las manos
+```
+
+**`vi-dos-tocas`**, III, f. 108v, imagen 651
+
+```
+quando tienen terceras que a las que an ojeado, aunque esten al cabo de la Ciudad, por ser hermosas, ô ricas, les prediquen los enfados y pesadũbres del matrimonio, certificãdoles de que poniendose dos tocas, gozaran de libertad, y de mil generos de pasatiempos y gustos
+```
+
+**`vi-grandissimos-idiotas`**, III, f. 114r, imagen 662
+
+```
+vno de los baxios grãdes, en q̃ an dado muchos destos agapetas y alumbrados, es dezir que les basta su espiritu, para entender y declarar la escritura sagrada, y que para predicar no ay necessidad de estudio, y meditacion, sino que basta ponerse en oracion, y dezir en el pulpito lo q̃ diere nuestro Señor. Y assi se an conocido muchos de los que an picado en esta secta, grandissimos idiotas.
+```
+
+**`vi-particular-lumbre`**, III, f. 114r, imagen 662
+
+```
+La quall doctrina es tã propia de alũbrados, q̃ por vẽtura por solo esto se apellidã assi, porq̃ se jactã, de q̃ solos ellos son los q̃ tienẽ particular lũbre del cielo, ganada cõ solo el trato y comunicaciõ cõ Dios.
+```
+
+**`vi-punto-de-santidad-ser-idiotas`**, III, f. 119r, imagen 672
+
+```
+assienta tan mal en algunos destos agapetas y alumbrados, que les parece que es pũto de santidad el ser idiotas, y dezir que todo se sabra en el cielo, y con dar bozes, y predicar con solos afectos, les parece que cumplen con oficio de tanta dignidad.
+```
+
+**`vi-gnosticos-suzios`**, III, f. 120r, imagen 674
+
+```
+con ser los gnosticos los mas suzios y execrables de los agapetas, como dicipulos de Carpocras, se jactauã de tan alũbrados del Señor, q̃ dezian, q̃ ni en la industria del escriuir, ni en el artificio đl predicar, ni en la sabiduria de las diuinas y humanas cosas, auia quien se pudiesse igualar cõ ellos
+```
+
+**`vi-deste-achaque-enferman`**, III, f. 124r, imagen 682
+
+```
+Deste achaque enferman los mas de los agapetas y alumbrados, porque como a sus deuotas amen tan afectuosamente, por marauilla dexan de ponerse en estas ocasiones proximas
+```
+
+**`vi-muger-hermoseada`**, III, f. 125r, imagen 684
+
+```
+puedẽ ellos tambiẽ de ver y tratar con vna muger hermoseada con dones de naturaleza y gracia, sacar motiuos, para conocer y bendezir al Señor. Doctrina propia de agapetas y alumbrados, los quales con este reboço, quieren santificar sus gustos
+```
+
+**`vi-franquean-sus-casas`**, III, f. 126v, imagen 687
+
+```
+propissima destos agapetas y alumbrados, los quales con este engaño se engañan y quieren engañar, no solo à mugerzitas ignorantes, sino á hombres que presumen de juizio, pues se an conocido algunos tan sin el, que fiados de que les parece que los tales tratan de espiritu y se venden por sieruos de nuestro Señor, les franquean alguna vez sus casas, y les dexan tratar con sus mugeres con sus hermanas, y hijas, cõ tanta libertad como si fueran muy deudos.
+```
+
+**`vi-dos-caras`**, III, f. 133v, imagen 701
+
+```
+podemos dezir de aquestos q̃ tienen dos caras, la vna buena, y la otra mala: Por la vna parecen vnos bienauẽturados, y por otra descubren vna hilaza muy mala, y cõtra toda buena ley.
+```
+
+**`vi-gente-perdida-la-que-murmura`**, III, f. 135r, imagen 704
+
+```
+se vera la vana escusa que tienen, quando teniendo escandalizado el mundo con sus nimios y peligrosos tractos mugeriles, dizen que es gente perdida la que murmura
+```
+
+**`vi-casas-de-por-si`**, III, f. 142v, imagen 719
+
+```
+no puede parecer bien à Dios ni al mundo, que pudiendo acomodarse con ellos, vengan algunos desta profession, y las abstraian de las casas đ sus padres, ó deudos, y las tengan en casas de por si, donde puedan tenerlas mas á la mano, para visitarlas á menudo, y tenerlas debaxo de su obediencia, que este es vno de los abusos grandes que se an conocido destas gẽtes.
+```
+
+**`vi-oculta-sucession`**, III, f. 144v, imagen 723
+
+```
+Negocio proprissimo de Agapetas y alumbrados, y que por ventura por oculta sucession vino a parar en los maestros falsos de Llerena: pues entre otros errores que sembrauan vno era dezir, que en ciertos tactos y ardores libidonosos, se les comunicaua gracia del Espiritu santo
+```
+
+**`vi-hermanas-en-christo`**, III, f. 144v, imagen 723
+
+```
+mas puede la gracia que la naturaleza: Luego si la naturaleza haze seguro el trato de las hermanas, porque la gracia no hara el delas deuotas: pues son hermanas en Christo. Y con esta confiança se tratan franca y libremente.
+```
+
+**`vi-clerigo-con-esclaua`**, III, f. 149v, imagen 733
+
+```
+ningun clerigo de subdiacono arriba tenga consorcio y familiaridad con muger esclaua ó criada, y si tiene necessidad destos seruicios, los entriegue luego á su madre, ô hermana, ó parienta muy propinqua, y lo que trabaxaren con sus manos lo den a su señor
+```
+
+**`vi-lo-que-no-predican-a-las-beatas`**, III, f. 152v, imagen 739
+
+```
+los que pican en esta seta, por manejar las mas de lo que conuiene, todo su cuidado ponen en que frequenten la confession y comuniõ, las fiestas, y los sermones, sin que por marauilla les prediquẽ y enseñen la humildad, la clausura y encerramiento, el silencio, la guarda de los sentidos, la obediencia de los padres, la ocupacion y trabaxo de las manos, y la fuga de las ocasiones. [...] Solo digo que no predicar ni enseñar â las beatas, lo que les predican por sus escritos los santos Doctores dela Iglesia, no carece de sospecha de alguna torcida intencion
+```
+
+**`vi-grangeria-la-santidad`**, III, f. 153r, imagen 740
+
+```
+ay algunas deuotas, que siendo pobres, solo â titulo de q̃ son santas, y q̃ se ocupan en oracion, les parece q̃ se les deue la limosna đ justicia, y aun otras se an conocido que lo fingian, para q̃ las regalassen, negocio q̃ se à vsado, y no poco, traiendo por grãgeria la santidad, y no faltã ignorãtes q̃ les acudan, defraudando las limosnas à los verdaderos pobres
+```
+
+**`vi-jaulas-de-hierro`**, III, ff. 154v-155r, imagen 743
+
+```
+son mugeres tan fieros animales para el hombre, que como â fieras combiene ponerlas en jualas de hierro y encerrarlas, aora porque andado entre las manos, no se les perdiesse el respecto, como en efeto se pierde con la ordinaria conuersacion
+```
+
+**`vi-obras-de-caridad`**, III, f. 164r, imagen 762
+
+```
+digo que hagais estas demonstraciones de caridad, cõ aquellas de quiẽ no aura sospecha sino mucho merecimiento, pues veis que ay mugeres de mucha edad, vnas que no tienen manos, otras que carecen de ojos, y otras tan pobres q̃ son peores que enfermas, porque quando la necessidad es grande, suele causar poca salud, y pobreza con enfermedad, es negocio intolerable, y si destas hallais por la Ciudad, recogedlas en ora buena
+```
+
+**`vi-criadas-que-vienen-a-señoras`**, III, f. 166v, imagen 767
+
+```
+muchos del clero, lleuados mas de ignorancia que de malicia, por no darse tanto à letras, tenian en su casa mugeres con tan diferente disfraz que no auia quien lo pudiesse entender, por que vnos auia que recibiendolas por criadas, poco à poco las venian á hazer señoras. otros auia que las casauan con excessiuos dotes, con partido y condicion que no auian de salir de casa, para tener seguridad, con la sombra de los maridos, y otros las venian á dexar por herederas, con algunos hijuelos disimulados
+```
+
+**`vi-religiosa-del-hospital`**, III, ff. 168r-168v, imagen 770
+
+```
+estando vna Religiosa de mucha fama, y grandes muestras de espiritu, siruiendo con habito humilde y pobre, por el poco recato q̃ tuuo con vn mancebo enfermo del mismo hospital, permitio el Señor que se cegasse de suerte, que con publico escandalo se saliesse con el, y no reparó el negro amor que les hirio los pechos en la descomodidad del lugar, ni en las dolencias que el moço auia tenido, ni en la suziedad de los parches, ni de parte della, en los vestidos humildes de que vsaua, para dexar de aficionarlos.
+```
+
+**`vi-negra-de-etiopia`**, III, f. 168v, imagen 771
+
+```
+vna persona que yo conoci, de las mayores prẽdas, de letras y santidad que piso nuestra tierra, que solia dezir que no se atreuiera el á ponerse solo en vn aposento con vna disforme negra de Etiopia, porq̃ el demonio quando quiere, y le dan lugar, es mejor pintor y mas diestro que Apeles, y Michael Angel, y sobre lo mas disforme y feo, sabe poner matizes de cielo, y sombras de gloria, como cada dia se vee por experiencia de personas, que dexando á sus mugeres, como vnos Serafines, se mueren por esclauas y fregonas.
+```
+
+**`vi-viejas-y-pobres`**, III, f. 169r, imagen 772
+
+```
+dan indicio de alguna torcida intencion, los q̃ con titulo de maestros, y padres espirituales muestran tener mas deuocion cõ las jouenes y ricas, que con las viejas y pobres
+```
+
+**`vi-cuerpos-tiernos`**, III, f. 169v, imagen 773
+
+```
+se estaran dias y noches confessando mugeres, y si llegan hombres se enfadan, y no querrian verlos cõ sus ojos, negocio tambien sospechoso, porque si buscan almas, tambien los hombres tienen almas, sino es que como agapetas y alumbrados buscan cuerpos tiernos y hermosos para sus gustos particulares
+```
+
+**`vi-basilisco`**, III, f. 179r, imagen 792
+
+```
+la muger es mas peligroso animal que el Basilisco, pues no solo en presencia daña, sino tambiẽ en ausencia con sola su memoria, y recordacion.
+```
+
+**`vi-cartas-de-deuotas`**, III, f. 179v, imagen 793
+
+```
+no se yo à que pueden tirar cartas, que algunas deuotas escriuen al sieruo de nuestro Señor, tras auerlo visto en la Iglesia, como si estuuiera cien leguas, diziendole que tiene cara de cielo, boca de oro, y que no puede passar vn ora sin verle, ni tener salud sino le toca con sus venditas manos, y otras cosas deste jaez. Los deuotos que reciben estas cartas, y se saborean con ellas, son tan zorras como las de Sanson.
+```
+
+**`vi-ladrones-de-casa`**, III, f. 184r, imagen 802
+
+```
+destas zorrillas que encubiertamente dañan, que desfrutan las vides tiernas, que se comen los caudales, y à todo le arrojan vna capa de santidad, quien â de huir que son ladrones de casa, que traen la librea de nuestra fe, y dan paz como amigos?
+```
+
+**`vi-misterios-escondidos`**, III, f. 184r, imagen 802
+
+```
+que haran pues las mugerzitas ignorantes si les combidan con Dios, como lo hazian los maestros falsos de Llerena, y estos falsos apostolicos que las traian embaucadas, con dezirles que lo que con ellas vsauan eran misterios escondidos.
+```
+
+**`vi-amigos-de-obscuridad`**, III, f. 184v, imagen 803
+
+```
+los hipocritas desta especie, aunque se dizen alumbrados, no son amigos de lumbre, sino đ obscuridad
+```
+
+**`vi-fingiendose-enfermo`**, III, f. 185r, imagen 804
+
+```
+como lo hazia cierto desta professiõ q̃ fingiendose enfermo, le venian à visitar denoche muchas deuotas, y á titulo de enseñança les hazia entrar vna y luego otra, y diziendoles palabras santas, se regalaua con el toque de sus manos.
+```
+
+**`vi-inficion-antigua`**, III, f. 189v, imagen 813
+
+```
+este error es mui antiguo, y propio destos agapetas y alumbrados, cuia inficion, tambien se â probado quan antigua es, y quãto se à estendido por el mũdo, no faltando personas que en todo ó en parte les imiten, y se sabe q̃ los maestros falsos de Llerena sembrauan estos errores.
+```
+
+**`vi-desnudas-en-su-presencia`**, III, ff. 191v-192r, imagen 817
+
+```
+San Antonino refiere, q̃ ciertos Agapetas y alumbrados de su tiempo, solo à titulo de que sus deuotas exercitassen la santa humildad, les persuadian que se desnudassen, y q̃ assi desnudas se passeassen en su presencia, diziendoles que con aquella verguença q̃ passauan ganauan mucho con nuestro Señor, negocio q̃ muy poco à lo hizo vn maestro falso, y discipulo desta secta, por donde fue castigado por la santa Inquisicion.
+```
+
+**`vi-friegas-y-baños`**, III, f. 192r, imagen 818
+
+```
+algunos desta profession lo àn hecho, recibiendo de mano desus deuotas friegas y baños de aguas olorosas, no estando enfermos, sino bien gordos y luzios, por dezir q̃ con aquello recebiã grandissimo regalo
+```
+
+**`vi-don-de-sanidad`**, III, f. 192v, imagen 819
+
+```
+Desta especie son los que á titulo de que tienen don de sanidad, ò de que saben curar de mal de ojo, de demonios, ô hechizos, quieren tocar mugeres en secreto, y en partes peligrosas, con que poco á poco an hecho sus lances: todo lo qual nos consta por los castigos que â hecho la santa Inquisicion, en semejantes personas
+```
+
+**`vi-el-monstruo`**, III, f. 192v, imagen 819
+
+```
+el que hizo Dios nuestro Señor en vno destos, y fue, que porque á titulo de que vna simple donzella viesse vn crucifixo muy deuoto que tenia en su aposento, la lleuo á su casa, y la estrupò, permitio el Señor que le pariesse vn monstruo tan espantoso, que hizo publica su maldad.
+```
+
+**`vi-excusar-sus-flaquezas`**, III, f. 193r, imagen 820
+
+```
+no faltan mugeres q̃ quieren escusar ó diminuyr sus flaquezas, cõ dezir q̃ en los osculos, tactos, ó actos q̃ alguna vez padecierõ, no consintieron ni consienten, pareciendoles que qualquier genero de fuerça basta para escusarlas đ pecado.
+```
+
+**`vi-el-tizon-de-la-reyna`**, III, f. 194r, imagen 822
+
+```
+entonces se dira vna muger opressa, quando de tal manera la tiene rendida el agressor, que ni con las manos ni con las bozes se puede defender, como lo entendio bien la Catolica Reyna Doña Ysabel, quando â vna muger que se le quexó que le auian hecho fuerça, mandó que le acometiessen con vn tizon.
+```
+
 ## Pistas
 
 - **Edicto general de la fe de la Inquisición con el capítulo de los alumbrados.** Villava dice que el edicto fijó el nombre y le dio mal sentido. El texto del edicto diría qué errores les atribuye y con qué palabras. Visto en: Empresas espirituales, III, ff. 25v-26r.
 - **Procesos y auto de fe de los alumbrados de Llerena, Inquisición de Llerena, Archivo Histórico Nacional.** El libro cuenta de oídas lo que hacían los de Llerena. Los papeles del tribunal dirían quiénes eran, qué confesaron y qué castigo tuvieron. Visto en: Empresas espirituales, III, ff. 45r y 53r.
 - **José de Acosta, De temporibus novissimis, libro II, capítulo 11: el hombre del Perú que se tuvo por redentor.** Villava saca de ahí el caso y no da el nombre. Acosta puede decir quién era, y el proceso de Lima, qué declaró. Visto en: Empresas espirituales, III, f. 50v, nota al margen.
-- **Villava, Empresas espirituales, tercera parte: discursos contra los judaizantes y contra los sarracenos.** Los anuncia en el folio 1v, con la razón de los estatutos de limpieza y de las expulsiones. En el texto de la máquina de este tomo no aparecen. Quizá salieron aparte o no llegaron a imprimirse. Visto en: Empresas espirituales, III, f. 1v.
+- **Villava, Empresas espirituales, tercera parte: discursos contra los judaizantes y contra los sarracenos.** Los anuncia en el folio 1v, con la razón de los estatutos de limpieza y de las expulsiones. No están en este tomo: la tercera parte acaba en el folio 198v. Quizá salieron aparte o no llegaron a imprimirse. Visto en: Empresas espirituales, III, f. 1v.
+- **Crónica del rey don Juan el Segundo, año 42, capítulo 36: los herejes de Durango.** Villava saca de ahí al fraile de Durango, a los quemados en la Calzada y en Valladolid y la muerte del fraile en Granada. La crónica puede dar el nombre del fraile y los de los quemados. Visto en: Empresas espirituales, III, f. 29r, nota al margen.
