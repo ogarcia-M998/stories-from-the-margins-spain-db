@@ -67,6 +67,8 @@ Y lo que no muestra todavía, fuera de esos ocho documentos:
 
 El efecto de una palabra sigue sin campo ahí.
 
+**En la versión 6.0.92 (29 de diciembre de 2026)** ya no son unos pocos textos: hay 7.333 textos descompuestos en 21.178 dichos, y se guardan 1.783 argumentos. El efecto sigue sin campo. Un caso en que lo cuenta el propio papel es el de [Isabel de la Peña](../contributions/toledo-isabel-de-la-pena-1644-01/report.md) (Toledo, 1644): una criada llama a una niña «sobrina de la que estubo presa en la ynquisicion», sigue una bofetada, y después otra detención.
+
 ## Lo que no hacemos
 
 - **No presentamos como un hecho un efecto que suponemos.**

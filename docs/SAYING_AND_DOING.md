@@ -65,6 +65,8 @@ And what it does not show yet, outside those eight documents:
 
 The effect of a word still has no field there.
 
+**In release 6.0.92 (29 December 2026)** this is no longer a matter of a few texts: 7,333 texts are taken apart into 21,178 sayings, and 1,783 arguments are kept. The effect still has no field. A case where the paper itself tells it is that of [Isabel de la Peña](../contributions/toledo-isabel-de-la-pena-1644-01/report.md) (Toledo, 1644): a maid calls a child "sobrina de la que estubo presa en la ynquisicion" (niece of the woman who was held by the Inquisition), a slap follows, and then a new arrest.
+
 ## What we do not do
 
 - **We do not present an effect that we suppose as a fact.**

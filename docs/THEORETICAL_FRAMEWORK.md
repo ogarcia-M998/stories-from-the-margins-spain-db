@@ -1,6 +1,6 @@
 # Theoretical framework: marginality, exclusion and difference in Spain
 
-**Version 1.4, December 2026.** Companion to a database of encounters, labels and measures through which people were set apart, or admitted, and of how they lived, in the history of Spain and its empire.
+**Version 1.5, 29 December 2026.** Companion to a database of encounters, labels and measures through which people were set apart, or admitted, and of how they lived, in the history of Spain and its empire.
 
 ## How to read this document
 
@@ -17,6 +17,8 @@ Three marks show how far a statement has been checked.
 **A statement without a mark is not therefore verified.** Statements about books and scholars were seen in at least one search result, usually a summary, review or abstract. Those about historical documents or events come from project reports that rely on published work. Our own proposals say "we", or appear as a *stance*, *question* or *precaution*.
 
 **No theoretical book was read as a whole for this version.** Three quotations were compared on 23 December 2026 with reproductions of the texts (see Appendix A). One book has been read since, on 25 December 2026: Jesús Ibáñez, *Más allá de la sociología* (1979), by AI readers and in the machine text of a scan that lacks two pages. Section 11 lists what must be read before anyone cites this document as an authority.
+
+**What is new in version 1.5.** The project now holds trials read whole, works of literature, and texts taken apart into who says what. They bring cases that this document lacked (§§3.1, 3.2, 3.6, 3.7, 3.8, 4.3, 4.5, 4.7, 4.9 and 6.4), two new parts (§§7.3 and 7.4), five new rules (§8, 18 to 22) and new figures (§9). The two tests of section 10 have been run for the first time. Figures without another date are those of release 6.0.92, of 29 December 2026.
 
 Names of database fields are given in `code`, and are explained in its data dictionary. Archive abbreviations are explained at the end of section 12. Appendix A, with short entries on authors and technical terms, is a separate companion file, `AUTHORS_AND_TERMS.md`, in the same folder.
 
@@ -107,6 +109,8 @@ The Spanish sociologist Jesús Ibáñez helps with the same question. He looks a
 
 **Done by saying it, or done later by somebody else?** Ibáñez takes a distinction from the philosopher J. L. Austin (1979, pp. 160-161 and note 59). A promise binds because it is said. Other effects need another person to act: whoever shouts for a forbidden cause may be punished, but the one who punishes is the one who completes that effect. In 1595 the court of Valladolid ordered Jorge de Soto to take up residence and keep it, or go to the galleys for six years (ARCHV, Registro de Ejecutorias, caja 1794,35) [R]. The order put him under that duty at once. Whether he stayed, or was ever sent, needs another paper. Mild words can also carry a grave act: Ibáñez recalls the clergy who handed a prisoner over "de palabra" (by word) to the secular arm, which did the violence (p. 155, note 42). So keep the formula, and name both the one who pronounced it and the one who carried it out.
 
+**One phrase, and what followed it.** In March 1644 the Inquisition of Toledo reprimanded Isabel de la Peña and let her go. In August a neighbour's maid called Isabel's niece, a child of six or seven, "sobrina de la que estubo presa en la ynquisicion" (niece of the woman who was held by the Inquisition). Isabel slapped the maid. The maid's mistress complained to the Inquisition, and Isabel was in prison again for thirty-seven days (AHN, Inquisición, 118, exp. 7) [R]. Here the paper itself shows the effects. A closed case had become a name, the name passed to a child, and it led to a new case.
+
 - *Ask.* Who says the word, to whom, and what for? Which earlier law or form is being repeated? Whose need did the measure answer?
 - *The risk here* is to see change where a scribe only repeats an old phrase from a book of model documents.
 
@@ -115,6 +119,8 @@ The Spanish sociologist Jesús Ibáñez helps with the same question. He looks a
 In December 1682 the Inquisition of Mallorca allowed a couple it had sentenced to move to Barcelona, and told Barcelona who was coming (§7.2). It could do so because it had a file on them.
 
 Foucault studied how someone who is questioned and written down becomes a *case*, who can be described, compared and found again. He thought this was a modern technique. The family trees and life stories taken down by the Inquisition look like an earlier relative. Either his date is too late, or those files did something else: they established guilt and descent, without measuring anyone against an idea of the normal.
+
+The wish to find somebody again does not show that it worked. In 1759 the prosecutor of Toledo asked for the age, origin and marks of the Carmelite fray Joaquín de Santa Teresa, and for a search in the registers of every Inquisition. Nothing was done for twenty months. The registers of Toledo had nothing, and the case was suspended for his youth. He was never heard (AHN, Inquisición, 75, exp. 6) [R].
 
 - *Ask.* What did this office have to know in order to act? What did it know afterwards? Could it find this person again by means of this paper, and did it?
 
@@ -158,6 +164,8 @@ From the fifteenth century some Spanish colleges, religious orders and cathedral
 
 More than one may be true. The third is close to Foucault's own answer. The fourth comes from the philosopher Santiago Castro-Gómez, who studied New Granada (today's Colombia).‡ This framework does not choose. Other positions are in Appendix A.
 
+**Descent can also serve as evidence of something else.** In 1645 two censors of the Inquisition of Toledo judged Flora Valentín, accused of sorcery. They counted against her "ser de sangre in feita pues es berberisca" (being of infected blood, since she is a Berber). The prosecutor argued that this made the charges more likely. Only one witness had called her that, a woman who had lost a friend to her. When the testimonies were read to Flora, that word was left out. She answered the prosecutor that she had been born in Cartagena, a daughter of Christians, and that her mother was a Christian "aunque Auia sido esclaua" (although she had been a slave) (AHN, Inquisición, 97, exp. 2) [R]. Nobody asked for a proof of blood here. The descent was taken from a neighbour's word and used as a reason to believe other things.
+
 - *Ask.* Who demands the proof, and what counts as proof? Did anyone seek it without being accused, and what did it bring them? Can time, licence, money or silence remove the stain?
 - *The risk here* is to draw a straight line from Toledo in 1449 to the twentieth century.
 
@@ -166,6 +174,8 @@ More than one may be true. The third is close to Foucault's own answer. The four
 In 1489 a Greek complained of being taken for an "egiciano" ("Egyptian") (AGS, RGS, 1489-01, 98) [R]. Ten years later a royal law dealt with *egicianos* and *grecianos* ("Egyptians" and "Greeks"). A royal pardon of 1644 repeats the word *jitano* from a petition. In 1783 a law speaks of "so-called gitanos".
 
 These may be one people, one insult, or one slot in the law filled by different people at different times.
+
+The archive adds names of its own. The catalogue says that Juan de Nigroponte was tried in 1486-87 "por morisco". The file never says so. He was a Jew baptised in old age, tried for going back to Judaism (AHN, Inquisición, 196, exp. 7) [R]. So a name in a catalogue is one more use of the word, with its own author and date.
 
 Foucault called his way of working *genealogy*. Instead of one origin, it looks patiently in the papers for the quarrels, laws and accidents from which a thing was put together.
 
@@ -181,6 +191,7 @@ Some proceedings ask a person to admit an act, others to say "I am this". Our re
 - *Forced.* María de Arana, a Morisca, was tried in Toledo in 1596-97. At first she said that she had put a clean shift on a dead sister-in-law because the old one was stained. Three months later she said that she had done it "por hazer lo que hazian los moros" (to do what the Moors did). Only when torture was about to be ordered did she say that she had thought it good for salvation (AHN, Inquisición, 191, exp. 17; case already known to scholarship) [R].
 - *Feigned.* Between 1739 and 1748 Ginés Antonio Ramírez, baptised in Almería, posed as a Turk seeking baptism. He said he had hoped that a good godfather would relieve his poverty (AHN, Inquisición, 3721, exp. 34; case already published) [R].
 - *Strategic.* Rafael Joaquín Valls, a prisoner in Mallorca in 1723, wrote his "Discurso de mi vida" (Discourse of my life) as a defence (AHN, Inquisición, 1715, exp. 5) [R].
+- *One answer for each listener.* Antonio de Santa María, born in Algiers and baptised in Seville, was captured at sea by Turks about 1620. He told them that he was a Moor called Amete. In 1623 he told the Inquisition of Toledo that he was a Christian and had said the other thing to save his life. Before the instruments of torture he said that he had left in order to become a Moor, out of anger with the steward who beat him and called him dog (AHN, Inquisición, 195, exp. 16) [R]. We do not choose which was true. We write down to whom he said each one, and what he risked.
 
 Foucault called this act *avowal*. As he describes it, you say who you are; you are bound by what you said; you come to depend on the person who heard it; and your relation to yourself changes.†
 
@@ -277,6 +288,10 @@ In April 1678 Francisca Cortés asked the Inquisition's tribunal in Mallorca for
 
 **Who asked?** Much of what people say in these files answers a question that somebody else chose. Ibáñez, following Foucault, sees the Inquisition as the finished model of the judicial inquiry (1979, p. 115). So an answer is the person's, inside a frame set by whoever asks. The form shapes the answer, and does not by that alone invent it.
 
+**Who found the fine phrase?** The most quotable words in the trial of Antonio de Santa María (§3.8) are "la libertad como es natural la amamos todos" (freedom, being natural, we all love it). They are his lawyer's. In the trial of Isabel de la Peña (§3.1) the opposite is true of the form: being under twenty-five, she was given a guardian on a sheet printed for men. A voice that moves us, and a form that does not fit, both need the same question: whose words are these?
+
+**What a machine adds.** Since December 2026 our own Spanish texts, and the glosses of documents, are put into English by AI systems. That is one more hand between the person and the reader. The words of the document stay as they were written, and the translation says that it is one (§8, rule 21).
+
 **Stance.** Store words with their speaker, scribe and copyist, any coercion, and the purpose of the paper. Ask through whom a request travelled, and who in the same file had no one.
 
 ### 4.4 Is moving a freedom, a living or a punishment?
@@ -292,6 +307,8 @@ In 1573 the Crown exempted from the galleys three gitano journeymen smiths who h
 A royal order of 1641 confirmed the rule of Granada's silk-twisters against slaves and those who had been slaves. It names status, not colour (AGS, CCA, CED, 214, f. 155) [R]. A later inventory of the guild's papers seems to describe the same order as excluding "Mulatos"†. If confirmed, a rule about slavery was later remembered as one about colour.
 
 **Two questions are easily confused.** When race *begins* depends on how race is defined. What descent or colour *does* in a given document can be studied.
+
+**Being treated as property is not the same as being called an animal.** Between 1479 and 1482 a king gave away two enslaved women: "ferem gracia e merce" (we shall make grace and favour) (ACA, Cancillería, reg. 3615) [R]. The words are courteous. They compare nobody with anything, and dispose of two people as goods. In 1623 the former master of Antonio de Santa María (§3.8) wrote that the Inquisition should burn him, "que es gran perro" (for he is a great dog) [R]. That is an insult by comparison, and sells nobody. Our database had put both under one idea, "beast or thing". The owner of the project noticed it, and the two are being separated (§7.4). A third use shows why the speaker matters: the *defender* of Juan de Nigroponte (§3.7) called him "ome bestial", so that he could not be judged as a heretic.
 
 **Is there one long history behind the separate cases?** Helios F. Garcés and Ismael Cortés connect the laws against gitanos, from 1499 onwards, with racism built into institutions and a kind of colonial rule inside Spain itself. If we look only at single towns, three centuries of law can seem a coincidence. A straight line from 1499 to the present, which these authors may not intend, would be hard to test.
 
@@ -316,6 +333,8 @@ In 1525 several women who earned money by sex in one street of Valladolid went t
 **A shared label does not prove that people act as one.** For the sociologist Rogers Brubaker, being a group is something that happens at certain moments.
 
 **Does it matter whether a label runs in families?** Some labels pass from parent to child, such as converso or agote. Others follow an act, an illness, a trade or a household: sodomite, leper, bandit, public woman. These need no family tree. So they may end sooner, and the people may know one another less, or they may not. This needs testing: the women of Valladolid acted together.
+
+**The group and the people of it are not spoken of alike.** Among the papers that we have read, others speak worse of a group as a whole than of particular people of it. This holds for gitanos, Muslims, Moriscos and Jews, also when only papers of the same kind are compared. For gitanos, in 39 papers about the whole group and 68 about particular people, the average balance between phrases for and against is -0.90 and -0.35, on a scale from -1 to 1. The papers are not a fair sample, and AI readers judged the phrases. The order of 1592 shows both sides at once: the law against gitanos stood, and three brothers from Quirós could stay (§3.1). So we ask of every phrase whether it speaks of the group, of these people or of one person.
 
 **Sometimes others do much of the work.** The authors Lucassen and Willems gave the police a leading part in making the category "Gypsy". Critics reply that this makes a real people disappear and gives too little weight to the evidence of language. Cayetano Fernández goes further, about Romani history: European domination shaped the discipline of history itself, and better facts cannot repair its account. If so, our habit of asking "is this really a group?" is not innocent.
 
@@ -345,7 +364,7 @@ María de Arana, a Morisca, was questioned about the clean undergarment she had 
 
 **Did power work differently on women and on men?** The philosopher Sandra Bartky, writing on modern femininity, argued that it did, and that Foucault overlooked it.† So ask what an office wanted to know about a woman that it did not ask a man, and the reverse.
 
-**An act, or a kind of person?** Foucault wrote that the old law saw in the sodomite someone who had done a forbidden act, and that the nineteenth century turned the homosexual into a kind of person.‡ The historian David Halperin reads this as describing what jurists and doctors wrote, and not how people lived.† So *sodomite* stays in our records as a charge. We use *queer* only to ask what this family, town or court expected of men and women, and who did not fit. Even a person's sex could be in dispute, as in the trial of the surgeon Eleno or Elena de Céspedes (Toledo, 1587).†
+**An act, or a kind of person?** Foucault wrote that the old law saw in the sodomite someone who had done a forbidden act, and that the nineteenth century turned the homosexual into a kind of person.‡ The historian David Halperin reads this as describing what jurists and doctors wrote, and not how people lived.† So *sodomite* stays in our records as a charge. We use *queer* only to ask what this family, town or court expected of men and women, and who did not fit. Even a person's sex could be in dispute, as in the trial of the surgeon Eleno or Elena de Céspedes (Toledo, 1587-89), which the project has now read whole (AHN, Inquisición, 234, exp. 24) [R]. The archive files the case under Elena. The person signed as Eleno, had married a man and later a woman, and had one defence written in these words: "No son contra naturaleza los hermafroditos como yo lo E sido" (hermaphrodites, as I have been, are not against nature). The court ordered two hundred lashes and ten years of serving the sick in a hospital. There so many people came to be cured that the steward asked to be rid of the prisoner. The court condemned this person, and the sick kept looking for the same person as a surgeon.
 
 **Stance.** Record sex and gender as something stated, by someone, at some moment. Write down whether the source itself names sex as the ground, as a law of 1593 did when it barred women from keeping an apothecary's shop (ARCHV, Registro de Ejecutorias, caja 2072,7) [R]. If only we see it, it is our argument.
 
@@ -528,6 +547,8 @@ In 1502, at the converts' own request, the Crown punished anyone who called them
 - The regulation of dress, language and custom, up to 1567; war in Granada and deportation (1568-71).
 - The expulsion (1609-14), or later literature and scholarship.
 
+*A case from inside those years.* On a winter night of 1537-38 some people played, danced and sang in Arabic behind a closed door in Guadalajara. The Inquisition of Toledo did not declare the five accused heretics. It forbade them to dance the *zambra*, to use Moorish names, to speak Arabic or to meet for such things, on pain of a hundred lashes each (AHN, Inquisición, 191, exp. 24) [R]. So the rule, here, was about music, names and language, and it came nearly thirty years before the general ban of 1567.
+
 *What complicates that?* How many stayed or came back after 1614 is disputed.
 
 *What to ask.* What decides that someone is a Morisco: birth, baptism, language, dress, residence or a register? Is it the same for women and men?
@@ -618,6 +639,8 @@ Some people were set apart for an act, an illness, a trade or a household, and n
 - *Sodomy.* In 1495-96 Isabel de Medina won a case against the magistrates of Medina del Campo, after her husband died under torture, accused of sodomy (Caselli). Berco studied more than 600 later trials in the Crown of Aragon.†
 - *Women who sold sex.* In some towns this was a licensed trade and a disgrace at once (§4.8).
 - *Sorcery and witchcraft.* In 1734-35 Francisca Sanz, a servant aged 19 in Barcelona, was accused of turning hair into toads. She said that she had tried it and nothing came of it. She was jailed, but the Inquisition's own assessors found no matter for their court (AHN, Inquisición, 3724, exp. 105) [R].
+- *Healing.* Ambrosio Montes healed by touch and said "yo te toco y dios te sana" (I touch you and God heals you). The cover of his trial of 1648 calls him *saludador* (folk healer). In his own hearings he never uses the word: he says that he has "grazia de sanidad" (the grace of healing), as a seventh son. In 1646 the Council of the Inquisition had answered that licences were no business of its own, and the vicar of Madrid had given him two (AHN, Inquisición, 91, exp. 12) [R]. One office licensed what another tried.
+- *Begging.* In 1636 Juan González, who begged from door to door in Mora, cursed a rich man who gave him nothing, and spoke of God and baptism. The Inquisition had written that he was to be let go if he had been drunk. He first said that he was sober, and later that he was drunk. He was sentenced to a hundred lashes and six years of banishment (AHN, Inquisición, 37, exp. 8) [R].
 - *Heresies.* *Alumbrado* and *luterano* were often the court's words.‡ Sharing one does not prove a shared belief.
 - *Madness.* Being called mad could lock a person up, or free them from a charge (§5.2).
 - *Leprosy.* Lepers were named by a diagnosis, which might be contested. Their houses had property and privileges.
@@ -751,6 +774,30 @@ The hospital register of Arahal, near Seville, has this entry: "Joseph Joachin, 
 
 *Source:* Hospital de la Misericordia de Arahal, Libro 16, image n150 [R].
 
+### 7.3 Works of literature
+
+Since December 2026 the database also holds works of literature: 112 in release 6.0.92, 81 of them read whole ([how](WORKS.md)). A play is a document like any other in one sense: somebody wrote it, somewhere, for somebody. It is not a witness of what its characters did.
+
+*Example.* Cervantes's *La gitanilla* (1613) opens with the narrator: "PARECE Que los Gitanos, y Gitanas solamente nacieron en el mundo para ser ladrones" (it seems that gitanos and gitanas were born into the world only to be thieves). Later Preciosa, the girl of the title, says "en verdad que no somos ladronas, ni rogamos a nadie" (in truth we are no thieves, nor do we beg from anybody). One book says the idea and denies it, in two voices. And the plot reveals that Preciosa was born noble, so the denial comes from somebody who turns out not to be a gitana by birth.
+
+*What to ask.*
+- Who speaks: the author, the narrator or a character? What does the plot do with those words afterwards?
+- Is the work treating a character well because they belong to the group, or because they turn out not to?
+- Is the praise ironic? Then record the side that the character takes, and apart from it how the work treats the character.
+- When was it written, and when printed? Some works we know only from much later print.
+
+*What it cannot tell.* Not what gitanos did, nor what most people thought. We chose these works because they speak of a group, so their number measures nothing. If a law and a play share an idea, that does not show that one took it from the other. For that we need a date for both, and words that are plainly taken over.
+
+### 7.4 Taking a text apart
+
+A summary says "he was called a dog". The paper may say that a witness reports that the master said it, and that the prisoner answers. So since 27 December 2026 texts are taken apart ([how](SAYINGS.md)): who says something, inside whose saying, to whom, and whether they affirm, deny, ask or order it. In release 6.0.92 there are 7,333 such texts, 1,789 of them from literature.
+
+Then comes a second step, which is ours. A reader puts a phrase under an idea, such as *thief* or *poor*, and two readers judge whether the speaker favours the people spoken of. **The words belong to the document. The idea and the judgement are readings**, and can be wrong.
+
+*They were.* On 29 December 2026 the 249 phrases under "beast or thing" were read again twice. About 200 did call or liken somebody to an animal or a thing, 38 spoke of people sold, given or priced, and 5 did neither. This undid a result: in the documents, enslaved and Black people had seemed to be called animals more than others. What stands out is that they were treated as property. In a sample of 394 phrases under the other ideas, about 3 in 100 were wrong and 8 in 100 weak. Some had put *good* on Moriscos where the paper praised their punishment.
+
+*So:* before building on an idea, read its phrases again; say how many papers it rests on; and remember that whoever says "I am no thief" also uses the idea of the thief.
+
 ---
 
 ## 8. Methodological precautions
@@ -785,6 +832,14 @@ The rules are grouped by subject. Their numbers are fixed, so that other files c
 - **16. Data are made, not picked up.** Ibáñez objects to the word "recogida" (gathering): to observe is to intervene, and what comes out is a product of the observation. This also holds for data that already existed, since somebody asked for them first (1979, pp. 38-39). Our records are made twice, by the office that wrote and by us who search and read. *Example:* of the 1,113 quincallero events dated 1850 to 1909, 1,106 come from one source, the Gaceta de Madrid, which printed courts' wanted notices and which we searched for them (release 6.0.41). The rise shows where we looked and what was printed there. It does not show that there were more quincalleros, or more prosecutions. [A random sample of 942 issues](https://github.com/ogarcia-M998/stories-from-the-margins-spain-db/pull/121) from 1850 to 1908, counted by a program in their automatic text, helps to separate the two. Criminal court notices went from about 2.5 per issue in 1850-1872 to 17.0 in 1873-1908 (95% ranges 2.1-3.1 and 15.9-18.1). Those naming a quincallero went from 4.4 to 7.4 in every 1,000 (1.0-9.3 and 5.7-9.1). So the rise in printed notices is clear and a change in the share is not, which does not mean that there was none: the sample has only 4 such notices before 1873. The form also counts: the law of criminal procedure of 1882 ordered these notices to be printed in the Gaceta (article 512) and to state the trade, if known (article 513). And the dip of the 1890s is ours: the database had only 3 of the 16 sampled issues of that decade that name a quincallero (release 6.0.40). So say with every count what was searched, how much of it was read and what the form asked.
 - **17. Before counting, say who made the units.** Things can be counted only after somebody has decided what is the same and what is different (1979, p. 43). A chart by group counts names that somebody applied. Say who applied them, and what the count leaves out.
 
+**Texts taken apart, works and translations** (added on 29 December 2026)
+
+- **18. What is said of one person is not said of the group, and what is said of a group is not known of anybody.** Record which it is (§4.7).
+- **19. An idea said of a group is something that somebody said.** Write "documents call them thieves", with who says it, and never "they were thieves". A denial brings up the idea as well.
+- **20. If the page does not carry the claim, say so.** Of our claims, 9,842 have no words here that support them, and each has a reason in `support_gaps`: our own deduction, words that fall short, no copy, not checked, or a page that says otherwise.
+- **21. A translation is a reading.** Quote the document in its own words, and mark an English version made by a machine.
+- **22. Do not mix the counts of invented and real people.** Keep literature apart from documents in every figure, and compare them only side by side (§7.3).
+
 **Names**
 
 - **14. Record names in full.** Everybody is recorded with the names that the sources give them, accused, victims, witnesses and children alike. Nothing is covered or left out.
@@ -801,6 +856,8 @@ The rules are grouped by subject. Their numbers are fixed, so that other files c
 
 **A step between the two: the reasons that a document gives.** Since release 6.0.41 four tables keep them ([how](ARGUMENTS.md)). The word "argument" has two uses here, and they must not be confused. The *arguments* in those tables belong to layer 1: they are reasons that somebody gives in a paper, in their exact words. A *reading* of what such a reason does belongs to layer 2: it is signed, says what speaks against it and what would disprove it, and only a person can accept it.
 
+**The same border runs through the texts taken apart.** Who says what to whom (`sayings`, `statements`, `stances`) belongs to layer 1. The idea under which we put a phrase (`idea_words`, `trait_ideas`), the judgement on power and favour (`judgements`) and the interpretations belong to layer 2. They are read by AI, signed, and kept with their two readings where there were two.
+
 Ibáñez helps to see why both are needed. Each region of a text has its own logic, and it has to be followed from inside (1979, p. 343). But an analysis that stops there "disipa toda la fuerza" (lets all the force escape), and the situation has to be brought back (p. 344). In our terms: reasoning from the words is a necessary step, and what the words did to anybody needs a trace outside them.
 
 Foucault's vocabulary belongs almost entirely to layer 2. If we had a field called *biopolitics*, we would fill it with our theory and then find it there.
@@ -813,6 +870,11 @@ Foucault's vocabulary belongs almost entirely to layer 2. If we had a field call
 | Quoting a word is not adopting it | The stance: `reports` it from others, `affirms`, `denies`, `doubts`, or accepts the word but `disputes_grounds` |
 | People speak under pressure | Whether they were constrained (`coercion`), when the words were spoken (`date_said`), and from whom they had heard it (`heard_from`) |
 | Words do things | The reason in its exact words, who gives it, to whom, and what it answers (`arguments`, `argument_texts`, `argument_links`); whether it is said only for the sake of argument (`even_if`); and, apart, what it does (`argument_readings`), with a `level`: the document tells it, the words show it, or it cannot be told |
+| Somebody says it inside somebody else's words | The text taken apart: each saying with its speaker, whom it is said to and whose saying holds it (`sayings`, `saying_roles`), and each statement with who affirms, denies, asks or orders it (`stances`) |
+| Who speaks, and from where | `voices`, with the side on which each stands for each group (`voice_sides`), and `judgements`: the power of the speaker over those spoken of, and whether the words favour them |
+| The group is not each person of it | `phrase_groups`, with `about`: the group, these people or one person |
+| What makes somebody one of the group | The basis that a text gives (`group_bases`: descent, conduct, religion, birthplace, residence and others), and `basis_readings` for the texts that were read and give none |
+| Invented is not real | Works, characters, episodes and portrayals have tables of their own (`works`, `characters`, `episodes`, `portrayals`) |
 | Ordered is not done | For claims, their standing (`modality`): on record, alleged, charged, asked, ruled, ordered or deduced. For events (`reality`): among others, established, alleged, ordered, attempted or disputed. |
 | Shut out *from what*, and *by whom*? | For each effect on a person (an "impact"): the area of life (`domain`), the means (`mechanism`), what was refused or granted (`target`), who did it (`agent`) and the reason given (`grounds`) |
 | How people lived, whether or not anybody labelled them | Sums owed, paid or held (`money`: wage, rent, loan, dowry, tax, alms and others), with the amount and unit as the source counts them; house, household, literacy and hunger (`claim_codes`) |
@@ -831,13 +893,13 @@ Foucault's vocabulary belongs almost entirely to layer 2. If we had a field call
 
 ### 9.3 What the database cannot yet do
 
-The figures are those of release 6.0.2, of December 2026.
+The first figures are those of release 6.0.2, of December 2026. Those of release 6.0.92, of 29 December 2026, follow each of them.
 
-- *The newer tables are only partly filled.* Money, household, offences, outcomes, harms, gender and ties of other kinds were added on 23 December 2026. They now hold, for example, 2,127 sums of money, 3,182 offences, 894 outcomes and 841 harms. Most of the offences were taken by a program from summaries of wanted notices, and nobody has checked them.
+- *The newer tables are only partly filled.* Money, household, offences, outcomes, harms, gender and ties of other kinds were added on 23 December 2026. They now hold, for example, 2,127 sums of money, 3,182 offences, 894 outcomes and 841 harms. Most of the offences were taken by a program from summaries of wanted notices, and nobody has checked them. *In 6.0.92:* 2,761 sums, 7,694 offences, 4,184 outcomes and 2,404 harms.
 - *Impacts* have no field for their end. For now it goes in the quotation and the note. Who set a document in motion (`started_by`) and the reason for a journey (`why`) have a place, and it is still empty. The roles `petitioner` and `complainant` help in part with the first.
-- *The answer to a request* has a field (`response`, with the value `no_known_answer`), filled so far in 608 of 4,529 events.
-- *The ground of a label* (`grounds`) is still almost always empty: 180 of 7,619 group labels have one. So we cannot yet say on what grounds labels rest.
-- *What words do.* On a claim, no field ties a word to what followed it, or says to whom it was said. The mark for a question put to somebody (`modality: asked`) exists and no claim used it then, and only 137 of 80,043 claims name the act in which something was said (`said_in`). A clerk can be named in an event, but not tied to the words. These figures are from release 6.0.38. On 26 December 2026 the first questions were joined to their answers, in the [declaration of the Días family](../contributions/preguntas-respuestas-castellon-1739-01/report.md) (Castellón, 1739). Release 6.0.41 brought the argument tables, which do say to whom somebody speaks, who chose the words and what they answer. They cover only eight documents so far: 398 arguments and 15 readings, all of them accepted by the owner of the project. For everything else the gap remains: in that release 161 of 86,101 claims name the act, and none is marked as a question.
+- *The answer to a request* has a field (`response`, with the value `no_known_answer`), filled so far in 608 of 4,529 events. *In 6.0.92:* 1,090 of 8,399.
+- *The ground of a label* (`grounds`) is still almost always empty: 180 of 7,619 group labels have one. So we cannot yet say on what grounds labels rest. *In 6.0.92:* 505 of 21,738. Since then the grounds have had a table of their own, `group_bases`, with 1,101 rows, and 5,783 readings say what was found and where nothing was given. Descent (125) and conduct (113) come first. These numbers say which texts we have read, and not what counted most in the past.
+- *What words do.* On a claim, no field ties a word to what followed it, or says to whom it was said. The mark for a question put to somebody (`modality: asked`) exists and no claim used it then, and only 137 of 80,043 claims name the act in which something was said (`said_in`). A clerk can be named in an event, but not tied to the words. These figures are from release 6.0.38. On 26 December 2026 the first questions were joined to their answers, in the [declaration of the Días family](../contributions/preguntas-respuestas-castellon-1739-01/report.md) (Castellón, 1739). Release 6.0.41 brought the argument tables, which do say to whom somebody speaks, who chose the words and what they answer. They cover only eight documents so far: 398 arguments and 15 readings, all of them accepted by the owner of the project. For everything else the gap remains: in that release 161 of 86,101 claims name the act, and none is marked as a question. *In 6.0.92:* 1,783 arguments and 18 readings. The texts taken apart (§7.4) now tell to whom somebody speaks, who asked and who wrote it down, in 7,333 texts. On claims alone the gap remains: 190 of 166,711 name the act, and 57 are marked as questions. What followed from a word still has no field.
 - *The list of groups* on a person's record names no speaker. Read it as an index and not as an attribution. On events, `named_by` says whose word the name is.
 
 Every record also has a level (`level`: main, connected or background). That is our decision about scope, and there this database itself draws a line between the marginal and the rest.
@@ -861,6 +923,8 @@ The database was audited on 23 December 2026, when its first load closed. The fi
 - **We broke our own rules.** Some people had been labelled as agotes from a surname, a trade or a place of origin, and many chuetas without a written reason. Any label supplied by a researcher must say why, and a surname is not a reason.
 - **Counting people exaggerates.** The vaqueiros seemed to be the group that most often names itself. All those labels come from two documents. Give the number of sources beside any count.
 - **Answers are filtered by the register.** Ten times as many petitions are recorded as granted than as refused. Registers of royal orders keep mostly grants.
+
+*Seen again in release 6.0.92.* The person concerned is the speaker in 608 of 21,738 group labels, about 3 in 100. They come from 231 sources, and no longer from a handful. Officials and judges give more than half of all labels. Granted petitions are 758 and refused ones 47, so the register filters the answers even more than it seemed.
 
 ### 9.6 What not to build
 
@@ -893,6 +957,10 @@ That does not make the 912 ordinary. Some are lawsuits for freedom, where the na
 
 **Since release 6.0.45 the reasons are told apart.** `concerns_because` says whether an event is under `marginalisation` for a charge, for a measure against a group, for a name that a source gives or for a name that only we give. Of 4,267 such events, 2,093 have only a name: from a source in 1,511, from us in 399, from both in 183. The figure is higher than 912 because here "charge" means only the 17 charges for what people believed, were or how they lived. An event with a name and a theft has only a name in this column, and was not among the 912. The view `v_six_questions` puts the six questions to every event and answers `not_stated` where nothing here answers. That never means "no".
 
+**In release 6.0.92** 6,487 of 8,399 events are under `marginalisation`, and 3,174 of these have only a name: from a source in 2,587, from us in 393, from both in 194. Of the 665 events of type `EVERYDAY`, 561 are there. So the warning holds.
+
+**What the six questions leave out.** Two readers answered them for twenty events drawn by lot (§10, objection 11). A private sale of a person got no answer to any of the six. An owner is neither an office nor a community, and yet disposes of people. Until this is settled, write such an act with its agent, and do not read six silences as "nothing happened".
+
 **An example with several answers.** In December 1572 seven people were seized in Vélez Málaga in a round-up of gitanos. Asked one by one, all denied being gitanos and said that they were "grecianos" (Greeks) (M. Martínez Martínez, *Chronica Nova* 30, p. 417, n. 49). The seizure answers question 1. Their answer, given as prisoners, belongs to 3 and to the first part of 4: they refused one name and gave another. Whether it was true, prudent or both the paper does not say, and we do not choose.
 
 ---
@@ -903,7 +971,9 @@ These are the strongest objections we know.
 
 1. **We may be asking the wrong first question.** For gitanos, pedlars and vaqueiros, *vecindad* (town membership), pasture, tax and jurisdiction may explain more than Foucault's concern with knowledge and classification. His concepts also come from France and mostly from later centuries. *Two tests.* First, at each revision take ten worked records and ask whether a question from section 3 showed us something that §5.3 or an economic reading would have missed. If it did in fewer than half (our convention), treat Foucault as one author among others. Second, if most uses of his concepts outside their own time and place cannot be justified as §3.12 requires, withdraw them.
 
-   *The first test has not been run.* Until it is, begin with residence, pasture, tax and jurisdiction for these groups.
+   *The first test was run on 29 December 2026*, on ten papers drawn by lot (four lawsuits, two files of the Inquisition, two entries of a royal register and two parish registers). Two AI readers, apart, first read each paper with the plain questions and then with those of section 3. For one reader Foucault's questions showed something that mattered and that the plain reading missed in four papers, and for the other in three. They agreed on three: what a Morisca had to say for her case to end (AHN, Inquisición, 196, exp. 5), the two jobs of the word *vaqueros* in a lawsuit over pasture (ARCHV, Registro de Ejecutorias, caja 3216,15), and what the Inquisition took as proof of descent (AHN, Inquisición, 1331, exp. 8). They added nothing on grazing taxes, a shopkeepers' lawsuit or two parish registers. *Limits:* ten papers, two readers of the same kind of AI, and two papers in which no group is named.
+
+   That is fewer than half. What follows from it for this document is for the owner of the project to decide, and was open when this version was written. The second test has not been run.
 
 2. **It may still overrate words and neglect livelihood.** Wages, rents, hunger, violence and disease are not produced by giving people names. Livelihood is now a starting point of its own (§4.8), and the database has fields for it, which are only now being filled. Most of it will still be missing. Accounts and lawsuits survive from institutions and from people with something to lose. Hunger, friendship, faith and boredom leave fewer papers, and a blank in the records proves nothing.
 
@@ -919,13 +989,13 @@ These are the strongest objections we know.
 
 8. **Refusing to conclude is also a position.** Neutrality can favour whoever benefited from the silence. The project avoids conclusions about *origins and causes*, but it should not hesitate to state what a document shows: that a beggar was flogged by the Inquisition in 1569, or that three brothers were allowed to stay. And by labelling people more carefully we may only be perfecting the kind of register that marked them. Our one answer is to keep our labels visible and open to dispute.
 
-9. **It was drafted by AI systems from searches.** Such systems reproduce the best-known version of each author and flatten disagreement. They also tend to agree with whoever commissions the work. So far its critics were AI systems too. Hostile human readers are needed. Ibáñez gives a further reason: for him no procedure of the kind a computer uses can produce the unity of a discourse. A person has to intuit it, and that intuition must then be tested (1979, p. 320). So here an AI proposes a reading and does not settle it.
+9. **It was drafted by AI systems from searches.** Such systems reproduce the best-known version of each author and flatten disagreement. They also tend to agree with whoever commissions the work. So far its critics were AI systems too. Hostile human readers are needed. Ibáñez gives a further reason: for him no procedure of the kind a computer uses can produce the unity of a discourse. A person has to intuit it, and that intuition must then be tested (1979, p. 320). So here an AI proposes a reading and does not settle it. Since then AI has also taken the texts apart, judged the phrases and translated our texts. When this was tested on the first records, two AI coders agreed on 26% to 68% of the codes ([figures](UNCERTAINTY.md)). A mistake that both readers share does not show in such a test. The confusion of §7.4 was found by a person.
 
 10. **To search for the truth about people may be to repeat the inquisitor.** Ibáñez ends his book of 1979 by saying that every pursuit of the good and the true is inquisitorial, and that the inquiry, the examination and the confession all belong to that strategy (pp. 360-361). We look for people whom offices looked for, with those offices' own papers, and we ask how sure each thing is. *We do not follow him to the end.* Without asking what is certain, a charge and a fact would look alike, and that would favour the accuser. But the objection sets limits: a person's record is not a verdict, a doubt stays written, and nobody is given a group to complete a table.
 
 11. **If we look for marginality, we will find it everywhere.** This is a different danger from the third. The lens may be right about an order of expulsion and still deform a courtship, a debt or a meal, which become episodes of exclusion only because one of those present carries a name. Our own data show it: a name alone was enough to file 912 events under marginalisation (§9.8). *What we do.* We ask the six questions of §9.8 apart, and let "neither" be an answer.
 
-    *The remedy has its own danger.* The historian Walter Johnson, writing on slavery in the United States, warns against setting out to give people back their "agency". The word brings with it a liberal idea of the free individual who chooses, and it tends to run together being human, acting and resisting ("On Agency", 2003, pp. 114-116; known to us through a machine summary of the text). He asks instead about the conditions in which people lived. So an ordinary act is not recorded here as proof of freedom, nor a denial as resistance. *A test.* Take twenty events that carry only a name, and let two readers answer the six questions without seeing each other's work. If they disagree on more than a quarter (our convention), the questions are badly put and must be rewritten. It has not been run.
+    *The remedy has its own danger.* The historian Walter Johnson, writing on slavery in the United States, warns against setting out to give people back their "agency". The word brings with it a liberal idea of the free individual who chooses, and it tends to run together being human, acting and resisting ("On Agency", 2003, pp. 114-116; known to us through a machine summary of the text). He asks instead about the conditions in which people lived. So an ordinary act is not recorded here as proof of freedom, nor a denial as resistance. *A test.* Take twenty events that carry only a name, and let two readers answer the six questions without seeing each other's work. If they disagree on more than a quarter (our convention), the questions are badly put and must be rewritten. *It was run on 29 December 2026.* The two readers gave the same answer in all 120 cases. That shows that the questions can be answered alike, and little more: both readers were the same kind of AI, and read our summaries, not the documents. People should repeat it. One event had no answer to any question (§9.8).
 
 ### How to change this document
 
