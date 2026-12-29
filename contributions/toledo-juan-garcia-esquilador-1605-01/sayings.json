@@ -1,0 +1,5605 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-garcia-esquilador-1605-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-garcia-esquilador-1605-01/report.md"
+ ],
+ "notes": "The trial of Juan García, sheep shearer of Anguita, Toledo 1605, taken apart text by text: covers, his own statement, the four witnesses, three hearings, the accusation, the hearing with his lawyer and the two confirmations.",
+ "texts": [
+  {
+   "key": "juan-garcia-portada-posterior",
+   "passages": [
+    "T-c5df28674af7",
+    "T-ac5b3d9ebe46"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A later cover, by another hand. The only place that says «deshonestidad».",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the later hand on the cover"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "committed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "indecency",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "Deshonestidad"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Deshonestidad"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-cubierta-1605",
+   "passages": [
+    "T-17648261267b",
+    "T-8e16bb1c01aa"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the time. It names him by his trade and his village.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk who wrote the cover in 1605"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a sheep shearer"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "anguita"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Juan Garcia esquilador de Ganados"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de anguita"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-declaracion-propia-18-abril-1605",
+   "passages": [
+    "T-03f2d668859b",
+    "T-0881b5181c41",
+    "T-9f018daf810f",
+    "T-d6aace4163d3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He comes, on Monday morning, two days after the arrest, and tells it his way. A copy taken from the register of testimonies.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Blas Muñoz de Velasco, secretary",
+       "id": "P-b34d2a431979"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "viene a deçir por descargo de su conçiençia",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "por que hazia aquello con aquella muger"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "este les dixo, q(ue) tan gran peca do mortal es",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "tornando le a dezir que era pecado mortal"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "este dixo q(ue) si lo era que el se vendria"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "of his own will"
+    },
+    {
+     "key": "s2",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a sheep shearer"
+    },
+    {
+     "key": "s3",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "toledo"
+    },
+    {
+     "key": "s4",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "anguita"
+    },
+    {
+     "key": "s5",
+     "relation": "has been in toledo with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "Manuel de León",
+     "object_ids": [
+      "P-41388f53bc2c"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "60 years old"
+    },
+    {
+     "key": "s7",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "sign",
+     "norm": "can"
+    },
+    {
+     "key": "s8",
+     "relation": "agrees with",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "this copy",
+     "object": "the original"
+    },
+    {
+     "key": "s9",
+     "relation": "was with",
+     "kind": "tied",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the woman by the castle of San Servando"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "a woman of the world",
+     "object_group": "OCC.SEX_SELLER"
+    },
+    {
+     "key": "s11",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the name of the woman"
+    },
+    {
+     "key": "s12",
+     "relation": "come upon",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "three constables",
+     "subject_ids": [
+      "C-cb43e066090b"
+     ],
+     "object": "him and the woman"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "so great a mortal sin"
+    },
+    {
+     "key": "s15",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the Inquisition"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pareçio de su Vol(unta)d"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Juan garçia esquilador de Ganado"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(ue) reside en Toledo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "es natural de anguita"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "a estado en esta çiudad con Manuel de leon"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ser de sesenta años"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no firmo q(ue) no save"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Concuerda con el orig(ina)l"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "estando Junto al Castillo de s(an) Seruando con vna muger mundana"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "vna muger mundana",
+     "claim": "H-84b7c31b92a2"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "q(ue) no save como se llama"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "llegaron a este y a la d(ic)ha muger tres alguaçiles"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "por que hazia aquello con aquella muger"
+    },
+    {
+     "key": "c14",
+     "saying": "w2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "no via que era pecado mortal"
+    },
+    {
+     "key": "c15",
+     "saying": "w3",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "tan gran peca do mortal es estar con vna muger"
+    },
+    {
+     "key": "c16",
+     "saying": "w4",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "era pecado mortal"
+    },
+    {
+     "key": "c17",
+     "saying": "w5",
+     "statement": "s15",
+     "stance": "conditional",
+     "words": "si lo era que el se vendria a la Inqui(sicio)n"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He asks, and does not affirm: he puts himself on the side of doubt, which is no heresy",
+     "why_en": "The witnesses give the same moment as a flat denial (img 7, 10, 14)",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether he came freely or was brought by the constables",
+     "mark": "undecided"
+    },
+    {
+     "about": "n0",
+     "what_en": "Who Manuel de León was",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-declaracion-de-castaneda-18-abril-1605",
+   "passages": [
+    "T-9d8b565bf495",
+    "T-44ceaac0d830",
+    "T-1a2f05ef712d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first witness, a constable, the same morning. He gives the words, and says that the man was sorry at once.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Blas Muñoz de Velasco, secretary",
+       "id": "P-b34d2a431979"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Castañeda, constable",
+       "id": "P-2fcdfc4e9a63"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "viene a dezir por descargo de su conçiençia",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina Hernández",
+       "id": "P-aeec06d8a522"
+      }
+     ],
+     "words": "dixer(o)n al d(ic)ho hombre y a la muger que se viniese"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "viniendole diçiendo que hera pecado mortal"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "el d(ic)ho hombre dixo que no era pecado mortal"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "dijo que le perdonasen q(ue) no avia savido"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "of his own will"
+    },
+    {
+     "key": "s2",
+     "relation": "is a constable of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "the old Hermandad of Toledo",
+     "object_ids": [
+      "C-8ac218c18b66"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "30 years old"
+    },
+    {
+     "key": "s4",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "the parish of San Justo"
+    },
+    {
+     "key": "s5",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a farmer"
+    },
+    {
+     "key": "s6",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a sheep shearer"
+    },
+    {
+     "key": "s7",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "the name of the man"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "a woman of the world",
+     "object_group": "OCC.SEX_SELLER"
+    },
+    {
+     "key": "s9",
+     "relation": "comes upon",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "the man and the woman, with two other constables"
+    },
+    {
+     "key": "s10",
+     "relation": "is taken to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the Inquisition"
+    },
+    {
+     "key": "s11",
+     "relation": "thinks ill of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "what the man said"
+    },
+    {
+     "key": "s12",
+     "relation": "are taken towards",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía and Catalina Hernández",
+     "subject_ids": [
+      "P-d914b8505b9b",
+      "P-aeec06d8a522"
+     ],
+     "object": "the gaol"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s14",
+     "relation": "forgive",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "three constables",
+     "subject_ids": [
+      "C-cb43e066090b"
+     ],
+     "object": "juan garcía",
+     "object_ids": [
+      "P-d914b8505b9b"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "what he had said"
+    },
+    {
+     "key": "s16",
+     "relation": "is sorry for",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "what he said"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pareçio de su voluntad"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quadrillero de la hermandad vieja"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ser de treynta años"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "vive a la parrochia de s(an)t Iuste"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "vn hombre labrador que es trasquilador de ganado"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "es trasquilador de ganado"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no le save el nombre"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "con vna muger mundana",
+     "claim": "H-84b7c31b92a2"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "llego este y otros dos quadrilleros con el"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le truxer(o)n a la Inq(uisici)on"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "les pareçio mal"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "se viniese con ellos a la carçel"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "hera pecado mortal tratar de aquella manera con vna mu ger"
+    },
+    {
+     "key": "c14",
+     "saying": "w4",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no era pecado mortal"
+    },
+    {
+     "key": "c15",
+     "saying": "w5",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "dijo que le perdonasen"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "no avia savido lo que se avia d(ic)ho"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "se arrepintio"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-declaracion-de-davila-18-abril-1605",
+   "passages": [
+    "T-9e2da775355f",
+    "T-9ebf6fda998a",
+    "T-29d60ec90a97",
+    "T-41965513ff0f",
+    "T-531a4348ea2b",
+    "T-e0c272eaf183"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second constable, the same afternoon. He tells the Inquisition, without being asked, that he proposed a payment on the way to gaol.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Blas Muñoz de Velasco, secretary",
+       "id": "P-b34d2a431979"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      }
+     ],
+     "words": "si save o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "q(ue) presume que a sido llamado",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a man who tells the constables",
+       "id": "P-6fadebe9591d"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Gómez, constable",
+       "id": "P-bbae7e48536f"
+      }
+     ],
+     "words": "les dixo q(ue) alli junto al castillo"
+    },
+    {
+     "key": "w4",
+     "inside": "w2",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "les dixo que no los lleuasen a la carçel"
+    },
+    {
+     "key": "w5",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      }
+     ],
+     "words": "dixo q(ue) no tenia que les dar"
+    },
+    {
+     "key": "w6",
+     "inside": "w2",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "diçiendole este que les diese algo"
+    },
+    {
+     "key": "w7",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      }
+     ],
+     "words": "no se le daua nada que que le avian de hazer"
+    },
+    {
+     "key": "w8",
+     "inside": "w2",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "mira lo que deçis"
+    },
+    {
+     "key": "w9",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      }
+     ],
+     "words": "torno a deçir torno a dezir"
+    },
+    {
+     "key": "w10",
+     "inside": "w2",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the discalced Carmelites",
+       "id": "C-b94945aa753f"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      }
+     ],
+     "words": "dixer(o)n que le truxe sen a la s(an)ta Inqui(sicio)n"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a constable of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "the old Hermandad of Toledo",
+     "object_ids": [
+      "C-8ac218c18b66"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "about 32 years old"
+    },
+    {
+     "key": "s3",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "san miguel el alto"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "why the Inquisition has called them"
+    },
+    {
+     "key": "s5",
+     "relation": "was going to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "the garden of the King with Juan Gómez"
+    },
+    {
+     "key": "s6",
+     "relation": "is a constable of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "the old Hermandad of Toledo",
+     "object_ids": [
+      "C-8ac218c18b66"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "found",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "the man and the woman"
+    },
+    {
+     "key": "s8",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a farmer"
+    },
+    {
+     "key": "s9",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a sheep shearer"
+    },
+    {
+     "key": "s10",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the land of anguita"
+    },
+    {
+     "key": "s11",
+     "relation": "argue",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "three constables and juan garcía",
+     "subject_ids": [
+      "C-cb43e066090b",
+      "P-d914b8505b9b"
+     ],
+     "object": "on the way down to the bridge of Alcántara"
+    },
+    {
+     "key": "s12",
+     "relation": "is taken to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the discalced Carmelites"
+    },
+    {
+     "key": "s13",
+     "relation": "is taken to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the Inquisition"
+    },
+    {
+     "key": "s14",
+     "relation": "is with",
+     "kind": "tied",
+     "holds": "once",
+     "subject": "a man",
+     "object": "a woman by the castle of San Servando"
+    },
+    {
+     "key": "s15",
+     "relation": "settle",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the constables",
+     "object": "the matter there, without the gaol"
+    },
+    {
+     "key": "s16",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the constables something"
+    },
+    {
+     "key": "s17",
+     "relation": "has",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "nothing to give them",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "no tenia que les dar"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "costs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the gaol",
+     "object": "him more than what he would give"
+    },
+    {
+     "key": "s19",
+     "relation": "cares",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "what they may do to him"
+    },
+    {
+     "key": "s20",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s21",
+     "relation": "minds",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "what he says"
+    },
+    {
+     "key": "s22",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "only a venial sin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quadrillero de la hermandad vieja"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ser de treynta y dos años poco mas o menos"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vive a s(an)t. Miguel el alto"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "si save o presume la causa"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "presume que a sido llamado"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "yendo este a la guerta del Rey. en compania de Ju(an) Gomez"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Ju(an) Gomez. qua drillero, de la hermandad"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "el d(ic)ho Ju(an) gomez fue alla y hallo vn hombre"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "es labrador y esquilador de ganado"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "es labrador y esquilador de ganado"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "es de tierra de Anguita"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "venian debatiendo"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "le lleuo a vnos frayles carmelitas descalzos"
+    },
+    {
+     "key": "c14",
+     "saying": "w2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "ansi le truxeron ante el s(eñ)or Inq(uisid)or don Pedro giron"
+    },
+    {
+     "key": "c15",
+     "saying": "w3",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "alli junto al castillo de s(an)t Seruando estaua vn hombre con vna muger"
+    },
+    {
+     "key": "c16",
+     "saying": "w4",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "no los lleuasen a la carçel, sino que alli lo averiguasen"
+    },
+    {
+     "key": "c17",
+     "saying": "w4",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "les diese alguna cosa a los quadrilleros"
+    },
+    {
+     "key": "c18",
+     "saying": "w5",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "no tenia que les dar"
+    },
+    {
+     "key": "c19",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "les diese algo"
+    },
+    {
+     "key": "c20",
+     "saying": "w6",
+     "statement": "s18",
+     "stance": "conditional",
+     "words": "si le lleuauan a la carçel le costaria mas que lo que les diese"
+    },
+    {
+     "key": "c21",
+     "saying": "w7",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "no se le daua nada que que le avian de hazer"
+    },
+    {
+     "key": "c22",
+     "saying": "w7",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no hera pecado mortal echarse con vna muger"
+    },
+    {
+     "key": "c23",
+     "saying": "w8",
+     "statement": "s21",
+     "stance": "calls_for",
+     "words": "mira lo que deçis"
+    },
+    {
+     "key": "c24",
+     "saying": "w9",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no hera pecado mortal sino Venial"
+    },
+    {
+     "key": "c25",
+     "saying": "w9",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "sino Venial"
+    },
+    {
+     "key": "c26",
+     "saying": "w10",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "le truxe sen a la s(an)ta Inqui(sicio)n"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "The arrest was a way to get money, and the words about sin came when the man would not or could not pay",
+     "why_en": "«le costaria mas que lo que les diese» (img 9), and Catalina: «les diese algo … y se fuesen» (img 14)",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w2",
+     "what_en": "How much he wanted",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-declaracion-de-catalina-hernandez-27-abril-1605",
+   "passages": [
+    "T-3d8067f649d1",
+    "T-b944eb82060e",
+    "T-85ecf4d99534",
+    "T-6359fedf1dd3",
+    "T-790612c30b86",
+    "T-5bbfa836451a",
+    "T-3213b6bcc276"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The woman, eleven days after. She is called as a witness and not charged. She alone ties the words to being paid.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Blas Muñoz de Velasco, secretary",
+       "id": "P-b34d2a431979"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina Hernández",
+       "id": "P-aeec06d8a522"
+      }
+     ],
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina Hernández",
+       "id": "P-aeec06d8a522"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "dixo que entiende que a sido llamada",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina Hernández",
+       "id": "P-aeec06d8a522"
+      }
+     ],
+     "words": "la dixo El d(ic)ho onbre que si se q(ue)ria yr"
+    },
+    {
+     "key": "w4",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina Hernández",
+       "id": "P-aeec06d8a522"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "esta que declara le dixo que si",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "w2",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "le dixo a los quadrilleros q(ue)"
+    },
+    {
+     "key": "w6",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "El d(ic)ho onbre dixo que por q(ue)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "unmarried"
+    },
+    {
+     "key": "s2",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "the house of Mari Ramírez, in the Rastro viejo"
+    },
+    {
+     "key": "s3",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "colmenar viejo"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "25 years old"
+    },
+    {
+     "key": "s5",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "sign",
+     "norm": "can"
+    },
+    {
+     "key": "s6",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "why the Inquisition has called them"
+    },
+    {
+     "key": "s7",
+     "relation": "came from",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "the Carmelites to the castle of San Servando"
+    },
+    {
+     "key": "s8",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a farmer"
+    },
+    {
+     "key": "s9",
+     "relation": "had seen",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "the man before"
+    },
+    {
+     "key": "s10",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina Hernández and juan garcía",
+     "subject_ids": [
+      "P-aeec06d8a522",
+      "P-d914b8505b9b"
+     ],
+     "object": "away from the castle together"
+    },
+    {
+     "key": "s11",
+     "relation": "is a constable",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "are taken towards",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía and Catalina Hernández",
+     "subject_ids": [
+      "P-d914b8505b9b",
+      "P-aeec06d8a522"
+     ],
+     "object": "the gaol"
+    },
+    {
+     "key": "s13",
+     "relation": "rebuked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the constables",
+     "object": "him for his words"
+    },
+    {
+     "key": "s14",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "while they quarrelled"
+    },
+    {
+     "key": "s15",
+     "relation": "is taken to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the discalced Carmelites"
+    },
+    {
+     "key": "s16",
+     "relation": "wants to go with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina Hernández",
+     "subject_ids": [
+      "P-aeec06d8a522"
+     ],
+     "object": "him, for pay"
+    },
+    {
+     "key": "s17",
+     "relation": "had to do with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía and Catalina Hernández",
+     "subject_ids": [
+      "P-d914b8505b9b",
+      "P-aeec06d8a522"
+     ],
+     "object": "each other"
+    },
+    {
+     "key": "s18",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the constables something"
+    },
+    {
+     "key": "s19",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the constables",
+     "object": "away"
+    },
+    {
+     "key": "s20",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman who is paid",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s21",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman who is paid",
+     "object": "only a venial sin"
+    },
+    {
+     "key": "s22",
+     "relation": "would rather",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "lie with her than be burnt"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "muger soltera"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "al Rastro viejo en casa de Mari Ramirez"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es n(atura)l de colmenar viejo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de hedad de vei(n)te y çinco a(ñ)os"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no firmo q(ue) no sabe"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "para que diga lo que vio El sabado"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "de hazia los descalços al castillo de s(an)t servantes"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "un onbre labrador"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no le avia Visto En su Vida"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "se fueron apartados del castillo"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "dos quadrilleros quel uno se llama Joan gomez"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "ansi los llevavan"
+    },
+    {
+     "key": "c14",
+     "saying": "w2",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "los d(ic)hos tres qua drilleros se lo rretaron"
+    },
+    {
+     "key": "c15",
+     "saying": "w2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "en esto se fue esta q(ue) declara"
+    },
+    {
+     "key": "c16",
+     "saying": "w2",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "le llevaron al d(ic)ho onbre a los descalços carmelitas"
+    },
+    {
+     "key": "c17",
+     "saying": "w3",
+     "statement": "s16",
+     "stance": "questions",
+     "words": "si se q(ue)ria yr con El pagandoselo"
+    },
+    {
+     "key": "c18",
+     "saying": "w4",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "le dixo que si"
+    },
+    {
+     "key": "c19",
+     "saying": "w2",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "tratavan carnalm(en)te"
+    },
+    {
+     "key": "c20",
+     "saying": "w5",
+     "statement": "s18",
+     "stance": "calls_for",
+     "words": "les diese algo El d(ic)ho onbre a los dos qua drilleros"
+    },
+    {
+     "key": "c21",
+     "saying": "w5",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "se fuesen"
+    },
+    {
+     "key": "c22",
+     "saying": "w6",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "no era pecado mortal tratar un onbre con una muger carnalm(en)te pagan doselo"
+    },
+    {
+     "key": "c23",
+     "saying": "w6",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "sino pecado venial"
+    },
+    {
+     "key": "c24",
+     "saying": "w6",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "mas q(ue)ria tratar con Ella que no q(ue) le q(ue)masen"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "He knows that such words can lead to the fire, and jokes about it",
+     "why_en": "«mas q(ue)ria tratar con Ella que no q(ue) le q(ue)masen»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w2",
+     "what_en": "Whether she was let go or slipped away, and whether she was paid",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-declaracion-de-juan-gomez-28-abril-1605",
+   "passages": [
+    "T-1d9acea8b55a",
+    "T-fd79fb9be7f4",
+    "T-16054026e135",
+    "T-47b7d2d9f8cf",
+    "T-fbdc93731a23",
+    "T-beb17d37244a",
+    "T-a592ba0729c8",
+    "T-6be78e0c4232"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The third constable. He did not hear the words.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Blas Muñoz de Velasco, secretary",
+       "id": "P-b34d2a431979"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Francisco Manuel, inquisitor",
+       "id": "P-eb05995a6717"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Gómez, constable",
+       "id": "P-bbae7e48536f"
+      }
+     ],
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Gómez, constable",
+       "id": "P-bbae7e48536f"
+      },
+      {
+       "role": "addressee",
+       "who": "don Francisco Manuel, inquisitor",
+       "id": "P-eb05995a6717"
+      }
+     ],
+     "words": "le dixeron un quadrillero de la her mandad",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Francisco Manuel, inquisitor",
+       "id": "P-eb05995a6717"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Gómez, constable",
+       "id": "P-bbae7e48536f"
+      }
+     ],
+     "words": "si El sabado. que paso hizo ocho dias"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Gómez, constable",
+       "id": "P-bbae7e48536f"
+      },
+      {
+       "role": "addressee",
+       "who": "don Francisco Manuel, inquisitor",
+       "id": "P-eb05995a6717"
+      }
+     ],
+     "words": "dixo ques verdad quel dia",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "w4",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Gómez, constable",
+       "id": "P-bbae7e48536f"
+      }
+     ],
+     "words": "le dixo a este El d(ic)ho P(edr)o davila"
+    },
+    {
+     "key": "w6",
+     "inside": "w5",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "three constables",
+       "id": "C-cb43e066090b"
+      }
+     ],
+     "words": "q(ue) no era pecado mortal tener un onbre"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is a constable of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "the fieles ejecutores of Toledo",
+     "object_ids": [
+      "C-340d3e988c3d"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "30 years old"
+    },
+    {
+     "key": "s3",
+     "relation": "lives in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "san miguel el alto"
+    },
+    {
+     "key": "s4",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "sign",
+     "norm": "can"
+    },
+    {
+     "key": "s5",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "why the Inquisition has called them"
+    },
+    {
+     "key": "s6",
+     "relation": "is ordered to come to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "the Inquisition"
+    },
+    {
+     "key": "s7",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "something against the faith",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "contra n(uest)ra s(an)ta fe catholica"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a farmer"
+    },
+    {
+     "key": "s9",
+     "relation": "came upon",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Gómez, constable and Pedro Dávila, constable",
+     "subject_ids": [
+      "P-bbae7e48536f",
+      "P-45fd971b43b8"
+     ],
+     "object": "the man and the woman"
+    },
+    {
+     "key": "s10",
+     "relation": "stayed behind",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "talking with a man below the castle"
+    },
+    {
+     "key": "s11",
+     "relation": "heard",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Gómez, constable",
+     "subject_ids": [
+      "P-bbae7e48536f"
+     ],
+     "object": "what the man said"
+    },
+    {
+     "key": "s12",
+     "relation": "says that",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "lying with a woman is no mortal sin"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "a mortal sin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Alguazil de los fieles executores desta ciudad"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de hedad de treynta a(ñ)os"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "bive a s(an)t Miguel El alto"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no firmo q(ue) no sabe"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "le avian buscado y m(anda)do Venir"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "avia d(ic)ho Alguna cosa contra n(uest)ra s(an)ta fe catholica"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "un la brador Viejo"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "este y p(edr)o davila quadrillero Encontraron"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "se quedo hablando abaxo del casti llo con un onbre"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no oyo ni vio lo que dijo"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "avia d(ic)ho El d(ic)ho la brador q(ue) no era pecado mortal"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no era pecado mortal tener un onbre cuenta carnal con una muger"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-primera-audiencia-19-abril-1605",
+   "passages": [
+    "T-6f4a893986d2",
+    "T-0f337b300256",
+    "T-6ecd6d8a7327",
+    "T-199a9be60816",
+    "T-e4b4c7fcab28",
+    "T-7a1593c56b54",
+    "T-7ef5c1e5c99b",
+    "T-89f3647c3edf",
+    "T-785038cb996b",
+    "T-bd03ec7878e0",
+    "T-a9c0d36fe3be",
+    "T-f39292afd53e",
+    "T-06ef9b8c2388",
+    "T-819beb535bba",
+    "T-1d7c3757f8e1",
+    "T-4518ad09db85",
+    "T-97c600f0630d",
+    "T-a4f65caad1f0",
+    "T-bee498f3088f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "His life, in answer to the usual questions. Nobody asks about his work.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Blas Muñoz de Velasco, secretary",
+       "id": "P-b34d2a431979"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "Joan garcia y ser esquilador de ganado",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "si sabe o presume la causa por que a sido mandado uenir"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "dixo que cree q(ue) a sido mandado",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "se le amonesta diga Enteram(en)te la verdad"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo quel a d(ic)ho ya la verdad",
+     "answers": "w4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "swears to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "keep the secret"
+    },
+    {
+     "key": "s2",
+     "relation": "signs and crosses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "himself, and says the four prayers well, in Spanish"
+    },
+    {
+     "key": "s3",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a sheep shearer"
+    },
+    {
+     "key": "s4",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "anguita"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "60 years old"
+    },
+    {
+     "key": "s6",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "his father Pedro García",
+     "subject_ids": [
+      "P-dff48b735a93"
+     ],
+     "object": "juan garcía",
+     "object_ids": [
+      "P-d914b8505b9b"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "his mother Mari Sánchez",
+     "subject_ids": [
+      "P-755088f39a1e"
+     ],
+     "object": "juan garcía",
+     "object_ids": [
+      "P-d914b8505b9b"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "knew",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "his grandparents, his uncles or his aunts"
+    },
+    {
+     "key": "s9",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a brother or sister"
+    },
+    {
+     "key": "s10",
+     "relation": "was married to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "Isabel Gila, his wife",
+     "object_ids": [
+      "P-628d851db7c0"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Isabel Gila, his wife",
+     "subject_ids": [
+      "P-628d851db7c0"
+     ],
+     "object": "dead"
+    },
+    {
+     "key": "s12",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "Isabel García, his daughter and María, his daughter",
+     "object_ids": [
+      "P-fdb5d8f1277a",
+      "P-0bb572473b51"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Isabel García, his daughter",
+     "subject_ids": [
+      "P-fdb5d8f1277a"
+     ],
+     "object": "14 years old"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "María, his daughter",
+     "subject_ids": [
+      "P-0bb572473b51"
+     ],
+     "object": "10 years old"
+    },
+    {
+     "key": "s15",
+     "relation": "are",
+     "kind": "like",
+     "holds": "by_nature",
+     "subject": "juan garcía and his father Pedro García and his mother Mari Sánchez",
+     "subject_ids": [
+      "P-d914b8505b9b",
+      "P-dff48b735a93",
+      "P-755088f39a1e"
+     ],
+     "object": "Old Christians",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "christianos Viejos"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "have been",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan garcía and his father Pedro García and his mother Mari Sánchez",
+     "subject_ids": [
+      "P-d914b8505b9b",
+      "P-dff48b735a93",
+      "P-755088f39a1e"
+     ],
+     "object": "arrested or sentenced by the Inquisition"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a baptised and confirmed christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "christiano"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "confesses and takes communion",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "when the Church commands",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "confiesa y comulga y oye misa"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "with a friar of San Juan de los Reyes last Easter"
+    },
+    {
+     "key": "s20",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a certificate of confession"
+    },
+    {
+     "key": "s21",
+     "relation": "was born in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "anguita"
+    },
+    {
+     "key": "s22",
+     "relation": "has always lived in",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "anguita"
+    },
+    {
+     "key": "s23",
+     "relation": "has gone to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "some places nearby, and to Toledo"
+    },
+    {
+     "key": "s24",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "read and write",
+     "norm": "can"
+    },
+    {
+     "key": "s25",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "books"
+    },
+    {
+     "key": "s26",
+     "relation": "has left",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "these kingdoms"
+    },
+    {
+     "key": "s27",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "why the Inquisition has called them"
+    },
+    {
+     "key": "s28",
+     "relation": "calls",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "anybody without enough information"
+    },
+    {
+     "key": "s29",
+     "relation": "said or did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "something that seems against the faith"
+    },
+    {
+     "key": "s30",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s31",
+     "relation": "treats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him with mercy"
+    },
+    {
+     "key": "s32",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "something to add to what he has said"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "prometio de dezir verdad y de guardar secreto"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "sinose y santiguose y dixo las quatro oraciones bien d(ic)has. En Romançe"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ser esquilador de ganado"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "ques n(atura)l de anguita"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "de hedad. de sesenta a(ñ)os",
+     "claim": "H-dbddf5156561"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "P(edr)o garcia difunto v(ecin)o y n(atura)l de Anguita",
+     "claim": "H-f04f6b92041a"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "mari sanchez su muger ya difunta",
+     "claim": "H-7a11cdfd7788"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no los conocio ni sabe como se llamavan"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no tiene ningun her(ma)no"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "a sido casado con ysabel gila"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "ya difunta",
+     "claim": "H-7564b9e75dce"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "tiene della dos hijas"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "ysabel garcia de hedad de catorze años",
+     "claim": "H-76ba262d8f43"
+    },
+    {
+     "key": "c14",
+     "saying": "w1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "maria de hedad de diez a(ñ)os",
+     "claim": "H-4a46d393b70e"
+    },
+    {
+     "key": "c15",
+     "saying": "w1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "son de casta y generacion de christianos Viejos"
+    },
+    {
+     "key": "c16",
+     "saying": "w1",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no an sido presos ni condenados ni Reconciliados"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "ques christiano b(a)ptiçado y confirmado"
+    },
+    {
+     "key": "c18",
+     "saying": "w1",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "confiesa y comulga y oye misa qu(an)do lo m(an)da"
+    },
+    {
+     "key": "c19",
+     "saying": "w1",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "confeso En s(an)t Ju(an) de los Reyes con un frayle"
+    },
+    {
+     "key": "c20",
+     "saying": "w1",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "tiene cedula"
+    },
+    {
+     "key": "c21",
+     "saying": "w1",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "nacio En Anguita"
+    },
+    {
+     "key": "c22",
+     "saying": "w1",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "ay a estado siempre"
+    },
+    {
+     "key": "c23",
+     "saying": "w1",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "a algunos lugares a la Re donda. y hasta toledo"
+    },
+    {
+     "key": "c24",
+     "saying": "w1",
+     "statement": "s24",
+     "stance": "denies",
+     "words": "no sabe leer ni escrevir",
+     "claim": "H-a1087a3e3609"
+    },
+    {
+     "key": "c25",
+     "saying": "w1",
+     "statement": "s25",
+     "stance": "denies",
+     "words": "ni tiene libros"
+    },
+    {
+     "key": "c26",
+     "saying": "w1",
+     "statement": "s26",
+     "stance": "denies",
+     "words": "no a salido destos Reynos"
+    },
+    {
+     "key": "c27",
+     "saying": "w2",
+     "statement": "s27",
+     "stance": "questions",
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "c28",
+     "saying": "w3",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "por lo que tiene confesado. ayer lunes"
+    },
+    {
+     "key": "c29",
+     "saying": "w4",
+     "statement": "s28",
+     "stance": "denies",
+     "words": "no se acostunbra a mandar llamar a ninguna persona sin bastante Inform(aci)on"
+    },
+    {
+     "key": "c30",
+     "saying": "w4",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "de aver d(ic)ho u hecho u cometido"
+    },
+    {
+     "key": "c31",
+     "saying": "w4",
+     "statement": "s30",
+     "stance": "calls_for",
+     "words": "diga Enteram(en)te la verdad"
+    },
+    {
+     "key": "c32",
+     "saying": "w4",
+     "statement": "s31",
+     "stance": "conditional",
+     "words": "se usara con El de la misericordia queste s(an)to off(ici)o usa"
+    },
+    {
+     "key": "c33",
+     "saying": "w5",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "a d(ic)ho ya la verdad"
+    },
+    {
+     "key": "c34",
+     "saying": "w5",
+     "statement": "s32",
+     "stance": "denies",
+     "words": "no tiene mas que dezir"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Where he was kept between the hearings",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-segunda-audiencia-30-abril-1605",
+   "passages": [
+    "T-8d60abcc12bd",
+    "T-f4360c0c5a9c",
+    "T-25980b17fc3c",
+    "T-9690ce763eec",
+    "T-9e4a15c3e3af"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second warning. The words are nearly those of the first.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Blas Muñoz de Velasco, secretary",
+       "id": "P-b34d2a431979"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "que tiene acordado En su negocio"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "no tiene mas que dezir",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "aora se le amonesta por segunda mo nicion"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "Dixo quel a d(ic)ho la verdad",
+     "answers": "w3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "something to add to what he has said"
+    },
+    {
+     "key": "s2",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s3",
+     "relation": "is dealt with",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "his case",
+     "object": "quickly"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "que tiene acordado En su negocio"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dixo quel a d(ic)ho la verdad"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene mas que dezir"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dixese Enteram(en)te la verdad"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "su causa sera despachada con la brevedad"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a d(ic)ho la verdad"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene mas que dezir"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-acusacion-del-fiscal-23-abril-1605",
+   "passages": [
+    "T-e0d9af419c6b",
+    "T-c07d1070a984",
+    "T-48ae91e9f1ec",
+    "T-bcc45373f98f",
+    "T-5079f49648a6",
+    "T-9698812b8880",
+    "T-af69b8d6ecf0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The accusation. Two articles are his words; the third is a presumption without a fact.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "requests",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "licentiate Sotocameno, prosecutor",
+       "id": "P-66be7f3da06d"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "Torno A dezir que q(ue) no hera pecado mortal"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a sheep shearer"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "anguita"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "an apostate heretic",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "hereje"
+      }
+     ],
+     "object_group": "REL.HERETIC"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "strongly suspect of heresy",
+     "ideas": [
+      {
+       "idea": "suspect",
+       "word": "muy sospechoso"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a baptised and confirmed christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "xp(ist)iano"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "puts aside",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the fear of God",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "pospuesto El Temor de dios"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "says that",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "lying with a woman is no mortal sin"
+    },
+    {
+     "key": "s8",
+     "relation": "has done",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "many other things, graver and less grave",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "cometido"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "has fallen under",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "excommunication"
+    },
+    {
+     "key": "s10",
+     "relation": "is condemned to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the penalties against heretics"
+    },
+    {
+     "key": "s11",
+     "relation": "accuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "licentiate Sotocameno, prosecutor",
+     "subject_ids": [
+      "P-66be7f3da06d"
+     ],
+     "object": "out of malice"
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lying with a woman",
+     "object": "only a venial sin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Juan garçia esquilador de ganado"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "natural de angita"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por hereje appostata de n(uest)ra s(an)ta fe catholica"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "al menos por muy sospechoso de serlo"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "siendo El suso dicho xp(ist)iano bautizado y con firmado"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "pospuesto El Temor de dios y salvacion de su Anima"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "A dicho y afirmado q(ue) no es peccado mortal"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "es de presumir y creer A dicho hecho y cometido"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "A caydo E yncurrido En senten cia de excomunion"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "pido le manden condenar"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no la pongo de malicia"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no hera pecado mortal"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "sino venial"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He leaves out that the man was sorry at once, though the first witness said so",
+     "why_en": "Castañeda: «se arrepintio y dijo que le perdonasen» (img 7)",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-tercera-audiencia-9-mayo-1605",
+   "passages": [
+    "T-fdbb3d011042",
+    "T-a199981ee974",
+    "T-8f146f03f296",
+    "T-3628dc89247a",
+    "T-6244d248e8b4",
+    "T-b1bfa9d3d426",
+    "T-c8b2a5d5e10a",
+    "T-fb37e6a25ae0",
+    "T-228763bc1409",
+    "T-92cc8d0aa052",
+    "T-ec72bdc53096",
+    "T-1f20e1f62c78",
+    "T-a831376aec5a",
+    "T-a7d7341d714b",
+    "T-3ae59746c495",
+    "T-924345a827a7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The third warning, the reading of the accusation, his answer, and the choice of a lawyer.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Antonio del Águila, secretary",
+       "id": "P-814ea524c985"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "si auia acordado alguna cossa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "dijo que no tiene que deçir",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "por terçera moniçion se le amonesta"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "fuele d(ic)ho quel promotor fiscal"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dijo que la niega"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dijo que dize lo que d(ic)ho tiene en sus confesiones"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "que dellos nombre a quien le pareçiere"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dijo que no conoçe a ninguno",
+     "answers": "w7"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "something to add to what he has said"
+    },
+    {
+     "key": "s2",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s3",
+     "relation": "has brought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "licentiate Sotocameno, prosecutor",
+     "subject_ids": [
+      "P-66be7f3da06d"
+     ],
+     "object": "an accusation"
+    },
+    {
+     "key": "s4",
+     "relation": "treats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him with mercy"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "an apostate heretic",
+     "object_group": "REL.HERETIC"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a good christian who fears God",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "buen xp(ist)iano"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "anything of what the prosecutor says"
+    },
+    {
+     "key": "s8",
+     "relation": "exaggerate",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the constables who accuse him",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "se alargan"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "happened",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "it",
+     "object": "otherwise than he has confessed"
+    },
+    {
+     "key": "s10",
+     "relation": "names",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "one of the two lawyers"
+    },
+    {
+     "key": "s11",
+     "relation": "knows",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a lawyer"
+    },
+    {
+     "key": "s12",
+     "relation": "names",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "a lawyer for him"
+    },
+    {
+     "key": "s13",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a lawyer"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si auia acordado alguna cossa"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene que deçir"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dijesse enteram(en)te la verdad"
+    },
+    {
+     "key": "c4",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le tiene puesta acusaçion"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dijesse enteram(en)te la verdad segun a sido amonestado"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "abra mas lugar de se usar con el de la brebedad y misericordia"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "dijo que la niega"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "buen xp(ist)iano temerosso de dios"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no ay en el nada de lo quel fiscal dize"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esta es la uerdad"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "los alguaçiles que le acusan se alargan"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no paso sino como El lo tiene confesado"
+    },
+    {
+     "key": "c13",
+     "saying": "w7",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "dellos nombre a quien le pareçiere"
+    },
+    {
+     "key": "c14",
+     "saying": "w8",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no conoçe a ninguno"
+    },
+    {
+     "key": "c15",
+     "saying": "w8",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "le nombren a quien fueren serui dos"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "se le nombro Al d(ic)ho"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What he answered to the third article",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-audiencia-con-el-letrado-10-mayo-1605",
+   "passages": [
+    "T-31192eaf08cd",
+    "T-a2371a7d32e6",
+    "T-21046312f22c",
+    "T-33098d0b4b98",
+    "T-beef439cb539",
+    "T-31945d7dd70e",
+    "T-766b94c42120",
+    "T-f6cd8a0fe7e3",
+    "T-4b996019b6b7",
+    "T-473ec796cc1c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The lawyer advises the truth. The plea asks for two things at once: to be cleared, and to be punished mercifully for what he confessed.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Antonio del Águila, secretary",
+       "id": "P-814ea524c985"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Juan Barrantes, lawyer",
+       "id": "P-b39630bfba79"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "Juro en forma de d(e)r(ech)o que bien y fielm(en)te"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Juan Barrantes, lawyer",
+       "id": "P-b39630bfba79"
+      },
+      {
+       "role": "addressee",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      }
+     ],
+     "words": "el qual le dijo y aconsejo"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan garcía",
+       "id": "P-d914b8505b9b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dijo quel tiene d(ic)ho y confessado la uerdad"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Sotocameno, prosecutor",
+       "id": "P-66be7f3da06d"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "pidio ser Reçeuido a prueua"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "los d(ic)hos Inquis(idor)es dijeron que auian"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "licentiate Sotocameno, prosecutor",
+       "id": "P-66be7f3da06d"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dijo que haçia e hiço Reproduçion"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "defends",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "licentiate Juan Barrantes, lawyer",
+     "subject_ids": [
+      "P-b39630bfba79"
+     ],
+     "object": "him well and with care"
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "licentiate Juan Barrantes, lawyer",
+     "subject_ids": [
+      "P-b39630bfba79"
+     ],
+     "object": "the secret"
+    },
+    {
+     "key": "s3",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s4",
+     "relation": "asks for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a penance"
+    },
+    {
+     "key": "s5",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "the rest of what he is accused of"
+    },
+    {
+     "key": "s6",
+     "relation": "is acquitted",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "and set free"
+    },
+    {
+     "key": "s7",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a merciful penance"
+    },
+    {
+     "key": "s8",
+     "relation": "goes to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case",
+     "object": "proof"
+    },
+    {
+     "key": "s9",
+     "relation": "are heard again",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the witnesses",
+     "object": "and confirm their words"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "bien y fielm(en)te y con todo cuydado de fendera"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "guardara secreto"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "deçir y confessa[r] entera m(en)te la uerdad"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "si era culpado pedir penitençia"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tiene d(ic)ho y confessado la uerdad"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "niega lo demas contenido En la d(ic)ha acussaçion"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "pide ser absuelto y dado por libre"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "ser pia dosam(en)te penitençiado"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "pidio ser Reçeuido a prueua"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "Reçeuian a anbas las partes A la prueua"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "se Ratiquen los testigos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w3",
+     "says_en": "The words of the lawyer in the mouth of the shearer: the formula covers him whatever the judges find",
+     "why_en": "It is «con acuerdo y pareçer del d(ic)ho su letrado»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-ratificacion-de-castaneda-17-mayo-1605",
+   "passages": [
+    "T-f4217506a08f",
+    "T-d73d97055c2c",
+    "T-42449e7216c1",
+    "T-8682ca281b93",
+    "T-1ff8c90dfe4f",
+    "T-b5688e50db71"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first constable confirms his words before two friars. He is told the name of the man for the first time.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Antonio del Águila, secretary",
+       "id": "P-814ea524c985"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Castañeda, constable",
+       "id": "P-2fcdfc4e9a63"
+      }
+     ],
+     "words": "si se acuerda aver depuesto alguna cossa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Castañeda, constable",
+       "id": "P-2fcdfc4e9a63"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "dixo que se acuerda aver d(ic)ho su d(ic)ho",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de Castañeda, constable",
+       "id": "P-2fcdfc4e9a63"
+      }
+     ],
+     "words": "le presenta por testigo"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de Castañeda, constable",
+       "id": "P-2fcdfc4e9a63"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "aquello era su d(ic)ho"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has testified",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "against somebody"
+    },
+    {
+     "key": "s2",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a farmer"
+    },
+    {
+     "key": "s3",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s4",
+     "relation": "harms",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what he says now",
+     "object": "juan garcía",
+     "object_ids": [
+      "P-d914b8505b9b"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "speaks out of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "hatred"
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fray Pablo Dorado and fray Bernardino de Ayala",
+     "subject_ids": [
+      "P-59beebafe351",
+      "P-2eef17d0a99c"
+     ],
+     "object": "present"
+    },
+    {
+     "key": "s7",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de Castañeda, constable",
+     "subject_ids": [
+      "P-2fcdfc4e9a63"
+     ],
+     "object": "sign",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si se acuerda aver depuesto alguna cossa"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dixo que se acuerda aver d(ic)ho su d(ic)ho"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vn hombre labrador que es tresquilador de ganado"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "en todo diga la verdad"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "parara perjuyçio Al d(ic)ho"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ello auia d(ic)ho segun se le auia leydo"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no lo diçe por odio ni enemistad"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "estando presentes por ones tas y Religiosas personas"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "Juan de castañeda ante mi"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "juan-garcia-ratificacion-de-davila-17-mayo-1605",
+   "passages": [
+    "T-a9fc234a70a9",
+    "T-b7e2c33c87a6",
+    "T-2c040a2096af",
+    "T-061ad0c28557",
+    "T-ca36ea513253",
+    "T-c7ba6fea9ec3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second constable confirms his words the same afternoon. Nobody asks him about the money. It is the last act of the file.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Antonio del Águila, secretary",
+       "id": "P-814ea524c985"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      }
+     ],
+     "words": "si se acuerda aver depuesto Alguna cossa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "don Pedro Girón, inquisitor",
+       "id": "P-65e834e056ff"
+      }
+     ],
+     "words": "dijo que se acuerda aver d(ic)ho su d(ic)ho",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      }
+     ],
+     "words": "le pre senta por t(estig)o"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pedro Dávila, constable",
+       "id": "P-45fd971b43b8"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "aquello era su d(ic)ho"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has testified",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "against somebody"
+    },
+    {
+     "key": "s2",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan garcía",
+     "subject_ids": [
+      "P-d914b8505b9b"
+     ],
+     "object": "a farmer"
+    },
+    {
+     "key": "s3",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "the whole truth"
+    },
+    {
+     "key": "s4",
+     "relation": "harms",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what he says now",
+     "object": "juan garcía",
+     "object_ids": [
+      "P-d914b8505b9b"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "speaks out of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "hatred"
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fray Pablo Dorado and fray Bernardino de Ayala",
+     "subject_ids": [
+      "P-59beebafe351",
+      "P-2eef17d0a99c"
+     ],
+     "object": "present"
+    },
+    {
+     "key": "s7",
+     "relation": "knows how to",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Pedro Dávila, constable",
+     "subject_ids": [
+      "P-45fd971b43b8"
+     ],
+     "object": "sign",
+     "norm": "can"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si se acuerda aver depuesto Alguna cossa"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dijo que se acuerda aver d(ic)ho su d(ic)ho"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Vn labrador de tierra de anguita labrador viejo"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "en todo diga la verdad"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "parara perjuyçio Al d(ic)ho"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ello dijo segun se le auia leydo"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no lo diçe por odio ni enemistad"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "estando presentes por Religiossas y onestas personas"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "P(edr)o dauyla ante mi"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The vote, the sentence and what became of him: the file ends here",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the later hand on the cover",
+   "name_es": "Quien escribió la cubierta posterior",
+   "name_en": "Whoever wrote the later cover",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the clerk who wrote the cover in 1605",
+   "name_es": "Quien escribió la cubierta en 1605",
+   "name_en": "Whoever wrote the cover in 1605",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "juan garcía",
+   "name_es": "Juan García, esquilador de Anguita",
+   "name_en": "Juan García, a sheep shearer of Anguita",
+   "stands": "own",
+   "year": 1605,
+   "through_es": "según él mismo, los testigos y los secretarios",
+   "through_en": "as told by himself, the witnesses and the secretaries"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "don Pedro Girón, inquisitor",
+   "name_es": "El inquisidor Pedro Girón",
+   "name_en": "The inquisitor Pedro Girón",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "don Francisco Manuel, inquisitor",
+   "name_es": "El inquisidor Francisco Manuel",
+   "name_en": "The inquisitor Francisco Manuel",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Blas Muñoz de Velasco, secretary",
+   "name_es": "Blas Muñoz de Velasco, secretario",
+   "name_en": "Blas Muñoz de Velasco, secretary",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Antonio del Águila, secretary",
+   "name_es": "Antonio del Águila, secretario",
+   "name_en": "Antonio del Águila, secretary",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "licentiate Sotocameno, prosecutor",
+   "name_es": "El licenciado Sotocameno, fiscal",
+   "name_en": "Licentiate Sotocameno, prosecutor",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "licentiate Juan Barrantes, lawyer",
+   "name_es": "El licenciado Juan Barrantes, letrado de Juan García",
+   "name_en": "Licentiate Juan Barrantes, lawyer of Juan García",
+   "stands": "for_them",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Juan de Castañeda, constable",
+   "name_es": "Juan de Castañeda, cuadrillero",
+   "name_en": "Juan de Castañeda, constable",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Pedro Dávila, constable",
+   "name_es": "Pedro Dávila, cuadrillero",
+   "name_en": "Pedro Dávila, constable",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Juan Gómez, constable",
+   "name_es": "Juan Gómez, alguacil",
+   "name_en": "Juan Gómez, constable",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Catalina Hernández",
+   "name_es": "Catalina Hernández, de Colmenar Viejo",
+   "name_en": "Catalina Hernández, of Colmenar Viejo",
+   "stands": "other",
+   "year": 1605
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "a man who tells the constables",
+   "name_es": "Un hombre que avisa a los cuadrilleros",
+   "name_en": "A man who tells the constables",
+   "stands": "other",
+   "year": 1605,
+   "through_es": "según Pedro Dávila",
+   "through_en": "as told by Pedro Dávila"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "three constables",
+   "name_es": "Los cuadrilleros que prenden a Juan García",
+   "name_en": "The constables who arrest Juan García",
+   "stands": "other",
+   "year": 1605,
+   "through_es": "según Juan García y los testigos",
+   "through_en": "as told by Juan García and the witnesses"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the discalced Carmelites",
+   "name_es": "Los carmelitas descalzos",
+   "name_en": "The discalced Carmelites",
+   "stands": "other",
+   "year": 1605,
+   "through_es": "según Pedro Dávila",
+   "through_en": "as told by Pedro Dávila"
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the Inquisition of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "juan garcía",
+   "id": "P-d914b8505b9b",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "don Pedro Girón, inquisitor",
+   "id": "P-65e834e056ff",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "don Francisco Manuel, inquisitor",
+   "id": "P-eb05995a6717",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Blas Muñoz de Velasco, secretary",
+   "id": "P-b34d2a431979",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Antonio del Águila, secretary",
+   "id": "P-814ea524c985",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "licentiate Sotocameno, prosecutor",
+   "id": "P-66be7f3da06d",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "licentiate Juan Barrantes, lawyer",
+   "id": "P-b39630bfba79",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Juan de Castañeda, constable",
+   "id": "P-2fcdfc4e9a63",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Pedro Dávila, constable",
+   "id": "P-45fd971b43b8",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Juan Gómez, constable",
+   "id": "P-bbae7e48536f",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Catalina Hernández",
+   "id": "P-aeec06d8a522",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "a man who tells the constables",
+   "id": "P-6fadebe9591d",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "three constables",
+   "id": "C-cb43e066090b",
+   "how": "is"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the discalced Carmelites",
+   "id": "C-b94945aa753f",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the later hand on the cover",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the clerk who wrote the cover in 1605",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "juan garcía",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "don Pedro Girón, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "don Francisco Manuel, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Blas Muñoz de Velasco, secretary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Antonio del Águila, secretary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "licentiate Sotocameno, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "licentiate Juan Barrantes, lawyer",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Juan de Castañeda, constable",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Pedro Dávila, constable",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Juan Gómez, constable",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "Catalina Hernández",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "a man who tells the constables",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "three constables",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "office"
+  },
+  {
+   "source": "F-30e8d56fd50a",
+   "speaker": "the discalced Carmelites",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  }
+ ]
+}
