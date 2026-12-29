@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "batch": "toledo-alonso-moreno-horro-1550-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-alonso-moreno-horro-1550-01/report.md"
+ ],
+ "notes": "What was said for and against Alonso Moreno, 10 and 11 December 1550. His own words come through the notary. One reader.",
+ "texts": [
+  {
+   "key": "f-t01",
+   "source": "F-db4bcce007d9",
+   "images": [
+    5
+   ],
+   "speaker": "Alonso Moreno",
+   "speaker_persons": [
+    "P-cede87fbf3b0"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "El inquisidor Alonso Pérez",
+   "kind": "statement",
+   "date": "1550-12-10",
+   "place": "Toledo",
+   "reasons": "given",
+   "discourse": "religious",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition",
+   "asks_es": "Penitencia con misericordia",
+   "asks_en": "Penance with mercy"
+  },
+  {
+   "key": "f-t02",
+   "source": "F-db4bcce007d9",
+   "images": [
+    5
+   ],
+   "speaker": "La Inquisición de Toledo",
+   "speaker_persons": [
+    "P-ff6fc95daa33"
+   ],
+   "composed_by": "party",
+   "reaches_us": "not_stated",
+   "to_whom": "Alonso Moreno",
+   "kind": "ruling",
+   "date": "1550-12-11",
+   "place": "Toledo",
+   "reasons": "given",
+   "discourse": "religious",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition",
+   "asks_es": "Una misa oída de pie, con una vela",
+   "asks_en": "A mass heard standing, with a candle"
+  }
+ ],
+ "arguments": [
+  {
+   "key": "f-a01",
+   "text": "f-t01",
+   "source": "F-db4bcce007d9",
+   "image": 5,
+   "words": "por q(ue) maltrato a su muger",
+   "gist_es": "Lo dijo con enojo, porque el muchacho había maltratado a su mujer.",
+   "gist_en": "He said it in anger, because the boy had ill-treated his wife.",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "f-a02",
+   "text": "f-t01",
+   "source": "F-db4bcce007d9",
+   "image": 5,
+   "words": "de todo pide penitençia con misericordia",
+   "gist_es": "Lo cuenta todo él mismo y pide penitencia.",
+   "gist_en": "He tells it all himself and asks for penance.",
+   "kind": "character",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "f-a03",
+   "text": "f-t02",
+   "source": "F-db4bcce007d9",
+   "image": 5,
+   "words": "por la culpa q(ue) resulta contra el d(ic)ho a(lons)o moreno",
+   "gist_es": "De lo que cuenta resulta culpa, y pide una penitencia.",
+   "gist_en": "What he tells shows guilt, and calls for a penance.",
+   "kind": "offence",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "f-a03",
+   "to": "f-a01",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}

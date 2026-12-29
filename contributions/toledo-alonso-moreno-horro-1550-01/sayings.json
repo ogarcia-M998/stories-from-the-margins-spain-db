@@ -1,0 +1,1247 @@
+{
+ "schema": 1,
+ "batch": "toledo-alonso-moreno-horro-1550-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-alonso-moreno-horro-1550-01/report.md"
+ ],
+ "notes": "The trial of Alonso Moreno, Toledo 1550, taken apart text by text: covers, his own statement, the sentence and the note of the priest.",
+ "texts": [
+  {
+   "key": "cubiertas-del-archivo",
+   "passages": [
+    "T-f6668e4efbbd",
+    "T-dd6c390fb8dd",
+    "T-d4e923da70af",
+    "T-3c34f090bb65"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two later folders. They keep the offence and the name.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the covers of the archive"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "blasphemy",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Blasfemia"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Toledo. Blasfemia. Moreno, Alonso"
+    }
+   ]
+  },
+  {
+   "key": "portada-1550",
+   "passages": [
+    "T-15552763255a",
+    "T-81a8df626113",
+    "T-6042b2a7e936",
+    "T-f284d8d848ee"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cover of the time calls him a servant, and gives the canon another surname.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "whoever wrote the cover of 1550"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "penanced",
+     "object_group": "REL.PENANCED"
+    },
+    {
+     "key": "s2",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "a canon called diego de agustina"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "pen(itencia)do En 11 de diciembre 1550",
+     "claim": "H-448433bb5815"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Alonso moreno criado de di(eg)o de agustina canonigo"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Why the canon is called «agustina» here and «gusman» inside",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-alonso-moreno-10-diciembre-1550",
+   "passages": [
+    "T-0d22b78004e9",
+    "T-7e232a9a0595",
+    "T-2f55c96342e2",
+    "T-1218234aded1",
+    "T-b7df4615a583",
+    "T-8a31921d716f",
+    "T-f97e03463be5",
+    "T-d0d5a3dd15a2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He tells a quarrel over bread and what he said in it.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso moreno",
+       "id": "P-cede87fbf3b0"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) se llama alonso moreno",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso moreno",
+       "id": "P-cede87fbf3b0"
+      },
+      {
+       "role": "addressee",
+       "who": "Alonso Pérez, inquisitor",
+       "id": "P-ff6fc95daa33"
+      }
+     ],
+     "words": "q(ue) viene a dezir q(ue) estando el domingo",
+     "obtained": "examination"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a woman who wants bread",
+       "id": "P-0352b7e61edd"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina Hernández, his wife",
+       "id": "P-540af6da3588"
+      }
+     ],
+     "words": "q(ue) si se los q(ue)ria vender"
+    },
+    {
+     "key": "w4",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina Hernández, his wife",
+       "id": "P-540af6da3588"
+      },
+      {
+       "role": "addressee",
+       "who": "a woman who wants bread",
+       "id": "P-0352b7e61edd"
+      }
+     ],
+     "words": "q(ue) sy venderia",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "w2",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a boy",
+       "id": "P-f3ad214d0a3b"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina Hernández, his wife",
+       "id": "P-540af6da3588"
+      }
+     ],
+     "words": "q(ue) de donde era el pan"
+    },
+    {
+     "key": "w6",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina Hernández, his wife",
+       "id": "P-540af6da3588"
+      },
+      {
+       "role": "addressee",
+       "who": "a boy",
+       "id": "P-f3ad214d0a3b"
+      }
+     ],
+     "words": "q(ue) hera de las covachuelas",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a boy",
+       "id": "P-f3ad214d0a3b"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina Hernández, his wife",
+       "id": "P-540af6da3588"
+      }
+     ],
+     "words": "q(ue) mentia",
+     "answers": "w6"
+    },
+    {
+     "key": "w8",
+     "inside": "w2",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso moreno",
+       "id": "P-cede87fbf3b0"
+      },
+      {
+       "role": "addressee",
+       "who": "a boy",
+       "id": "P-f3ad214d0a3b"
+      }
+     ],
+     "words": "q(ue) Re negaba de la fee de dios"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "serves",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "canon Diego de Guzmán",
+     "object_ids": [
+      "P-85f8f9c998c6"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "a freed slave",
+     "ideas": [
+      {
+       "idea": "free",
+       "word": "horro"
+      }
+     ],
+     "object_group": "LEG.FREED"
+    },
+    {
+     "key": "s3",
+     "relation": "lives with",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "canon Diego de Guzmán",
+     "object_ids": [
+      "P-85f8f9c998c6"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "was called",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is called",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "alonso moreno"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "about 40 years old"
+    },
+    {
+     "key": "s7",
+     "relation": "is the husband of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "Catalina Hernández, his wife",
+     "object_ids": [
+      "P-540af6da3588"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Catalina Hernández, his wife",
+     "subject_ids": [
+      "P-540af6da3588"
+     ],
+     "object": "a farmer",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "labradora"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "was carrying",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina Hernández, his wife",
+     "subject_ids": [
+      "P-540af6da3588"
+     ],
+     "object": "some loaves"
+    },
+    {
+     "key": "s10",
+     "relation": "renounced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "the faith of god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Re negaba"
+      }
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "angry"
+    },
+    {
+     "key": "s12",
+     "relation": "ill-treated",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a boy",
+     "subject_ids": [
+      "P-f3ad214d0a3b"
+     ],
+     "object": "his wife"
+    },
+    {
+     "key": "s13",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "a penance, with mercy"
+    },
+    {
+     "key": "s14",
+     "relation": "would sell",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Catalina Hernández, his wife",
+     "subject_ids": [
+      "P-540af6da3588"
+     ],
+     "object": "the loaves"
+    },
+    {
+     "key": "s15",
+     "relation": "comes from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the bread"
+    },
+    {
+     "key": "s16",
+     "relation": "comes from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the bread",
+     "object": "las covachuelas"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "once",
+     "subject": "Catalina Hernández, his wife",
+     "subject_ids": [
+      "P-540af6da3588"
+     ],
+     "object": "lying",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "mentia"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "renounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "the faith of god",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Re negaba"
+      }
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "pays for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a boy",
+     "subject_ids": [
+      "P-f3ad214d0a3b"
+     ],
+     "object": "it",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Contra alonso moreno criado de di(eg)o de gusman canonigo"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vn esclabo horro",
+     "claim": "H-c184a26a7a37"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(ue) bibe con el canonigo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "paresçio syen(do) llamado"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "q(ue) se llama alonso moreno"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ser de hedad de quarenta años poco mas / o menos",
+     "claim": "H-2f618bcceba4"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "catalina hernandes labradora muger des te t(estig)o"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "catalina hernandes labradora"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "llevaba vnos panes"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "q(ue) Re negaba de la fee de dios"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "con enojo"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "maltrato a su muger"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "de todo pide penitençia con misericordia"
+    },
+    {
+     "key": "c14",
+     "saying": "w3",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "q(ue) si se los q(ue)ria vender"
+    },
+    {
+     "key": "c15",
+     "saying": "w4",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "q(ue) sy venderia"
+    },
+    {
+     "key": "c16",
+     "saying": "w5",
+     "statement": "s15",
+     "stance": "questions",
+     "words": "q(ue) de donde era el pan"
+    },
+    {
+     "key": "c17",
+     "saying": "w6",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "q(ue) hera de las covachuelas"
+    },
+    {
+     "key": "c18",
+     "saying": "w7",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "q(ue) mentia"
+    },
+    {
+     "key": "c19",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "q(ue) mentia"
+    },
+    {
+     "key": "c20",
+     "saying": "w8",
+     "statement": "s18",
+     "stance": "conditional",
+     "words": "q(ue) Re negaba de la fee de dios syno se lo abie de pagar el d(ic)ho mochacho por q(ue) maltrato a su muger"
+    },
+    {
+     "key": "c21",
+     "saying": "w8",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "se lo abie de pagar el d(ic)ho mochacho"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "He does not deny or plead drink: he puts the cause in the insult to his wife",
+     "why_en": "«por q(ue) maltrato a su muger»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who had told the Inquisition, since he was called",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "Whose slave he had been, and how he was freed",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w6",
+     "answer": "w7",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-11-diciembre-1550",
+   "passages": [
+    "T-1805eaa3713e",
+    "T-3198d25294bb",
+    "T-053104daf01d",
+    "T-f622c3039c82",
+    "T-0d4f5d143b53"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A light penance: one mass, on his feet, with a candle.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Agustín Yllán, notary",
+       "id": "P-9bb63ba72255"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "alonso moreno",
+       "id": "P-cede87fbf3b0"
+      }
+     ],
+     "words": "fallamos q(ue) por la culpa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "guilty",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "culpa"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "pays for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "a low mass of our lady"
+    },
+    {
+     "key": "s3",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "a mass on his feet, with a lit candle in his hand"
+    },
+    {
+     "key": "s4",
+     "relation": "sits or kneels",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "at the mass",
+     "norm": "banned"
+    },
+    {
+     "key": "s5",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "the candle to the priest"
+    },
+    {
+     "key": "s6",
+     "relation": "speaks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "any blasphemy",
+     "norm": "banned"
+    },
+    {
+     "key": "s7",
+     "relation": "is punished",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "with all rigour"
+    },
+    {
+     "key": "s8",
+     "relation": "consented to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "the sentence"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por la culpa q(ue) resulta contra el d(ic)ho a(lons)o moreno"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "haga dezir vna misa rezada"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "estando en cuerpo e en pie con vna vela"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "no se asiente ny finq(ue) de rrodillas"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "ofresca la vela al clerigo"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "se guarde de dezir ning(un)a blasfemia"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "conditional",
+     "words": "sera castigado por todo Rigor"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "p(re)sente el d(ic)ho a(lons)o moreno e la consintio"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "What the penance does is to show him: on his feet while the others kneel, with a light in his hand",
+     "why_en": "«no se asiente ny finq(ue) de rrodillas»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "certificado-del-cura-1550",
+   "passages": [
+    "T-f32948ee2b75",
+    "T-0d9a1340953f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The priest says that it was done.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Alonso de Vargas, priest of Santo Tomé",
+       "id": "P-f95fea2b5034"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "a mass on his feet, with a lit candle in his hand"
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "alonso moreno",
+     "subject_ids": [
+      "P-cede87fbf3b0"
+     ],
+     "object": "without his cap"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "like",
+     "holds": "once",
+     "subject": "the mass",
+     "object": "sung"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "co(n) vna candela en la ma no toda la misa"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en cuerpo y sin caperuça"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(ue) se dixo cantada en la dicha yglesia"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The day of the mass",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "whoever wrote the covers of the archive",
+   "name_es": "Quien escribió las cubiertas del archivo",
+   "name_en": "Whoever wrote the covers of the archive",
+   "stands": "other",
+   "year": 1550
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "whoever wrote the cover of 1550",
+   "name_es": "Quien escribió la portada en 1550",
+   "name_en": "Whoever wrote the cover in 1550",
+   "stands": "other",
+   "year": 1550
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1550
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "alonso moreno",
+   "name_es": "Alonso Moreno, esclavo horro",
+   "name_en": "Alonso Moreno, freed slave",
+   "stands": "own",
+   "year": 1550,
+   "through_es": "según el notario",
+   "through_en": "as told by the notary"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Agustín Yllán, notary",
+   "name_es": "Agustín Yllán, notario",
+   "name_en": "Agustín Yllán, notary",
+   "stands": "other",
+   "year": 1550
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Alonso de Vargas, priest of Santo Tomé",
+   "name_es": "Alonso de Vargas, cura de Santo Tomé",
+   "name_en": "Alonso de Vargas, priest of Santo Tomé",
+   "stands": "other",
+   "year": 1550
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Catalina Hernández, his wife",
+   "name_es": "Catalina Hernández, labradora, su mujer",
+   "name_en": "Catalina Hernández, countrywoman, his wife",
+   "stands": "other",
+   "year": 1550,
+   "through_es": "según Alonso Moreno",
+   "through_en": "as told by Alonso Moreno"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "a woman who wants bread",
+   "name_es": "Una mujer que quiere pan",
+   "name_en": "A woman who wants bread",
+   "stands": "other",
+   "year": 1550,
+   "through_es": "según Alonso Moreno",
+   "through_en": "as told by Alonso Moreno"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "a boy",
+   "name_es": "Un muchacho",
+   "name_en": "A boy",
+   "stands": "other",
+   "year": 1550,
+   "through_es": "según Alonso Moreno",
+   "through_en": "as told by Alonso Moreno"
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "the Inquisition of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "alonso moreno",
+   "id": "P-cede87fbf3b0",
+   "how": "is"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Agustín Yllán, notary",
+   "id": "P-9bb63ba72255",
+   "how": "is"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Alonso de Vargas, priest of Santo Tomé",
+   "id": "P-f95fea2b5034",
+   "how": "is"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Catalina Hernández, his wife",
+   "id": "P-540af6da3588",
+   "how": "is"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "a woman who wants bread",
+   "id": "P-0352b7e61edd",
+   "how": "is"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "a boy",
+   "id": "P-f3ad214d0a3b",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "whoever wrote the covers of the archive",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "whoever wrote the cover of 1550",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "alonso moreno",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Agustín Yllán, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Alonso de Vargas, priest of Santo Tomé",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "Catalina Hernández, his wife",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "land"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "a woman who wants bread",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-db4bcce007d9",
+   "speaker": "a boy",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ]
+}
