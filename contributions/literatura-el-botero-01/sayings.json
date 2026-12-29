@@ -1,0 +1,6678 @@
+{
+ "schema": 1,
+ "batch": "literatura-el-botero-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-el-botero-01/report.md"
+ ],
+ "notes": "El botero, taken apart: who says what of whom, and whether they affirm it. Much of the praise is a joke: the characters speak in earnest and the farce laughs.",
+ "texts": [
+  {
+   "key": "who-is-on-the-stage",
+   "work_passages": [
+    "WP-9d2ee8fcb20b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cast list and the first stage direction.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Julián",
+     "object": "the wineskin maker and husband of Blasa",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "a petimetra"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the friends",
+     "object": "a tavern keeper, a shoemaker and a ragman",
+     "subject_ids": [
+      "CH-6b26be3a9b5c",
+      "CH-5bc199441e8e",
+      "CH-f90617f4133b"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "the pigeon seller"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Don Narciso, the gallant",
+     "subject_ids": [
+      "CH-0a075bc6a316"
+     ],
+     "object": "Blasa's gallant"
+    },
+    {
+     "key": "s6",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "extremes of grief, dishevelled"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Julian, el Botero, y marido de\nBlasa",
+     "same_as": [
+      "PO-4eb8169a1995"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Blasa, Petimetra"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Sabastian, Tabernero.\nAnselmo, Zapatero.\nCalforras, Trapero"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Pardilla, la Pichonera"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "D. Narciso, Cortejo de Blasa"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "haciendo extremos de dolor; desgreñado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A «botero» makes and mends skins for wine; he is a leather worker and not a tanner",
+     "why_en": "On p. 1 he puts «botanas á pellejos»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "a-decent-man",
+   "work_passages": [
+    "WP-a5ab9cd4aa46"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He complains to heaven, as in a tragedy.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "este mal, este golpe guardó el cielo\npara un hombre de bien"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "heaven",
+     "object": "this blow for a decent man"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a decent man",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "hombre de bien",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "has been",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a wineskin maker for not quite seven years"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "este golpe guardó el cielo\npara un hombre de bien",
+     "same_as": [
+      "PO-c13c57f866de"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un hombre de bien",
+     "same_as": [
+      "PO-c13c57f866de"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "siete años no cumplidos de Botero",
+     "same_as": [
+      "PO-c13c57f866de"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "patches-on-wineskins",
+   "work_passages": [
+    "WP-0c6a67b9b63e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What he earned and what he lost.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Para esto me casé? para que viera\ntan mal gastado todo aquel dinero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has been",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the money",
+     "object": "badly spent"
+    },
+    {
+     "key": "s2",
+     "relation": "earned",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "it with honour and sweat, putting patches on wineskins",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "con sudores",
+       "against": false
+      },
+      {
+       "idea": "honest",
+       "word": "con honor",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "his grandparents",
+     "object": "honour"
+    },
+    {
+     "key": "s4",
+     "relation": "darkens",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "the lustre of his kin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tan mal gastado todo aquel dinero"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "que gané con honor y con sudores,\nembocando botanas á pellejos",
+     "same_as": [
+      "PO-d4527ce17294"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "honor de todos mis abuelos",
+     "same_as": [
+      "PO-7ba85bc85850"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "yo tan solo\nobscureciera el lustre de mis deudos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The farce gives him the lineage of a tragic hero and later takes it away",
+     "why_en": "On p. 7 he says that the Inclusa was his first home",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "always-among-ours",
+   "work_passages": [
+    "WP-cecb8b72b7ab"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The tavern keeper calms him.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Tente, que eres un hombre mal sufrido"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Tú, que has andado siempre entre los nuestros,\npor una fantasía solamente\nte niegas de ese modo al sufrimiento?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "back"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a man who bears little"
+    },
+    {
+     "key": "s3",
+     "relation": "has gone about",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "always among ours"
+    },
+    {
+     "key": "s4",
+     "relation": "refuses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "to suffer, for a mere fancy"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Tente"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "eres un hombre mal sufrido"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "has andado siempre entre los nuestros",
+     "same_as": [
+      "PO-ed5e086e9853"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "te niegas de ese modo al sufrimiento"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "who «los nuestros» are",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "a-high-post",
+   "work_passages": [
+    "WP-8a0b2b188959"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Six years away, told as a triumph.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      }
+     ],
+     "words": "Pues ignorais, amigos, que ha seis años\nque salí de la patria en alto puesto"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "Ya supimos tu triunfo, ya supimos\ncon quanta ostentacion y lucimiento",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "in rags, with a basket and a hook"
+    },
+    {
+     "key": "s2",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "his homeland six years ago in a high post",
+     "subject_group": "LEG.GALLEY_CONVICT",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "en alto puesto",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "with comrades, soldiers and guards, in royal style"
+    },
+    {
+     "key": "s4",
+     "relation": "had",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "the good fortune of a walk through four streets"
+    },
+    {
+     "key": "s5",
+     "relation": "had",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "a triumph, with much show",
+     "subject_group": "LEG.GALLEY_CONVICT",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "triunfo",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Sale Calforras con cesta y gancho despilfarrado"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ha seis años\nque salí de la patria en alto puesto",
+     "same_as": [
+      "PO-6bca3c130b0a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "acompañado de otros camaradas,\ncon soldados y guardas, á lo regio",
+     "same_as": [
+      "PO-6bca3c130b0a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la alta dicha\nde dar por quatro calles un paseo",
+     "same_as": [
+      "PO-184969820855"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Ya supimos tu triunfo, ya supimos\ncon quanta ostentacion y lucimiento",
+     "same_as": [
+      "PO-24e08420e7c3"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "They already knew of it.",
+     "answer": "y2",
+     "words": "Ya supimos tu triunfo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He was taken away as a convict, and calls his guards an escort",
+     "why_en": "Nobody in the play says «preso», but he leaves «con soldados y guardas» and works «en arsenales»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c4",
+     "says_en": "The walk through four streets is a public shaming before he was taken away",
+     "why_en": "It comes before the departure with guards, and Anselmo speaks of its «ostentacion»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "honest-gentlemen-like-us",
+   "work_passages": [
+    "WP-3edba6ff3c36"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Who runs that risk.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Los honrados señores, qual nosotros,\nvivimos á esos casos muy expuestos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Sabastián, the tavern keeper and Julián, the wineskin maker and Anselmo, the shoemaker and Calforras, the ragman",
+     "subject_ids": [
+      "CH-6b26be3a9b5c",
+      "CH-6dfde4f53168",
+      "CH-5bc199441e8e",
+      "CH-f90617f4133b"
+     ],
+     "object": "honest gentlemen",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrados",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "live",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Sabastián, the tavern keeper and Julián, the wineskin maker and Anselmo, the shoemaker and Calforras, the ragman",
+     "subject_ids": [
+      "CH-6b26be3a9b5c",
+      "CH-6dfde4f53168",
+      "CH-5bc199441e8e",
+      "CH-f90617f4133b"
+     ],
+     "object": "much exposed to such cases"
+    },
+    {
+     "key": "s3",
+     "relation": "find",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Sabastián, the tavern keeper and Julián, the wineskin maker and Anselmo, the shoemaker and Calforras, the ragman",
+     "subject_ids": [
+      "CH-6b26be3a9b5c",
+      "CH-6dfde4f53168",
+      "CH-5bc199441e8e",
+      "CH-f90617f4133b"
+     ],
+     "object": "something to grab in the palaces where they live",
+     "ideas": [
+      {
+       "idea": "thief",
+       "word": "atrapemos",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Los honrados señores, qual nosotros",
+     "same_as": [
+      "PO-e116dbb878f0"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vivimos á esos casos muy expuestos",
+     "same_as": [
+      "PO-e116dbb878f0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "en los palacios que habitamos\nhallamos algun tanto que atrapemos",
+     "same_as": [
+      "PO-cf10cd842de5"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Honest is said of men who take what they find",
+     "why_en": "«Hallamos algun tanto que atrapemos»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "serving-the-king-in-dockyards",
+   "work_passages": [
+    "WP-22baee1c91d2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Forced labour told as service.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "Cómo ha ido por allá?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      }
+     ],
+     "words": "Tan grandemente;\ncon renta, con esposa y compañero",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "fared",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "? there"
+    },
+    {
+     "key": "s2",
+     "relation": "fared",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "grandly there"
+    },
+    {
+     "key": "s3",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "an income, a wife and a companion"
+    },
+    {
+     "key": "s4",
+     "relation": "served",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "the king honourably in dockyards and fierce dangers",
+     "subject_group": "LEG.GALLEY_CONVICT",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honradamente",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "Cómo ha ido por allá?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Tan grandemente"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con renta, con esposa y compañero"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "sirviendo á nuestro Rey honradamente\nen arsenales y en peligros fieros",
+     "same_as": [
+      "PO-1c3993df01c9"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Grandly.",
+     "answer": "y2",
+     "words": "Tan grandemente"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The wife may be the chain and the companion the man chained to him",
+     "why_en": "He was under guard, and speaks of nothing but honours",
+     "sure": 2
+    },
+    {
+     "key": "i2",
+     "about": "c4",
+     "says_en": "The service to the king is forced labour",
+     "why_en": "He left with soldiers and guards",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "through-the-toledo-gate",
+   "work_passages": [
+    "WP-d1a16589e739"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Julián made the same journey.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "Oh, si tornara\naquel triste y fatal dia"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Tú hicistes ese viage?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "Desde niño\ntuvo la inclinacion de viagero",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "todas esas nobles preeminencias\nen este instante las estoy perdiendo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "come",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "that sad and fatal day",
+     "object": "back"
+    },
+    {
+     "key": "s2",
+     "relation": "went out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "in a troop by the famous Toledo gate",
+     "subject_group": "LEG.GALLEY_CONVICT"
+    },
+    {
+     "key": "s3",
+     "relation": "made",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "that journey"
+    },
+    {
+     "key": "s4",
+     "relation": "has had",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a traveller's leaning from childhood"
+    },
+    {
+     "key": "s5",
+     "relation": "went through",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "Oran, Cartagena and other ports as a boy"
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "those places",
+     "object": "noble privileges",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "nobles preeminencias",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "is losing",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "them with what he is going through"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "si tornara\naquel triste y fatal dia",
+     "same_as": [
+      "PO-640acdee8019"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "quando en tropa salí cierta mañana\npor la famosa puerta de Toledo",
+     "same_as": [
+      "PO-640acdee8019"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "Tú hicistes ese viage?"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Desde niño\ntuvo la inclinacion de viagero",
+     "same_as": [
+      "PO-db989b17f484"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "corrió en sus niñeces los lugares\nde Oran, de Cartagena y otros puertos"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "todas esas nobles preeminencias",
+     "same_as": [
+      "PO-d3f73cfb895f"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "en este instante las estoy perdiendo\ncon lo que estoy pasando",
+     "same_as": [
+      "PO-d3f73cfb895f"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He did, and from childhood.",
+     "answer": "y3",
+     "words": "Desde niño\ntuvo la inclinacion de viagero"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He was sent to those ports as a convict, and his nephew calls it a taste for travel",
+     "why_en": "Calforras, who left under guard, asks if he made «ese viage»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-master-wineskin-maker",
+   "work_passages": [
+    "WP-e34c585a3faf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The debt for the pigeons.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "Tenga mas modo;\nno ve que soy un maestro de Botero?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Pues, Señor Don Julian, usted me pague\nen este mismo instante los dos pesos"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "es falso, no los debo"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "si os agarro el pelo\nque haga riza tan grande en su cabeza,\nque eche quatro botanas al pellejo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "show",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "more manners"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a master wineskin maker",
+     "subject_group": "OCC.TANNER"
+    },
+    {
+     "key": "s3",
+     "relation": "pay",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "her two pesos at once"
+    },
+    {
+     "key": "s4",
+     "relation": "owes",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "for three pairs of pigeons"
+    },
+    {
+     "key": "s5",
+     "relation": "will make",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "such havoc of his head that he will need four patches on his hide"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Tenga mas modo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "soy un maestro de Botero",
+     "same_as": [
+      "PO-e255252a321c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "usted me pague\nen este mismo instante los dos pesos"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "debeis de tres pares de pichones"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "es falso, no los debo"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "que haga riza tan grande en su cabeza,\nque eche quatro botanas al pellejo",
+     "same_as": [
+      "PO-7e80acb60bcd"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "She turns the words of his trade against his own skin",
+     "why_en": "«Botanas» and «pellejo» are what he works with",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "you-to-the-college",
+   "work_passages": [
+    "WP-ebd87e37ec31"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Old companions.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "Pues yo soy tu Calforras, quien anduvo\ncontigo algunos meses á bureo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "went about",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "with her making merry for some months"
+    },
+    {
+     "key": "s2",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "to Cartagena"
+    },
+    {
+     "key": "s3",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "to the college"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "anduvo\ncontigo algunos meses á bureo"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "yo á Cartagena",
+     "same_as": [
+      "PO-6070ba9b5020"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pero tu al colegio",
+     "same_as": [
+      "PO-6070ba9b5020"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The college is a place where she was locked up",
+     "why_en": "She answers that she lived there «con gran recoleccion», first in San Fernando and then in another place",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "two-years-in-san-fernando",
+   "work_passages": [
+    "WP-8b85bc5575cb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A confinement told as a retreat.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "Y cómo lo has pasado, dí, Pardilla!"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      }
+     ],
+     "words": "Con gran recoleccion y gran respeto\nprimero en San Fernando por dos años",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "Muger feliz!"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      }
+     ],
+     "words": "esas son cosas\nprecisas, y agregadas á los genios\nque son caritativos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "fared",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s2",
+     "relation": "lived",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "in great retreat and respect"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "in San Fernando for two years"
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "in the six letters for twice as long"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "a happy woman"
+    },
+    {
+     "key": "s6",
+     "relation": "come",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "such things",
+     "object": "to charitable people who try to be generous",
+     "ideas": [
+      {
+       "idea": "generous",
+       "word": "generosos",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "cómo lo has pasado"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Con gran recoleccion y gran respeto",
+     "same_as": [
+      "PO-1313b09ca508"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "primero en San Fernando por dos años",
+     "same_as": [
+      "PO-1313b09ca508"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "despues en las seis letras doble tiempo"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Muger feliz!",
+     "same_as": [
+      "PO-44433145cde8"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "agregadas á los genios\nque son caritativos, y procuran\nser generosos",
+     "same_as": [
+      "PO-034fe8ead2be"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "In great retreat and respect.",
+     "answer": "y2",
+     "words": "Con gran recoleccion y gran respeto"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "San Fernando is a place where women were locked up",
+     "why_en": "It comes under the name «colegio», with a term in years, and is told with the same mock praise as Cartagena",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "what San Fernando is",
+     "mark": "not_stated"
+    },
+    {
+     "about": "s4",
+     "what_en": "what place «las seis letras» hides",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "people-of-honour",
+   "work_passages": [
+    "WP-0cd593647320"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two women, and who has honour.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "Tú tienes mucha falta de crianza"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "Quién es gente de honor?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "Yo, que lo digo",
+     "answers": "y2"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "Porque está tan peynada me dice eso"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lacks",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "breeding",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "falta de crianza",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "failed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "in respect to people of honour"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "what she is"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "?",
+     "object": "people of honour"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "people of honour"
+    },
+    {
+     "key": "s6",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "that because her hair is so well done"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Tú tienes mucha falta de crianza",
+     "same_as": [
+      "PO-0466fc8a6ea8"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "faltastes al respeto\ná una gente de honor"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "eres quien eres"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "Quién es gente de honor?"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Yo, que lo digo"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Porque está tan peynada me dice eso",
+     "same_as": [
+      "PO-34c0a4c72f7b"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Blasa says that she is.",
+     "answer": "y3",
+     "words": "Yo, que lo digo"
+    }
+   ]
+  },
+  {
+   "key": "gown-and-coroza",
+   "work_passages": [
+    "WP-549db05f7260"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A public shame, affirmed and denied.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "me rebosa\nel honor por encima de mi pelo"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "Es verdad; pero sabe la he lavado\nla moa que chorreaba de su cuerpo"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "Ay, qué engaño! qué embuste! yo coroza!"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "quítate de delante, si no quieres\nque te arranque la lengua"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "overflows",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "honour",
+     "object": "above her hair"
+    },
+    {
+     "key": "s2",
+     "relation": "washed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "the filth that dripped from Blasa's body"
+    },
+    {
+     "key": "s3",
+     "relation": "went",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "through Atocha street and other places in a gown and a coroza",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "coroza",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "a liar",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embustera",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "will tear out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "her tongue if she does not go"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "me rebosa\nel honor por encima de mi pelo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la he lavado\nla moa que chorreaba de su cuerpo"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con bata y con coroza anduvo\npor la calle de Atocha, y otros puestos",
+     "same_as": [
+      "PO-1ef1986cf0ce"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "qué embuste! yo coroza!",
+     "same_as": [
+      "PO-c4e3f8927d5f"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "eres una embustera"
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "si no quieres\nque te arranque la lengua"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Her honour, which overflows above her hair, is answered with what she once wore on her head",
+     "why_en": "«Por encima de mi pelo» and «coroza»",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "who made her wear the coroza, and for what",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "knife-pint-hook-and-skins",
+   "work_passages": [
+    "WP-eec8938cfeca"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The honour of four trades.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "qué dixiera el barrio todo entero,\nsi viera que nosotros, que debiamos\ndarles grandes exemplos, nos perdemos?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      }
+     ],
+     "words": "esas son cosas\npara otra gente de mas poco pelo"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "Ha dicho bien Calforras"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "we",
+     "object": "great examples to the quarter",
+     "norm": "must"
+    },
+    {
+     "key": "s2",
+     "relation": "go",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "we",
+     "object": "to ruin"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "such things",
+     "object": "for other people of less standing"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "such things",
+     "object": "for men of the knife, the pint, the hook and the skins"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "instead_of",
+     "from": "s3",
+     "to": "s4",
+     "to_denied": true
+    },
+    {
+     "key": "s5",
+     "relation": "spoke",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "well"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "nosotros, que debiamos\ndarles grandes exemplos",
+     "same_as": [
+      "PO-4b62aadb239d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "nos perdemos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esas son cosas\npara otra gente de mas poco pelo"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no para hombres de trinchete,\nde quartillos, de gancho y de pellejos",
+     "same_as": [
+      "PO-d328ad3bda97"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "para otra gente de mas poco pelo;\npero no para hombres de trinchete",
+     "same_as": [
+      "PO-d328ad3bda97"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Ha dicho bien Calforras"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "Low trades are put above other people by the tools that mark them",
+     "why_en": "Shoemaker's knife, tavern measures, ragman's hook and wineskins",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "to-heroism-through-labours",
+   "work_passages": [
+    "WP-31c6829aa34c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A quarrel in the words of a tragedy.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "siempre se camina al heroismo\npor trabajos, por penas y tormentos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "No me quiero emporcar mis blancas manos\nen tan endino y en tan ruin sugeto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "walk",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "people",
+     "object": "to heroism through labour, suffering and torment"
+    },
+    {
+     "key": "s2",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Pardilla, the pigeon seller",
+     "subject_ids": [
+      "CH-5b8fcdf32f45"
+     ],
+     "object": "to dirty her white hands on Blasa"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "a base subject",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "ruin",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "siempre se camina al heroismo\npor trabajos, por penas y tormentos",
+     "same_as": [
+      "PO-f20a0cc2ef61"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No me quiero emporcar mis blancas manos"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "en tan endino y en tan ruin sugeto",
+     "same_as": [
+      "PO-0359ac6e18b3"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "son-of-the-inclusa",
+   "work_passages": [
+    "WP-3662e19cb8ed"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Royal blood from the foundling house.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "os diré mis grandezas lo primero"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "state",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "everybody",
+     "object": "the stock of parents and grandparents"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a royal son",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "hijo tan real",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "the Inclusa",
+     "object": "his first home and lodging",
+     "object_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s4",
+     "relation": "were kindled",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "a noble soul and a royal line",
+     "object": "in his veins there",
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "alma noble",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "attended",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "funerals wearing a crown as a boy"
+    },
+    {
+     "key": "s6",
+     "relation": "broke",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "the heads of his own companions a thousand times",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honrado",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "es justo que qualquiera especifique\nla casta de sus padres y de abuelos"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Yo soy hijo tan real",
+     "same_as": [
+      "PO-379802daa238"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "fué la Inclusa\nmi primer domicilio y aposento",
+     "same_as": [
+      "PO-379802daa238"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en mis venas se encendiese\nun alma noble, y un estirpe regio",
+     "same_as": [
+      "PO-c75eeaa058ac"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "en mis niñeces y primicias\nasistí con corona á los intierros",
+     "same_as": [
+      "PO-c568fd7c85ac"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "salí tan honrado, que mil veces\ndescalabré á mis mismos compañeros"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "It is praise turned round: he promises to tell his lineage and has none to tell",
+     "why_en": "«La casta de sus padres» and at once «la Inclusa»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c5",
+     "says_en": "The children of the foundling house went to funerals, and he calls it wearing a crown",
+     "why_en": "He puts it next to his childhood in the Inclusa",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-name-in-a-thousand-papers",
+   "work_passages": [
+    "WP-bd97ca362aba"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Patches on pockets.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "aprendí oficio, y salí astuto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "learned",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a trade and turned out cunning",
+     "ideas": [
+      {
+       "idea": "clever",
+       "word": "astuto",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "put",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a thousand large patches on pockets"
+    },
+    {
+     "key": "s3",
+     "relation": "won",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "renown in a thousand papers that skilled officers wrote",
+     "subject_group": "LEG.GALLEY_CONVICT",
+     "ideas": [
+      {
+       "idea": "admired",
+       "word": "mi renombre",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "aprendí oficio, y salí astuto",
+     "same_as": [
+      "PO-b2ec052b04b9"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "echaba con denuedo\nmil crecidas botanas á bolsillos",
+     "same_as": [
+      "PO-b2ec052b04b9"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cobrar mi renombre en mil papeles,\nque hábiles Oficiales escribiéron",
+     "same_as": [
+      "PO-a97de5da9570"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "He cut or picked pockets, and tells it in the words of his trade",
+     "why_en": "A «botana» goes on a wineskin and not on a pocket, and it ends in papers written by officers",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c3",
+     "says_en": "The papers are those of the courts",
+     "why_en": "They come between the pockets and the places of punishment",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "known-in-melilla-and-ceuta",
+   "work_passages": [
+    "WP-c306ba11488b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A list of places.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "No hay Melilla, ni Ceuta, ó Puerto Rico,\nCartagena, Almaden, y otros mil puestos,\ndonde no me conozcan"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is unaware",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "a place",
+     "object": "of him among Melilla, Ceuta, Puerto Rico, Cartagena, Almaden and a thousand more"
+    },
+    {
+     "key": "s2",
+     "relation": "know",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "those places",
+     "object": "his life, miracles and deeds"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No hay Melilla, ni Ceuta, ó Puerto Rico,\nCartagena, Almaden, y otros mil puestos,\ndonde no me conozcan",
+     "same_as": [
+      "PO-5c3187e04d37"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "no sepan\nmi vida, mis milagros y mis hechos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He has served sentences in those places",
+     "why_en": "He left «en tropa» like Calforras, who went with guards to Cartagena",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-trade-known-as-noble",
+   "work_passages": [
+    "WP-bb85b9f24749"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Why he became a wineskin maker.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "Ya cansado de viages, y logrado\ntan plausibles, tan altos privilegios,\ndediquéme al oficio"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gained",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "praiseworthy and high privileges"
+    },
+    {
+     "key": "s2",
+     "relation": "took",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "to the trade"
+    },
+    {
+     "key": "s3",
+     "relation": "know",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "great and small",
+     "object": "the trade as noble",
+     "object_group": "OCC.TANNER",
+     "ideas": [
+      {
+       "idea": "noble",
+       "word": "por noble",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "amused",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "himself with a tavern, knucklebones and dice"
+    },
+    {
+     "key": "s5",
+     "relation": "leaves",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a famous name to his children, kin and heirs"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "logrado\ntan plausibles, tan altos privilegios",
+     "same_as": [
+      "PO-ab466d9d42a5"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dediquéme al oficio",
+     "same_as": [
+      "PO-6f2b96d090bc"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por noble\nle conocen los grandes y pequeños",
+     "same_as": [
+      "PO-6f2b96d090bc"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "siendo mi diversion una taberna,\nuna taba, unos dados, y otros juegos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "para dexar al fin renombre ilustre\ná mis hijos, parientes y herederos"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "It is a joke on the names that nobles leave",
+     "why_en": "The name comes from a tavern, knucklebones and dice",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "without-eyebrows-or-hair",
+   "work_passages": [
+    "WP-9b136642a0a6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Why he married her.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "Quise casarme, y lo hice con la Blasa,\nporque la ví sin cejas y sin pelos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "Blasa"
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "without eyebrows or hair"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    },
+    {
+     "key": "s3",
+     "relation": "began",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "to ruin him with her tangles as soon as they married",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "destruir",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "lo hice con la Blasa"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la ví sin cejas y sin pelos",
+     "same_as": [
+      "PO-ebc18a3acba4"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque la ví sin cejas y sin pelos",
+     "same_as": [
+      "PO-ebc18a3acba4"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mi Blasa\nme empezó á destruir con sus enredos"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "why she had no eyebrows or hair",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "a-poor-wineskin-makers-wife",
+   "work_passages": [
+    "WP-0c9ff4be0381"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Clothes and station.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "Qué bien vienen las cosas referidas\nen una muger pobre de un Botero?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "suits",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "such finery",
+     "object": "a poor wineskin maker's wife",
+     "object_group": "OCC.TANNER"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "a poor wineskin maker's wife",
+     "subject_group": "POV.POOR",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "such finery",
+     "object": "good for ladies called «usía»"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "ashamed"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "great honour",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "grande honor",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Qué bien vienen las cosas referidas\nen una muger pobre de un Botero?",
+     "same_as": [
+      "PO-9115a149113a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "una muger pobre de un Botero",
+     "same_as": [
+      "PO-9115a149113a"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Esas son buenas para las usías"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "me avergüenzo"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "un hombre\nque tiene grande honor, gracias al cielo",
+     "same_as": [
+      "PO-dfc431d3668f"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "«Qué bien vienen» means that they do not suit her",
+     "why_en": "He adds that they are «buenas para las usías, y no para ella»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "Each station has its dress, and the wife is measured by her husband's trade",
+     "why_en": "«Una muger pobre de un Botero» against «las usías»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "mine-is-rich",
+   "work_passages": [
+    "WP-2735a11471f5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The wife answers.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Qué muger en el dia se presenta\nen tertulias, comedias y paseos\nsin relox, sin peynado y rica bata"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "El mio, á Dios las gracias, está rico,\ny lo quiero gastar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a woman",
+     "object": "herself today without a watch, a hairdo and a rich gown"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "rich",
+     "ideas": [
+      {
+       "idea": "rich",
+       "word": "rico",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "to spend it"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "Qué muger en el dia se presenta\nen tertulias, comedias y paseos\nsin relox, sin peynado y rica bata"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El mio, á Dios las gracias, está rico",
+     "same_as": [
+      "PO-f988802a516f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "lo quiero gastar, pues que lo tengo"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "pues que lo tengo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "She means that no woman does",
+     "why_en": "The question expects the answer none",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "no-more-than-a-wineskin-maker",
+   "work_passages": [
+    "WP-1bbd67d02761"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He warns her.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "un hombre noble se conviene á todo"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "que dexes esos trages, y que vivas\ncomo que yo no soy mas que un Botero"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "si tenaz porfias en seguirlos,\ntengo un regalador y un corte bueno"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "agrees",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a noble man",
+     "object": "to everything"
+    },
+    {
+     "key": "s2",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "up those clothes"
+    },
+    {
+     "key": "s3",
+     "relation": "live",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "as his wife ought"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "no more than a wineskin maker",
+     "subject_group": "OCC.TANNER"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "relation": "persists",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "in them"
+    },
+    {
+     "key": "s6",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a «regalador» and a good blade"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un hombre noble se conviene á todo"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "que dexes esos trages"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "que vivas\ncomo que yo no soy mas que un Botero",
+     "same_as": [
+      "PO-c3d15fb80748"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "yo no soy mas que un Botero",
+     "same_as": [
+      "PO-c3d15fb80748"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "como que yo no soy mas que un Botero",
+     "same_as": [
+      "PO-c3d15fb80748"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "si tenaz porfias en seguirlos"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "tengo un regalador y un corte bueno"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He calls himself noble and no more than a wineskin maker in one breath",
+     "why_en": "The two phrases are four lines apart",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c7",
+     "says_en": "He threatens to beat or cut her with his tools",
+     "why_en": "On p. 10 he kills her with a clasp knife",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "tavern-and-cigar-people",
+   "work_passages": [
+    "WP-f2581d023019"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The two women on his friends.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "hombre malvado, ruin, vil y perverso"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina, la vecina",
+       "id": "CH-c5e112ad70c0"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "A la puerta llegué, y entrar no quise"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina, la vecina",
+       "id": "CH-c5e112ad70c0"
+      }
+     ],
+     "words": "me avergüenzo\nde que trate con tales compañías"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "a wicked, base, vile and perverse man",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "malvado",
+       "against": false
+      },
+      {
+       "idea": "infamous",
+       "word": "vil",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "wanted",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina, the neighbour",
+     "subject_ids": [
+      "CH-c5e112ad70c0"
+     ],
+     "object": "to come in"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "your wineskin maker",
+     "object": "with tavern and cigar people",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2",
+     "to_denied": true
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "ashamed of the company he keeps"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hombre malvado, ruin, vil y perverso",
+     "same_as": [
+      "PO-da891acc2f73"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "entrar no quise"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ví acompañado á tu Botero\ncon gente de taberna y de cigarro",
+     "same_as": [
+      "PO-618374c0d7c8"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque ví acompañado á tu Botero",
+     "same_as": [
+      "PO-618374c0d7c8"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "me avergüenzo\nde que trate con tales compañías"
+    }
+   ]
+  },
+  {
+   "key": "honour-commands-this",
+   "work_passages": [
+    "WP-f808e2414dd9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He kills his wife.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Ay, Julian, ten piedad"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      }
+     ],
+     "words": "esto manda el honor; muere villana,\ny quedaré con esto satisfecho"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "tú me matas,\ntú me hieres, esposo"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa, la petimetra",
+       "id": "CH-270bdda1f882"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "Perdon te pido,\nesposo mio, de mis desaciertos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "have",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "mercy"
+    },
+    {
+     "key": "s2",
+     "relation": "commands",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "honour",
+     "object": "this"
+    },
+    {
+     "key": "s3",
+     "relation": "die",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "now",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "villana",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "will be",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "satisfied"
+    },
+    {
+     "key": "s5",
+     "relation": "stabs",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "her"
+    },
+    {
+     "key": "s6",
+     "relation": "is killing",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "her"
+    },
+    {
+     "key": "s7",
+     "relation": "forgive",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "her errors"
+    },
+    {
+     "key": "s8",
+     "relation": "learn",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "bad women",
+     "object": "from her harm"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "ten piedad"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esto manda el honor",
+     "same_as": [
+      "PO-4e041dc24dd0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "muere villana",
+     "same_as": [
+      "PO-4e041dc24dd0"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "quedaré con esto satisfecho"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "La da de navajadas"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "tú me matas"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "Perdon te pido,\nesposo mio, de mis desaciertos"
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "escarmienten las malas en mi daño",
+     "same_as": [
+      "PO-c006ebfda762"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c8",
+     "says_en": "The dying woman is made to take the side of the man who kills her",
+     "why_en": "She asks him for forgiveness and offers herself as a warning",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c5",
+     "says_en": "The killing is written to be laughed at",
+     "why_en": "The title says «tragedia burlesca», and four more fall dead afterwards, one of them of laughter",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "the-guilt-i-do-not-have",
+   "work_passages": [
+    "WP-63fda213470b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He justifies himself.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      }
+     ],
+     "words": "Ya murió; justo fué; pagó su deuda"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "once",
+     "subject": "the killing",
+     "object": "just"
+    },
+    {
+     "key": "s2",
+     "relation": "paid",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "her debt"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "avenged and satisfied"
+    },
+    {
+     "key": "s4",
+     "relation": "died",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "at his hands"
+    },
+    {
+     "key": "s5",
+     "relation": "tried",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "to ruin his house and money with dress and fashions",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "destruirme",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    },
+    {
+     "key": "s6",
+     "relation": "will pay",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "for it"
+    },
+    {
+     "key": "s7",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "guilt",
+     "ideas": [
+      {
+       "idea": "innocent",
+       "word": "la culpa que no tengo",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "was",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the clasp knife",
+     "object": "his companion on his travels"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "justo fué",
+     "same_as": [
+      "PO-c7322a01a76c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "pagó su deuda",
+     "same_as": [
+      "PO-c7322a01a76c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "yo quedo vengado y satisfecho"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Blasa murió á mis manos"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "procurando con trages y con modas\ndestruirme mi casa y mi dinero"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque ha sido\ncausa de mis pesares y tormentos"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "pagaré yo la culpa que no tengo",
+     "same_as": [
+      "PO-ccaf5c0421dd"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "la culpa que no tengo",
+     "same_as": [
+      "PO-ccaf5c0421dd"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "naaja,\nque fuistes en mis viages compañero"
+    }
+   ]
+  },
+  {
+   "key": "like-an-honest-man",
+   "work_passages": [
+    "WP-56735eb6ebd9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The nephew's farewell.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      },
+      {
+       "role": "addressee",
+       "who": "Julián, el botero",
+       "id": "CH-6dfde4f53168"
+      }
+     ],
+     "words": "ya cumplistes\ncomo hombre honrado con haberte muerto"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Anselmo, el zapatero",
+       "id": "CH-5bc199441e8e"
+      }
+     ],
+     "words": "Pues muera yo bebiendo aqueste vino"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "his duty as an honest man by killing himself",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "hombre honrado",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "die",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Anselmo, the shoemaker",
+     "subject_ids": [
+      "CH-5bc199441e8e"
+     ],
+     "object": "drinking this wine"
+    },
+    {
+     "key": "s3",
+     "relation": "ends",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Anselmo, the shoemaker",
+     "subject_ids": [
+      "CH-5bc199441e8e"
+     ],
+     "object": "glad and content"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ya cumplistes\ncomo hombre honrado con haberte muerto",
+     "same_as": [
+      "PO-e4a8c762783f"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "muera yo bebiendo aqueste vino"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "así acabo gustoso y muy contento"
+    }
+   ]
+  },
+  {
+   "key": "he-had-much-cause",
+   "work_passages": [
+    "WP-4534ab3bcd6f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The friends agree with the killer.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Narciso, el cortejo",
+       "id": "CH-0a075bc6a316"
+      }
+     ],
+     "words": "Su marido fué quien la dió muerte"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Don Narciso, el cortejo",
+       "id": "CH-0a075bc6a316"
+      }
+     ],
+     "words": "Y tuvo mucha causa para ello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "killed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "her"
+    },
+    {
+     "key": "s2",
+     "relation": "had",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Julián, the wineskin maker",
+     "subject_ids": [
+      "CH-6dfde4f53168"
+     ],
+     "object": "much cause"
+    },
+    {
+     "key": "s3",
+     "relation": "destroyed",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Blasa, the wife who follows the fashion",
+     "subject_ids": [
+      "CH-270bdda1f882"
+     ],
+     "object": "all his property with finery, lies and a gallant",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "destrozó",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Su marido fué quien la dió muerte"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tuvo mucha causa para ello",
+     "same_as": [
+      "PO-49d6ec1cfb45"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le destrozó toda su hacienda\ncon galas, con embustes y cortejo",
+     "same_as": [
+      "PO-49d6ec1cfb45"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque le destrozó toda su hacienda",
+     "same_as": [
+      "PO-49d6ec1cfb45"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "to-see-puerto-rico",
+   "work_passages": [
+    "WP-0d55b41438a1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Why Calforras stays alive.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "Y tú, Calforras, te mueres, ó qué haces?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Pardilla, la pichonera",
+       "id": "CH-5b8fcdf32f45"
+      }
+     ],
+     "words": "por ahora no me atrevo",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "dies",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "now"
+    },
+    {
+     "key": "s2",
+     "relation": "dares",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "to die for now"
+    },
+    {
+     "key": "s3",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "to go and see Puerto Rico"
+    },
+    {
+     "key": "s4",
+     "relation": "dies",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Calforras, the ragman",
+     "subject_ids": [
+      "CH-f90617f4133b"
+     ],
+     "object": "before he has that pleasure"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2",
+     "to_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "te mueres, ó qué haces?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "por ahora no me atrevo"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "quiero ir á ver á Puerto Rico",
+     "same_as": [
+      "PO-9cc87e93c479"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "no logro este gusto si me muero",
+     "same_as": [
+      "PO-9cc87e93c479"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "que quiero ir á ver á Puerto Rico",
+     "same_as": [
+      "PO-9cc87e93c479"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He does not dare for now.",
+     "answer": "y2",
+     "words": "por ahora no me atrevo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He expects to be sent there as a convict",
+     "why_en": "Julián names Puerto Rico with Melilla, Ceuta and Cartagena among the places where he is known (p. 8)",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-tragedy-in-due-form",
+   "work_passages": [
+    "WP-3427de38001e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The farce laughs at tragedies.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      },
+      {
+       "role": "addressee",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      }
+     ],
+     "words": "Sabastian, tú te mueres? dí, responde"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Sabastián, el tabernero",
+       "id": "CH-6b26be3a9b5c"
+      },
+      {
+       "role": "addressee",
+       "who": "Calforras, el trapero",
+       "id": "CH-f90617f4133b"
+      }
+     ],
+     "words": "Yo morirme, Calforras? no por cierto",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "dies",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Sabastián, the tavern keeper",
+     "subject_ids": [
+      "CH-6b26be3a9b5c"
+     ],
+     "object": "now"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "five deaths",
+     "object": "enough to make the tragedy in due form"
+    },
+    {
+     "key": "s3",
+     "relation": "sees",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Sabastián, the tavern keeper",
+     "subject_ids": [
+      "CH-6b26be3a9b5c"
+     ],
+     "object": "to the burial of the dead"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "tú te mueres?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "Yo morirme, Calforras? no por cierto"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ya basta muriesen esos cinco\n(para hacer la tragedia con arreglo)"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "no pudiera\ndisponer á esos muertos el entierro"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "Certainly not.",
+     "answer": "y2",
+     "words": "Yo morirme, Calforras? no por cierto"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The dead are counted as a requirement of the genre, the murdered wife among them",
+     "why_en": "«Para hacer la tragedia con arreglo»",
+     "sure": 3
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "the narrator",
+   "name_es": "El narrador",
+   "name_en": "The narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Julián, el botero",
+   "name_es": "Julián, el botero",
+   "name_en": "Julián, the wineskin maker",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Sabastián, el tabernero",
+   "name_es": "Sabastián, el tabernero",
+   "name_en": "Sabastián, the tavern keeper",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Calforras, el trapero",
+   "name_es": "Calforras, el trapero",
+   "name_en": "Calforras, the ragman",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Anselmo, el zapatero",
+   "name_es": "Anselmo, el zapatero",
+   "name_en": "Anselmo, the shoemaker",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Pardilla, la pichonera",
+   "name_es": "Pardilla, la pichonera",
+   "name_en": "Pardilla, the pigeon seller",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Blasa, la petimetra",
+   "name_es": "Blasa, la petimetra",
+   "name_en": "Blasa, the wife who follows the fashion",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Catalina, la vecina",
+   "name_es": "Catalina, la vecina",
+   "name_en": "Catalina, the neighbour",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Julián, el botero",
+   "id": "CH-6dfde4f53168",
+   "how": "is"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Sabastián, el tabernero",
+   "id": "CH-6b26be3a9b5c",
+   "how": "is"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Calforras, el trapero",
+   "id": "CH-f90617f4133b",
+   "how": "is"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Anselmo, el zapatero",
+   "id": "CH-5bc199441e8e",
+   "how": "is"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Pardilla, la pichonera",
+   "id": "CH-5b8fcdf32f45",
+   "how": "is"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Blasa, la petimetra",
+   "id": "CH-270bdda1f882",
+   "how": "is"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Catalina, la vecina",
+   "id": "CH-c5e112ad70c0",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-6dfde4f53168",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "un maestro de Botero",
+    "living": "un maestro de Botero"
+   }
+  },
+  {
+   "character": "CH-270bdda1f882",
+   "rank": "commoner",
+   "living": "kept",
+   "words": {
+    "rank": "una muger pobre de un Botero",
+    "living": "El mio, á Dios las gracias, está rico,\ny lo quiero gastar"
+   }
+  },
+  {
+   "character": "CH-6b26be3a9b5c",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "rank": "Tabernero",
+    "living": "Tabernero"
+   }
+  },
+  {
+   "character": "CH-5bc199441e8e",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "Zapatero",
+    "living": "Zapatero"
+   }
+  },
+  {
+   "character": "CH-f90617f4133b",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "rank": "Trapero",
+    "living": "Trapero"
+   },
+   "why_en": "The cast calls him a ragman; he comes on with a basket and a hook"
+  },
+  {
+   "character": "CH-5b8fcdf32f45",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "rank": "la Pichonera",
+    "living": "los dos pesos\nque debeis de tres pares de pichones"
+   }
+  },
+  {
+   "character": "CH-c5e112ad70c0",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-0a075bc6a316",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "He speaks of his business and does not say what it is; Don alone gives no rank"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "the narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-6dfde4f53168",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-270bdda1f882",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-6b26be3a9b5c",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-5bc199441e8e",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-f90617f4133b",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-5b8fcdf32f45",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-c5e112ad70c0",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "badly",
+   "settled": "neither",
+   "why_en": "She has a small part, and nothing is done to her."
+  },
+  {
+   "record": "CH-0a075bc6a316",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "PO-4eb8169a1995",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-4eb8169a1995",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-c13c57f866de",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c13c57f866de",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d4527ce17294",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-d4527ce17294",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7ba85bc85850",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7ba85bc85850",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ed5e086e9853",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ed5e086e9853",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "Being one of theirs is only the reason for telling him to bear it."
+  },
+  {
+   "record": "PO-6bca3c130b0a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6bca3c130b0a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-184969820855",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-184969820855",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-24e08420e7c3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-24e08420e7c3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e116dbb878f0",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e116dbb878f0",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-cf10cd842de5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-cf10cd842de5",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1c3993df01c9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1c3993df01c9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-640acdee8019",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-640acdee8019",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-db989b17f484",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-db989b17f484",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d3f73cfb895f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-d3f73cfb895f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e255252a321c",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e255252a321c",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7e80acb60bcd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-7e80acb60bcd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6070ba9b5020",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6070ba9b5020",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1313b09ca508",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1313b09ca508",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-44433145cde8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-44433145cde8",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-034fe8ead2be",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-034fe8ead2be",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0466fc8a6ea8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0466fc8a6ea8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-34c0a4c72f7b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-34c0a4c72f7b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1ef1986cf0ce",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-1ef1986cf0ce",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c4e3f8927d5f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c4e3f8927d5f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-4b62aadb239d",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-4b62aadb239d",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-d328ad3bda97",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-d328ad3bda97",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f20a0cc2ef61",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f20a0cc2ef61",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-0359ac6e18b3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0359ac6e18b3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-379802daa238",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-379802daa238",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c75eeaa058ac",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c75eeaa058ac",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-c568fd7c85ac",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c568fd7c85ac",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-b2ec052b04b9",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-b2ec052b04b9",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-a97de5da9570",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a97de5da9570",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-5c3187e04d37",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5c3187e04d37",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-6f2b96d090bc",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-6f2b96d090bc",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ab466d9d42a5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ab466d9d42a5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-ebc18a3acba4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-ebc18a3acba4",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "cannot_tell",
+   "settled": "neither",
+   "why_en": "He gives it as his reason to marry her, and the text does not explain it."
+  },
+  {
+   "record": "PO-9115a149113a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-9115a149113a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-dfc431d3668f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-dfc431d3668f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-f988802a516f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-f988802a516f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "She thanks God for his money."
+  },
+  {
+   "record": "PO-c3d15fb80748",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c3d15fb80748",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "neither",
+   "why_en": "He states his trade, and calls himself a noble man in the same breath."
+  },
+  {
+   "record": "PO-da891acc2f73",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-da891acc2f73",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-618374c0d7c8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-618374c0d7c8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4e041dc24dd0",
+   "matter": "power",
+   "reading_1": "decides",
+   "reading_2": "decides"
+  },
+  {
+   "record": "PO-4e041dc24dd0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c006ebfda762",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c006ebfda762",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c7322a01a76c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-c7322a01a76c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-ccaf5c0421dd",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ccaf5c0421dd",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e4a8c762783f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-e4a8c762783f",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-49d6ec1cfb45",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-49d6ec1cfb45",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-9cc87e93c479",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-9cc87e93c479",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "He speaks of a place of punishment as a pleasure."
+  },
+  {
+   "record": "SC-2d322b623439",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-2d322b623439",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-9e8501115724",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-9e8501115724",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-df80d1ca80e5",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-df80d1ca80e5",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-6e8da181b7c3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-6e8da181b7c3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f082290b7a32",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-f082290b7a32",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-ec9159103689",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-ec9159103689",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-fca2c112e76a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-fca2c112e76a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-2d322b623439",
+   "words": "ha seis años\nque salí de la patria en alto puesto",
+   "group": "LEG.GALLEY_CONVICT",
+   "about": "person"
+  },
+  {
+   "record": "SC-9e8501115724",
+   "words": "Ya supimos tu triunfo, ya supimos\ncon quanta ostentacion y lucimiento",
+   "group": "LEG.GALLEY_CONVICT",
+   "about": "person"
+  },
+  {
+   "record": "SC-df80d1ca80e5",
+   "words": "sirviendo á nuestro Rey honradamente\nen arsenales y en peligros fieros",
+   "group": "LEG.GALLEY_CONVICT",
+   "about": "person"
+  },
+  {
+   "record": "SC-63ccb697bbd3",
+   "words": "quando en tropa salí cierta mañana\npor la famosa puerta de Toledo",
+   "group": "LEG.GALLEY_CONVICT",
+   "about": "person"
+  },
+  {
+   "record": "SC-5dc4259c2c82",
+   "words": "soy un maestro de Botero",
+   "group": "OCC.TANNER",
+   "about": "person"
+  },
+  {
+   "record": "SC-6e8da181b7c3",
+   "words": "Yo soy hijo tan real",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-f082290b7a32",
+   "words": "en mis venas se encendiese\nun alma noble, y un estirpe regio",
+   "group": "LEG.FOUNDLING",
+   "about": "person"
+  },
+  {
+   "record": "SC-ec9159103689",
+   "words": "cobrar mi renombre en mil papeles,\nque hábiles Oficiales escribiéron",
+   "group": "LEG.GALLEY_CONVICT",
+   "about": "person"
+  },
+  {
+   "record": "SC-fca2c112e76a",
+   "words": "una muger pobre de un Botero",
+   "group": "POV.POOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-0d0a75fedfb5",
+   "words": "yo no soy mas que un Botero",
+   "group": "OCC.TANNER",
+   "about": "person"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-c13c57f866de",
+   "words": "hombre de bien",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-d4527ce17294",
+   "words": "con honor y con sudores",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-6bca3c130b0a",
+   "words": "en alto puesto",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-24e08420e7c3",
+   "words": "triunfo",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-e116dbb878f0",
+   "words": "honrados señores",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-cf10cd842de5",
+   "words": "atrapemos",
+   "idea": "thief"
+  },
+  {
+   "record": "PO-1c3993df01c9",
+   "words": "honradamente",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-640acdee8019",
+   "words": "triste y fatal",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-d3f73cfb895f",
+   "words": "nobles preeminencias",
+   "idea": "noble"
+  },
+  {
+   "record": "PO-034fe8ead2be",
+   "words": "caritativos",
+   "idea": "generous"
+  },
+  {
+   "record": "PO-0466fc8a6ea8",
+   "words": "mucha falta de crianza",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-4b62aadb239d",
+   "words": "darles grandes exemplos",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-0359ac6e18b3",
+   "words": "ruin sugeto",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-379802daa238",
+   "words": "hijo tan real",
+   "idea": "noble"
+  },
+  {
+   "record": "PO-c75eeaa058ac",
+   "words": "un alma noble",
+   "idea": "noble"
+  },
+  {
+   "record": "PO-b2ec052b04b9",
+   "words": "astuto",
+   "idea": "clever"
+  },
+  {
+   "record": "PO-a97de5da9570",
+   "words": "mi renombre",
+   "idea": "admired"
+  },
+  {
+   "record": "PO-6f2b96d090bc",
+   "words": "por noble",
+   "idea": "noble"
+  },
+  {
+   "record": "PO-9115a149113a",
+   "words": "Qué bien vienen",
+   "idea": "unworthy"
+  },
+  {
+   "record": "PO-dfc431d3668f",
+   "words": "grande honor",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-f988802a516f",
+   "words": "rico",
+   "idea": "rich"
+  },
+  {
+   "record": "PO-da891acc2f73",
+   "words": "malvado",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-da891acc2f73",
+   "words": "vil",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-618374c0d7c8",
+   "words": "gente de taberna y de cigarro",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-4e041dc24dd0",
+   "words": "villana",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-c006ebfda762",
+   "words": "las malas",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-ccaf5c0421dd",
+   "words": "la culpa que no tengo",
+   "idea": "innocent"
+  },
+  {
+   "record": "PO-e4a8c762783f",
+   "words": "hombre honrado",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-49d6ec1cfb45",
+   "words": "le destrozó toda su hacienda",
+   "idea": "harmful"
+  }
+ ],
+ "sides": [
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Julián, el botero",
+   "group": "OCC.TANNER",
+   "stands": "own",
+   "why_en": "He is a master wineskin maker"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Julián, el botero",
+   "group": "LEG.FOUNDLING",
+   "stands": "own",
+   "why_en": "He says that the Inclusa was his first home"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Julián, el botero",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "own",
+   "why_en": "He tells of his own departure in a troop and of the places where he is known"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Julián, el botero",
+   "group": "POV.POOR",
+   "stands": "own",
+   "why_en": "He speaks of his own wife as poor"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Calforras, el trapero",
+   "group": "LEG.GALLEY_CONVICT",
+   "stands": "own",
+   "why_en": "He tells of his own six years"
+  },
+  {
+   "work": "WK-0f79272d49c1",
+   "speaker": "Calforras, el trapero",
+   "group": "OCC.TANNER",
+   "stands": "other",
+   "why_en": "He is a ragman and speaks of the wineskin maker as an equal"
+  }
+ ]
+}

@@ -1,0 +1,4820 @@
+{
+ "schema": 1,
+ "batch": "literatura-calderero-y-vecindad-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-calderero-y-vecindad-01/report.md"
+ ],
+ "notes": "El calderero y vecindad, taken apart: who says what of whom, and whether they affirm it.",
+ "texts": [
+  {
+   "key": "who-is-on-the-stage",
+   "work_passages": [
+    "WP-ff3275722636"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The cast list.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "names",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the cast list",
+     "object": "an apprentice, a coppersmith, their neighbours and the officers"
+    },
+    {
+     "key": "s2",
+     "relation": "names",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the cast list",
+     "object": "one woman by where she comes from"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ponchillo.\nEl Tio Pericon.\nUn Boticario.\nUn Barbero."
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Una Vizcaina"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The cast tells people apart by name in the workshop, and mostly by trade among the neighbours",
+     "why_en": "«Ponchillo», «El Tio Pericon» and «Un Boticario», «Un Barbero»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-coppersmiths-workshop",
+   "work_passages": [
+    "WP-4c3e0a69782a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The shop on the stage.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "shows",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the stage",
+     "object": "a coppersmith's workshop, with a forge",
+     "object_group": "OCC.COPPERSMITH"
+    },
+    {
+     "key": "s2",
+     "relation": "eat",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "standing around a bench",
+     "subject_group": "OCC.COPPERSMITH"
+    },
+    {
+     "key": "s3",
+     "relation": "sits",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juana, the master's wife",
+     "subject_ids": [
+      "CH-09d92b80c75f"
+     ],
+     "object": "sewing"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "OBRADOR DE CALDERERO; EN LA FACHADA habra una fragua"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Están al rededor como almorzando en pie, el Tio Pericon y otros Caldereros",
+     "same_as": [
+      "PO-ba8e28d8ef7c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Juana sentada cosiendo alguna ropa"
+    }
+   ]
+  },
+  {
+   "key": "out-of-pure-brutality",
+   "work_passages": [
+    "WP-582cbffacc41"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Breakfast in the workshop.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "Los caldereros",
+       "id": "CH-9f729faa6328"
+      }
+     ],
+     "words": "Ea cobardes, avanzar"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "Hartarlos y que rebienten\nde pura brutalidad"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "eat",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "with a will"
+    },
+    {
+     "key": "s2",
+     "relation": "will give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the master's wife",
+     "object": "them more"
+    },
+    {
+     "key": "s3",
+     "relation": "burst",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "of pure brutality",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "brutalidad",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Ea cobardes, avanzar"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en acabándose eso\nla Maestra os dará mas"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Hartarlos y que rebienten\nde pura brutalidad",
+     "same_as": [
+      "PO-d8fc198185d1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "four-wives",
+   "work_passages": [
+    "WP-2354bb3548a0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Husband and wife.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "quatro mugeres\ncontigo he tenido ya"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has had",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "four wives"
+    },
+    {
+     "key": "s2",
+     "relation": "is set",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juana, the master's wife",
+     "subject_ids": [
+      "CH-09d92b80c75f"
+     ],
+     "object": "on killing him"
+    },
+    {
+     "key": "s3",
+     "relation": "means",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "to bury her and four more"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quatro mugeres\ncontigo he tenido ya"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tú has hecho empeño en matarme"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "á tí y á otras quatro\ntengo ánimo de enterrar"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "tú has hecho empeño en matarme"
+    }
+   ]
+  },
+  {
+   "key": "for-the-noise-we-make",
+   "work_passages": [
+    "WP-3affd479e0b2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Why they are hated.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "están contra nosotros\nlos vecinos á rabiar\npor el ruido que metemos"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the neighbours",
+     "object": "furious against us"
+    },
+    {
+     "key": "s2",
+     "relation": "make",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "noise"
+    },
+    {
+     "key": "s3",
+     "relation": "attack",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "all of them",
+     "object": "him, wanting to beat him"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "están contra nosotros\nlos vecinos á rabiar",
+     "same_as": [
+      "PO-fef4cd25f200"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el ruido que metemos",
+     "same_as": [
+      "PO-fef4cd25f200"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "todos me embisten\npara quererme zurrar"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por el ruido que metemos",
+     "same_as": [
+      "PO-fef4cd25f200"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "three-miracles",
+   "work_passages": [
+    "WP-0059103c80e0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The apprentice boasts of his aim.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "este es el primer milagro"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hit",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ponchillo, the apprentice",
+     "subject_ids": [
+      "CH-46c0e168de55"
+     ],
+     "object": "the blind eye of the apothecary"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the barber",
+     "subject_ids": [
+      "CH-cca0f8ed3efb"
+     ],
+     "object": "deaf",
+     "subject_group": "HEA.DISABILITY"
+    },
+    {
+     "key": "s3",
+     "relation": "sees",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "the one-eyed man",
+     "object": "now, and the deaf man hears",
+     "subject_group": "HEA.DISABILITY"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "al ojo que tiene tuerto\nel Boticario",
+     "same_as": [
+      "PO-64db6fe7e89d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El Barbero como está\nsordo",
+     "same_as": [
+      "PO-b79e65d75479"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el tuerto ve ya,\nel sordo oye"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "He makes a mock miracle of a blow, as a healer of the blind and the deaf",
+     "why_en": "«Vea usté si son tres milagros»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "a-house-without-noise",
+   "work_passages": [
+    "WP-9a695b309fe9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Who should leave.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      },
+      {
+       "role": "addressee",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      }
+     ],
+     "words": "¿Y que haras si se querellan?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "Esconderme, ó escapar",
+     "answers": "y1"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      }
+     ],
+     "words": "quien quiera casa sin ruido\ná un desierto"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the neighbours",
+     "object": "to law"
+    },
+    {
+     "key": "s2",
+     "relation": "will hide",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ponchillo, the apprentice",
+     "subject_ids": [
+      "CH-46c0e168de55"
+     ],
+     "object": "or escape"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "self-defence",
+     "object": "natural"
+    },
+    {
+     "key": "s4",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "whoever wants a house without noise",
+     "object": "to a desert"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "forbids",
+     "words": "si se querellan"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Esconderme, ó escapar"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la defensa es natural"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "quien quiera casa sin ruido\ná un desierto",
+     "same_as": [
+      "PO-195b72e7dd82"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "He will hide or run away.",
+     "answer": "y2",
+     "words": "Esconderme, ó escapar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The one who would have to leave the town is the neighbour, and not the coppersmith",
+     "why_en": "«Á un desierto» is his answer to people who want them out",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "such-trades-in-the-outskirts",
+   "work_passages": [
+    "WP-2119744943f7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Which trade is needed.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El boticario",
+       "id": "CH-2d4c8263ac20"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "Tales oficios debieran\nestar en el arrabal"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "El boticario",
+       "id": "CH-2d4c8263ac20"
+      }
+     ],
+     "words": "Y el tuyo, donde ninguno\nle llegase á columbrar"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El boticario",
+       "id": "CH-2d4c8263ac20"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "Las Boticas son precisas"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "El boticario",
+       "id": "CH-2d4c8263ac20"
+      }
+     ],
+     "words": "Los Caldereros son mas\nnosotros hacemos cosas\npara comer y guisar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "be",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "such trades",
+     "object": "in the outskirts",
+     "subject_group": "OCC.COPPERSMITH",
+     "ideas": [
+      {
+       "idea": "apart",
+       "word": "en el arrabal",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "be",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the apothecary's trade",
+     "object": "where nobody could catch sight of it"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "apothecaries' shops",
+     "object": "necessary",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "precisas",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "coppersmiths",
+     "object": "more necessary",
+     "subject_group": "OCC.COPPERSMITH",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "son mas",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "make",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "we",
+     "object": "things for eating and cooking",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "hacemos cosas",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "make",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "apothecaries",
+     "object": "potions to fall ill and die"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s5",
+     "to": "s6"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Tales oficios debieran\nestar en el arrabal",
+     "same_as": [
+      "PO-043aabea94e2"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Y el tuyo, donde ninguno\nle llegase á columbrar"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Las Boticas son precisas"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Los Caldereros son mas",
+     "same_as": [
+      "PO-2ba30b6ce466"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "nosotros hacemos cosas\npara comer y guisar",
+     "same_as": [
+      "PO-2ba30b6ce466"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "vosotros gatuperios,\npara morir, y enfermar"
+    },
+    {
+     "key": "c7",
+     "saying": "y4",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "nosotros hacemos cosas\npara comer y guisar",
+     "same_as": [
+      "PO-2ba30b6ce466"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y4",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "y vosotros gatuperios"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The noise of one workshop becomes a rule for the whole trade",
+     "why_en": "«Tales oficios», in the plural",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "into-the-forge",
+   "work_passages": [
+    "WP-ee5642259ba5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "They drive out the three.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "bot, bar, hos"
+      }
+     ],
+     "words": "el que no quiera marchar\nagarrarle, y en la fragua\nuna calda llevará"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El barbero",
+       "id": "CH-cca0f8ed3efb"
+      },
+      {
+       "role": "addressee",
+       "who": "bot, hos"
+      }
+     ],
+     "words": "estos en decir y hacer\nsuelen muy poco tardar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will get",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "whoever will not leave",
+     "object": "a heating in the forge"
+    },
+    {
+     "key": "s2",
+     "relation": "are quick",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "these men",
+     "object": "to do what they say"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el que no quiera marchar\nagarrarle, y en la fragua\nuna calda llevará"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "estos en decir y hacer\nsuelen muy poco tardar",
+     "same_as": [
+      "PO-af5606dbffd6"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "president-at-oran",
+   "work_passages": [
+    "WP-b20cf1c78e9f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The apprentice fears prison.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "Señor Maestro, negar"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the neighbours"
+      }
+     ],
+     "words": "Muera ese vil que ha apedreado\ná toda la vecindad"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "the neighbours"
+      }
+     ],
+     "words": "Ha hecho bien"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will be sent",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Ponchillo, the apprentice",
+     "subject_ids": [
+      "CH-46c0e168de55"
+     ],
+     "object": "to the prison of Oran if the constable takes him",
+     "ideas": [
+      {
+       "idea": "at_risk",
+       "word": "á Oran",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "die",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Ponchillo, the apprentice",
+     "subject_ids": [
+      "CH-46c0e168de55"
+     ],
+     "object": "for stoning the whole neighbourhood",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "vil",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ponchillo, the apprentice",
+     "subject_ids": [
+      "CH-46c0e168de55"
+     ],
+     "object": "well"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "si el Alguacil me agarra,\nvoy por presidente á Oran",
+     "same_as": [
+      "PO-c5b400648d8a"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Muera ese vil que ha apedreado\ná toda la vecindad"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Ha hecho bien"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "He makes a joke of the garrison prison at Oran by calling himself its president",
+     "why_en": "«Presidente» for «presidiario»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "sooty-men-be-quiet",
+   "work_passages": [
+    "WP-b5d4d2606642"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The woman of the main floor.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      },
+      {
+       "role": "addressee",
+       "who": "Los caldereros",
+       "id": "CH-9f729faa6328"
+      }
+     ],
+     "words": "hombres tiznados, callar"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "no des golpes recios, no"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      }
+     ],
+     "words": "aquí nada se nos dá"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "sooty men",
+     "ideas": [
+      {
+       "idea": "dirty",
+       "word": "tiznados",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "be",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "quiet"
+    },
+    {
+     "key": "s3",
+     "relation": "strike",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "they",
+     "object": "hard blows"
+    },
+    {
+     "key": "s4",
+     "relation": "frightens",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the noise",
+     "object": "her child and may bring on a fit"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "relation": "care",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "we",
+     "object": "about them"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hombres tiznados",
+     "same_as": [
+      "PO-dfe1873b6f7c"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "hombres tiznados, callar",
+     "same_as": [
+      "PO-dfe1873b6f7c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "no des golpes recios, no"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "me haces asustar\ná mi niño, y puede darle\nalguna gota coral"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "que me haces asustar"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "aquí nada se nos dá"
+    }
+   ]
+  },
+  {
+   "key": "to-deal-with-biscayans",
+   "work_passages": [
+    "WP-c4ef0ecfd443"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Who may talk to whom.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      },
+      {
+       "role": "addressee",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      }
+     ],
+     "words": "Anda, Vizcayna burra"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      },
+      {
+       "role": "addressee",
+       "who": "Los caldereros",
+       "id": "CH-9f729faa6328"
+      }
+     ],
+     "words": "pelones de San Fernando\nos tengo de hacer llevar"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      },
+      {
+       "role": "addressee",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      }
+     ],
+     "words": "por el balcon te hé de echar"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "¿Quando merecias tú\ncon Vizcaynas tratar?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the Biscayan woman",
+     "subject_ids": [
+      "CH-e2a7d0d58ae4"
+     ],
+     "object": "an ass"
+    },
+    {
+     "key": "s2",
+     "relation": "will be taken",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "to San Fernando"
+    },
+    {
+     "key": "s3",
+     "relation": "will throw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juana, the master's wife",
+     "subject_ids": [
+      "CH-09d92b80c75f"
+     ],
+     "object": "her off the balcony"
+    },
+    {
+     "key": "s4",
+     "relation": "deserves",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juana, the master's wife",
+     "subject_ids": [
+      "CH-09d92b80c75f"
+     ],
+     "object": "to deal with Biscayan women",
+     "ideas": [
+      {
+       "idea": "unworthy",
+       "word": "merecias",
+       "against": true
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Vizcayna burra"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "pelones de San Fernando\nos tengo de hacer llevar"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por el balcon te hé de echar"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "¿Quando merecias tú\ncon Vizcaynas tratar?",
+     "same_as": [
+      "PO-29bb0c5ec2c5"
+     ]
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s2",
+     "what_en": "what San Fernando is",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "common-woman",
+   "work_passages": [
+    "WP-af79685f8757"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What a respectable woman wears.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "Anda, ordinaria, que estás\nsin tener, como yo tengo,\nmantilla de tafetan"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      },
+      {
+       "role": "addressee",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      }
+     ],
+     "words": "Anda puerca"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La vizcaína",
+       "id": "CH-e2a7d0d58ae4"
+      },
+      {
+       "role": "addressee",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "gente que sin guelos\ná la plaza va á comprar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juana, the master's wife",
+     "subject_ids": [
+      "CH-09d92b80c75f"
+     ],
+     "object": "a taffeta mantilla"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Juana, the master's wife",
+     "subject_ids": [
+      "CH-09d92b80c75f"
+     ],
+     "object": "common",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "ordinaria",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the Biscayan woman",
+     "subject_ids": [
+      "CH-e2a7d0d58ae4"
+     ],
+     "object": "a sow"
+    },
+    {
+     "key": "s4",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "they",
+     "object": "to market without «guelos»"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "sin tener, como yo tengo,\nmantilla de tafetan"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ordinaria"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Anda puerca"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "gente que sin guelos\ná la plaza va á comprar",
+     "same_as": [
+      "PO-1c63c7af9341"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "A piece of clothing tells the respectable from the common",
+     "why_en": "«Como yo tengo, mantilla de tafetan»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "an-uncultured-people",
+   "work_passages": [
+    "WP-87ea2880929c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The guard's wife corrects them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa",
+       "id": "CH-adf7165bb59e"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "no faltará\nquien le rompa las costillas\ny le haga breve mudar"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa",
+       "id": "CH-adf7165bb59e"
+      }
+     ],
+     "words": "¿Y que le importa á la guarda?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa",
+       "id": "CH-adf7165bb59e"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "sois una gente inculta\nque está por perfeccionar",
+     "answers": "y2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will break",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "his ribs and make him move"
+    },
+    {
+     "key": "s2",
+     "relation": "matters",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "it",
+     "object": "to the guard's wife"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "you",
+     "object": "an uncultured people",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "inculta",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "have still",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "you",
+     "object": "to be improved"
+    },
+    {
+     "key": "s5",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "she",
+     "object": "to make him speak better"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "no faltará\nquien le rompa las costillas\ny le haga breve mudar"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Y que le importa á la guarda?"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sois una gente inculta",
+     "same_as": [
+      "PO-40ddc6bfd5bd"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que está por perfeccionar",
+     "same_as": [
+      "PO-40ddc6bfd5bd"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Hacerle mejor hablar"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "She wants to make him speak better.",
+     "answer": "y3",
+     "words": "Hacerle mejor hablar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "She speaks of them as of a people to be civilised",
+     "why_en": "«Gente inculta que está por perfeccionar»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "people-of-poor-breeding",
+   "work_passages": [
+    "WP-314e4fad706e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Chocolate.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "Blasa",
+       "id": "CH-adf7165bb59e"
+      }
+     ],
+     "words": "la muger de un pobre guarda\ncon toda esa vanidad"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa",
+       "id": "CH-adf7165bb59e"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "Gente de poca crianza\nque no debieran hablar\ncon quien solo chocolate\ntomamos para almorzar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Blasa",
+     "subject_ids": [
+      "CH-adf7165bb59e"
+     ],
+     "object": "a poor guard's wife with much vanity",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobre guarda",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "they",
+     "object": "people of poor breeding",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "poca crianza",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "speak",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "they",
+     "object": "to those who take only chocolate for breakfast"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la muger de un pobre guarda\ncon toda esa vanidad"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Gente de poca crianza",
+     "same_as": [
+      "PO-d3161da8aa6c"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "no debieran hablar\ncon quien solo chocolate\ntomamos para almorzar",
+     "same_as": [
+      "PO-d3161da8aa6c"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Gente de poca crianza\nque no debieran hablar",
+     "same_as": [
+      "PO-d3161da8aa6c"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "dogs-of-satan",
+   "work_passages": [
+    "WP-12f42565240c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "To hell with coppersmiths.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Blasa",
+       "id": "CH-adf7165bb59e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan, el guarda",
+       "id": "CH-eab001f85c57"
+      }
+     ],
+     "words": "Esos perros\ntiznados de satanas\nme han llenado de insolencias"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan, el guarda",
+       "id": "CH-eab001f85c57"
+      }
+     ],
+     "words": "Ella las salió á buscar"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan, el guarda",
+       "id": "CH-eab001f85c57"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "Hay mas que á pistoletazos\nempezar á despachar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "those men",
+     "object": "dogs",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "perros",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "those men",
+     "object": "Satan's sooty ones",
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "de satanas",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "filled",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "those men",
+     "object": "her with insolence"
+    },
+    {
+     "key": "s4",
+     "relation": "came out",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Blasa",
+     "subject_ids": [
+      "CH-adf7165bb59e"
+     ],
+     "object": "looking for it"
+    },
+    {
+     "key": "s5",
+     "relation": "be sent",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "coppersmiths",
+     "object": "to hell with pistol shots",
+     "subject_group": "OCC.COPPERSMITH",
+     "ideas": [
+      {
+       "idea": "cursed",
+       "word": "al infierno",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Esos perros",
+     "same_as": [
+      "PO-d3357aed95e4"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tiznados de satanas",
+     "same_as": [
+      "PO-d3357aed95e4"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "me han llenado de insolencias"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Ella las salió á buscar"
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "á pistoletazos\nempezar á despachar\n[...]\nCaldereros al infierno",
+     "same_as": [
+      "PO-2f6cb0fb76e1"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "the-neighbourhood-has-joined",
+   "work_passages": [
+    "WP-342deff0d014"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "All against the workshop.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "conjurada\nse ha puesto la vecindad\ncontra nosotros"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "Los caldereros",
+       "id": "CH-9f729faa6328"
+      }
+     ],
+     "words": "digo que todo sea broma\nruido, golpes, y cantar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has joined",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the neighbourhood",
+     "object": "against us"
+    },
+    {
+     "key": "s2",
+     "relation": "be",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "all",
+     "object": "fun, noise, blows and singing"
+    },
+    {
+     "key": "s3",
+     "relation": "is meant",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the noise",
+     "object": "to vex them more"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "conjurada\nse ha puesto la vecindad\ncontra nosotros",
+     "same_as": [
+      "PO-691e0847c073"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "todo sea broma\nruido, golpes, y cantar"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "para darles mas pesar"
+    }
+   ]
+  },
+  {
+   "key": "men-or-devils",
+   "work_passages": [
+    "WP-212d9f3b3d0d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The lawyer comes in.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      },
+      {
+       "role": "addressee",
+       "who": "Los caldereros",
+       "id": "CH-9f729faa6328"
+      }
+     ],
+     "words": "¡Hombres brutos, teneis alma?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      },
+      {
+       "role": "addressee",
+       "who": "Los caldereros",
+       "id": "CH-9f729faa6328"
+      }
+     ],
+     "words": "¿hombres, ó diablos, callais?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "brutes",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "brutos",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "a soul"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the noise",
+     "object": "bad and harmful"
+    },
+    {
+     "key": "s4",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the coppersmiths",
+     "subject_ids": [
+      "CH-9f729faa6328"
+     ],
+     "object": "men or devils",
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "diablos",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Hombres brutos",
+     "same_as": [
+      "PO-b9e96ea92c43"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "teneis alma?",
+     "same_as": [
+      "PO-b9e96ea92c43"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "este bullage\ntan malo y perjudicial"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "¿hombres, ó diablos",
+     "same_as": [
+      "PO-4c6768f363c3"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Making noise at work is enough for him to ask whether they are human",
+     "why_en": "«¿Teneis alma?», «¿hombres, ó diablos?»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "a-man-of-letters",
+   "work_passages": [
+    "WP-0e5ae86f9a70"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Rank by study.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "¿Pues no reparas que estás\nhablando con un sugeto\nde letras y muy formal?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      }
+     ],
+     "words": "¿Y que quiere decir eso?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the lawyer",
+     "subject_ids": [
+      "CH-8cac6224907d"
+     ],
+     "object": "a man of letters and very serious"
+    },
+    {
+     "key": "s2",
+     "relation": "means",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "that",
+     "object": "anything"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "un sugeto\nde letras y muy formal"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Y que quiere decir eso?"
+    }
+   ]
+  },
+  {
+   "key": "this-is-how-i-earn-my-bread",
+   "work_passages": [
+    "WP-a26d0aa48626"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Bread against quiet.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "Aquí de dia y de noche\nnadie puede sosegar\ncon tanto estrépito"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      }
+     ],
+     "words": "de este modo gano el pan"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "can rest",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "anybody",
+     "object": "here, by day or by night"
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "him from his studies, disturbs the sick and makes children cry"
+    },
+    {
+     "key": "s3",
+     "relation": "would be borne",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "this",
+     "object": "in Geneva or in Tetuan"
+    },
+    {
+     "key": "s4",
+     "relation": "earns",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "his bread in this way",
+     "ideas": [
+      {
+       "idea": "worker",
+       "word": "gano el pan",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "his profit",
+     "object": "before their comfort"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s4",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "nadie puede sosegar\ncon tanto estrépito"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "á mí\nno me dexas estudiar,\ná los enfermos inquietas;\nlos niños haces llorar"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "esto no se tolerará\nen Ginebra ni en Tetuan"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de este modo gano el pan",
+     "same_as": [
+      "PO-d251233e42a2"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "antes que su conveniencia\nha de ser mi utilidad",
+     "same_as": [
+      "PO-d251233e42a2"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "de este modo gano el pan",
+     "same_as": [
+      "PO-d251233e42a2"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Protestants and Moors stand for places where anything is allowed",
+     "why_en": "«Ni en Ginebra ni en Tetuan»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "they-can-send-you-to-prison",
+   "work_passages": [
+    "WP-d48866a2502f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The law.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "pueden echarte á un presidio"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "every law",
+     "object": "him guilty",
+     "ideas": [
+      {
+       "idea": "criminal",
+       "word": "reo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "can be sent",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "he",
+     "object": "to a prison for the trouble he gives them"
+    },
+    {
+     "key": "s3",
+     "relation": "lower",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "the noise"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "no hay ley que no te haga reo",
+     "same_as": [
+      "PO-a510eae86080"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por nuestra incomodidad,\npueden echarte á un presidio",
+     "same_as": [
+      "PO-a510eae86080"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "modera el ruido\ny todo se acabará"
+    }
+   ]
+  },
+  {
+   "key": "since-our-father-adam",
+   "work_passages": [
+    "WP-27ccee2d9596"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The worth of the trade.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      }
+     ],
+     "words": "¡Que leyes ni que embelecos!\ndesde nuestro Padre Adan\nhubo y habrá Caldereros"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "laws",
+     "object": "humbug"
+    },
+    {
+     "key": "s2",
+     "relation": "have existed",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "coppersmiths",
+     "object": "since Adam, and always will",
+     "subject_group": "OCC.COPPERSMITH"
+    },
+    {
+     "key": "s3",
+     "relation": "can do",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the world",
+     "object": "without lawyers better than without his trade",
+     "object_group": "OCC.COPPERSMITH",
+     "ideas": [
+      {
+       "idea": "useful",
+       "word": "mi facultad",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "¡Que leyes ni que embelecos!"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "desde nuestro Padre Adan\nhubo y habrá Caldereros",
+     "same_as": [
+      "PO-7a5866758f46"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "mejor puede pasar\nel mundo sin abogados,\nque no sin mi facultad",
+     "same_as": [
+      "PO-199095598f27"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "you-will-leave-the-quarter",
+   "work_passages": [
+    "WP-25e9759e3294"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A house for coppersmiths only.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "Pues te mudarás de barrio"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      }
+     ],
+     "words": "Pues no me quiero mudar"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      }
+     ],
+     "words": "Esta casa hé de comprar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will move",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "to another quarter",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "mudarás de barrio",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "wants",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "to move"
+    },
+    {
+     "key": "s3",
+     "relation": "will buy",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "the house"
+    },
+    {
+     "key": "s4",
+     "relation": "will be let",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the house",
+     "object": "only to coppersmiths",
+     "object_group": "OCC.COPPERSMITH"
+    },
+    {
+     "key": "s5",
+     "relation": "lack",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "coppersmiths",
+     "object": "something to hammer"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "te mudarás de barrio",
+     "same_as": [
+      "PO-7c55fc98f186"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no me quiero mudar"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Esta casa hé de comprar"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "solo se ha de alquilar\ná Caldereros",
+     "same_as": [
+      "PO-ad1ed34db602"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "que nunca\nles falte que martillar"
+    }
+   ]
+  },
+  {
+   "key": "thrown-down-the-well",
+   "work_passages": [
+    "WP-2e92223a9c94"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The guard's punishment.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan, el guarda",
+       "id": "CH-eab001f85c57"
+      },
+      {
+       "role": "addressee",
+       "who": "Ponchillo, el aprendiz",
+       "id": "CH-46c0e168de55"
+      }
+     ],
+     "words": "Arrojarte,\ndonde no vuelvas jamas"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juana, la maestra",
+       "id": "CH-09d92b80c75f"
+      }
+     ],
+     "words": "¡Ay que le ha echado en el pozo!"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan, el guarda",
+       "id": "CH-eab001f85c57"
+      },
+      {
+       "role": "addressee",
+       "who": "Los caldereros",
+       "id": "CH-9f729faa6328"
+      }
+     ],
+     "words": "á picaros mal hablados\neste castigo se dá"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will throw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan, the guard",
+     "subject_ids": [
+      "CH-eab001f85c57"
+     ],
+     "object": "him where he will never come back from"
+    },
+    {
+     "key": "s2",
+     "relation": "has thrown",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan, the guard",
+     "subject_ids": [
+      "CH-eab001f85c57"
+     ],
+     "object": "him down the well"
+    },
+    {
+     "key": "s3",
+     "relation": "are given",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "foul-mouthed rogues",
+     "object": "this punishment",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "picaros",
+       "against": false
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Arrojarte,\ndonde no vuelvas jamas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "le ha echado en el pozo"
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "á picaros mal hablados\neste castigo se dá",
+     "same_as": [
+      "PO-925208109299"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "A private revenge is called a punishment, and nobody in the play makes him answer for it",
+     "why_en": "The constable summons the apprentice and the master, and not the guard",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "my-apprentice-in-the-well",
+   "work_passages": [
+    "WP-0d08c736436a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The master complains to the alcalde.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the alcalde"
+      },
+      {
+       "role": "addressee",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      }
+     ],
+     "words": "¿Qué bulla es esta?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde"
+      }
+     ],
+     "words": "un guarda acaba de echar\ná mi aprendiz en el pozo",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "this",
+     "object": "an uproar"
+    },
+    {
+     "key": "s2",
+     "relation": "has thrown",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan, the guard",
+     "subject_ids": [
+      "CH-eab001f85c57"
+     ],
+     "object": "his apprentice down the well"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "¿Qué bulla es esta?"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un guarda acaba de echar\ná mi aprendiz en el pozo"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "A guard has thrown his apprentice down the well.",
+     "answer": "y2",
+     "words": "un guarda acaba de echar\ná mi aprendiz en el pozo"
+    }
+   ]
+  },
+  {
+   "key": "let-them-move",
+   "work_passages": [
+    "WP-9409d8ab1c74"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Before the alcalde.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El mesonero",
+       "id": "CH-ecf24ae29058"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde"
+      }
+     ],
+     "words": "es gente fatal\nel Aprendiz, el Maestro\ny la Maestra"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El abogado",
+       "id": "CH-8cac6224907d"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde"
+      }
+     ],
+     "words": "Hagalos vsted mudar,\nSeñor Alcalde, del Barrio"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the neighbours"
+      },
+      {
+       "role": "addressee",
+       "who": "the alcalde"
+      }
+     ],
+     "words": "Que se muden, que se muden"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El tío Pericón, maestro calderero",
+       "id": "CH-76f20f9aecf0"
+      },
+      {
+       "role": "addressee",
+       "who": "the neighbours"
+      }
+     ],
+     "words": "si no me cortan las manos,\nsiempre golpeando he de estar"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the apprentice, the master and his wife",
+     "object": "dreadful people",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "gente fatal",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "make",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the alcalde",
+     "object": "them leave the quarter"
+    },
+    {
+     "key": "s3",
+     "relation": "stay",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "they",
+     "object": "here",
+     "ideas": [
+      {
+       "idea": "outcast",
+       "word": "no deben quedar",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "move",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "they",
+     "object": "away"
+    },
+    {
+     "key": "s5",
+     "relation": "will go on",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tío Pericón, master coppersmith",
+     "subject_ids": [
+      "CH-76f20f9aecf0"
+     ],
+     "object": "hammering unless they cut off his hands"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es gente fatal\nel Aprendiz, el Maestro\ny la Maestra",
+     "same_as": [
+      "PO-805f3bee5c3b"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Hagalos vsted mudar,\nSeñor Alcalde, del Barrio",
+     "same_as": [
+      "PO-27affb4a056f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "aquí no deben quedar",
+     "same_as": [
+      "PO-27affb4a056f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Que se muden, que se muden"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "si no me cortan las manos,\nsiempre golpeando he de estar",
+     "same_as": [
+      "PO-5944a7bd6551"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Driving them out is asked for in the name of the public good",
+     "why_en": "«Antes que su conveniencia es una publicidad»",
+     "sure": 2
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "the narrator",
+   "name_es": "El narrador",
+   "name_en": "The narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El tío Pericón, maestro calderero",
+   "name_es": "El tío Pericón, maestro calderero",
+   "name_en": "Tío Pericón, master coppersmith",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Juana, la maestra",
+   "name_es": "Juana, la maestra",
+   "name_en": "Juana, the master's wife",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Ponchillo, el aprendiz",
+   "name_es": "Ponchillo, el aprendiz",
+   "name_en": "Ponchillo, the apprentice",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El boticario",
+   "name_es": "El boticario",
+   "name_en": "The apothecary",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El barbero",
+   "name_es": "El barbero",
+   "name_en": "The barber",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "the neighbours",
+   "name_es": "Los vecinos",
+   "name_en": "The neighbours",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "La vizcaína",
+   "name_es": "La vizcaína",
+   "name_en": "The Biscayan woman",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Blasa",
+   "name_es": "Blasa",
+   "name_en": "Blasa",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Juan, el guarda",
+   "name_es": "Juan, el guarda",
+   "name_en": "Juan, the guard",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El abogado",
+   "name_es": "El abogado",
+   "name_en": "The lawyer",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "the alcalde",
+   "name_es": "El alcalde",
+   "name_en": "The alcalde",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El mesonero",
+   "name_es": "El mesonero",
+   "name_en": "The innkeeper",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El tío Pericón, maestro calderero",
+   "id": "CH-76f20f9aecf0",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Juana, la maestra",
+   "id": "CH-09d92b80c75f",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Ponchillo, el aprendiz",
+   "id": "CH-46c0e168de55",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El boticario",
+   "id": "CH-2d4c8263ac20",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El barbero",
+   "id": "CH-cca0f8ed3efb",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "La vizcaína",
+   "id": "CH-e2a7d0d58ae4",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Blasa",
+   "id": "CH-adf7165bb59e",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Juan, el guarda",
+   "id": "CH-eab001f85c57",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El abogado",
+   "id": "CH-8cac6224907d",
+   "how": "is"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "El mesonero",
+   "id": "CH-ecf24ae29058",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-76f20f9aecf0",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "Maestro",
+    "living": "OBRADOR DE CALDERERO"
+   }
+  },
+  {
+   "character": "CH-09d92b80c75f",
+   "rank": "commoner",
+   "living": "kept",
+   "words": {
+    "rank": "la Maestra",
+    "living": "la Maestra os dará mas"
+   },
+   "why_en": "She lives from her husband's workshop"
+  },
+  {
+   "character": "CH-46c0e168de55",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "aprendiz",
+    "living": "á mi aprendiz"
+   }
+  },
+  {
+   "character": "CH-9f729faa6328",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "Caldereros",
+    "living": "OBRADOR DE CALDERERO"
+   }
+  },
+  {
+   "character": "CH-2d4c8263ac20",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "rank": "Boticario",
+    "living": "Las Boticas son precisas"
+   }
+  },
+  {
+   "character": "CH-cca0f8ed3efb",
+   "rank": "commoner",
+   "living": "craft",
+   "words": {
+    "rank": "Barbero",
+    "living": "Un Barbero"
+   }
+  },
+  {
+   "character": "CH-ecf24ae29058",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "rank": "Mesonero",
+    "living": "Un Mesonero"
+   }
+  },
+  {
+   "character": "CH-e2a7d0d58ae4",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "Her husband is in offices, and it is not said what he does there"
+  },
+  {
+   "character": "CH-adf7165bb59e",
+   "rank": "commoner",
+   "living": "not_stated",
+   "words": {
+    "rank": "la muger de un pobre guarda"
+   },
+   "why_en": "She is only named as the guard's wife. How she lives is not told"
+  },
+  {
+   "character": "CH-eab001f85c57",
+   "rank": "commoner",
+   "living": "arms",
+   "words": {
+    "rank": "un pobre guarda",
+    "living": "un pobre guarda"
+   }
+  },
+  {
+   "character": "CH-8cac6224907d",
+   "rank": "not_stated",
+   "living": "learning",
+   "words": {
+    "living": "un sugeto\nde letras"
+   }
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "the narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "the neighbours",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "the alcalde",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-76f20f9aecf0",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "He answers well, but he is summoned, and the end is not told."
+  },
+  {
+   "record": "CH-09d92b80c75f",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "neither",
+   "why_en": "Little happens to her."
+  },
+  {
+   "record": "CH-46c0e168de55",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "badly",
+   "why_en": "He is thrown down the well, and the play laughs at it."
+  },
+  {
+   "record": "CH-9f729faa6328",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-2d4c8263ac20",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-cca0f8ed3efb",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-ecf24ae29058",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-e2a7d0d58ae4",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-adf7165bb59e",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-eab001f85c57",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "badly",
+   "settled": "neither",
+   "why_en": "Nothing is done to him for throwing the lad down the well."
+  },
+  {
+   "record": "CH-8cac6224907d",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "mixed",
+   "settled": "badly",
+   "why_en": "The play laughs at his gravity."
+  },
+  {
+   "record": "PO-ba8e28d8ef7c",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-ba8e28d8ef7c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-d8fc198185d1",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "owner",
+   "settled": "owner",
+   "why_en": "The master's wife feeds the men and orders them."
+  },
+  {
+   "record": "PO-d8fc198185d1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-fef4cd25f200",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-fef4cd25f200",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-195b72e7dd82",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-195b72e7dd82",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-043aabea94e2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-043aabea94e2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2ba30b6ce466",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-2ba30b6ce466",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-af5606dbffd6",
+   "matter": "power",
+   "reading_1": "under",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "He speaks as a neighbour."
+  },
+  {
+   "record": "PO-af5606dbffd6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-dfe1873b6f7c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-dfe1873b6f7c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-29bb0c5ec2c5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-29bb0c5ec2c5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1c63c7af9341",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-1c63c7af9341",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-40ddc6bfd5bd",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-40ddc6bfd5bd",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d3161da8aa6c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-d3161da8aa6c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d3357aed95e4",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-d3357aed95e4",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2f6cb0fb76e1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-2f6cb0fb76e1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-691e0847c073",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-691e0847c073",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "She complains of a plot against them."
+  },
+  {
+   "record": "PO-b9e96ea92c43",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b9e96ea92c43",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4c6768f363c3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-4c6768f363c3",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d251233e42a2",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-d251233e42a2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-a510eae86080",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-a510eae86080",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7a5866758f46",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-7a5866758f46",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-199095598f27",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-199095598f27",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-7c55fc98f186",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-7c55fc98f186",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "bad",
+   "why_en": "He asks for the same thing later as a remedy against them."
+  },
+  {
+   "record": "PO-ad1ed34db602",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ad1ed34db602",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-925208109299",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "decides",
+   "settled": "decides",
+   "why_en": "He has the lad at his mercy and calls it a punishment."
+  },
+  {
+   "record": "PO-925208109299",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-805f3bee5c3b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "asks_power",
+   "settled": "asks_power",
+   "why_en": "He says it to the alcalde, so that he may act."
+  },
+  {
+   "record": "PO-805f3bee5c3b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-27affb4a056f",
+   "matter": "power",
+   "reading_1": "asks_power",
+   "reading_2": "asks_power"
+  },
+  {
+   "record": "PO-27affb4a056f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-5944a7bd6551",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-5944a7bd6551",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "good",
+   "settled": "good",
+   "why_en": "He claims his work with pride."
+  },
+  {
+   "record": "PO-64db6fe7e89d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-64db6fe7e89d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b79e65d75479",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-b79e65d75479",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-c5b400648d8a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-c5b400648d8a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-0efb52907e9e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-0efb52907e9e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-e9d31c86f2cf",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-e9d31c86f2cf",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-fb1fd9793a20",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-fb1fd9793a20",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-890755e00110",
+   "words": "Están al rededor como almorzando en pie, el Tio Pericon y otros Caldereros",
+   "group": "OCC.COPPERSMITH",
+   "about": "these"
+  },
+  {
+   "record": "SC-dce5e60b3cc6",
+   "words": "El Barbero como está\nsordo",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-4a62e7d8f113",
+   "words": "el tuerto ve ya,\nel sordo oye",
+   "group": "HEA.DISABILITY",
+   "about": "person"
+  },
+  {
+   "record": "SC-0efb52907e9e",
+   "words": "Tales oficios debieran\nestar en el arrabal",
+   "group": "OCC.COPPERSMITH",
+   "about": "group"
+  },
+  {
+   "record": "SC-e9d31c86f2cf",
+   "words": "Los Caldereros son mas",
+   "group": "OCC.COPPERSMITH",
+   "about": "group"
+  },
+  {
+   "record": "SC-fb1fd9793a20",
+   "words": "á pistoletazos\nempezar á despachar\n[...]\nCaldereros al infierno",
+   "group": "OCC.COPPERSMITH",
+   "about": "group"
+  },
+  {
+   "record": "SC-f97072c7e710",
+   "words": "desde nuestro Padre Adan\nhubo y habrá Caldereros",
+   "group": "OCC.COPPERSMITH",
+   "about": "group"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-d8fc198185d1",
+   "words": "brutalidad",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-043aabea94e2",
+   "words": "debieran\nestar en el arrabal",
+   "idea": "apart"
+  },
+  {
+   "record": "PO-2ba30b6ce466",
+   "words": "son mas",
+   "idea": "useful"
+  },
+  {
+   "record": "PO-dfe1873b6f7c",
+   "words": "tiznados",
+   "idea": "dirty"
+  },
+  {
+   "record": "PO-29bb0c5ec2c5",
+   "words": "Quando merecias",
+   "idea": "unworthy"
+  },
+  {
+   "record": "PO-1c63c7af9341",
+   "words": "gente",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-40ddc6bfd5bd",
+   "words": "inculta",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-d3161da8aa6c",
+   "words": "poca crianza",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-d3357aed95e4",
+   "words": "perros",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-d3357aed95e4",
+   "words": "de satanas",
+   "idea": "devilish"
+  },
+  {
+   "record": "PO-2f6cb0fb76e1",
+   "words": "al infierno",
+   "idea": "cursed"
+  },
+  {
+   "record": "PO-b9e96ea92c43",
+   "words": "brutos",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-4c6768f363c3",
+   "words": "diablos",
+   "idea": "devilish"
+  },
+  {
+   "record": "PO-d251233e42a2",
+   "words": "gano el pan",
+   "idea": "worker"
+  },
+  {
+   "record": "PO-a510eae86080",
+   "words": "reo",
+   "idea": "criminal"
+  },
+  {
+   "record": "PO-199095598f27",
+   "words": "mejor puede pasar\nel mundo sin abogados",
+   "idea": "useful"
+  },
+  {
+   "record": "PO-7c55fc98f186",
+   "words": "mudarás de barrio",
+   "idea": "outcast"
+  },
+  {
+   "record": "PO-925208109299",
+   "words": "picaros mal hablados",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-805f3bee5c3b",
+   "words": "gente fatal",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-27affb4a056f",
+   "words": "aquí no deben quedar",
+   "idea": "outcast"
+  }
+ ],
+ "sides": [
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Ponchillo, el aprendiz",
+   "group": "OCC.COPPERSMITH",
+   "stands": "own",
+   "why_en": "He says «nosotros» of the workshop"
+  },
+  {
+   "work": "WK-0d9f09b9c29e",
+   "speaker": "Ponchillo, el aprendiz",
+   "group": "HEA.DISABILITY",
+   "stands": "other",
+   "why_en": "He laughs at the one-eyed apothecary and the deaf barber"
+  }
+ ]
+}
