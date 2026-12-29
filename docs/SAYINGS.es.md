@@ -245,6 +245,7 @@ Muchas frases hablan de alguien y no nombran ningún grupo: «declaramos al dich
 
 - `record` y `words` son los de una fila de `v_words_said`, letra por letra. La vista da el grupo en `shown_under`.
 - `about`: `group`, también para lo que está atado a él, como sus bienes o lo que se le hace; `these`, varias personas; `person`, una sola. **Lo que se dice de una persona no se dice del grupo.**
+- **Una frase cuyas palabras nombran al grupo también necesita su fila**, con `about`: «Juan Perez su esclavo» nombra un grupo y habla de una persona. Mientras nadie lo juzgue, `about` queda vacío en la vista, y no se debe contar como dicho del grupo. La comprobación escribe la fila de cada una, y tú eliges.
 - Sirve para enseñar y encontrar, y no pone a nadie en un grupo. Si no está claro dónde va una frase, se deja fuera. Primer archivo: [red-de-palabras-02](../contributions/red-de-palabras-02/report.md).
 
 ### Interpretaciones
