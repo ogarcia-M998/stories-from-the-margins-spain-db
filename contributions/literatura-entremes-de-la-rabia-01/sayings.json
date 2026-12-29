@@ -1,0 +1,3512 @@
+{
+ "schema": 1,
+ "batch": "literatura-entremes-de-la-rabia-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-entremes-de-la-rabia-01/report.md"
+ ],
+ "notes": "Entremés de la rabia, taken apart: who says what of whom, and whether they affirm it.",
+ "texts": [
+  {
+   "key": "i-know-the-tavern",
+   "work_passages": [
+    "WP-6097452feeb0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The mistress is afraid of rabies and the maid knows where to go.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Bárbula",
+       "id": "CH-3edc19e58f9c"
+      },
+      {
+       "role": "addressee",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      }
+     ],
+     "words": "Vé volando como un trueno"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Bárbula",
+       "id": "CH-3edc19e58f9c"
+      }
+     ],
+     "words": "Yo la taberna sé donde uno acude."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Casilda",
+     "subject_ids": [
+      "CH-c1e3e20f7812"
+     ],
+     "object": "flying for a saludador"
+    },
+    {
+     "key": "s2",
+     "relation": "heals",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a saludador",
+     "object": "doña Bárbula",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "runs",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the poison",
+     "object": "to the heart"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "Casilda",
+     "subject_ids": [
+      "CH-c1e3e20f7812"
+     ],
+     "object": "the tavern where one of them goes"
+    },
+    {
+     "key": "s5",
+     "relation": "goes",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a saludador",
+     "object": "to the tavern",
+     "subject_group": "OCC.SALUDADOR",
+     "subject_ids": [
+      "CH-30624e024595"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Vé volando como un trueno,\nAntes que al corazon corra el veneno,\nPor un saludador"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "Por un saludador que me salude"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "conditional",
+     "words": "Antes que al corazon corra el veneno"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Yo la taberna sé"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la taberna sé donde uno acude",
+     "same_as": [
+      "PO-958c2a3800b9"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "A saludador is a man of the tavern before he is seen",
+     "why_en": "She is asked for a healer and answers with a tavern",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "god-never-gave-it-to-a-gentleman",
+   "work_passages": [
+    "WP-822c32f03812"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The maid alone in the street.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      }
+     ],
+     "words": "¡Pobre de mí, que quedo\nHuérfana de ama"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      }
+     ],
+     "words": "¿Qué virtud esta es, si considero\nQue nunca Dios la ha dado á caballero?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      }
+     ],
+     "words": "¿Si se habrá muerto fuera de su centro?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "would be left",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Casilda",
+     "subject_ids": [
+      "CH-c1e3e20f7812"
+     ],
+     "object": "an orphan without a mistress",
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s2",
+     "relation": "will find",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Casilda",
+     "subject_ids": [
+      "CH-c1e3e20f7812"
+     ],
+     "object": "another mistress who puts up with her"
+    },
+    {
+     "key": "s3",
+     "relation": "runs",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Casilda",
+     "subject_ids": [
+      "CH-c1e3e20f7812"
+     ],
+     "object": "the errand for her own interest"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s3"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the power of the saludadores",
+     "object": "a real one",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "has given",
+     "kind": "acts",
+     "holds": "by_nature",
+     "subject": "God",
+     "object": "this power to a gentleman"
+    },
+    {
+     "key": "s6",
+     "relation": "has died",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "the saludador, maese Andrés",
+     "subject_ids": [
+      "CH-30624e024595"
+     ],
+     "object": "out of his element",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the tavern",
+     "object": "his element",
+     "object_group": "OCC.SALUDADOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "quedo\nHuérfana de ama"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no he de hallar otra que me sufra"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "me toca hacer por conveniencia\nLa tal salutatoria diligencia"
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "De que no he de hallar otra que me sufra.\nY así me toca hacer por conveniencia\nLa tal salutatoria diligencia."
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "¿Qué virtud esta es",
+     "same_as": [
+      "PO-3b712a0ee503"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "nunca Dios la ha dado á caballero",
+     "same_as": [
+      "PO-3b712a0ee503"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "¿Si se habrá muerto fuera de su centro?",
+     "same_as": [
+      "PO-8d2f08a4fa3b"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "su centro",
+     "same_as": [
+      "PO-8d2f08a4fa3b"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Nobody answers: she is alone in the street."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "Rank is brought against the power: a gift that only poor men have is not trusted",
+     "why_en": "«Que nunca Dios la ha dado á caballero»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "surnames-are-enough-for-servants",
+   "work_passages": [
+    "WP-d0fbb828f65c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Why the maid is called Beltrán and the squire María.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Hermenegilda Casaca",
+       "id": "CH-3b44fd78cb61"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "Que Beltran llamas\nA la criada, y María\nAl escudero."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Hermenegilda Casaca",
+       "id": "CH-3b44fd78cb61"
+      }
+     ],
+     "words": "No es autoridad que démos\nLas señoras de mi casta\nA los criados los nombres"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "calls",
+     "kind": "called",
+     "holds": "often",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "the maid Beltrán",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s2",
+     "relation": "calls",
+     "kind": "called",
+     "holds": "often",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "the squire María",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "that ladies of her breed give servants their first names",
+     "object": "worthy of their authority"
+    },
+    {
+     "key": "s4",
+     "relation": "are enough",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "surnames",
+     "object": "for servants",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s5",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the dueña, doña Teresa Beltrán",
+     "subject_ids": [
+      "CH-85919d966230"
+     ],
+     "object": "doña Teresa Beltrán",
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s6",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the squire, don Lucas María",
+     "subject_ids": [
+      "CH-56b572745de2"
+     ],
+     "object": "don Lucas María",
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Beltran llamas\nA la criada"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "María\nAl escudero"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "No es autoridad que démos\nLas señoras de mi casta\nA los criados los nombres",
+     "same_as": [
+      "PO-de040fdcb64f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Los sobrenombres les bastan",
+     "same_as": [
+      "PO-de040fdcb64f"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Llámase Doña Teresa\nBeltran aquesa criada"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ese escudero Don Lúcas\nMaría"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "con que te hallas\nYa respondida"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The mistress shows her rank by not giving servants their names",
+     "why_en": "«Las señoras de mi casta» comes from somebody who has no fire lit in the house",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "find-the-money-blockhead",
+   "work_passages": [
+    "WP-a65a934ab570"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "There is no money for the guest's meal.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El escudero, don Lucas María",
+       "id": "CH-56b572745de2"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "Lo que falta no es el fresco,\nSino el refresco. No hay blanca."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "El escudero, don Lucas María",
+       "id": "CH-56b572745de2"
+      }
+     ],
+     "words": "Empeñad algo."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "money",
+     "object": "in the house"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the squire, don Lucas María",
+     "subject_ids": [
+      "CH-56b572745de2"
+     ],
+     "object": "a blockhead",
+     "subject_group": "OCC.SERVANT",
+     "ideas": [
+      {
+       "idea": "dull",
+       "word": "majadero",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "by_nature",
+     "subject": "the grace of serving",
+     "object": "to find money when there is none"
+    },
+    {
+     "key": "s4",
+     "relation": "pawn",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the squire, don Lucas María",
+     "subject_ids": [
+      "CH-56b572745de2"
+     ],
+     "object": "something"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No hay blanca"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "majadero",
+     "same_as": [
+      "PO-15c1637c6b63"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "La gracia\nDe servir y merecer\nEs, no habiéndola, buscarla",
+     "same_as": [
+      "PO-2a2182833c5a"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "Empeñad algo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "Finding the money falls on the servant, and he pays for it with the guest's cloak",
+     "why_en": "Later the squire says that they lent on the cloak",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "the-creditors",
+   "work_passages": [
+    "WP-7ce1db4b1875"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A Portuguese, a Frenchman and a black man ask for what they are owed.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El portugués",
+       "id": "CH-44052da000bf"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "Voacé me dé mi dineiro\nO miña peza de holanda"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El francés",
+       "id": "CH-c8b4a1030328"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "Mande ucé que aquellas randas\nSe me paguen ó se vuelvan."
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro",
+       "id": "CH-1522f79616a2"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "Sĩola, aquellas seis cajas\nDe chocolate me mande\nPagar"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "¿Habrá pasado en el mundo\nA otra lo que á mí me pasa?"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "him his money or his piece of linen",
+     "object_group": "LEG.FOREIGNER"
+    },
+    {
+     "key": "s2",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Portuguese",
+     "subject_ids": [
+      "CH-44052da000bf"
+     ],
+     "object": "the piece here the other day"
+    },
+    {
+     "key": "s3",
+     "relation": "be paid for",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the lace",
+     "object": "or be given back"
+    },
+    {
+     "key": "s4",
+     "relation": "comes in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a black man",
+     "object": "-",
+     "subject_group": "ORI.NEGRO",
+     "subject_ids": [
+      "CH-1522f79616a2"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "have",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "the six boxes of chocolate paid for",
+     "object_group": "ORI.NEGRO",
+     "amount": "6"
+    },
+    {
+     "key": "s6",
+     "relation": "sold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the black man",
+     "subject_ids": [
+      "CH-1522f79616a2"
+     ],
+     "object": "them at only seven reales",
+     "subject_group": "ORI.NEGRO"
+    },
+    {
+     "key": "s7",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the chocolate",
+     "object": "a large part from Guajaca"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s6",
+     "to": "s5"
+    },
+    {
+     "key": "s8",
+     "relation": "has gone through",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "another woman",
+     "object": "what she is going through"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Voacé me dé mi dineiro\nO miña peza de holanda",
+     "same_as": [
+      "PO-1ff6a44d9e81"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Que aquí fiquei l'otro dia"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "aquellas randas\nSe me paguen ó se vuelvan"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Sale UN NEGRO",
+     "same_as": [
+      "PO-78ec5fbb6cb9"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "aquellas seis cajas\nDe chocolate me mande\nPagar",
+     "same_as": [
+      "PO-a5023b383a2f"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "las di hasta\nA siete reales",
+     "same_as": [
+      "PO-a5023b383a2f"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "tiniendo\nTanta parte de Guacaca"
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "me mande\nPagar, pues que las di hasta\nA siete reales",
+     "same_as": [
+      "PO-a5023b383a2f"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y4",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "¿Habrá pasado en el mundo\nA otra lo que á mí me pasa?"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "She gives neither money nor linen, and only complains.",
+     "words": "¿Habrá pasado en el mundo\nA otra lo que á mí me pasa?"
+    },
+    {
+     "question": "y3",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "She gives him no money, and only complains.",
+     "words": "¿Habrá pasado en el mundo\nA otra lo que á mí me pasa?"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "Three sellers from outside are marked by how they speak, and what they ask is fair",
+     "why_en": "The Portuguese says «dineiro» and the black man «Guacaca», and all three are owed the money",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "i-was-blessing-some-lambs",
+   "work_passages": [
+    "WP-2e8a0179b298"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The saludador comes into the wrong house.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      },
+      {
+       "role": "addressee",
+       "who": "the people in the house"
+      }
+     ],
+     "words": "que estaba\nSaludando unos borregos."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "herself"
+      }
+     ],
+     "words": "¿Si debo al Saludador\nAlgo tambien?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      }
+     ],
+     "words": "¿Quién le manda\nPreguntar por mí, ni entrar\nEstas puertas?"
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "Ya quién rabia\nSe conoce."
+    },
+    {
+     "key": "y5",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      },
+      {
+       "role": "addressee",
+       "who": "Saint Quiteria"
+      }
+     ],
+     "words": "Santa Quiteria bendita\nTe favorezca y te valga."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was healing",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the saludador, maese Andrés",
+     "subject_ids": [
+      "CH-30624e024595"
+     ],
+     "object": "some lambs",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "owes",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "money to the saludador too",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s3",
+     "relation": "told",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "somebody",
+     "object": "him to ask for her and come in"
+    },
+    {
+     "key": "s4",
+     "relation": "is recognised",
+     "kind": "undergoes",
+     "holds": "by_nature",
+     "subject": "whoever has rabies",
+     "object": "by the face"
+    },
+    {
+     "key": "s5",
+     "relation": "deceives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the face",
+     "object": "him"
+    },
+    {
+     "key": "s6",
+     "relation": "favour",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Saint Quiteria",
+     "object": "her"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estaba\nSaludando unos borregos"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "¿Si debo al Saludador\nAlgo tambien?",
+     "same_as": [
+      "PO-9841ff000d37"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿Quién le manda\nPreguntar por mí, ni entrar\nEstas puertas?"
+    },
+    {
+     "key": "c4",
+     "saying": "y4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Ya quién rabia\nSe conoce"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "¡Luego á mí\nEl semblante me engañara!"
+    },
+    {
+     "key": "c6",
+     "saying": "y5",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "Santa Quiteria bendita\nTe favorezca y te valga"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y3",
+     "met": "beside",
+     "told_by": "text",
+     "note_en": "He answers that one can tell who has rabies.",
+     "words": "Ya quién rabia\nSe conoce"
+    }
+   ]
+  },
+  {
+   "key": "the-grace-that-god-gave-me",
+   "work_passages": [
+    "WP-09e628a154f3"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Her anger is taken for the illness.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      }
+     ],
+     "words": "¿quieres que te quite\nDos mil vidas?"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      },
+      {
+       "role": "addressee",
+       "who": "the people in the house"
+      }
+     ],
+     "words": "La mas clara\nSeñal de que esta señora\nSea aquí la del mal tocada"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will take",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "two thousand lives from him"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "the one touched by the illness"
+    },
+    {
+     "key": "s3",
+     "relation": "grows furious",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "on seeing him"
+    },
+    {
+     "key": "s4",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "God",
+     "object": "him a free grace",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "fears",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "his grace"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s2"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "conditional",
+     "words": "te quite\nDos mil vidas"
+    },
+    {
+     "key": "c2",
+     "saying": "y2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esta señora\nSea aquí la del mal tocada"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "enfurecerse al verme"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la gratis data\nQue Dios me dió",
+     "same_as": [
+      "PO-ec544ca27636"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Temiendo la gratis data",
+     "same_as": [
+      "PO-ec544ca27636"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "La mas clara\nSeñal de que esta señora\nSea aquí la del mal tocada,\nEs enfurecerse al verme"
+    },
+    {
+     "key": "c7",
+     "saying": "y2",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "enfurecerse al verme,\nTemiendo la gratis data",
+     "same_as": [
+      "PO-ec544ca27636"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Whoever protests against the cure proves by it that they are ill",
+     "why_en": "Her threat becomes his «mas clara señal»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "the-spell",
+   "work_passages": [
+    "WP-4ef106e92713"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He blows on her and conjures the illness.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      }
+     ],
+     "words": "mira que me rucias,\nY no con azár ni ámbar."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "el mostillo\nNo es malo para la cara."
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      },
+      {
+       "role": "addressee",
+       "who": "the illness"
+      }
+     ],
+     "words": "Te conjuro, mal de la peste"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "sprinkles",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the saludador, maese Andrés",
+     "subject_ids": [
+      "CH-30624e024595"
+     ],
+     "object": "her",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "what he sprinkles",
+     "object": "orange-flower water or amber"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "by_nature",
+     "subject": "must",
+     "object": "bad for the face"
+    },
+    {
+     "key": "s4",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "heaven",
+     "object": "him a singular sign, on the palate",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "enter",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the illness",
+     "object": "that heart"
+    },
+    {
+     "key": "s6",
+     "relation": "go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the illness",
+     "object": "fleeing from his ringing"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "me rucias",
+     "same_as": [
+      "PO-94df0a66e339"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no con azár ni ámbar",
+     "same_as": [
+      "PO-94df0a66e339"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "el mostillo\nNo es malo para la cara"
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "la insignia singular\nQue á sabor del paladar\nEl cielo me quiso dar",
+     "same_as": [
+      "PO-e6c73ddafc9a"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "forbids",
+     "words": "Que no me penetres ese corazon"
+    },
+    {
+     "key": "c6",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "Te vayas huyendo de mi retintin"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The holy sign on the palate is told as a joke about wine",
+     "why_en": "«A sabor del paladar» follows the smell of must",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "this-fraud",
+   "work_passages": [
+    "WP-a60ed4c14f24"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "She gets loose.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "the people who hold her"
+      }
+     ],
+     "words": "Soltad...— Dejad que pedazos"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      },
+      {
+       "role": "addressee",
+       "who": "the people in the house"
+      }
+     ],
+     "words": "¡Bravo efecto voy haciendo!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "let go",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the people who hold her",
+     "object": "of her"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the saludador, maese Andrés",
+     "subject_ids": [
+      "CH-30624e024595"
+     ],
+     "object": "a fraud",
+     "subject_group": "OCC.SALUDADOR",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "embustero",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "will tear",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "him to pieces"
+    },
+    {
+     "key": "s4",
+     "relation": "goes for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "the saludador",
+     "object_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s5",
+     "relation": "is having",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "the saludador, maese Andrés",
+     "subject_ids": [
+      "CH-30624e024595"
+     ],
+     "object": "a fine effect",
+     "subject_group": "OCC.SALUDADOR"
+    },
+    {
+     "key": "s6",
+     "relation": "is resting",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "-"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "Soltad"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Aqueste embustero",
+     "same_as": [
+      "PO-0e0aaa5f01a7"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "Dejad que pedazos"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "embiste con el Saludador"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "¡Bravo efecto voy haciendo!"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "¡Mírenla cómo descansa!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He takes the blows as proof that the cure works",
+     "why_en": "He says it while she attacks him",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "not-being-black",
+   "work_passages": [
+    "WP-6aa0040795d0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first verse of the song.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "El saludador, maese Andrés",
+       "id": "CH-30624e024595"
+      }
+     ],
+     "words": "Rabio de ver que mi casa,\nNo siendo yo negra en ella,\nElla amanezca sin blanca."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "rages",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "at seeing her house so"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "black"
+    },
+    {
+     "key": "s3",
+     "relation": "wakes",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "her house",
+     "object": "without a coin"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Rabio de ver que mi casa"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No siendo yo negra en ella",
+     "same_as": [
+      "PO-d9dafd2f1bce"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Ella amanezca sin blanca",
+     "same_as": [
+      "PO-d9dafd2f1bce"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "No siendo yo negra en ella,\nElla amanezca sin blanca",
+     "same_as": [
+      "PO-d9dafd2f1bce"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Black and white, skin and coin, are one joke, with the black seller standing by",
+     "why_en": "He sings a few verses later",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "each-sings-what-makes-them-rage",
+   "work_passages": [
+    "WP-9b0c50bd12a2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The dueña, the black man and the squire.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La dueña, doña Teresa Beltrán",
+       "id": "CH-85919d966230"
+      },
+      {
+       "role": "addressee",
+       "who": "the people in the house"
+      }
+     ],
+     "words": "Yo que siendo dueña en todo,\nNo venga á ser dueña en nada."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El negro",
+       "id": "CH-1522f79616a2"
+      },
+      {
+       "role": "addressee",
+       "who": "the people in the house"
+      }
+     ],
+     "words": "aunque venga la flota,\nLo mismo el cacao se valga."
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "El escudero, don Lucas María",
+       "id": "CH-56b572745de2"
+      },
+      {
+       "role": "addressee",
+       "who": "the people in the house"
+      }
+     ],
+     "words": "Yo rabio ser escudero,\nSin que nunca escudos traiga."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the dueña, doña Teresa Beltrán",
+     "subject_ids": [
+      "CH-85919d966230"
+     ],
+     "object": "an owner in everything",
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the dueña, doña Teresa Beltrán",
+     "subject_ids": [
+      "CH-85919d966230"
+     ],
+     "object": "an owner of anything",
+     "subject_group": "OCC.SERVANT",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "dueña en nada",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s1",
+     "to": "s2"
+    },
+    {
+     "key": "s3",
+     "relation": "costs",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "cacao",
+     "object": "the same"
+    },
+    {
+     "key": "s4",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the fleet",
+     "object": "-"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s3"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the squire, don Lucas María",
+     "subject_ids": [
+      "CH-56b572745de2"
+     ],
+     "object": "a squire",
+     "subject_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s6",
+     "relation": "ever carries",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the squire, don Lucas María",
+     "subject_ids": [
+      "CH-56b572745de2"
+     ],
+     "object": "escudos",
+     "subject_group": "OCC.SERVANT",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "nunca escudos",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "l3",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s5",
+     "to": "s6"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "siendo dueña en todo",
+     "same_as": [
+      "PO-995e4103d578"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "No venga á ser dueña en nada",
+     "same_as": [
+      "PO-995e4103d578"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "siendo dueña en todo,\nNo venga á ser dueña en nada",
+     "same_as": [
+      "PO-995e4103d578"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Lo mismo el cacao se valga"
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "aunque venga la flota"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "aunque venga la flota,\nLo mismo el cacao se valga"
+    },
+    {
+     "key": "c7",
+     "saying": "y3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "ser escudero",
+     "same_as": [
+      "PO-fe544cf12242"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "y3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "nunca escudos traiga",
+     "same_as": [
+      "PO-fe544cf12242"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "y3",
+     "statement": "l3",
+     "stance": "affirms",
+     "words": "ser escudero,\nSin que nunca escudos traiga",
+     "same_as": [
+      "PO-fe544cf12242"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The names of the trades promise what the servants do not have",
+     "why_en": "«Dueña en todo» and nothing owned, «escudero» and no «escudos»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "dressed-as-lady-and-as-kitchen-maid",
+   "work_passages": [
+    "WP-936550b7e42c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The stage direction dresses them.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is dressed",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Doña Bárbula",
+     "subject_ids": [
+      "CH-3edc19e58f9c"
+     ],
+     "object": "as a lady"
+    },
+    {
+     "key": "s2",
+     "relation": "is dressed",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Casilda",
+     "subject_ids": [
+      "CH-c1e3e20f7812"
+     ],
+     "object": "as a kitchen maid",
+     "subject_group": "OCC.SERVANT"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vestida de dama"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "CASILDA, de fregona"
+    }
+   ]
+  },
+  {
+   "key": "what-mistress-does-not-rage",
+   "work_passages": [
+    "WP-2e8583d5736f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The two maids at the tavern.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-926e6f21786a"
+      }
+     ],
+     "words": "Mi ama queda rabiando."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Luisa",
+       "id": "CH-926e6f21786a"
+      },
+      {
+       "role": "addressee",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      }
+     ],
+     "words": "¿Qué ama no queda así?"
+    },
+    {
+     "key": "y3",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-926e6f21786a"
+      }
+     ],
+     "words": "Vengo buscando,\nPorque á curarla acuda..."
+    },
+    {
+     "key": "y4",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Casilda",
+       "id": "CH-c1e3e20f7812"
+      },
+      {
+       "role": "addressee",
+       "who": "Luisa",
+       "id": "CH-926e6f21786a"
+      }
+     ],
+     "words": "A maese Andres, el que saluda."
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is dressed",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Luisa",
+     "subject_ids": [
+      "CH-926e6f21786a"
+     ],
+     "object": "as a tavern girl"
+    },
+    {
+     "key": "s2",
+     "relation": "is left",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Doña Bárbula",
+     "subject_ids": [
+      "CH-3edc19e58f9c"
+     ],
+     "object": "raging"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "by_nature",
+     "subject": "a mistress",
+     "object": "in some other state than raging"
+    },
+    {
+     "key": "s4",
+     "relation": "is looking",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Casilda",
+     "subject_ids": [
+      "CH-c1e3e20f7812"
+     ],
+     "object": "for somebody to cure her mistress"
+    },
+    {
+     "key": "s5",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "the saludador, maese Andrés",
+     "subject_ids": [
+      "CH-30624e024595"
+     ],
+     "object": "maese Andrés, the one who heals by blessing",
+     "subject_group": "OCC.SALUDADOR"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "LUISA, vestida de moza de taberna"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Mi ama queda rabiando"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "¿Qué ama no queda así?",
+     "same_as": [
+      "PO-690b74f190ef"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Vengo buscando,\nPorque á curarla acuda"
+    },
+    {
+     "key": "c5",
+     "saying": "y4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "maese Andres, el que saluda",
+     "same_as": [
+      "PO-68ff9c8de79c"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "y2",
+     "met": "not_told",
+     "told_by": "reader",
+     "note_en": "Casilda goes on with her errand."
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "Two maids laugh at all mistresses with the word for the illness",
+     "why_en": "«Rabiar» is to have rabies and to be furious",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "such-a-message-to-an-heiress",
+   "work_passages": [
+    "WP-0be6657b0ee8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A bill comes to doña Aldonza.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the narrator"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "nobody"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the shop assistant"
+      },
+      {
+       "role": "addressee",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      }
+     ],
+     "words": "si no se paga hoy,\nSe ejecutará mañana."
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Doña Aldonza Equivalente",
+       "id": "CH-fd06a77fe191"
+      },
+      {
+       "role": "addressee",
+       "who": "the shop assistant"
+      }
+     ],
+     "words": "¡A una mujer, á diez vidas\nHeredera en la montaña,\nDe una casa solariega,\nTal recado!"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is paid",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the bill",
+     "object": "today"
+    },
+    {
+     "key": "s2",
+     "relation": "will be enforced",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the bill",
+     "object": "tomorrow"
+    },
+    {
+     "key": "s3",
+     "relation": "has been heiress for ten lives",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Doña Aldonza Equivalente",
+     "subject_ids": [
+      "CH-fd06a77fe191"
+     ],
+     "object": "to an ancestral house in the mountains"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "si no se paga hoy"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Se ejecutará mañana"
+    },
+    {
+     "key": "c3",
+     "saying": "y2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "á diez vidas\nHeredera en la montaña,\nDe una casa solariega"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "A noble house in the mountains is all that she sets against her debts",
+     "why_en": "She has no fire at home and pays nobody",
+     "sure": 2
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "the narrator",
+   "name_es": "El narrador",
+   "name_en": "The narrator",
+   "stands": "other"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Bárbula",
+   "name_es": "Doña Bárbula",
+   "name_en": "Doña Bárbula",
+   "stands": "other"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Casilda",
+   "name_es": "Casilda",
+   "name_en": "Casilda",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Hermenegilda Casaca",
+   "name_es": "Doña Hermenegilda Casaca",
+   "name_en": "Doña Hermenegilda Casaca",
+   "stands": "other"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Aldonza Equivalente",
+   "name_es": "Doña Aldonza Equivalente",
+   "name_en": "Doña Aldonza Equivalente",
+   "stands": "other"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El escudero, don Lucas María",
+   "name_es": "El escudero, don Lucas María",
+   "name_en": "The squire, don Lucas María",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El portugués",
+   "name_es": "El portugués",
+   "name_en": "The Portuguese",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El francés",
+   "name_es": "El francés",
+   "name_en": "The Frenchman",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El negro",
+   "name_es": "El negro",
+   "name_en": "The black man",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El saludador, maese Andrés",
+   "name_es": "El saludador, maese Andrés",
+   "name_en": "The saludador, maese Andrés",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "La dueña, doña Teresa Beltrán",
+   "name_es": "La dueña, doña Teresa Beltrán",
+   "name_en": "The dueña, doña Teresa Beltrán",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Luisa",
+   "name_es": "Luisa",
+   "name_en": "Luisa",
+   "stands": "own"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "the shop assistant",
+   "name_es": "El mancebo de tienda",
+   "name_en": "The shop assistant",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Bárbula",
+   "id": "CH-3edc19e58f9c",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Casilda",
+   "id": "CH-c1e3e20f7812",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Hermenegilda Casaca",
+   "id": "CH-3b44fd78cb61",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Aldonza Equivalente",
+   "id": "CH-fd06a77fe191",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El escudero, don Lucas María",
+   "id": "CH-56b572745de2",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El portugués",
+   "id": "CH-44052da000bf",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El francés",
+   "id": "CH-c8b4a1030328",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El negro",
+   "id": "CH-1522f79616a2",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "El saludador, maese Andrés",
+   "id": "CH-30624e024595",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "La dueña, doña Teresa Beltrán",
+   "id": "CH-85919d966230",
+   "how": "is"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Luisa",
+   "id": "CH-926e6f21786a",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-30624e024595",
+   "rank": "commoner",
+   "living": "healing",
+   "words": {
+    "living": "el que saluda"
+   }
+  },
+  {
+   "character": "CH-c1e3e20f7812",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "living": "de fregona"
+   }
+  },
+  {
+   "character": "CH-3edc19e58f9c",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "Only the title doña, which alone is not enough"
+  },
+  {
+   "character": "CH-fd06a77fe191",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "She claims to inherit an ancestral house, and the play laughs at the claim"
+  },
+  {
+   "character": "CH-3b44fd78cb61",
+   "rank": "not_stated",
+   "living": "not_stated",
+   "why_en": "Only the title doña, which alone is not enough"
+  },
+  {
+   "character": "CH-85919d966230",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "living": "aquesa criada"
+   }
+  },
+  {
+   "character": "CH-56b572745de2",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "living": "ese escudero"
+   }
+  },
+  {
+   "character": "CH-44052da000bf",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "living": "miña peza de holanda"
+   }
+  },
+  {
+   "character": "CH-c8b4a1030328",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "living": "aquellas randas"
+   }
+  },
+  {
+   "character": "CH-1522f79616a2",
+   "rank": "commoner",
+   "living": "trade",
+   "words": {
+    "living": "aquellas seis cajas\nDe chocolate"
+   }
+  },
+  {
+   "character": "CH-926e6f21786a",
+   "rank": "commoner",
+   "living": "service",
+   "words": {
+    "living": "moza de taberna"
+   }
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "the narrator",
+   "sex": "no_sex",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "the shop assistant",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "trade"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-30624e024595",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-c1e3e20f7812",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-3edc19e58f9c",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "She is only named or seen in passing."
+  },
+  {
+   "record": "CH-fd06a77fe191",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-3b44fd78cb61",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "She is only named or seen in passing."
+  },
+  {
+   "record": "CH-85919d966230",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-56b572745de2",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-44052da000bf",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-c8b4a1030328",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-1522f79616a2",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-926e6f21786a",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-958c2a3800b9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-958c2a3800b9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-3b712a0ee503",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "She speaks of all of them in general."
+  },
+  {
+   "record": "PO-3b712a0ee503",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8d2f08a4fa3b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-8d2f08a4fa3b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-de040fdcb64f",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-de040fdcb64f",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-15c1637c6b63",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-15c1637c6b63",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-2a2182833c5a",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "PO-2a2182833c5a",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-78ec5fbb6cb9",
+   "matter": "power",
+   "reading_1": "tells",
+   "reading_2": "tells"
+  },
+  {
+   "record": "PO-78ec5fbb6cb9",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-a5023b383a2f",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-a5023b383a2f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1ff6a44d9e81",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-1ff6a44d9e81",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-9841ff000d37",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-9841ff000d37",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-ec544ca27636",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-ec544ca27636",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-e6c73ddafc9a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-e6c73ddafc9a",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-94df0a66e339",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-94df0a66e339",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0e0aaa5f01a7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-0e0aaa5f01a7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-d9dafd2f1bce",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The colour is only used for a play on words."
+  },
+  {
+   "record": "PO-d9dafd2f1bce",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "The colour is only used for a play on words."
+  },
+  {
+   "record": "PO-fe544cf12242",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-fe544cf12242",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A complaint of one's lot that blames nobody."
+  },
+  {
+   "record": "PO-995e4103d578",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "PO-995e4103d578",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A complaint of one's lot that blames nobody."
+  },
+  {
+   "record": "PO-690b74f190ef",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "She speaks of all of them in general."
+  },
+  {
+   "record": "PO-690b74f190ef",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-68ff9c8de79c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "PO-68ff9c8de79c",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-fd40ea8d72f1",
+   "matter": "power",
+   "reading_1": "owner",
+   "reading_2": "owner"
+  },
+  {
+   "record": "SC-fd40ea8d72f1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-a89e5ec3d572",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "beside"
+  },
+  {
+   "record": "SC-a89e5ec3d572",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ceeea5ae5ba3",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-ceeea5ae5ba3",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A complaint of one's lot that blames nobody."
+  },
+  {
+   "record": "SC-119881bb1079",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "self"
+  },
+  {
+   "record": "SC-119881bb1079",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "neither",
+   "why_en": "A complaint of one's lot that blames nobody."
+  }
+ ],
+ "placed": [
+  {
+   "record": "SC-7cd2229f1299",
+   "words": "Por un saludador que me salude",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-467bf9798534",
+   "words": "la taberna sé donde uno acude",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-33fa5bd467e4",
+   "words": "quedo\nHuérfana de ama",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-a9c38d3d3665",
+   "words": "¿Qué virtud esta es",
+   "group": "OCC.SALUDADOR",
+   "about": "group"
+  },
+  {
+   "record": "SC-769468e3334c",
+   "words": "¿Si se habrá muerto fuera de su centro?",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-930a8493fc23",
+   "words": "Llámase Doña Teresa\nBeltran aquesa criada",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-c4d77c81e687",
+   "words": "ese escudero Don Lúcas\nMaría",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-fd40ea8d72f1",
+   "words": "majadero",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-0c5453380895",
+   "words": "Sale UN NEGRO",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-712161155bc1",
+   "words": "las di hasta\nA siete reales",
+   "group": "ORI.NEGRO",
+   "about": "person"
+  },
+  {
+   "record": "SC-a963fcf2dd4a",
+   "words": "estaba\nSaludando unos borregos",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-d9d9477e7ccc",
+   "words": "me rucias",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-a89e5ec3d572",
+   "words": "Aqueste embustero",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-8194137a4cb0",
+   "words": "¡Bravo efecto voy haciendo!",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  },
+  {
+   "record": "SC-4cff18fc8133",
+   "words": "siendo dueña en todo",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-ceeea5ae5ba3",
+   "words": "No venga á ser dueña en nada",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-dee0deb3327b",
+   "words": "ser escudero",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-119881bb1079",
+   "words": "nunca escudos traiga",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-3f50febb646c",
+   "words": "CASILDA, de fregona",
+   "group": "OCC.SERVANT",
+   "about": "person"
+  },
+  {
+   "record": "SC-3dfb3f48177b",
+   "words": "maese Andres, el que saluda",
+   "group": "OCC.SALUDADOR",
+   "about": "person"
+  }
+ ],
+ "trait_ideas": [
+  {
+   "record": "PO-958c2a3800b9",
+   "words": "taberna",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-8d2f08a4fa3b",
+   "words": "su centro",
+   "idea": "drunk"
+  },
+  {
+   "record": "PO-15c1637c6b63",
+   "words": "majadero",
+   "idea": "dull"
+  },
+  {
+   "record": "PO-0e0aaa5f01a7",
+   "words": "embustero",
+   "idea": "liar"
+  },
+  {
+   "record": "PO-fe544cf12242",
+   "words": "nunca escudos traiga",
+   "idea": "poor"
+  },
+  {
+   "record": "PO-995e4103d578",
+   "words": "No venga á ser dueña en nada",
+   "idea": "poor"
+  }
+ ],
+ "sides": [
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Casilda",
+   "group": "OCC.SALUDADOR",
+   "stands": "other",
+   "why_en": "A maid who goes to fetch him"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Casilda",
+   "group": "OCC.SERVANT",
+   "stands": "own",
+   "why_en": "She is a maid and speaks of herself"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Aldonza Equivalente",
+   "group": "OCC.SALUDADOR",
+   "stands": "other",
+   "why_en": "She takes him for a creditor and calls him a fraud"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Aldonza Equivalente",
+   "group": "OCC.SERVANT",
+   "stands": "other",
+   "why_en": "She is the mistress and speaks of her servants"
+  },
+  {
+   "work": "WK-90d815421e1e",
+   "speaker": "Doña Aldonza Equivalente",
+   "group": "ORI.NEGRO",
+   "stands": "other",
+   "why_en": "She says in a joke that she is not black"
+  }
+ ]
+}
