@@ -98,7 +98,7 @@ def without_words(d):
     return E,A,(n,k)
 def corrected_places(p):
     """places-corrections.json: {place: {lat, lon, checked, reason…}}. Every correction says why, and is about a place that we have"""
-    known={r[0] for r in find.db().execute('SELECT id FROM places')}; bad=[]
+    known={r[0] for r in find.db().execute('SELECT id FROM places')}|set(find.JOINED_PLACES); bad=[]   # a place joined to another is still a place
     for i,x in json.load(open(p,encoding='utf-8')).items():
         if i not in known: bad.append(f'{i}: no place has that identifier')
         if not str(x.get('reason') or '').strip(): bad.append(f'{i}: it does not say why ("reason")')

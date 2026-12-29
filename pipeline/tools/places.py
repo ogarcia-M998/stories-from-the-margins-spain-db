@@ -7,7 +7,7 @@ import sys,os,glob,sqlite3,collections,math
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from lib import *
 T=BASE+'places-work/'; F=BASE+'data/places.json'
-SAME={'L-salvatierra-alava':'L-agurain-alava','L-el-puente-del-arzobispo-toledo':'L-puente-del-arzobispo-toledo'}
+SAME=JOINED_PLACES
 km=lambda a,b:math.hypot((a['lat']-b['lat'])*111,(a['lon']-b['lon'])*85)
 def pending(name):
     done={r['wording'] for p in glob.glob(T+'pending-*.json') for r in read_json(p)}; old=read_json(F); known={norm(k) for k in list(old['wordings'])+list(old.get('not_located') or {})}
