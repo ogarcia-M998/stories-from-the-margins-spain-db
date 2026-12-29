@@ -162,7 +162,7 @@ One row for each question and each answer to it. **A silence has a question and 
 - **If the paper never writes the question** («no quiso decir su nombre»), do not make a saying of it, because those words are the clerk's about the reply. Leave `question` out and write `asked_en`, what was asked as far as the words show ("her name"), and `asked`, who was asked, with `asked_id` if they are in the database. `asker` is for who asked, if the text says so.
 - `told_by`: `text` if the clerk, a witness, the judge or the person's own reported words say how it was met («calló», «no quiso», «no sabe»). Then `words` has those words. `reader` if only you see it, by setting the reply beside the question. That the clerk calls a reply beside the point, and that we do, are two things.
 - **What the judge made of it** goes in the stance of the judge, or in `note_en`, and never in `met`.
-- A question without a row has not been looked at. No one has yet found a reply that asks a question back, so there is no code for it: if you find one, say so.
+- A question without a row has not been looked at. **A reply that asks a question back** has no code of its own. The first was found on 29 December 2026 in Cervantes, *El retablo de las maravillas*: «¿Véisle vos, Castrado?», «Pues ¿no le había de ver?». Its words only ask, so its stance is `questions`. What it lets understand, here that he does see him, goes in an interpretation with its sureness. `met` is judged by that: `answered` here, or `beside` if it leaves the thing open.
 
 *Tried on 27 December 2026 on ten questions, by two readers apart: they gave the same `met` in all ten, and the same `told_by` in nine. Both readers were the same AI and the cases were chosen, so this is weak evidence. `not_told` had no case.*
 
