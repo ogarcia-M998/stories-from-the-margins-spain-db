@@ -1,0 +1,7019 @@
+{
+ "schema": 1,
+ "batch": "toledo-antonio-de-torres-musico-madrid-1570-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-antonio-de-torres-musico-madrid-1570-01/report.md"
+ ],
+ "notes": "The trial of Antonio de Torres, musician, Madrid 1570, taken apart text by text: the covers, the two tailors and their confirmation, three hearings, the prosecutor, the guardian, the accusation and the answer, his family and life, the statements read to him, the sentence, the abjuration and the penance.",
+ "texts": [
+  {
+   "key": "portadas-de-antonio-de-torres-1570",
+   "passages": [
+    "T-adf3ffec029c",
+    "T-35f03216c8cf",
+    "T-ce1af99bc2e1",
+    "T-5ad0f5e98776"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The modern cover and the old one: what the archive and the court wrote about the case.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the hand on the covers"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is tried for",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "Deshonestidad"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "musico",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "penanced on 23 May 1570"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Deshonestidad."
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "contra antonio de torres musico",
+     "claim": "H-48fe429ccce2"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Penit(encia)do. xxiij. Mayo. 1570.",
+     "tells": [
+      "E-7e3d69b32c42"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "«Deshonestidad» is a heading of the archive, and not a charge",
+     "why_en": "It is written in a hand of the nineteenth century, and no paper of 1570 has the word",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who wrote the modern cover",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "testigo-pedro-de-robles-8-mayo-1570",
+   "passages": [
+    "T-57f255d4671c",
+    "T-e517bdaa44c9",
+    "T-07704d941388",
+    "T-bc0f73c07dab"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The tailor Robles tells of the night in their lodging. The only one who tells of eight days, of Saint Paul, and that Antonio gave way before the sermon.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "preguntado si sabe o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) si que cree que es sobre",
+     "obtained": "inquiry",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "avia honbre alli que avia mas de seys me ses que no sabia que cosa hera muger"
+    },
+    {
+     "key": "w4",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "este dixo lo mysmo"
+    },
+    {
+     "key": "w5",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "q(ue) hera ynposible detenerse un honbre ocho dias sin tratar con muger"
+    },
+    {
+     "key": "w6",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "si desa manera haze el consejo de san pablo"
+    },
+    {
+     "key": "w7",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "a esto dixo el d(ic)ho torres que tratar con una muger"
+    },
+    {
+     "key": "w8",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "este y el dicho yuste le dixeron q(ue) hera pecado mor tal"
+    },
+    {
+     "key": "w9",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "el d(ic)ho torres dixo que el ansi lo avia oydo dezir"
+    },
+    {
+     "key": "w10",
+     "inside": "w2",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "este le pregun to a quien lo avia oydo dezir"
+    },
+    {
+     "key": "w11",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "el dixo que no se acordava",
+     "answers": "w9"
+    },
+    {
+     "key": "w12",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "despues q(ue) hablaron en ello el d(ic)ho torres dixo"
+    },
+    {
+     "key": "w13",
+     "inside": "w2",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "le dixeron al d(ic)ho torres q(ue) se viniese acusar"
+    },
+    {
+     "key": "w14",
+     "inside": "w2",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "el d(ic)ho torres dixo que el ven dria"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "why he was called"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "musico",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "lodges in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the same house as Robles"
+    },
+    {
+     "key": "s4",
+     "relation": "is a companion of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "p(edr)o de rrobles, tailor",
+     "object_ids": [
+      "P-69eb0d857065"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "talked of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the three",
+     "object": "women"
+    },
+    {
+     "key": "s6",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "goes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to accuse himself before the Inquisition"
+    },
+    {
+     "key": "s8",
+     "relation": "has been without",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "a woman for more than six months"
+    },
+    {
+     "key": "s9",
+     "relation": "has been without",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "a woman for more than six months"
+    },
+    {
+     "key": "s10",
+     "relation": "goes without",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a man",
+     "object": "a woman for eight days",
+     "norm": "can"
+    },
+    {
+     "key": "s11",
+     "relation": "marry",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "men"
+    },
+    {
+     "key": "s12",
+     "relation": "is better than",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "marrying",
+     "object": "burning"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s14",
+     "relation": "meant",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "lying with a woman"
+    },
+    {
+     "key": "s15",
+     "relation": "stops saying",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "such things"
+    },
+    {
+     "key": "s16",
+     "relation": "heard it said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "by others that it is so"
+    },
+    {
+     "key": "s17",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "from whom he heard it"
+    },
+    {
+     "key": "s18",
+     "relation": "denounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s19",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "28 years old"
+    },
+    {
+     "key": "s20",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dixo q(ue) si que cree que es sobre"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "un musico q(ue) posa alli tanbien q(ue) se llama torres",
+     "claim": "H-3d49395092e8"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "un musico q(ue) posa alli tanbien",
+     "tells": [
+      "E-c2a49b5bbc5d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "yuste sastre conpa ñero suyo"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "tratando de cosas de mugeres",
+     "tells": [
+      "E-c2a49b5bbc5d"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no le tiene odio ny mala voluntad"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "este cree q(ue) vino",
+     "tells": [
+      "E-069dda239257"
+     ]
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "avia mas de seys me ses que no sabia que cosa hera muger"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "este dixo lo mysmo"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "hera ynposible detenerse un honbre ocho dias"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "mas vale que te ca ses que no que te abrases"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "mas vale que te ca ses que no que te abrases"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "como no fuese casa da que no hera pecado mortal"
+    },
+    {
+     "key": "c15",
+     "saying": "w2",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "este entendio q(ue) lo dezia por echarse un honbre con una muger"
+    },
+    {
+     "key": "c16",
+     "saying": "w8",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "hera pecado mor tal"
+    },
+    {
+     "key": "c17",
+     "saying": "w8",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "que no dixese aquello"
+    },
+    {
+     "key": "c18",
+     "saying": "w9",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "el ansi lo avia oydo dezir"
+    },
+    {
+     "key": "c19",
+     "saying": "w10",
+     "statement": "s16",
+     "stance": "questions",
+     "words": "a quien lo avia oydo dezir"
+    },
+    {
+     "key": "c20",
+     "saying": "w11",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "no se acordava"
+    },
+    {
+     "key": "c21",
+     "saying": "w12",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "pecado mortal devia"
+    },
+    {
+     "key": "c22",
+     "saying": "w13",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "q(ue) se viniese acusar de aquello"
+    },
+    {
+     "key": "c23",
+     "saying": "w13",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "sino q(ue) vendria este a denunçiarlo"
+    },
+    {
+     "key": "c24",
+     "saying": "w14",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "el ven dria"
+    },
+    {
+     "key": "c25",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "de hedad de veynte y ocho a(ño)s poco mas o menos"
+    },
+    {
+     "key": "c26",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "encargosele el secreto y p(ro)metiolo"
+    }
+   ],
+   "markers": [
+    {
+     "words": "este cree",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c8",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "devia",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c21",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w5",
+     "says_en": "He excuses the sin by need",
+     "why_en": "He says that nobody can hold back, just before he says that it is no mortal sin",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w2",
+     "what_en": "Whether the last letters of «haze el consejo» make it an order or a report",
+     "mark": "undecided"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w11",
+     "met": "cannot_say",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-yuste-de-orduna-8-mayo-1570",
+   "passages": [
+    "T-882bcf3fb943",
+    "T-18b9de6bd1e7",
+    "T-ff93dde8eb41"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The younger tailor. The only one who speaks of heresy and of an auto de fe that he had seen.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "preg(unta)do si sabe o presume la causa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que cree que deve ser sobre",
+     "obtained": "inquiry",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "el dicho torres dixo q(ue) no hera pecado"
+    },
+    {
+     "key": "w4",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "este le dixo q(ue) hera mal dicho"
+    },
+    {
+     "key": "w5",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "el avia oydo dezir a otros"
+    },
+    {
+     "key": "w6",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "este le dixo que por otro tanto avia visto sacar a otros"
+    },
+    {
+     "key": "w7",
+     "inside": "w2",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "este le dixo q(ue) se fue se a confesar al sancto ofiçio"
+    },
+    {
+     "key": "w8",
+     "inside": "w2",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "le tornaron a acordar q(ue) se viniese a denunçiar"
+    },
+    {
+     "key": "w9",
+     "inside": "w2",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "el dicho to rres dixo q(ue) si vendria"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "why he was called"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "musico",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "talked of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the three",
+     "object": "women"
+    },
+    {
+     "key": "s4",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "silent"
+    },
+    {
+     "key": "s5",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a sin"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what antonio said",
+     "object": "ill said"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what antonio said",
+     "object": "Eregia",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "Eregia"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "heard it said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "by others that it is so"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a venial sin"
+    },
+    {
+     "key": "s11",
+     "relation": "were taken out to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "others",
+     "object": "the auto of the Inquisition of Toledo for the same"
+    },
+    {
+     "key": "s12",
+     "relation": "goes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to accuse himself before the Inquisition"
+    },
+    {
+     "key": "s13",
+     "relation": "denounces",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "20 years old"
+    },
+    {
+     "key": "s15",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cree que deve ser sobre"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "torres musico",
+     "claim": "H-2fdec831d203"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tratavan de cosas de mugeres",
+     "tells": [
+      "E-c2a49b5bbc5d"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "el d(ic)ho torres callo"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no le tiene odio"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no hera pecado Echarse con una muger soltera"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "hera mal dicho"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "hera Eregia"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "el avia oydo dezir a otros"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "hera pecado venyal"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por otro tanto avia visto sacar a otros al auto de la ynq(uisici)on de t(ole)do"
+    },
+    {
+     "key": "c13",
+     "saying": "w7",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "q(ue) se fue se a confesar al sancto ofiçio"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "sino que este lo denunçiaria"
+    },
+    {
+     "key": "c15",
+     "saying": "w8",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "q(ue) se viniese a denunçiar"
+    },
+    {
+     "key": "c16",
+     "saying": "w9",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "si vendria"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "de hedad de v(ein)te años poco mas o menos"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "encargosele el secreto y p(ro)metiolo"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w6",
+     "says_en": "He warns him of a public punishment",
+     "why_en": "He names the auto right after calling it heresy, and Antonio falls silent",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w6",
+     "what_en": "Which auto he had seen, and when",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "ratificacion-de-robles-12-mayo-1570",
+   "passages": [
+    "T-0ff17a119ee4",
+    "T-2b2e87b50918",
+    "T-861b6e6604e7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Before two priests, the witness hears his own words read, and confirms them.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "fuele dicho si se acuerda aver dicho algun dicho"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) si que ante su m(erce)d dixo su dicho",
+     "obtained": "inquiry",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      }
+     ],
+     "words": "fuele dicho q(ue) se le haze saber q(ue) el fiscal"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que lo en el contenido es la verdad",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "having spoken against somebody"
+    },
+    {
+     "key": "s2",
+     "relation": "spoke against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "presents as a witness",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the prosecutor",
+     "object": "p(edr)o de rrobles, tailor",
+     "object_ids": [
+      "P-69eb0d857065"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "confirms",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "what he said against antonio de torres"
+    },
+    {
+     "key": "s5",
+     "relation": "will harm",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "what he says now",
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor",
+     "subject_ids": [
+      "P-69eb0d857065"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "relation": "are present as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "françisco de mesa, priest and the bachelor aguilera, priest",
+     "subject_ids": [
+      "P-8ef669b363eb",
+      "P-9ceab1a908a5"
+     ],
+     "object": "honest and religious persons who swear secrecy"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si se acuerda aver dicho algun dicho"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dixo q(ue) si que ante su m(erce)d"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dixo su dicho contra antonio de torres musico",
+     "tells": [
+      "E-1fcd835c8186"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el fiscal del sancto ofiçio le presen ta por t(estig)o"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "se afirme y Rati fique en ella"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "lo que agora dixere parara perJuy zio al d(ic)ho antonio de torres"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en ello se afirma y Ratifica",
+     "tells": [
+      "E-d01dfedd271a"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no por odio"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "en cargosele el secreto"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "por honestas y Religiosas p(er)s(on)as que Juraron de guardar secreto"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "ratificacion-de-yuste-12-mayo-1570",
+   "passages": [
+    "T-867beaa0ad98",
+    "T-3c6d9c0617d4",
+    "T-3c0ae096d4a2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Before two priests, the witness hears his own words read, and confirms them.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "preguntado si se acuerda aver dicho algun dicho"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) se acuerda que ante su m(erce)d dixo su dicho",
+     "obtained": "inquiry",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "fuele dicho q(ue) se le haze saber q(ue) el fiscal"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) lo en el contenydo es la ver dad",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "having spoken against somebody"
+    },
+    {
+     "key": "s2",
+     "relation": "spoke against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "presents as a witness",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the prosecutor",
+     "object": "yuste de orduña, tailor",
+     "object_ids": [
+      "P-e33a66441553"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "confirms",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "what he said against antonio de torres"
+    },
+    {
+     "key": "s5",
+     "relation": "will harm",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "what he says now",
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "hates",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s8",
+     "relation": "are present as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "françisco de mesa, priest and the bachelor aguilera, priest",
+     "subject_ids": [
+      "P-8ef669b363eb",
+      "P-9ceab1a908a5"
+     ],
+     "object": "honest and religious persons who swear secrecy"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "si se acuerda aver dicho algun dicho"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dixo q(ue) se acuerda"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "dixo su dicho contra antonio de torres musico",
+     "tells": [
+      "E-1fcd835c8186"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el fiscal del sancto ofiçio le pre senta por t(estig)o"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "se afirme y Ratifique en ella"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "lo que agora dixere parara perJuyzio al d(ic)ho antonio de torres"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en ello se afirma y Ratifica",
+     "tells": [
+      "E-d01dfedd271a"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no por odio"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "encargosele el secreto"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "por onestas y rreligiosas personas q(ue) tienen Jurado de guardar secreto"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "primera-audiencia-de-torres-8-mayo-1570",
+   "passages": [
+    "T-f45520b8ca56",
+    "T-7b69f97a3fb4",
+    "T-07b1dab6e7fb",
+    "T-80627e8f9365",
+    "T-7578bbe1cf26",
+    "T-0051683b64ac",
+    "T-3d2ecfb5ffe4",
+    "T-5fb0adc33514",
+    "T-bc3f75d557f1",
+    "T-290decd317cb",
+    "T-c36fa1ee61fc",
+    "T-b840e2b479bf",
+    "T-e654b98109c2",
+    "T-3bd15f6f006f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He comes unsummoned, tells of the night and of the sermon, and is asked what he believed and why.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) viene a dezir por descargo de su conçien çia",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "el dicho yuste dixo que caro cuesta esto de las mugeres"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "el rrobles dixo por eso es bueno ser los honbres casados"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "el dicho yuste dixo pues en verdad"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "este dixo enton çes"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "speaker",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "los suso dichos le dixeron"
+    },
+    {
+     "key": "w7",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "p(edr)o de rrobles, tailor",
+       "id": "P-69eb0d857065"
+      },
+      {
+       "role": "addressee",
+       "who": "yuste de orduña, tailor",
+       "id": "P-e33a66441553"
+      }
+     ],
+     "words": "este dixo q(ue) hera mayor pe cado"
+    },
+    {
+     "key": "w8",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor Ramirez, preacher",
+       "id": "P-fc669e29e7dc"
+      },
+      {
+       "role": "addressee",
+       "who": "the people at the sermon"
+      }
+     ],
+     "words": "entendio que dezia q(ue) hera pecado"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado si a dicho las dichas palabras otras vezes"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "mugeres solteras / dixo que no",
+     "obtained": "examination",
+     "answers": "w9"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "fuele dicho que declare a quien a oydo"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que ny lo a leydo ny oydo a nadie",
+     "obtained": "examination",
+     "answers": "w11"
+    },
+    {
+     "key": "w13",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "fuele dicho q(ue) declare en q(ue) se fundava"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que le paresçio que hera mayor pecado",
+     "obtained": "examination",
+     "answers": "w13"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado si sabe los mandamy(ent)os"
+    },
+    {
+     "key": "w16",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) si",
+     "obtained": "examination",
+     "answers": "w15"
+    },
+    {
+     "key": "w17",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado el sesto mandamy(ent)o"
+    },
+    {
+     "key": "w18",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que no Echarse con las mugeres",
+     "obtained": "examination",
+     "answers": "w17"
+    },
+    {
+     "key": "w19",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado si lo confesava a sus confesores"
+    },
+    {
+     "key": "w20",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) si pero que no lo confesava por pecado mortal",
+     "obtained": "examination",
+     "answers": "w19"
+    },
+    {
+     "key": "w21",
+     "inside": "w20",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "his confessors"
+      }
+     ],
+     "words": "sino que dezia tuve quenta con tal y tal muger"
+    },
+    {
+     "key": "w22",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "fuele dicho que piense bien este su negoçio"
+    },
+    {
+     "key": "w23",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) no tiene mas q(ue) dezir",
+     "obtained": "examination",
+     "answers": "w22"
+    },
+    {
+     "key": "w24",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "le mando que guarde esta villa por carzel"
+    },
+    {
+     "key": "w25",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "y p(ro)metiolo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "without being called"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "musico",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a school of dancing in the street of barrio nuevo"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "20 years old"
+    },
+    {
+     "key": "s5",
+     "relation": "live in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "p(edr)o de rrobles, tailor and yuste de orduña, tailor",
+     "subject_ids": [
+      "P-69eb0d857065",
+      "P-e33a66441553"
+     ],
+     "object": "the same house as Antonio"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "the man in prison for adultery",
+     "subject_ids": [
+      "P-84a6419aef39"
+     ],
+     "object": "in prison for adultery"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a venial sin"
+    },
+    {
+     "key": "s8",
+     "relation": "has more",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to tell"
+    },
+    {
+     "key": "s9",
+     "relation": "were present at",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "others",
+     "object": "the talk"
+    },
+    {
+     "key": "s10",
+     "relation": "cost",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "dealings with women",
+     "object": "dear"
+    },
+    {
+     "key": "s11",
+     "relation": "is good for",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "being married",
+     "object": "men"
+    },
+    {
+     "key": "s12",
+     "relation": "has been without",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "yuste de orduña, tailor",
+     "subject_ids": [
+      "P-e33a66441553"
+     ],
+     "object": "a woman for more than three or four months"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s14",
+     "relation": "stops saying",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "such things"
+    },
+    {
+     "key": "s15",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what antonio said",
+     "object": "ill said"
+    },
+    {
+     "key": "s16",
+     "relation": "is a greater sin than",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with a married woman",
+     "object": "carnal conversation with an unmarried woman"
+    },
+    {
+     "key": "s17",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a sin"
+    },
+    {
+     "key": "s18",
+     "relation": "goes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to accuse himself before the Inquisition"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s17",
+     "to": "s18",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s19",
+     "relation": "told the opinion",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "more than that once"
+    },
+    {
+     "key": "s20",
+     "relation": "heard it said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "by others that it is so"
+    },
+    {
+     "key": "s21",
+     "relation": "read it in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "some book"
+    },
+    {
+     "key": "s22",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a reason to believe it"
+    },
+    {
+     "key": "s23",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with a married woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s24",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the commandments"
+    },
+    {
+     "key": "s25",
+     "relation": "means",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the sixth commandment",
+     "object": "?"
+    },
+    {
+     "key": "s26",
+     "relation": "forbids",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the sixth commandment",
+     "object": "lying with women",
+     "norm": "none"
+    },
+    {
+     "key": "s27",
+     "relation": "confessed it to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "his confessors"
+    },
+    {
+     "key": "s28",
+     "relation": "confessed it as",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s29",
+     "relation": "has lain with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "unmarried women"
+    },
+    {
+     "key": "s30",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s31",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "mercy"
+    },
+    {
+     "key": "s32",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the court",
+     "object": "justice, if he hides something"
+    },
+    {
+     "key": "s33",
+     "relation": "keeps",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the town of madrid as his prison"
+    },
+    {
+     "key": "s34",
+     "relation": "comes back",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the next day"
+    },
+    {
+     "key": "s35",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the secret",
+     "norm": "must"
+    },
+    {
+     "key": "s36",
+     "relation": "leaves without leave",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the town"
+    },
+    {
+     "key": "s37",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "excommunicated"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s36",
+     "to": "s37",
+     "from_denied": false,
+     "to_denied": false
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "paresçio sin ser llamado",
+     "tells": [
+      "E-069dda239257"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "antonio de torres musico",
+     "claim": "H-2fdec831d203"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tiene escuela de dançar en la calle de barrio nuevo"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de hedad de veynte años po co mas o m(en)os",
+     "claim": "H-a3c95a91105a"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "q(ue) bive en la mysma casa"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "uno q(ue) estava preso por adul teryo"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "hasta ayer este lo avia tenido por peca do venyal"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no tiene mas que dezir"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no avia mas p(er)s(on)as delante"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "caro cuesta esto de las mugeres"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "es bueno ser los honbres casados"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "a mas de tres o quatro meses que no se que cosa es muger"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "no hera pecado mortal"
+    },
+    {
+     "key": "c14",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "sino venyal tener conversaçion carnal con una muger soltera"
+    },
+    {
+     "key": "c15",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "que no dixese a quello"
+    },
+    {
+     "key": "c16",
+     "saying": "w6",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "q(ue) hera mal dicho"
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "hera mayor pe cado con una muger casada que con una soltera"
+    },
+    {
+     "key": "c18",
+     "saying": "w8",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "dezia q(ue) hera pecado",
+     "tells": [
+      "E-8a82f4fcfe5f"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "por eso lo viene a dezir por descargar su conçiençia"
+    },
+    {
+     "key": "c20",
+     "saying": "w9",
+     "statement": "s19",
+     "stance": "questions",
+     "words": "si a dicho las dichas palabras otras vezes"
+    },
+    {
+     "key": "c21",
+     "saying": "w10",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "dixo que no"
+    },
+    {
+     "key": "c22",
+     "saying": "w11",
+     "statement": "s20",
+     "stance": "questions",
+     "words": "a quien a oydo que no es pe cado sino venyal"
+    },
+    {
+     "key": "c23",
+     "saying": "w11",
+     "statement": "s21",
+     "stance": "questions",
+     "words": "si lo a leydo en algun libro"
+    },
+    {
+     "key": "c24",
+     "saying": "w12",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "ny oydo a nadie"
+    },
+    {
+     "key": "c25",
+     "saying": "w12",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "ny lo a leydo"
+    },
+    {
+     "key": "c26",
+     "saying": "w13",
+     "statement": "s22",
+     "stance": "questions",
+     "words": "en q(ue) se fundava a creer"
+    },
+    {
+     "key": "c27",
+     "saying": "w14",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "hera mayor pecado con la casada que con la soltera"
+    },
+    {
+     "key": "c28",
+     "saying": "w14",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "con la casada le paresçia q(ue) hera pecado mortal"
+    },
+    {
+     "key": "c29",
+     "saying": "w14",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "con soltera venyal"
+    },
+    {
+     "key": "c30",
+     "saying": "w15",
+     "statement": "s24",
+     "stance": "questions",
+     "words": "si sabe los mandamy(ent)os"
+    },
+    {
+     "key": "c31",
+     "saying": "w16",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "dixo q(ue) si"
+    },
+    {
+     "key": "c32",
+     "saying": "w17",
+     "statement": "s25",
+     "stance": "questions",
+     "words": "que entiende desto que quyere dezir"
+    },
+    {
+     "key": "c33",
+     "saying": "w18",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "no Echarse con las mugeres"
+    },
+    {
+     "key": "c34",
+     "saying": "w18",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "este lo tenia por pecado venyal con las solteras"
+    },
+    {
+     "key": "c35",
+     "saying": "w19",
+     "statement": "s27",
+     "stance": "questions",
+     "words": "si lo confesava a sus confesores"
+    },
+    {
+     "key": "c36",
+     "saying": "w20",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "dixo q(ue) si"
+    },
+    {
+     "key": "c37",
+     "saying": "w20",
+     "statement": "s28",
+     "stance": "denies",
+     "words": "no lo confesava por pecado mortal"
+    },
+    {
+     "key": "c38",
+     "saying": "w20",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "tuve quenta con tal y tal muger"
+    },
+    {
+     "key": "c39",
+     "saying": "w21",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "tuve quenta con tal y tal muger"
+    },
+    {
+     "key": "c40",
+     "saying": "w22",
+     "statement": "s30",
+     "stance": "calls_for",
+     "words": "diga enteramente la verdad"
+    },
+    {
+     "key": "c41",
+     "saying": "w22",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "con la brevedad y mysericordia q(ue) obiere lugar"
+    },
+    {
+     "key": "c42",
+     "saying": "w22",
+     "statement": "s32",
+     "stance": "affirms",
+     "words": "donde no hazerse a Justiçia"
+    },
+    {
+     "key": "c43",
+     "saying": "w23",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no tiene mas q(ue) dezir"
+    },
+    {
+     "key": "c44",
+     "saying": "w24",
+     "statement": "s33",
+     "stance": "calls_for",
+     "words": "guarde esta villa por carzel",
+     "tells": [
+      "E-d0ab4f14fb6b"
+     ]
+    },
+    {
+     "key": "c45",
+     "saying": "w24",
+     "statement": "s34",
+     "stance": "calls_for",
+     "words": "acuda mañana a la audiençia"
+    },
+    {
+     "key": "c46",
+     "saying": "w24",
+     "statement": "s35",
+     "stance": "calls_for",
+     "words": "guarde secreto so la mesma pena"
+    },
+    {
+     "key": "c47",
+     "saying": "w24",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "no salga della sin su liçençia y mandado so p(en)a de Excomu nyon mayor"
+    },
+    {
+     "key": "c48",
+     "saying": "w25",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "p(ro)metiolo"
+    }
+   ],
+   "markers": [
+    {
+     "words": "entendio que dezia",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c18",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w5",
+     "says_en": "He weighs one sin against another, and does not deny the commandment",
+     "why_en": "He says that it is a sin with both, and that one is greater",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "w20",
+     "says_en": "He speaks of what he does, and not only of an opinion",
+     "why_en": "He tells how he used to confess it",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "That the tailors had threatened to denounce him, and that Yuste spoke of heresy: he does not tell it",
+     "mark": "not_stated"
+    },
+    {
+     "about": "w1",
+     "what_en": "Who learns in his school, and what they pay",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w9",
+     "answer": "w10",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w13",
+     "answer": "w14",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w15",
+     "answer": "w16",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w17",
+     "answer": "w18",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w19",
+     "answer": "w20",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w22",
+     "answer": "w23",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "segunda-audiencia-de-torres-9-mayo-1570",
+   "passages": [
+    "T-965f1db97d4b",
+    "T-55b419e1d1fa",
+    "T-d202052c7fc0",
+    "T-dabbd4fe9f35",
+    "T-80cccaf71dad"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second warning, in the usual words.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "al qual pregunto que es lo que a cordado"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "El qual dixo q(ue) el tiene dicho y confesado la verdad",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "por segunda munyçion se le amonesta"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que el tiene dicho y confesado la verdad y no tiene otra cosa q(ue) dezir",
+     "obtained": "examination",
+     "answers": "w3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has more",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to tell"
+    },
+    {
+     "key": "s2",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s3",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "mercy"
+    },
+    {
+     "key": "s4",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the court",
+     "object": "justice, if he hides something"
+    },
+    {
+     "key": "s5",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "without being called"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "que es lo que a cordado en este su negoçio"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el tiene dicho y confesado la verdad"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene mas q(ue) dezir"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dixese enteram(en)te la verdad"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con la brevedad y mysericor dia q(ue) obiere lugar"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "donde no proveerse a Just(ici)a"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el tiene dicho y confesado la verdad"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene otra cosa q(ue) dezir"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "paresçio sin ser llamado",
+     "tells": [
+      "E-b2e45d8574fc"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nombramiento-de-fiscal-9-mayo-1570",
+   "passages": [
+    "T-3b5c16ff64b9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The inquisitor makes a familiar prosecutor for this one case.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      }
+     ],
+     "words": "crio por fiscal p(ar)a esta causa a arguello"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "el qual lo açebto y Juro"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "becomes",
+     "holds": "for_now",
+     "subject": "Ju(an) de arguello, prosecutor",
+     "subject_ids": [
+      "P-6ea0bc341f64"
+     ],
+     "object": "prosecutor in this case"
+    },
+    {
+     "key": "s2",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ju(an) de arguello, prosecutor",
+     "subject_ids": [
+      "P-6ea0bc341f64"
+     ],
+     "object": "the office well and faithfully"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Ju(an) de arguello, prosecutor",
+     "subject_ids": [
+      "P-6ea0bc341f64"
+     ],
+     "object": "a familiar of the Inquisition"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "crio por fiscal p(ar)a esta causa a arguello",
+     "tells": [
+      "E-b2e45d8574fc"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de usar bien y fielmente el d(ic)ho ofiçio y cargo"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "arguello familiar del sancto ofiçio",
+     "claim": "H-55bdf3d9fe61"
+    }
+   ]
+  },
+  {
+   "key": "tercera-audiencia-de-torres-10-mayo-1570",
+   "passages": [
+    "T-a853b13740e2",
+    "T-d8795d557f30",
+    "T-98044d89fe7e",
+    "T-3cf773482dc3",
+    "T-b96dba500d95",
+    "T-e18d9c01ab7b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The third warning. He says his words again, and is told that he needs a guardian.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "al qual pregunto que es lo que a acordado"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que el tiene dicho y confesado la verdad y no tiene mas que dezir",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "por terz(er)a munyçion se le amonesta"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "el qual dixo que el tiene dicho y confesado que dixo",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "fuele dicho que el tiene confesado y declarado ser menor"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has more",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to tell"
+    },
+    {
+     "key": "s2",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s3",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "mercy"
+    },
+    {
+     "key": "s4",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the court",
+     "object": "justice, if he hides something"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a venial sin"
+    },
+    {
+     "key": "s7",
+     "relation": "confirms",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "what he confessed"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "under 25"
+    },
+    {
+     "key": "s9",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a guardian for the case",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "que es lo que a acordado en este su negoçio"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el tiene dicho y confesado la verdad"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene mas que dezir"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "dixese en teramente la verdad"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "con la brevedad y misericordia q(ue) obiere lugar"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "donde no p(ro)veerse a Justiçia"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no hera pecado mor tal"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "sino venial como fuese soltera"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "si es me nester de nuevo lo confiesa"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ser menor de veynte y çinco a(ño)s"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "conviene q(ue) sea pro veydo de un curador"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "curaduria-de-gines-martel-10-mayo-1570",
+   "passages": [
+    "T-4d27f38e4444",
+    "T-e4dd66a5b49a",
+    "T-ace59dabdec8"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A familiar of the court becomes guardian of the accused. He binds himself and gives a surety.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que nombrava y nombro por su curador"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "gines martel, guardian",
+       "id": "P-cdc16ba5c2ad"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "p(ro)metio q(ue) bien y fiel y diligentemente defendera"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio delgado, surety",
+       "id": "P-064e1edfeea4"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "se obligo q(ue) el d(ic)ho gines martel hara y cunplira"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "gines martel, guardian",
+       "id": "P-cdc16ba5c2ad"
+      }
+     ],
+     "words": "dixo que disçernya y disçernyo al dicho gines martel"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is guardian of",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "gines martel, guardian",
+     "subject_ids": [
+      "P-cdc16ba5c2ad"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "defends",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "gines martel, guardian",
+     "subject_ids": [
+      "P-cdc16ba5c2ad"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ],
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "takes advice from",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "gines martel, guardian",
+     "subject_ids": [
+      "P-cdc16ba5c2ad"
+     ],
+     "object": "the lawyer whom the court names, if his own is not enough"
+    },
+    {
+     "key": "s4",
+     "relation": "pays for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "gines martel, guardian",
+     "subject_ids": [
+      "P-cdc16ba5c2ad"
+     ],
+     "object": "the harm that comes from his fault",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio delgado, surety",
+     "subject_ids": [
+      "P-064e1edfeea4"
+     ],
+     "object": "if Martel does not keep his word",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "gines martel, guardian",
+     "subject_ids": [
+      "P-cdc16ba5c2ad"
+     ],
+     "object": "a familiar of the Inquisition"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "nombrava y nombro por su curador a gines martel"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "defendera al d(ic)ho menor en esta causa"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "don(de) su paresçer no bastare lo tomara con el letrado q(ue) le fuere señala do"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "lo pagara por su p(er)s(on)a y bienes"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el como su fiador lo pagara por el"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "disçernya y disçernyo al dicho gines martel la d(ic)ha curaduria del dicho menor"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "gines martel famyliar del sancto ofiçio",
+     "claim": "H-6e34246db9d2"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether Antonio knew Martel, or was given his name",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "lectura-de-las-confesiones-10-mayo-1570",
+   "passages": [
+    "T-56840356ec91",
+    "T-5a9e0e6d631f",
+    "T-ac5380b59dc3",
+    "T-d2eade3b8c32",
+    "T-d8795d557f30",
+    "T-e05346385ed9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "With his guardian there he confirms what he confessed, and is warned once more before the accusation.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que aquella hera su confision",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "fuele dicho q(ue) el promotor fiscal le quyere po ner acusaçion"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que el tiene dicho y confesado la verdad y no tiene mas que dezir",
+     "obtained": "examination",
+     "answers": "w2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "confirms",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "what he confessed"
+    },
+    {
+     "key": "s2",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s3",
+     "relation": "accuses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ju(an) de arguello, prosecutor",
+     "subject_ids": [
+      "P-6ea0bc341f64"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "mercy"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s2",
+     "to": "s4",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s5",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the court",
+     "object": "justice, if he hides something"
+    },
+    {
+     "key": "s6",
+     "relation": "has more",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to tell"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "en ello se afirmava E afirmo Ratificava y Ratifico"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es ansi verdad"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el promotor fiscal le quyere po ner acusaçion"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "el dixese la verdad"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "avria mas lugar de usar con el de la mysericordia"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "q(ue) se oyra el fiscal y se hara Just(ici)a"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el tiene dicho y confesado la verdad"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no tiene mas que dezir"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "presento una a cusaçion contra el d(ic)ho antonio de torres musico",
+     "tells": [
+      "E-16847fb6ee97"
+     ]
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "acusacion-contra-torres-10-mayo-1570",
+   "passages": [
+    "T-b4b28a23a7f9",
+    "T-2aa4842409e0",
+    "T-6fd0515d1176"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The charge. It says «no sin», where he had said «venial».",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "acuso crimynalmente a antonio de torres"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "not named"
+      }
+     ],
+     "words": "a dicho que Echarse un hombre con una muger soltera"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "musico",
+     "object_group": "OCC.PLAYER"
+    },
+    {
+     "key": "s2",
+     "relation": "is staying in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "madrid"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a baptised Christian"
+    },
+    {
+     "key": "s4",
+     "relation": "offended",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "god, and scandalised those who heard him"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "punished in his person and goods"
+    },
+    {
+     "key": "s6",
+     "relation": "take",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "others",
+     "object": "an example"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s6",
+     "to": "s5",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s7",
+     "relation": "accuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Ju(an) de arguello, prosecutor",
+     "subject_ids": [
+      "P-6ea0bc341f64"
+     ],
+     "object": "out of malice"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a sin"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "antonio de torres musico",
+     "claim": "H-2fdec831d203"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "estante en esta villa"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "siendo el suso dicho cristiano bautizado"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en grande ofensa de dios n(uest)ro s(eñ)or y en es candalo y mal Exenplo de los oyentes"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "le condene en las mayores y mas graves penas"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "porque a el sea castigo y a otros enxenplo"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "esta acusaçion no la pon go de maliçia"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "Echarse un hombre con una muger soltera no hera pecado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "It makes the words graver than they were confessed",
+     "why_en": "He had said «no mortal sino venial». The writ leaves out «mortal»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "respuesta-a-la-acusacion-10-mayo-1570",
+   "passages": [
+    "T-2c532f3b4534",
+    "T-8980a3cc5aa3",
+    "T-b1f3aae38fce",
+    "T-8be9bdaa9eb8",
+    "T-ef72cff5ae97",
+    "T-74150bfe8aeb",
+    "T-f4405b955049"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He admits the words, denies the rest and asks for mercy. Both sides close, and the case goes to proof.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "di xo que es verdad lo contenido en la d(ic)ha acusaçion",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "not named"
+      }
+     ],
+     "words": "porque el dixo que no hera pecado"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que aquella hera su confision"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "nyega lo demas contenydo en la acusaçion"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que afirmandose en lo que tenya dicho"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      }
+     ],
+     "words": "dixo que avia y obo es ta causa por conclusa"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "what the accusation says",
+     "object": "true"
+    },
+    {
+     "key": "s2",
+     "relation": "confirms",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "what he confessed"
+    },
+    {
+     "key": "s3",
+     "relation": "told the opinion",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "more than that once"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a sin"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the rest of the accusation",
+     "object": "true"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "absolved of the rest of the accusation"
+    },
+    {
+     "key": "s7",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "mercy"
+    },
+    {
+     "key": "s8",
+     "relation": "serves",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the confession",
+     "object": "the prosecutor"
+    },
+    {
+     "key": "s9",
+     "relation": "is received to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case",
+     "object": "proof"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es verdad lo contenido en la d(ic)ha acusaçion"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "si neçesario es de nue vo lo confiesa"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no lo dixo mas de aquella vez"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no hera pecado"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en ello se afirmava y afirmo rratificava y Ratifico"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "nyega lo demas contenydo en la acusaçion"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "della pide ser absuelto y dado por libre"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "ser piadosamente penytençiado"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "açebtando las confisiones por el d(ic)ho anto nio de torres fechas en quanto por el hazian"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "pidio ser Resçibido a prueva"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "devia de rresçibir y Resçibia a ambas partes a la prueva"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He does not see, or does not say, that the charge has changed his words",
+     "why_en": "He admits «no hera pecado», after saying «venial» on the same day (img 11)",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "peticion-de-pruebas-del-fiscal-10-mayo-1570",
+   "passages": [
+    "T-683a0aab3d6d",
+    "T-2c3d67cce80b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The prosecutor offers the witnesses and asks that they confirm and be published.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) hazia y hizo Rep(ro)du çion"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "amonestado el d(ic)ho antonio de torres"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "confirm",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the witnesses",
+     "object": "their words"
+    },
+    {
+     "key": "s2",
+     "relation": "publishes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the court",
+     "object": "what the witnesses said"
+    },
+    {
+     "key": "s3",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the truth"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "se Ratifiquen los t(estig)os en la forma del d(e)r(ech)o"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "haga publicaçion de t(estig)os en esta causa"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "diga enteramente la verdad"
+    }
+   ]
+  },
+  {
+   "key": "familia-y-vida-de-torres-23-mayo-1570",
+   "passages": [
+    "T-6e8b1e8bcdd5",
+    "T-aa61adf6cfc0",
+    "T-d09aca65648e",
+    "T-69c55f41eeb2",
+    "T-7a77025bb23b",
+    "T-789f7f9fc1ee",
+    "T-c0e3ad06c3f3",
+    "T-aed7d484e9f7",
+    "T-91c6ebec5dba"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "His parents, his faith, his prayers and his journeys, asked only on the last day.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "al qual pregunto que es lo que a acordado"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que el tiene dicho y confesado la verdad",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado de donde hera su padre y madre"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) su padre se llamo p(edr)o nynez",
+     "obtained": "examination",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado si este o sus parientes a sido preso"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo q(ue) no",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado de que casta y generaçion es"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que cristiano viejo",
+     "obtained": "examination",
+     "answers": "w7"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado si es cristiano bautizado y confirmado"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que si y que confeso y comulgo en su parrochia",
+     "obtained": "examination",
+     "answers": "w9"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "preguntado por el discurso"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que no a salido de su tierra",
+     "obtained": "examination",
+     "answers": "w11"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has more",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to tell"
+    },
+    {
+     "key": "s2",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s3",
+     "relation": "are from",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "his parents",
+     "object": "?"
+    },
+    {
+     "key": "s4",
+     "relation": "works as",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "p(edr)o nynez, his father",
+     "subject_ids": [
+      "P-db2d891fca80"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s5",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "p(edr)o nynez, his father",
+     "subject_ids": [
+      "P-db2d891fca80"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "p(edr)o nynez, his father",
+     "subject_ids": [
+      "P-db2d891fca80"
+     ],
+     "object": "tratante"
+    },
+    {
+     "key": "s7",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "cat(alin)a nynez, his mother",
+     "subject_ids": [
+      "P-87749f053c9a"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "p(edr)o nynez, his father and cat(alin)a nynez, his mother",
+     "subject_ids": [
+      "P-db2d891fca80",
+      "P-87749f053c9a"
+     ],
+     "object": "the bur go de osma"
+    },
+    {
+     "key": "s9",
+     "relation": "were",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio and his kin",
+     "object": "prisoners or penanced of the Inquisition"
+    },
+    {
+     "key": "s10",
+     "relation": "is of the casta",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "cristiano viejo",
+     "ideas": [
+      {
+       "idea": "clean_blood",
+       "word": "cristiano viejo"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a baptised and confirmed Christian"
+    },
+    {
+     "key": "s13",
+     "relation": "confessed and took communion",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "last Lent"
+    },
+    {
+     "key": "s14",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "mass on feast days"
+    },
+    {
+     "key": "s15",
+     "relation": "heard the confession of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the assistant priest of sanct iuste",
+     "subject_ids": [
+      "P-efde898a9614"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the four prayers well, in Latin and on his knees"
+    },
+    {
+     "key": "s17",
+     "relation": "has lived in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "?"
+    },
+    {
+     "key": "s18",
+     "relation": "has been in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "madrid and vall(adol)id"
+    },
+    {
+     "key": "s19",
+     "relation": "has been",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "anywhere else outside his land"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "que es lo que a acordado en este su nego çio"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el tiene dicho y confesado la verdad"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no tiene mas que dezir en este su negoçio"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "de donde hera su padre y madre"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "que ofiçio tenia"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "su padre se llamo p(edr)o nynez",
+     "claim": "H-ea71ea363162"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "p(edr)o nynez tratante",
+     "claim": "H-d221def5e356"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "su madre cat(alin)a nynez",
+     "claim": "H-9ecc384e35ee"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "v(ecin)os del bur go de osma",
+     "claim": "H-49c3daff958e"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "si este o sus parientes a sido preso y penytençiado"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "dixo q(ue) no"
+    },
+    {
+     "key": "c12",
+     "saying": "w7",
+     "statement": "s10",
+     "stance": "questions",
+     "words": "de que casta y generaçion es"
+    },
+    {
+     "key": "c13",
+     "saying": "w8",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "cristiano viejo",
+     "claim": "H-73583d3b2d34"
+    },
+    {
+     "key": "c14",
+     "saying": "w9",
+     "statement": "s12",
+     "stance": "questions",
+     "words": "si es cristiano bautizado y confirmado"
+    },
+    {
+     "key": "c15",
+     "saying": "w9",
+     "statement": "s13",
+     "stance": "questions",
+     "words": "si comulgo y confeso la quaresma pasada y donde"
+    },
+    {
+     "key": "c16",
+     "saying": "w9",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "si oye mysa las fiestas"
+    },
+    {
+     "key": "c17",
+     "saying": "w10",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "dixo que si"
+    },
+    {
+     "key": "c18",
+     "saying": "w10",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "dixo que si"
+    },
+    {
+     "key": "c19",
+     "saying": "w10",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "confeso y comulgo en su parrochia"
+    },
+    {
+     "key": "c20",
+     "saying": "w10",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "con el teny(ent)e cura de sanct iuste"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "dixo las quatro oraçiones bien dichas en latin"
+    },
+    {
+     "key": "c22",
+     "saying": "w11",
+     "statement": "s17",
+     "stance": "questions",
+     "words": "preguntado por el discurso"
+    },
+    {
+     "key": "c23",
+     "saying": "w12",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "mas de hasta aqui y hasta vall(adol)id"
+    },
+    {
+     "key": "c24",
+     "saying": "w12",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "no a salido de su tierra"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "When he came to Madrid, who taught him music and when he opened the school: nobody asks",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w9",
+     "answer": "w10",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w11",
+     "answer": "w12",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "publicacion-y-respuestas-23-mayo-1570",
+   "passages": [
+    "T-39ef05d1d1dc",
+    "T-6e42753f8a92",
+    "T-18242ceb2aa4",
+    "T-79383ffdefda",
+    "T-a08a7ec78b3b",
+    "T-89e45d933081",
+    "T-e27cd2d08004"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The witnesses are read to him without names. He owns to the words, denies having them from others, and gives up his defence.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "fuele dicho q(ue) se le haze saber q(ue) el fiscal"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que es verdad que el dixo hablando con aquellos honbres",
+     "obtained": "examination"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "those men"
+      }
+     ],
+     "words": "no hera pecado mortal hechar se un hombre con una muger"
+    },
+    {
+     "key": "w4",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the first witness, unnamed"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "como lo dize el t(estig)o"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo que dize lo que di cho tiene"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ],
+     "words": "q(ue) se le manda dar traslado desta p(ublicaci)on"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "no quyere traslado ny dezir ny alegar cosa alguna",
+     "answers": "w6"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) de arguello, prosecutor",
+       "id": "P-6ea0bc341f64"
+      }
+     ],
+     "words": "man do dar traslado al fiscal"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "tells",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the truth"
+    },
+    {
+     "key": "s2",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the prosecutor",
+     "object": "the publication of the witnesses"
+    },
+    {
+     "key": "s3",
+     "relation": "confirms",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "what he confessed"
+    },
+    {
+     "key": "s4",
+     "relation": "heard it said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "by others that it is so"
+    },
+    {
+     "key": "s5",
+     "relation": "told the witness",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "that he had heard it from others"
+    },
+    {
+     "key": "s6",
+     "relation": "has more",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "to tell"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "carnal conversation with an unmarried woman",
+     "object": "a mortal sin"
+    },
+    {
+     "key": "s8",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the witnesses, and alleges what suits him",
+     "norm": "may"
+    },
+    {
+     "key": "s9",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a copy, or to allege something"
+    },
+    {
+     "key": "s10",
+     "relation": "advised",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "gines martel, guardian",
+     "subject_ids": [
+      "P-cdc16ba5c2ad"
+     ],
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "gets",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "mercy"
+    },
+    {
+     "key": "s12",
+     "relation": "closes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Ju(an) de arguello, prosecutor",
+     "subject_ids": [
+      "P-6ea0bc341f64"
+     ],
+     "object": "the case"
+    },
+    {
+     "key": "s13",
+     "relation": "are kept from",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the names of the witnesses",
+     "object": "antonio de torres",
+     "object_ids": [
+      "P-16ca53966088"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "diga la verdad"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el fiscal a pedido publicaçion de testigos"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se Remyte a sus confisio nes"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "este no lo oyo a nadie"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "ny dixo que lo avia oydo a nadie"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no tiene mas que dezir"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no hera pecado mortal hechar se un hombre con una muger"
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "lo avia oydo a nadie como lo dize el t(estig)o"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se rremyte a sus con fisiones"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "esto es la verdad"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "diga E alegue contra ella de su Just(ici)a"
+    },
+    {
+     "key": "c12",
+     "saying": "w7",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no quyere traslado ny dezir ny alegar cosa alguna"
+    },
+    {
+     "key": "c13",
+     "saying": "w7",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "con pares çer del dicho su curador"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "pide a dios perdon y penytençia con mysericordia"
+    },
+    {
+     "key": "c15",
+     "saying": "w8",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "que concluya"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "guardandole el nonbre y las demas çircustançias"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "He clears himself of having been taught it, and nobody else is put in danger",
+     "why_en": "The court has asked from the first day from whom he heard it",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What was read to him: the paper only says «Aqui la publicaçion»",
+     "mark": "not_read"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w6",
+     "answer": "w7",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-de-antonio-de-torres-23-mayo-1570",
+   "passages": [
+    "T-9d73ebde1667",
+    "T-35d59f9c64dd",
+    "T-95000a52fd11"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The sentence, one inquisitor alone. The law could have been harder, it says.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      },
+      {
+       "role": "addressee",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "dixo el dicho torres que la consentia y consintio"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "condemned to grave penalties",
+     "norm": "may"
+    },
+    {
+     "key": "s2",
+     "relation": "hears",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a low mass as a penitent, with a lighted candle",
+     "norm": "must"
+    },
+    {
+     "key": "s3",
+     "relation": "wears",
+     "kind": "like",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "neither belt nor cap at that mass",
+     "norm": "must"
+    },
+    {
+     "key": "s4",
+     "relation": "kneels",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "only from the Sanctus until the Sacrament is consumed",
+     "norm": "must"
+    },
+    {
+     "key": "s5",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the candle to the priest",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "relation": "abjures",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "de levi",
+     "norm": "must"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "rebuked in the hall of the court"
+    },
+    {
+     "key": "s8",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "four ducats within three days",
+     "norm": "must"
+    },
+    {
+     "key": "s9",
+     "relation": "keeps from",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "saying or holding such things",
+     "norm": "must"
+    },
+    {
+     "key": "s10",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "such things again"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "punished with all rigour"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s10",
+     "to": "s11",
+     "from_denied": false,
+     "to_denied": false
+    },
+    {
+     "key": "s12",
+     "relation": "accepts",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the sentence"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "le pu dieramos condenar en grandes y graves penas"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "oyga una mysa rrezada en forma de penytente",
+     "tells": [
+      "E-7e3d69b32c42"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "en cuerpo sin çinto y sin bonete"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "no se umylle salvo desde los sanctus hasta aver consumido el sanctisimo sacram(en)to"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "ofrez ca la vela al clerigo que la dixere"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "calls_for",
+     "words": "en abJuraçion de levi"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "sea rrepresendido en la sala del audiençia"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "quatro du(cad)os de pena para gastos estraordinaryos"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "se abstenga de deçir ny te ner semeJantes negoçios y cosas"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "con aperçebim(ien)to que sera casti gado por todo rrigor"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la consentia y consintio"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What the sentence is for: it only says «lo que ha sido testificado y acusado»",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "abjuracion-de-antonio-de-torres-23-mayo-1570",
+   "passages": [
+    "T-c34cc25775a1",
+    "T-c07f68bd2d49"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He abjures on his knees. The clerk writes only the beginning.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "antonio de torres",
+       "id": "P-16ca53966088"
+      },
+      {
+       "role": "addressee",
+       "who": "Ju(an) beltran de guevara, inquisitor",
+       "id": "P-5dd61a2037a4"
+      }
+     ],
+     "words": "Yo antonio de torres v(e)z(ino) del burgo de osma"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the burgo de osma"
+    },
+    {
+     "key": "s2",
+     "relation": "is staying in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "madrid"
+    },
+    {
+     "key": "s3",
+     "relation": "acknowledges",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the true Catholic faith"
+    },
+    {
+     "key": "s4",
+     "relation": "abjures",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "de levi"
+    },
+    {
+     "key": "s5",
+     "relation": "signed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the abjuration"
+    },
+    {
+     "key": "s6",
+     "relation": "kneels before",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "a missal, a cross and a crucifix"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "v(e)z(ino) del burgo de osma",
+     "claim": "H-814243f5d3ca"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "estante en esta v(ill)a"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "rreconosçiendo la verdadera catolica y ap(ostoli)ca fee"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "abJuro y detesto",
+     "tells": [
+      "E-7e3d69b32c42"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "lo firmo de su nonbre",
+     "claim": "H-c4b51bc911ca"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "hincado de rrodillas tenyendo un mysal y una cruz y cruzifixo delante"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "The rest of the abjuration is not copied: «dixo lo demas»",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "cumplimiento-de-la-penitencia-2-junio-1570",
+   "passages": [
+    "T-caf8bfc3d943"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The notary certifies that the penance is done.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego correa de lero, notary",
+       "id": "P-d62b1fd5f1e8"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "fulfils",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "antonio de torres",
+     "subject_ids": [
+      "P-16ca53966088"
+     ],
+     "object": "the penance in the church of the sanctisima trynydad"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the penance",
+     "object": "as the sentence orders"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "cumplio esta penytençia el d(ic)ho antonio de torres",
+     "tells": [
+      "E-92aec4507754"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "conforme a la s(enten)çia"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether he paid the four ducats, and what became of him",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "antonio de torres",
+   "name_es": "Antonio de Torres, músico con escuela de danzar",
+   "name_en": "Antonio de Torres, musician with a dancing school",
+   "stands": "own",
+   "year": 1570,
+   "through_es": "según el notario Diego Correa de Lero",
+   "through_en": "as told by the notary Diego Correa de Lero"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "p(edr)o de rrobles, tailor",
+   "name_es": "Pedro de Robles, sastre",
+   "name_en": "Pedro de Robles, tailor",
+   "stands": "other",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "yuste de orduña, tailor",
+   "name_es": "Yuste de Orduña, sastre",
+   "name_en": "Yuste de Orduña, tailor",
+   "stands": "other",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "doctor Ramirez, preacher",
+   "name_es": "El doctor Ramírez, predicador",
+   "name_en": "Doctor Ramírez, preacher",
+   "stands": "other",
+   "year": 1570,
+   "through_es": "según Antonio de Torres",
+   "through_en": "as told by Antonio de Torres"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "Ju(an) beltran de guevara, inquisitor",
+   "name_es": "Juan Beltrán de Guevara, inquisidor de Toledo",
+   "name_en": "Juan Beltrán de Guevara, inquisitor of Toledo",
+   "stands": "other",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "diego correa de lero, notary",
+   "name_es": "Diego Correa de Lero, notario de la Inquisición",
+   "name_en": "Diego Correa de Lero, notary of the Inquisition",
+   "stands": "other",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "Ju(an) de arguello, prosecutor",
+   "name_es": "Juan de Argüello, familiar y fiscal de esta causa",
+   "name_en": "Juan de Argüello, familiar and prosecutor in this case",
+   "stands": "other",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "gines martel, guardian",
+   "name_es": "Gines Martel, curador de Antonio de Torres",
+   "name_en": "Gines Martel, guardian of Antonio de Torres",
+   "stands": "for_them",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "antonio delgado, surety",
+   "name_es": "Antonio Delgado, fiador del curador",
+   "name_en": "Antonio Delgado, surety of the guardian",
+   "stands": "other",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "the hand on the covers",
+   "name_es": "Quienes escriben las cubiertas del expediente",
+   "name_en": "Whoever wrote the covers of the file",
+   "stands": "other",
+   "year": 1570
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "the first witness, unnamed",
+   "name_es": "El primer testigo, sin nombre en lo que se lee a Antonio",
+   "name_en": "The first witness, unnamed in what is read to Antonio",
+   "stands": "other",
+   "year": 1570,
+   "through_es": "según Antonio de Torres",
+   "through_en": "as told by Antonio de Torres"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "p(edr)o de rrobles, tailor; yuste de orduña, tailor",
+   "name_es": "Los sastres Pedro de Robles y Yuste de Orduña",
+   "name_en": "The tailors Pedro de Robles and Yuste de Orduña",
+   "stands": "other",
+   "year": 1570
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "antonio de torres",
+   "id": "P-16ca53966088",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "p(edr)o de rrobles, tailor",
+   "id": "P-69eb0d857065",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "yuste de orduña, tailor",
+   "id": "P-e33a66441553",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "doctor Ramirez, preacher",
+   "id": "P-fc669e29e7dc",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "Ju(an) beltran de guevara, inquisitor",
+   "id": "P-5dd61a2037a4",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "diego correa de lero, notary",
+   "id": "P-d62b1fd5f1e8",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "Ju(an) de arguello, prosecutor",
+   "id": "P-6ea0bc341f64",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "gines martel, guardian",
+   "id": "P-cdc16ba5c2ad",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "antonio delgado, surety",
+   "id": "P-064e1edfeea4",
+   "how": "is"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "the first witness, unnamed",
+   "id": "P-69eb0d857065",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "antonio de torres",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "show"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "p(edr)o de rrobles, tailor",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "yuste de orduña, tailor",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "doctor Ramirez, preacher",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "church"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "Ju(an) beltran de guevara, inquisitor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "diego correa de lero, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "Ju(an) de arguello, prosecutor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "gines martel, guardian",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "antonio delgado, surety",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "the hand on the covers",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "the first witness, unnamed",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-198c1e299ee4",
+   "speaker": "p(edr)o de rrobles, tailor; yuste de orduña, tailor",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  }
+ ]
+}
