@@ -2,7 +2,8 @@
 """python3 tools/verify_release.py            checks that this copy is whole and agrees with itself
 python3 tools/verify_release.py --full     also makes the SQLite file and the dictionary again from tables/, with the program of pipeline/, and compares
 Needs only Python 3.9 or later. It writes nothing in the repository and uses no network. What it cannot check is whether a reading of a document is right: for that see docs/PROVENANCE.md."""
-import sys,os,re,json,gzip,hashlib,sqlite3,tempfile,shutil,csv
+import sys,os,re,json,hashlib,sqlite3,tempfile,shutil,csv
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__))); import packed
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'
 sha=lambda b:hashlib.sha256(b).hexdigest()
 def read(p):
@@ -13,10 +14,10 @@ def main(full):
     m=json.loads(read('data/manifest.json')); V=m['release']; print('release',V,'| schema',m['schema'])
     say('every file is the one of the manifest',[p for p,x in m['files'].items() if not os.path.exists(R+p) or sha(read(p))!=x['sha256']],f'{len(m["files"])} files')
     extra=sorted(os.path.relpath(os.path.join(d,f),R) for d,_,F in os.walk(R+'data') for f in F); say('nothing in data/ is left out of the manifest',[p for p in extra if p not in m['files'] and p!='data/manifest.json' and not p.endswith('.sqlite') and '.cache' not in p],'none')
-    say('the checksum of data/SHA256SUMS',[] if read('data/SHA256SUMS').decode().split()[0]==m['files']['data/marginalia-public.sqlite.gz']['sha256'] else 'it is not that of the manifest','the same')
+    N=packed.where(R); N and say('the checksum of data/SHA256SUMS',[] if read('data/SHA256SUMS').decode().split()[0]==m['files'][N]['sha256'] else 'it is not that of the manifest','the same')
     tmp=tempfile.mkdtemp(prefix='verify-')
     try:
-        raw=gzip.decompress(read('data/marginalia-public.sqlite.gz')); say('the SQLite file inside the .gz',[] if sha(raw)==m['sqlite_sha256'] else 'another checksum','as in the manifest')
+        raw=packed.content(R); say('the SQLite file inside '+N if N else 'the SQLite file made from data/tables/',[] if sha(raw)==m['sqlite_sha256'] else 'another checksum','as in the manifest')
         with open(tmp+'/a.sqlite','wb') as f: f.write(raw)
         c=sqlite3.connect(tmp+'/a.sqlite'); say('SQLite finds the file whole',[r[0] for r in c.execute('PRAGMA integrity_check') if r[0]!='ok'],'ok')
         n={t:c.execute(f'SELECT COUNT(*) FROM "{t}"').fetchone()[0] for t, in c.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")}

@@ -1439,3 +1439,9 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [literatura-persiles-01](literatura-persiles-01/report.md) | 6.0.89 | Persiles, read whole and taken apart |
 | [quien-habla-19](quien-habla-19/report.md) | 6.0.89 | Who has power, and who is for or against, in six Toledo trials |
 | [correcciones-enlaces-23](correcciones-enlaces-23/report.md) | 6.0.89 | Corrections: which tribunal made 134 papers of the Inquisition |
+| [toledo-isabel-de-la-cruz-berberisca-madrid-1648-01](toledo-isabel-de-la-cruz-berberisca-madrid-1648-01/report.md) | 6.0.90 | Isabel de la Cruz, berberisca and free, before the Inquisition of Toledo, 1648 |
+| [toledo-antonio-de-santa-maria-1623-01](toledo-antonio-de-santa-maria-1623-01/report.md) | 6.0.90 | Antonio de Santa María, slave of the duke of Maqueda, 1623 |
+| [toledo-juan-de-nigroponte-ciudad-real-1486-01](toledo-juan-de-nigroponte-ciudad-real-1486-01/report.md) | 6.0.90 | Juan de Nigroponte, an old Jew from Greece, 1486 |
+| [correcciones-enlaces-24](correcciones-enlaces-24/report.md) | 6.0.90 | Corrections: 11 marital states written in English, and what the trials of Isabel de la Cruz and Juan de Nigroponte correct |
+| [correcciones-enlaces-25](correcciones-enlaces-25/report.md) | 6.0.90 | Corrections: officials of the Inquisition of Toledo, with all their years |
+| [quien-habla-20](quien-habla-20/report.md) | 6.0.90 | Who has power, and who is for or against, in 754 phrases of the Toledo trials |

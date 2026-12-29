@@ -285,7 +285,7 @@ What is published is made by `tools/export_public.py`, from a list of tables and
 
 ## Languages
 
-Tables, fields and codes are in English. Summaries, stories and event titles are written in Spanish, in fields ending in `_es`. Titles, summaries and life stories have a field ending in `_en`. Every other Spanish text (trades, dress, property, testimony, our words) finds its English in the table `translations`, by the Spanish text itself. All are empty today, and `v_untranslated` counts what is missing. Quotations stay in the language of the source. Labels for codes are in both languages. Their longer definitions are only in English, except those of the groups, which are in both.
+Tables, fields and codes are in English. Summaries, stories and event titles are written in Spanish, in fields ending in `_es`. Titles, summaries and life stories have a field ending in `_en`. Every other Spanish text (trades, dress, property, testimony, our words) finds its English in the table `translations`, by the Spanish text itself. They have been filled since release 6.0.88, by machine translation (`status`), and `v_untranslated` counts what is missing. Quotations stay in the language of the source. Labels for codes are in both languages. Their longer definitions are only in English, except those of the groups, which are in both.
 
 ## What the database does not hold
 
