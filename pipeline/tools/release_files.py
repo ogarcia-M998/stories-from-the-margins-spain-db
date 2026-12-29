@@ -3,7 +3,7 @@
 python3 tools/release_files.py <clone of the public repository> tests <folder with the outputs of the checks>
 Writes what a release says of itself: releases/<release>/manifest.json, provenance.json and tests.json, data/manifest.json, releases/releases.json, docs/PROVENANCE.md and the generated part of docs/SCHEMA_HISTORY.md.
 It reads only the clone, so the same command gives the same files, but for the date."""
-import sys,os,json,re,subprocess,hashlib,gzip,sqlite3,tempfile,glob,platform,datetime,shutil,collections
+import sys,os,json,re,subprocess,hashlib,sqlite3,tempfile,glob,platform,datetime,shutil,collections
 def sha(p):
     with open(p,'rb') as f: return hashlib.sha256(f.read()).hexdigest()
 def dump(p,x): os.makedirs(os.path.dirname(p),exist_ok=True); open(p,'w',encoding='utf-8').write(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
@@ -17,8 +17,10 @@ def differ(a,b):
     X=lambda s:{f'{t}.{k}' for t,L in s['tables'].items() for k in L}
     d=dict(new_tables=sorted(set(b['tables'])-set(a['tables'])),gone_tables=sorted(set(a['tables'])-set(b['tables'])),new_views=sorted(set(b['views'])-set(a['views'])),gone_views=sorted(set(a['views'])-set(b['views'])),new_codes=sorted(set(b['codes'])-set(a['codes'])),gone_codes=sorted(set(a['codes'])-set(b['codes'])))
     d['new_columns']=sorted(x for x in X(b)-X(a) if x.split('.')[0] in a['tables']); d['gone_columns']=sorted(x for x in X(a)-X(b) if x.split('.')[0] in b['tables']); return {k:v for k,v in d.items() if v}
+def tool(R):
+    sys.dont_write_bytecode=True; sys.path.insert(0,R+'tools'); import packed; return packed
 def opened(R):
-    t=tempfile.NamedTemporaryFile(suffix='.sqlite',delete=False); t.write(gzip.decompress(open(R+'data/marginalia-public.sqlite.gz','rb').read())); t.close(); return t.name
+    t=tempfile.NamedTemporaryFile(suffix='.sqlite',delete=False); t.write(tool(R).content(R)); t.close(); return t.name
 def rows(c): return {t:c.execute(f'SELECT COUNT(*) FROM "{t}"').fetchone()[0] for t, in c.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%' ORDER BY 1").fetchall()}
 def history(R,L):
     p=R+'docs/SCHEMA_HISTORY.md'; t=open(p,encoding='utf-8').read(); a,b='<!-- made by tools/release_files.py -->\n','<!-- end -->'; o=['| Release | Date | Tables | Columns | What changed |','|---|---|---|---|---|']; name=dict(new_tables='new tables',gone_tables='tables taken out',new_columns='new columns',gone_columns='columns taken out',new_views='new views',gone_views='views taken out',new_codes='new codes',gone_codes='codes taken out')
@@ -38,13 +40,13 @@ def manifest(R,twice):
             if q!='data/manifest.json' and not f.endswith('.sqlite'): F[q]=dict(sha256=sha(p),bytes=os.path.getsize(p))
     new=[dict(folder='contributions/'+a,holds=b) for a,v,b in re.findall(r'^\| \[([^\]]+)\]\([^)]*\) \| ([\d.]+) \| (.*?) \|$',open(R+'contributions/LOADED.md',encoding='utf-8').read(),re.M) if v==V]
     n=rows(c); sh=shape(c); old=R+'releases/schema.json'; ch=differ(read(old),sh) if L and os.path.exists(old) else {}; last=L[-1] if L else None
-    if last and not last.get('commit'): last['commit']=subprocess.run(['git','-C',R,'log','-1','--format=%H','origin/main','--','data/marginalia-public.sqlite.gz'],capture_output=True,text=True).stdout.strip() or None   # a release cannot know its own commit: the next one writes it
+    if last and not last.get('commit'): last['commit']=subprocess.run(['git','-C',R,'log','-1','--format=%H','origin/main','--','data/SHA256SUMS'],capture_output=True,text=True).stdout.strip() or None   # a release cannot know its own commit: the next one writes it
     x=dict(manifest=1,release=V,schema=m['schema'],made_on=now,title=m['title'],licence=m['licence_data'],how_to_cite=m['how_to_cite'],written_by=m['written_by'],warnings=[v for k,v in sorted(m.items()) if k.startswith('warning_')],
       previous=last and dict(release=last['release'],commit=last['commit'],sha256=last['sha256']),commit='the one that adds this file: git log --format=%H -1 -- releases/'+V+'/manifest.json',made_with=dict(python=platform.python_version(),sqlite=sqlite3.sqlite_version,program='pipeline/tools/build.py and pipeline/tools/export_public.py, in this same commit'),
       build_fingerprint=m.get('fingerprint'),built_twice_with_the_same_bytes=twice,sqlite_sha256=sha(s),rows=n,rows_added={t:k-last['rows'].get(t,0) for t,k in n.items() if k!=last['rows'].get(t,0)} if last else None,schema_changes=ch,contributions_added=new,
       files=F,checks=f'releases/{V}/tests.json',provenance=f'releases/{V}/provenance.json',how_to_verify='python3 tools/verify_release.py --full')
     dump(f'{R}releases/{V}/manifest.json',x); shutil.copy(f'{R}releases/{V}/manifest.json',R+'data/manifest.json'); dump(old,sh)
-    L.append(dict(release=V,date=now,commit=None,sha256=F['data/marginalia-public.sqlite.gz']['sha256'],tables=len(sh['tables']),columns=sum(map(len,sh['tables'].values())),rows=n,schema_changes=ch,manifest=f'releases/{V}/manifest.json',tests=f'releases/{V}/tests.json'))
+    L.append(dict(release=V,date=now,commit=None,sha256=F[tool(R).where(R)]['sha256'],tables=len(sh['tables']),columns=sum(map(len,sh['tables'].values())),rows=n,schema_changes=ch,manifest=f'releases/{V}/manifest.json',tests=f'releases/{V}/tests.json'))
     dump(R+'releases/releases.json',L); history(R,L); c.close(); os.unlink(s)
     sys.dont_write_bytecode=True; sys.path.insert(0,R+'tools'); import provenance; provenance.R=R; D=provenance.load(); dump(f'{R}releases/{V}/provenance.json',D); open(R+'docs/PROVENANCE.md','w',encoding='utf-8').write(provenance.text(D)); open(R+'docs/PROVENANCE.es.md','w',encoding='utf-8').write(provenance.text_es(D)); print('manifest of',V,'|',len(F),'files |',len(new),'contributions | schema changes:',ch or 'none')
 def tests(R,A):

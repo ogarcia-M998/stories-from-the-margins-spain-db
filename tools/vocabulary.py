@@ -348,7 +348,7 @@ event_type=_v("""RULE|norma|Pragmatic, general order, ordinance, statute
 MEASURE|medida|Expulsion, levy, distribution, confiscation, registration
 PROSECUTION|causa|Inquisitorial or criminal case, wanted notice, auto de fe
 LAWSUIT|pleito|Suit over freedom, descent, goods, vecindad or honour
-GRACE|gracia|Licence, safe-conduct, pardon, privilege: the legal form of the act. Whether it helped is in the impacts
+GRACE|gracia|Licence, safe-conduct, pardon, privilege: the legal form of the act. Whether it helped is in the impacts|favour or pardon
 JURISDICTION|competencia|Clash between jurisdictions
 OWN_ACTION|acción propia|What people do for themselves, together or alone, that is not a lawsuit: flight, plea, concealment, revolt. Whether it was resistance is for whoever reads to argue
 VIOLENCE|violencia|Assault, robbery, rape, abduction, lynching

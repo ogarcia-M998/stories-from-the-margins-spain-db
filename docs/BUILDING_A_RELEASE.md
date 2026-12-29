@@ -39,7 +39,7 @@ The same folder is the program that makes the releases, copied without changes.
 5. **Build again** with `python3 tools/build.py`, from the files alone. The release is made from this build.
 6. **Compare with the release before.** No identifier may vanish and no field may be emptied without a correction that says why.
 7. **Test** the program.
-8. **Export.** `python3 tools/export_public.py <new folder>`. The SQLite file is compressed with `gzip -9n`, which leaves out name and date, so that the same data gives the same bytes.
+8. **Export.** `python3 tools/export_public.py <new folder>`. The SQLite file is compressed with `python3 tools/packed.py pack <file>`, with fixed settings and without name or date, so that the same data gives the same bytes. Releases up to 6.0.89 used `gzip -9n`. Another version of the xz library may give other bytes; `sqlite_sha256` in the manifest is the checksum of what is inside.
 9. **Build and export a second time**, and compare the checksum. The manifest says whether it was the same (`built_twice_with_the_same_bytes`).
 10. **Fill the repository**, check every link between documents, look for private data, and run `no_worse.py` against `origin/main` (a value that became shorter or empty without a written reason stops the release) and `check_batch.py` on every contribution.
 11. **Write** the manifest, the provenance report, the history of the schema, the diagram (`python3 tools/diagram.py`) and the results of the checks.
@@ -64,4 +64,4 @@ A release cannot name its own commit, because the commit is made after it. The n
 
 ## Going back to an old release
 
-`git checkout <commit>` with the commit in `releases/releases.json`, or `git show <commit>:data/marginalia-public.sqlite.gz > old.sqlite.gz`. Identifiers do not change between releases, and `redirects` leads from joined ones to the one in use.
+`git checkout <commit>` with the commit in `releases/releases.json`, or `git show <commit>:data/marginalia-public.sqlite.xz > old.sqlite.xz` (`.gz` up to 6.0.89). Identifiers do not change between releases, and `redirects` leads from joined ones to the one in use.

@@ -9,19 +9,24 @@
   python3 tools/find.py show P-… | E-… | C-… | F-… | L-…   all we have on one record
   python3 tools/find.py codes [list]                    the codes that may be written, and what they mean
   python3 tools/find.py gaps                            what is missing or half done
-The first time, it unpacks data/marginalia-public.sqlite.gz into .cache/."""
-import json,sys,os,gzip,shutil,sqlite3,re
+The first time, it unpacks the database of data/ into .cache/."""
+import json,sys,os,sqlite3,re
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
-from lib import norm,norm_shelfmark
-GZ=os.path.join(BASE,'data','marginalia-public.sqlite.gz'); _DB=None
+from lib import norm,norm_shelfmark,JOINED_PLACES
+import packed
+_DB=None
 def db():
     global _DB
     if _DB is None:
-        s=os.stat(GZ); f=os.path.join(BASE,'.cache',f'marginalia-{s.st_size}-{int(s.st_mtime)}.sqlite')
+        s=os.stat(os.path.join(BASE,packed.where(BASE) or "data/manifest.json")); f=os.path.join(BASE,'.cache',f'marginalia-{s.st_size}-{int(s.st_mtime)}.sqlite')
         if not os.path.exists(f):
-            shutil.rmtree(os.path.dirname(f),ignore_errors=True); os.makedirs(os.path.dirname(f)); t=f'{f}.{os.getpid()}'
-            with gzip.open(GZ) as a,open(t,'wb') as b: shutil.copyfileobj(a,b)
+            d=os.path.dirname(f); os.makedirs(d,exist_ok=True); old=os.listdir(d); t=f'{f}.{os.getpid()}'
+            with open(t,'wb') as b: b.write(packed.content(BASE))
             os.replace(t,f)
+            for x in old:   # the copies of other releases; one that somebody else is writing now stays
+                if x.endswith('.sqlite') and x!=os.path.basename(f):
+                    try: os.remove(os.path.join(d,x))
+                    except OSError: pass   # another process has just done it
         _DB=sqlite3.connect('file:'+f.replace('?','%3f').replace('#','%23')+'?mode=ro',uri=True); _DB.row_factory=sqlite3.Row; _DB.create_function('norm',1,norm,deterministic=True)
     return _DB
 def q(s,*a): return db().execute(s,a).fetchall()
@@ -59,6 +64,7 @@ def show(i):
     if not r:
         z=q('SELECT person_id FROM redirects WHERE record_id=? AND person_id<>record_id',i) if i[:1]=='P' else []
         if z: print(f'{i} was joined to {z[0][0]}'); return show(z[0][0])
+        if i in JOINED_PLACES: print(f'{i} was joined to {JOINED_PLACES[i]}'); return show(JOINED_PLACES[i])
         print(i+' is not here'); return 1
     for k in r[0].keys():
         if r[0][k] not in(None,'','[]'): print(f'{k}: {r[0][k]}')
