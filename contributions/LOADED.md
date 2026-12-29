@@ -1349,3 +1349,28 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [quien-habla-17](quien-habla-17/report.md) | 6.0.84 | Who speaks, and how they show people: the last court files, the letters and the royal orders |
 | [toledo-eleno-cespedes-1587-02](toledo-eleno-cespedes-1587-02/report.md) | 6.0.84 | Eleno de Céspedes and María del Caño before the judges of Ocaña, part 2: June and July 1587 |
 | [correcciones-enlaces-20](correcciones-enlaces-20/report.md) | 6.0.84 | Corrections: three facts in the case of Eleno de Céspedes |
+| [dichos-impresos-02](dichos-impresos-02/report.md) | 6.0.85 | The printed account of the autos of 1691, taken apart person by person |
+| [dichos-libros-01](dichos-libros-01/report.md) | 6.0.85 | 46 passages of books taken apart whole (1): who speaks inside whom |
+| [dichos-libros-02](dichos-libros-02/report.md) | 6.0.85 | 22 passages of books taken apart whole (2): who speaks inside whom |
+| [dichos-registros-02](dichos-registros-02/report.md) | 6.0.85 | 73 parish, prison and other registers taken apart whole (2): who speaks inside whom |
+| [dichos-registros-03](dichos-registros-03/report.md) | 6.0.85 | 55 parish, prison and other registers taken apart whole (3): who speaks inside whom |
+| [dichos-registros-04](dichos-registros-04/report.md) | 6.0.85 | 42 parish, prison and other registers taken apart whole (4): who speaks inside whom |
+| [dichos-registros-05](dichos-registros-05/report.md) | 6.0.85 | 73 parish, prison and other registers taken apart whole (5): who speaks inside whom |
+| [dichos-registros-06](dichos-registros-06/report.md) | 6.0.85 | 114 parish, prison and other registers taken apart whole (6): who speaks inside whom |
+| [dichos-registros-07](dichos-registros-07/report.md) | 6.0.85 | 46 parish, prison and other registers taken apart whole (7): who speaks inside whom |
+| [dichos-registros-08](dichos-registros-08/report.md) | 6.0.85 | 143 parish, prison and other registers taken apart whole (8): who speaks inside whom |
+| [dichos-registros-09](dichos-registros-09/report.md) | 6.0.85 | 51 parish, prison and other registers taken apart whole (9): who speaks inside whom |
+| [dichos-registros-10](dichos-registros-10/report.md) | 6.0.85 | 33 parish, prison and other registers taken apart whole (10): who speaks inside whom |
+| [dichos-registros-11](dichos-registros-11/report.md) | 6.0.85 | 58 parish, prison and other registers taken apart whole (11): who speaks inside whom |
+| [dichos-registros-12](dichos-registros-12/report.md) | 6.0.85 | 46 parish, prison and other registers taken apart whole (12): who speaks inside whom |
+| [dichos-registros-13](dichos-registros-13/report.md) | 6.0.85 | 55 parish, prison and other registers taken apart whole (13): who speaks inside whom |
+| [dichos-registros-14](dichos-registros-14/report.md) | 6.0.85 | 40 parish, prison and other registers taken apart whole (14): who speaks inside whom |
+| [dichos-registros-15](dichos-registros-15/report.md) | 6.0.85 | 48 parish, prison and other registers taken apart whole (15): who speaks inside whom |
+| [dichos-registros-16](dichos-registros-16/report.md) | 6.0.85 | 29 parish, prison and other registers taken apart whole (16): who speaks inside whom |
+| [literatura-inclusero-01](literatura-inclusero-01/report.md) | 6.0.85 | ¡Inclusero! (1909), a play about a foundling, read whole and taken apart |
+| [literatura-salto-del-pasiego-01](literatura-salto-del-pasiego-01/report.md) | 6.0.85 | El salto del pasiego (printed in 1878), read whole and taken apart |
+| [literatura-locos-de-valencia-01](literatura-locos-de-valencia-01/report.md) | 6.0.85 | Los locos de Valencia, by Lope de Vega, read whole and taken apart |
+| [literatura-pasion-de-mulato-01](literatura-pasion-de-mulato-01/report.md) | 6.0.85 | Pasión de mulato, about a freed man, read whole and taken apart |
+| [toledo-eleno-cespedes-1587-03](toledo-eleno-cespedes-1587-03/report.md) | 6.0.85 | Eleno de Céspedes, part 3: the wedding papers, the goods and the witnesses, 1587-1588 |
+| [toledo-eleno-cespedes-1587-04](toledo-eleno-cespedes-1587-04/report.md) | 6.0.85 | Eleno de Céspedes, part 4: the defence, the sentence and the hospitals, 1587-1589 |
+| [toledo-palabras-ya-copiadas-01](toledo-palabras-ya-copiadas-01/report.md) | 6.0.85 | 548 statements of eight Toledo trials tied to the words already copied |
