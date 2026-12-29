@@ -445,6 +445,10 @@ def the_act_behind_a_name():
     reset(); build(); again(lambda d:d['claims'].extend([c('ines','group','COM.GITANO',speaker='judge',speaker_id='judge',stance='affirms',modality='alleged',said_in='trial',term_unconfirmed='x',key='n'),c('ines','group','COM.GITANO',speaker='judge',modality='asked',stance='reports',said_in='trial',term_unconfirmed='x'),c('ines','takes_part_in','convicted','trial',modality='ruled',decided_by='judge',penalties=[dict(kind='galleys',state='ordered')]),c('trial','proof','examen',codes=['proof.document']) if 0 else c('trial','started_by','officer')])); build()
     assert q("select said_in from claims where predicate='group' and standing=1")==[(I('one','trial','E'),)]; assert q("select count(*) from v_group_claims where standing=1")==[(1,)],'a question counted as a statement'; assert q("select office_basis from v_cases where measure='penalty'")==[('stated',)]
 @test
+def a_punishment_under_a_condition_is_no_punishment():
+    reset(); build(); again(lambda d:d['claims'].append(c('ines','takes_part_in','convicted','trial',modality='ruled',penalties=[dict(kind='banishment',state='ordered'),dict(kind='flogging',state='conditional',condition='si quebranta el destierro')]))); build()
+    assert sorted(q("select measure,code,detail from cases where code in('banishment','flogging')"))==[('conditional_penalty','flogging','conditional'),('penalty','banishment','ordered')]
+@test
 def correcting_an_entry():
     reset(); build(); i=q("select id from claims where predicate='occupation' and subject=?",I('one','ines'))[0][0]; X=[sys.executable,B+'/tools/correct.py']
     r=subprocess.run(X+[i,'page=f. 2','--cause','entry','--reason','wrong folio'],capture_output=True,text=True); assert not r.returncode,r.stdout+r.stderr; build(); assert q('select page from claims where id=?',i)==[('f. 2',)] and q('select 1 from corrections')

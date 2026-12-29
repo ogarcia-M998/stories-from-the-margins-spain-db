@@ -101,6 +101,7 @@ denied_outcome|final negado|Somebody says that it did not end so
 penalty|castigo|A punishment asked for, ordered or carried out: read detail
 denied_penalty|castigo negado|Somebody says that it did not happen
 threatened_penalty|castigo con que se amenaza|What a law or an order threatens: it fell on nobody
+conditional_penalty|castigo bajo condición|Ordered against somebody only if something happens, such as breaking the banishment. Whether it was ever carried out is not said: never count it as a punishment. The condition is in penalties
 harm|daño|What the person suffered
 denied_harm|daño negado|Somebody says that they did not suffer it"""),
 event_size_state=_v("""one_figure|una cifra|Everybody who gives a figure gives the same
@@ -1613,7 +1614,7 @@ artist|artista|Sings, plays or creates
 outsider|forastero|From elsewhere, or with no homeland
 loyal|leal|Faithful, grateful or true to their own
 devilish|endiablado|Of the devil
-apart|vive aparte|Keeps to their own, or is kept apart|keeps apart
+apart|vive aparte|Keeps to their own, or is kept apart|lives apart
 murderer|asesino|Kills, or is said to
 generous|generoso|Gives freely
 greedy|codicioso|Wants too much

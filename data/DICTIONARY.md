@@ -6,7 +6,7 @@ Two cautions before counting: this is what we have read, not a sample of the pas
 
 ## Identifiers
 
-The same thing has the same identifier in every copy, also when its texts change. When two records are found to be one person, the old identifier leads to the new one in `redirects`. What is withdrawn as a mistake disappears.
+The same thing has the same identifier in every copy, also when its texts change. When two records are found to be one person, event, collective or place, the old identifier leads to the new one in `redirects`. What is withdrawn as a mistake disappears.
 
 ## How to search a name in any spelling
 
@@ -1215,10 +1215,12 @@ Which images of a source were read, which were not, and what was not found there
 
 ## redirects
 
-Every record identifier with the person it belongs to today.
+From every old identifier to the one in use, `entity_id`. For people it has every record, and `person_id` says the same as `entity_id`. For events, collectives and places it has only those that were joined to another, and `person_id` is empty. `kind`: person, event, collective or place.
 
 - `record_id`
 - `person_id`
+- `entity_id`
+- `kind`
 
 ## route_steps
 
@@ -1658,7 +1660,7 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 - `v_group_claims`: Every time somebody applies a group name to a person or collective: who says it, when, with what force and why. voice: period, period_as_reported (we have it through a catalogue or study), modern, ours, not_recorded. words_by says who wrote the words we have: archive_staff beside a speaker of the period means that an indexer reports what that person wrote. stance_shown is the stance to show and to count: not_stated = no reader said whether the speaker affirms the name, and the affirms kept in stance was supplied by the program; our_filing = nobody says it, it is where we file one of our own collectives.
 - `v_terms`: Words used for each group, by whose word it is. Rows with no group_code are the other words that class a person (called): Old Christian, neighbour of good name, of sound mind. Only words found inside a quotation, and only from speakers who do not deny them; what they oppose to it is in contrast. first_applied_here is the first time the word is APPLIED TO SOMEBODY in this database; the word may stand earlier in a passage or a law: look for it in passages.text too (example query "First time a word is seen"). stances are the ones to show, as in stance_shown of v_group_claims: not_stated = the program had supplied affirms.
 - `v_group_counts`: People behind each group name, by who applies it. word_not_copied = somebody of the period says it, but the word itself has not been copied: do not quote it. Counts say what was read, not how common anything was. One person can be in several columns.
-- `v_cases`: Charges, endings, punishments and harms in one list, one row each: who, sex, office, date, who says it. measure = offence, outcome, penalty or harm; denied_offence and the like are what somebody says did NOT happen: never count them as charges. office comes from decided_by or, if empty, from whoever judged the case (office_basis says which: stated, judge_in_the_case or seat_only, where all we know is the town of the court). threatened_penalty is what a law or order says will be done, to nobody in particular. Saved also as the table cases, the same rows and faster. papers_of is the archive series that tells it: it is not the court that decided, but it is known for nearly every row. event_found_by_us = 1: the claim names no event, and it is the only case of that person in that document.
+- `v_cases`: Charges, endings, punishments and harms in one list, one row each: who, sex, office, date, who says it. measure = offence, outcome, penalty or harm; denied_offence and the like are what somebody says did NOT happen: never count them as charges. office comes from decided_by or, if empty, from whoever judged the case (office_basis says which: stated, judge_in_the_case or seat_only, where all we know is the town of the court). threatened_penalty is what a law or order says will be done, to nobody in particular. conditional_penalty was ordered against somebody only if something happens, such as breaking the banishment: count it apart, because nothing here says that it was carried out. Saved also as the table cases, the same rows and faster. papers_of is the archive series that tells it: it is not the court that decided, but it is known for nearly every row. event_found_by_us = 1: the claim names no event, and it is the only case of that person in that document.
 - `v_money`: Every sum with who says it, for whom, when and from which source. Rival statements of one sum are rival rows: do not add them. To add up, take standing = 1, part = 0, one system, one unit, one kind, one speaker per case, and count each joint key once.
 - `v_initiatives`: What people and collectives we follow started themselves: petitions, complaints, claims, protection. Background figures are left out. Being the author of an act of violence is not here.
 - `v_same_institution`: Pairs of people recorded in the same institution at overlapping dates, once each. Same place; contact not documented.
@@ -1891,10 +1893,10 @@ SELECT e.date_text,e.title_es,z.aspect,z.unit,z.reach,z.lowest,z.highest,z.state
 
 ### Punishments, by sex and state
 
-Who was whipped, banished or sent to the galleys. `state` tells an order from what was done. `derived` rows were taken by a program from sentences already entered. **It is a floor, not a total**: about half of the people entered as convicted have no punishment here, because the sentence is told only in the text of the event. The next query counts them.
+Who was whipped, banished or sent to the galleys. `state` tells an order from what was done, and `conditional` was to fall only if something happened: do not count it as done. `derived` rows were taken by a program from sentences already entered. **It is a floor, not a total**: about half of the people entered as convicted have no punishment here, because the sentence is told only in the text of the event. The next query counts them.
 
 ```sql
-SELECT code,detail AS state,COALESCE(sex,'not recorded') AS sex,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources,SUM(derived) AS derived FROM cases WHERE measure='penalty' AND standing=1 GROUP BY 1,2,3 ORDER BY people DESC,1,2,3
+SELECT code,detail AS state,COALESCE(sex,'not recorded') AS sex,COUNT(DISTINCT who_id) AS people,COUNT(DISTINCT source_id) AS sources,SUM(derived) AS derived FROM cases WHERE measure IN('penalty','conditional_penalty') AND standing=1 GROUP BY 1,2,3 ORDER BY people DESC,1,2,3
 ```
 
 ### Convicted, and with no punishment recorded

@@ -1,0 +1,52 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-32",
+ "study": "several",
+ "created_on": "2026-12-29",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-enlaces-32/report.md"
+ ],
+ "sources": {
+  "s": {
+   "id": "F-ffaa14f03cca",
+   "shelfmark": "AGS, CCA, CED, 158",
+   "method": "image",
+   "type": "royal_order",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5360557"
+  }
+ },
+ "claims": [],
+ "corrections": [
+  {
+   "about": "H-4cb5aeb397ef",
+   "what": "harms",
+   "after": "[{\"code\": \"abduction\", \"our_words\": \"se la llevan de su casa\"}, {\"code\": \"sexual_other\", \"words\": \"desflorado\"}]",
+   "cause": "wrong_inference",
+   "reason": "La acusación dice que Juan Albado la había «desflorado»: es un daño sexual. El aviso no dice con qué medios.",
+   "before": "[{\"code\": \"abduction\", \"our_words\": \"se la llevan de su casa\"}, {\"code\": \"harm_not_coded\", \"our_words\": \"desflorada\"}]"
+  },
+  {
+   "about": "E-080e2acf1248",
+   "what": "(ficha nueva)",
+   "after": "{\"title_es\": \"Teresa Josefa cuenta que su amo la buscó prometiéndole la libertad y después no se la dio\", \"type\": \"VIOLENCE\", \"date\": \"1701~..1704-12-03\", \"date_kind\": \"within\", \"reality\": \"alleged\", \"level\": \"main\", \"description_es\": \"Lo escribió al provisor de Cádiz a fines de 1704. Dijo que su amo, abusando de su autoridad, la había solicitado durante bastante tiempo con la promesa de liberarla. Tuvo una niña, que dejaron en la Casa Cuna, y después él siguió. Antonio de Medina lo negó.\", \"source\": \"t2\", \"page\": \"pp. 6-8\", \"place\": \"Cádiz\", \"place_role\": \"happened\", \"quote\": \"abusando de su autoridad, la había solicitado prometiéndole a cambio la libertad\"}",
+   "cause": "omitted_context",
+   "reason": "La carta de Teresa Josefa, que el estudio resume, cuenta lo que le hizo su amo. Solo constaba que lo acusaba."
+  },
+  {
+   "about": "H-99449460adae",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"tjo\", \"predicate\": \"takes_part_in\", \"object\": \"abuso-amo-1701\", \"value\": \"victim\", \"source\": \"t2\", \"page\": \"pp. 6-8\", \"modality\": \"alleged\", \"speaker\": \"self\", \"date\": \"1701~..1704-12-03\", \"date_kind\": \"within\", \"quote\": \"su amo, abusando de su autoridad, la había solicitado prometiéndole a cambio la libertad\", \"harms\": [{\"code\": \"sexual_deceit\", \"our_words\": \"prometiéndole a cambio la libertad\"}]}",
+   "cause": "omitted_context",
+   "reason": "La carta de Teresa Josefa, que el estudio resume, cuenta lo que le hizo su amo. Solo constaba que lo acusaba."
+  },
+  {
+   "about": "H-9016f284e66d",
+   "what": "(ficha nueva)",
+   "after": "{\"subject\": \"med\", \"predicate\": \"takes_part_in\", \"object\": \"abuso-amo-1701\", \"value\": \"accused\", \"source\": \"t2\", \"page\": \"pp. 6-8\", \"modality\": \"alleged\", \"speaker\": \"self\", \"date\": \"1701~..1704-12-03\", \"date_kind\": \"within\", \"quote\": \"su amo, abusando de su autoridad, la había solicitado prometiéndole a cambio la libertad\"}",
+   "cause": "omitted_context",
+   "reason": "La carta de Teresa Josefa, que el estudio resume, cuenta lo que le hizo su amo. Solo constaba que lo acusaba."
+  }
+ ]
+}
