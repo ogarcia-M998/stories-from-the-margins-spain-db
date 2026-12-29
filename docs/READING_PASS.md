@@ -107,7 +107,7 @@ This list is made from `pipeline/tools/reading_pass.py`, and is changed there.
 | `sayings` | Taken apart: who says what to whom, inside whose words, and do they affirm it, deny it, ask it or order it? | `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words` |
 | `questions` | Which questions are asked, and how is each one met? Is there a silence? | `question_replies` |
 | `implied` | What do the words hint at without saying it? What do they leave open? | `interpretations`, `unknowns` |
-| `voices` | Who is each voice, in both languages? Their sex, rank and living? | `voices`, `voice_people`, `profiles` |
+| `voices` | Who is each voice, in both languages? If it speaks of several groups, on which side is it for each? Their sex, rank and living? | `voices`, `voice_sides`, `voice_people`, `profiles` |
 | `judged` | Does the speaker have power over those spoken of? Do the words favour them? Under which group and idea does each phrase go? | `judgements`, `phrase_groups`, `trait_ideas` |
 | `doubts` | Who may be the same person? Which place, tie or reading is doubtful, and what else could it be? | `claims`, `place_readings` |
 | `no_field` | What does the text tell that has no field? | `claims` |
@@ -120,7 +120,7 @@ This list is made from `pipeline/tools/reading_pass.py`, and is changed there.
 | `sayings` | Taken apart: who says what to whom, inside whose words, and do they affirm it, deny it, ask it or order it? | `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words` |
 | `questions` | Which questions are asked, and how is each one met? Is there a silence? | `question_replies` |
 | `implied` | What do the words hint at without saying it? What do they leave open? | `interpretations`, `unknowns` |
-| `voices` | Who is each voice, in both languages? Their sex, rank and living? | `voices`, `voice_people`, `profiles` |
+| `voices` | Who is each voice, in both languages? If it speaks of several groups, on which side is it for each? Their sex, rank and living? | `voices`, `voice_sides`, `voice_people`, `profiles` |
 | `judged` | Does the speaker have power over those spoken of? Do the words favour them? Under which group and idea does each phrase go? | `judgements`, `phrase_groups`, `trait_ideas` |
 | `the_work` | Which work is it, by whom, of which kind, and does it claim to be true? | `works` |
 | `characters` | Who appears, and does the work show them as real? | `characters` |

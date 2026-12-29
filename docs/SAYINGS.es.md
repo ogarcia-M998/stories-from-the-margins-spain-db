@@ -90,7 +90,7 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 - `pieces`: cuándo, dónde, cómo, con qué, para qué, excepto.
 - `subject_ids`, `subject_group` (y lo mismo para `object`): quiénes son en la base. El grupo es el que **nombran las palabras**. No mete a nadie en él.
 - `subject_statement`, `object_statement`: otra declaración. «Ella nunca dijo que él fuera panadero.»
-- `ideas`: una lista corta de ideas (`thief`, `poor`, `outcast`…), cada una con la palabra como está escrita. Sirve para ver de cuántas maneras se dice la misma idea. Las palabras son del documento, y la idea es nuestra: «gente tan perniciosa» es `harmful`. Ejemplo: [diez leyes sobre los gitanos, 1499-1783](../contributions/dichos-leyes-gitanos-01/report.md).
+- `ideas`: una lista corta de ideas (`thief`, `poor`, `outcast`…), cada una con la palabra como está escrita. Sirve para ver de cuántas maneras se dice la misma idea. Las palabras son del documento, y la idea es nuestra: «gente tan perniciosa» es `harmful`. **Añade `"against": true` si quien niega la afirmación dice con ello la idea.** Casi siempre la afirmación es lo contrario de la idea: «no tuue dineros» niega «tuve dineros», así que su idea `poor` va `{"idea": "poor", "word": "no tuue dineros", "against": true}`. La vista lo muestra entonces como alguien que afirma que era pobre, y no como alguien que lo niega. También es así cuando la idea es la razón de la negación: «no podía mantenerse, por ser pobre». En una orden es `true` si prohibir la cosa es pedir la idea. Cuando alguien niega una afirmación, cada una de sus ideas dice `against`, verdadero o falso: la comprobación lo pide. Ejemplo: [diez leyes sobre los gitanos, 1499-1783](../contributions/dichos-leyes-gitanos-01/report.md).
 
 **Partes iguales hacen una sola declaración**, así que quien la afirma y quien la niega se encuentran en ella. Una declaración es de su documento, salvo que hable de alguien identificado y diga algo que se pueda comparar. Las que se parecen mucho no se unen: eso lo decide un lector.
 
@@ -196,6 +196,7 @@ Quien lee nombra a quien habla como el papel le deja («whoever petitions for th
 
 - `speaker` es el nombre tal como está en `v_words_said`, letra por letra, en un documento (`source`) o en una obra literaria (`work`). Se queda donde está. **Nunca se enseña un nombre más vago que el que da el papel.**
 - `stands`: `own` si habla una de las personas a las que el papel o la obra aparta, o su marido, su mujer o su hijo; `for_them` si alguien habla por ellas porque es su tarea, como un procurador; `other`; `unclear`. Dice quién habla, y no pone a nadie en un grupo: quien responde que no es gitano es también una voz propia.
+- **Una voz puede hablar de varios grupos y estar de un lado distinto en cada uno.** Los cautivos cristianos de un papel de 1530 hablan de los musulmanes: `own` para los cautivos, `other` para los musulmanes. `stands` es un solo valor para todo el papel, así que lo demás se dice en `sides`, una fila por grupo: `{"source": "F-…", "speaker": "…", "group": "REL.MUSLIM", "stands": "other", "why_en": "They are Christian captives, and speak of those who hold them"}`. La comprobación nombra cada voz de tus textos que habla de más de un grupo y no tiene sus lados. En la vista, `stands_here` es el lado para el grupo de esa frase, y `side_judged` dice si lo ha juzgado un lector o solo repite `stands`.
 - `through`: de quién es el texto que nos trae las palabras, si no es suyo. En una obra literaria no se pone: la vista da el autor, porque toda voz de una novela es obra de quien la escribió.
 - `year` es el de las palabras. No se pone si el pasaje no lo da.
 
@@ -310,7 +311,7 @@ Cinco casos:
 
 ## En la base
 
-Dieciséis tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `voice_people`, `profiles`, `judgements`, `phrase_groups` y `unknowns`. Una clave pasa a ser un identificador. Diez vistas:
+Diecisiete tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `voice_sides`, `voice_people`, `profiles`, `judgements`, `phrase_groups` y `unknowns`. Una clave pasa a ser un identificador. Diez vistas:
 
 - `v_stances`: la entrada más fácil. Quién, dentro del dicho de quién, dice sí o no a qué, con las palabras.
 - `v_statement_voices`: las declaraciones sobre las que hay más de una postura.
@@ -319,7 +320,7 @@ Dieciséis tablas: `saying_texts`, `sayings`, `saying_roles`, `statements`, `sta
 - `v_answers_to_rules`: cómo se responde a las reglas.
 - `v_tellings`: cada voz que cuenta un hecho, con sus palabras. `texts` dice cuántos textos lo cuentan.
 - `v_kept_twice`: todos los argumentos y todos los retratos, con el número de posturas que se apoyan en las mismas palabras. Para contar lo que se dice se usan estos o las posturas, nunca los dos.
-- `v_idea_words`: las palabras que se usan para cada idea, y de quién.
+- `v_idea_words`: las palabras que se usan para cada idea, y de quién. Su postura es ante la afirmación: léela con `against`, o usa `v_words_said`, que ya le ha dado la vuelta.
 - `v_voices`: una fila por voz, con quién es, su sexo, su condición y de qué vive.
 - `v_characters_shown`: una fila por personaje, con cómo lo trata la obra y, aparte, cuántas frases hablan a su favor.
 

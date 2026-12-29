@@ -221,17 +221,22 @@ def a_literary_work_is_nobody_real():
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def who_says_what_is_no_claim():
-    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_people','profiles','judgements','phrase_groups'}
+    reset(); build(); a=dump(); src,pas=q("select source_id,id from passages where text=?",WORDS)[0]; p=I('one','ines'); nine={'saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','interpretations','unknowns','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups'}
     s=lambda k,**x:dict(dict(key=k,subject='Inés',subject_ids=[p],kind='acts',holds='once'),**x)
     j=dict(schema=1,batch='who',created_by='t',created_on='2026-12-27',reports=['t/r.md'],texts=[dict(key='t1',passages=[pas],readers=2,read_on='2026-12-27',
      sayings=[dict(key='y1',inside=None,force='tells',voice='nobody',roles=[dict(role='writer',who='the clerk')]),dict(key='y2',inside='y1',words='que venía huyendo',force='tells',obtained='confession',roles=[dict(role='speaker',who='Inés Prova',id=p)])],
-     statements=[s('s1',relation='flees from',object='a master'),s('s2',relation='has',object='a house',kind='tied',holds='not_said',ideas=[dict(idea='unprotected',word='no tenía casa')]),s('s3',relation='said',object_statement='s1'),{'key':'s4','kind':'link','relation':'reason_for','from':'s2','from_denied':True,'to':'s1'}],
+     statements=[s('s1',relation='flees from',object='a master'),s('s2',relation='has',object='a house',kind='tied',holds='not_said',ideas=[dict(idea='unprotected',word='no tenía casa',against=False)]),s('s3',relation='said',object_statement='s1'),{'key':'s4','kind':'link','relation':'reason_for','from':'s2','from_denied':True,'to':'s1'}],
      stances=[dict(key='c1',saying='y2',statement='s1',stance='affirms',words='venía huyendo de su amo',claim=q("select id from claims where predicate='testimony'")[0][0]),dict(key='c2',saying='y2',statement='s2',stance='denies',words='no tenía casa'),dict(key='c3',saying='y1',statement='s3',stance='affirms',words='dijo que venía huyendo'),dict(key='c4',saying='y2',statement='s4',stance='affirms',words='y que no tenía casa')],
      markers=[dict(words='dijo',effect='hearsay',reach=[dict(stance='c1',sure='stated'),dict(stance='c2',sure='open')])],
      interpretations=[dict(key='i1',about='c1',says_en='x',why_en='y',sure=2,rule_en='the law on runaways',response='refuses',words='venía huyendo')],unknowns=[dict(about='s1',what_en='who the master is',mark='not_stated')])])
     put('data/sayings/who.json',j); build(); b=dump(); assert {t for t in a if a[t]!=b[t]}<=nine|{'ledger'},[t for t in a if a[t]!=b[t]]
     assert q('select stance,does_or_is,told_by,markers from v_stances where words=?','no tenía casa')==[('denies','is','the clerk','hearsay: dijo (?)')] and q('select ibanez from v_answers_to_rules')==[('perversa',)] and q('select idea,word,stance from v_idea_words')==[('unprotected','no tenía casa','denies')]
     assert q('select made_from,level,idea,stance,told_by from v_words_said')==[('text','documents','unprotected','denies','the clerk')]
+    # an idea that is the contrary of the statement: whoever denies the statement affirms the idea. From AGAINST_FROM a file has to say it
+    x=copy.deepcopy(j); i_=x['texts'][0]['statements'][1]['ideas'][0]; i_.pop('against'); put('data/sayings/who.json',dict(x,created_on='2026-12-30')); r=build(ok=False); assert r.returncode and '"against"' in r.stdout+r.stderr
+    i_['against']='yes'; put('data/sayings/who.json',x); assert build(ok=False).returncode
+    i_['against']=True; put('data/sayings/who.json',dict(x,created_on='2026-12-30')); build(); assert q('select stance,against from v_words_said')==[('affirms',1)] and q('select stance,against from v_idea_words')==[('denies',1)]
+    put('data/sayings/who.json',j); build()
     assert q('select o.id=s.object_statement_id from statements s join statements o on o.id=s.object_statement_id')==[(1,)]
     def bad(f): x=copy.deepcopy(j); f(x['texts'][0]); put('data/sayings/who.json',x); assert build(ok=False).returncode,'accepted'
     bad(lambda t:t['stances'][0].update(words='palabras que nadie dijo')); bad(lambda t:t['sayings'][1].update(inside=None)); bad(lambda t:t['stances'][3].update(statement='s9')); bad(lambda t:t['stances'].pop()); bad(lambda t:t['interpretations'][0].pop('rule_en')); bad(lambda t:t['interpretations'][0].update(state='accepted'))
@@ -268,10 +273,16 @@ def who_says_what_is_no_claim():
     v=dict(source=src,speaker='the clerk',name_es='El escribano',name_en='The clerk',stands='other',year=1583); who=q('select distinct speaker from v_words_said'); assert who and not q('select 1 from v_words_said where voice_en is not null')
     v['speaker']=who[0][0]; put('data/sayings/voices.json',dict(schema=1,batch='voices',created_by='t',created_on='2026-12-27',reports=['t/r.md'],voices=[v])); build(); assert q('select distinct voice_es,voice_en,stands,year,carried_by_en from v_words_said where speaker=?',v['speaker'])==[('El escribano','The clerk','other',1583,None)]
     r,_=export(); assert not r.returncode,r.stderr[-400:]
+    # the side of a voice for one group is judged apart, and the rest repeats that of the whole paper
+    sd=dict(source=src,speaker=v['speaker'],group='LEG.ENSLAVED',stands='own',why_en='t'); sides=lambda *L:put('data/sayings/sides.json',dict(schema=1,batch='sides',created_by='t',created_on='2026-12-29',reports=['t/r.md'],sides=list(L)))
+    sides(sd); build(); assert q('select distinct stands,stands_here,side_judged from v_words_said where shown_under is null and speaker=?',v['speaker'])==[('other','other',0)]
+    for L in([dict(sd,speaker='nobody')],[sd,sd],[dict(sd,group='NO.GROUP')],[dict(sd,stands='ours')],[{k:x for k,x in sd.items() if k!='why_en'}]): sides(*L); assert build(ok=False).returncode,L
+    sides(sd)
     # a phrase that names no group is shown under the one where a reader puts it, and says whether it speaks of a person
     w=q("select record_id,words,group_code from v_words_said where made_from='text'"); assert w and not w[0][2]; pl_=dict(record=w[0][0],words=w[0][1],group='LEG.ENSLAVED',about='person'); n=len(q('select 1 from v_words_said'))
     pf=lambda *L:put('data/sayings/placed.json',dict(schema=1,batch='placed',created_by='t',created_on='2026-12-27',reports=['t/r.md'],placed=list(L)))
     pf(pl_); build(); assert q('select group_code,shown_under,about from v_words_said where record_id=?',w[0][0])==[(None,'LEG.ENSLAVED','person')] and len(q('select 1 from v_words_said'))==n
+    assert q('select stands,stands_here,side_judged from v_words_said where record_id=? and speaker=?',w[0][0],v['speaker'])==[('other','own',1)]
     r,_=export(); assert not r.returncode,r.stderr[-400:]
     for L in([dict(pl_,words='nunca dicho')],[dict(pl_,about='somebody')],[dict(pl_,group='NO.GROUP')],[pl_,pl_],[dict(pl_,record='SC-000000000000')]): pf(*L); assert build(ok=False).returncode,L
     pf(pl_)

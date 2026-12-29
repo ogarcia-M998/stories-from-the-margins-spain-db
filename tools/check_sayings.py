@@ -5,7 +5,7 @@ by letter in its passage, and whether everything it points to is in the database
 A passage, a person, an event or a claim may also come in a batch of the same folder, and a literary work with its characters in works.json of
 the same folder: use the identifiers that python3 tools/check_pass.py --ids contributions/<folder> prints. A voice or a
 judgement may also be about a text broken down in another folder of contributions/ that is not in the database yet. --show prints each text in plain lines, to compare it with the words."""
-import sys,os,json,glob,copy
+import sys,os,json,glob,copy,sqlite3
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,source_key,IDS
 import find,sayings as SY,passages as PS,stamp as ST
@@ -62,6 +62,10 @@ def check(folder):
         E+=SY.nobody(ties,{i:r['work_id'] for i,r in V_.items()},ch)
         E+=SY.unfounded(T['profiles'],T['judgements'],dict(old,voices={i:r['source_id'] or r['work_id'] for i,r in V_.items()},joined={r['voice_id']:r['who_id'] for r in ties if r['how']=='is'},characters=ch,read=two('SELECT id,read FROM works','works','read'),sexes=two('SELECT id,sex FROM persons'),
             said=SY.passages_of(P,Q,of_work),stances={r[0] for r in find.q('SELECT id FROM stances')}|{a['id'] for a in T['stances']}|waiting(j.get('batch'),P)[1],portrayals={r['id'] for r in shown}))
+    if T['voice_sides']: E+=SY.lost_sides(T['voice_sides'],{r['id'] for r in T['voices']}|{r[0] for r in find.q('SELECT id FROM voices')})
+    try: judged={tuple(r) for r in find.q('SELECT voice_id,group_code FROM voice_sides')}
+    except sqlite3.OperationalError: judged=set()   # a copy older than this table
+    for h,s,L in SY.many_sided(T,of_work,judged): A.append(f'"{s}" in {h} speaks of {", ".join(L)}. On which side is this voice for each of them? One row of "sides" for each group')
     if T['voices']:
         works=of_work; rows=lambda t:[dict(r) for r in find.q(f'SELECT * FROM {t}')]
         known=SY.speakers(T,works)|SY.speakers({t:rows(t) for t in('saying_texts','sayings','saying_roles')},works)|SY.tellers(rows('group_attributes'),[dict(r) for r in find.q('SELECT p.*,h.name FROM portrayals p LEFT JOIN characters h ON h.id=p.speaker_id')]+[dict(r,work_id=r['work'],name=next((c['name'] for c in new('characters') if c['id']==r['speaker']),None)) for r in new('portrayals')])|waiting(j.get('batch'),P)[0]

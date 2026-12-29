@@ -107,7 +107,7 @@ Esta lista se hace a partir de `pipeline/tools/reading_pass.py`, y se cambia all
 | `sayings` | Descompuesto: ¿quién dice qué a quién, dentro de las palabras de quién, y lo afirma, lo niega, lo pregunta o lo ordena? | `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words` |
 | `questions` | ¿Qué preguntas se hacen y cómo se responde a cada una? ¿Hay algún silencio? | `question_replies` |
 | `implied` | ¿Qué dan a entender las palabras sin decirlo? ¿Qué dejan abierto? | `interpretations`, `unknowns` |
-| `voices` | ¿Quién es cada voz, en las dos lenguas? ¿Su sexo, rango y medio de vida? | `voices`, `voice_people`, `profiles` |
+| `voices` | ¿Quién es cada voz, en las dos lenguas? Si habla de varios grupos, ¿de qué lado está en cada uno? ¿Su sexo, rango y medio de vida? | `voices`, `voice_sides`, `voice_people`, `profiles` |
 | `judged` | ¿Tiene quien habla poder sobre aquellos de quienes habla? ¿Les favorecen las palabras? ¿Bajo qué grupo e idea va cada frase? | `judgements`, `phrase_groups`, `trait_ideas` |
 | `doubts` | ¿Quién puede ser la misma persona? ¿Qué lugar, lazo o lectura es dudoso, y qué otra cosa podría ser? | `claims`, `place_readings` |
 | `no_field` | ¿Qué cuenta el texto que no tiene campo? | `claims` |
@@ -120,7 +120,7 @@ Esta lista se hace a partir de `pipeline/tools/reading_pass.py`, y se cambia all
 | `sayings` | Descompuesto: ¿quién dice qué a quién, dentro de las palabras de quién, y lo afirma, lo niega, lo pregunta o lo ordena? | `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words` |
 | `questions` | ¿Qué preguntas se hacen y cómo se responde a cada una? ¿Hay algún silencio? | `question_replies` |
 | `implied` | ¿Qué dan a entender las palabras sin decirlo? ¿Qué dejan abierto? | `interpretations`, `unknowns` |
-| `voices` | ¿Quién es cada voz, en las dos lenguas? ¿Su sexo, rango y medio de vida? | `voices`, `voice_people`, `profiles` |
+| `voices` | ¿Quién es cada voz, en las dos lenguas? Si habla de varios grupos, ¿de qué lado está en cada uno? ¿Su sexo, rango y medio de vida? | `voices`, `voice_sides`, `voice_people`, `profiles` |
 | `judged` | ¿Tiene quien habla poder sobre aquellos de quienes habla? ¿Les favorecen las palabras? ¿Bajo qué grupo e idea va cada frase? | `judgements`, `phrase_groups`, `trait_ideas` |
 | `the_work` | ¿Qué obra es, de quién, de qué clase, y dice ser verdad? | `works` |
 | `characters` | ¿Quién aparece, y lo presenta la obra como real? | `characters` |

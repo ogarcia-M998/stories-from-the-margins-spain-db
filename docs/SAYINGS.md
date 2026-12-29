@@ -88,7 +88,7 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 - `pieces`: when, where, how, with what, for what, except.
 - `subject_ids`, `subject_group` (and the same for `object`): who they are in the database. The group is the one that **the words name**. It puts nobody in it.
 - `subject_statement`, `object_statement`: another statement. "She never said that he is a baker."
-- `ideas`: a short list of ideas (`thief`, `poor`, `outcast`…), each with the word as written. For finding how the same idea is said in many ways. The words are the document's, and the idea is ours: «gente tan perniciosa» is `harmful`. Example: [ten laws on the gitanos, 1499-1783](../contributions/dichos-leyes-gitanos-01/report.md).
+- `ideas`: a short list of ideas (`thief`, `poor`, `outcast`…), each with the word as written. For finding how the same idea is said in many ways. The words are the document's, and the idea is ours: «gente tan perniciosa» is `harmful`. **Add `"against": true` if whoever denies the statement says the idea by denying it.** Usually the statement is the contrary of the idea: «no tuue dineros» denies "I had money", so its idea `poor` goes `{"idea": "poor", "word": "no tuue dineros", "against": true}`. The view then shows it as somebody who affirms that they were poor, and not as somebody who denies it. It is also so when the idea is the reason of the denial: "could not get by, being poor". In an order it is `true` if to forbid the thing is to ask for the idea. When somebody denies a statement, each of its ideas says `against`, true or false: the check asks for it. Example: [ten laws on the gitanos, 1499-1783](../contributions/dichos-leyes-gitanos-01/report.md).
 
 **Equal parts make one statement**, so whoever affirms it and whoever denies it meet there. A statement belongs to its document, unless it speaks of somebody identified and says something that can be compared. Statements that are nearly alike are not joined: a reader decides that.
 
@@ -194,6 +194,7 @@ A reader names a speaker as the paper lets them ("whoever petitions for the man 
 
 - `speaker` is the name as `v_words_said` has it, letter by letter, in one document (`source`) or one literary work (`work`). It stays where it is. **Never show a vaguer name than the paper gives.**
 - `stands`: `own` if one of those whom the paper or the work sets apart speaks, or their husband, wife or child; `for_them` if somebody speaks for them because it is their task, such as an attorney; `other`; `unclear`. It says who speaks, and puts nobody in a group: whoever answers that they are no gitano is an own voice too.
+- **A voice may speak of several groups and stand on another side for each.** The Christian captives of a paper of 1530 speak of Muslims: `own` for the captives, `other` for the Muslims. `stands` is one value for the whole paper, so say the rest in `sides`, one row for each group: `{"source": "F-…", "speaker": "…", "group": "REL.MUSLIM", "stands": "other", "why_en": "They are Christian captives, and speak of those who hold them"}`. The check names each voice of your texts that speaks of more than one group and has no sides. In the view, `stands_here` is the side for the group of that phrase, and `side_judged` says whether a reader judged it or it only repeats `stands`.
 - `through`: whose text carries the words to us, if it is not their own. For a literary work leave it out: the view gives the author, because every voice of a novel is the work of whoever wrote it.
 - `year` is that of the words. Leave it out if the passage does not give it. It is **not** the year of the modern edition that copies them (Michel, 1847, prints words of 1517), nor the year in which the volume or the file begins (a register of 1530 to 1536 holds a petition of 1533). For somebody who speaks in several dated passages, put the earliest. If the passages are centuries apart, leave it out.
 
@@ -308,7 +309,7 @@ Five cases:
 
 ## In the database
 
-Sixteen tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `voice_people`, `profiles`, `judgements`, `phrase_groups` and `unknowns`. A key becomes an identifier. Ten views:
+Seventeen tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stances`, `stance_records`, `stance_markers`, `idea_words`, `interpretations`, `question_replies`, `voices`, `voice_sides`, `voice_people`, `profiles`, `judgements`, `phrase_groups` and `unknowns`. A key becomes an identifier. Ten views:
 
 - `v_stances`: the easiest way in. Who, inside whose saying, says yes or no to what, with the words.
 - `v_statement_voices`: the statements on which there is more than one stance.
@@ -317,7 +318,7 @@ Sixteen tables: `saying_texts`, `sayings`, `saying_roles`, `statements`, `stance
 - `v_answers_to_rules`: how rules are answered.
 - `v_tellings`: each voice that tells an event, with its words. `texts` is how many texts tell it.
 - `v_kept_twice`: every argument and every portrayal, with the number of stances that rest on the same words. To count what is said, take these or the stances, never both.
-- `v_idea_words`: the words used for each idea, and of whom.
+- `v_idea_words`: the words used for each idea, and of whom. Its stance is towards the statement: read it with `against`, or take `v_words_said`, which has already turned it round.
 - `v_voices`: one row for each voice, with who it is, sex, rank and living.
 - `v_characters_shown`: one row for each character, with how the work treats them and, apart, how many phrases favour them.
 
