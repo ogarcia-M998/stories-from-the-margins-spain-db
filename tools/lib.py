@@ -101,6 +101,8 @@ def write_json(p,o,compact=False):
 # --- amounts
 _NUM=r'\d+(?:\.\d+)?'; _TOK=re.compile(r'(?:('+_NUM+r')(\.\.)?('+_NUM+r')?([~?]*)|(\?)) ([^\d?]+)')
 SYSTEM_UNITS={'libra','sueldo','dinero','real','maravedi','ducado','peso','livre','sou','denier'}
+# other spellings of one unit: the amount keeps the words it had, and the unit is one
+UNIT_ALIAS={'maravedí':'maravedi','maravedís':'maravedi','maravedis':'maravedi','reales':'real','reales de vellón':'real','ducados':'ducado','escudos':'escudo','pesos':'peso','libras':'libra','sueldos':'sueldo','dineros':'dinero','doblas':'dobla','florín':'florin','real_de_a_ocho':'real de a ocho'}
 def parse_amount(s,system,units,year=None):
     """'1444 libra 17 sueldo 6 dinero' -> (min,max,unit,uncertain). None where it cannot be computed safely. Raises ValueError if unreadable."""
     s=str(s).strip()
@@ -113,7 +115,7 @@ def parse_amount(s,system,units,year=None):
     if not L or pos!=len(t): raise ValueError('unreadable amount: '+s)
     parts=[]; unc=0
     for a,dots,b,mark,q,u in L:
-        u=u.strip(); unc|=bool(mark)
+        u=u.strip(); u=UNIT_ALIAS.get(u,u); unc|=bool(mark)
         if b and not dots: raise ValueError('unreadable amount: '+s)
         lo=float(a) if a else None; hi=float(b) if b else None if (dots or lo is None) else lo
         if b and hi<lo: raise ValueError('range reversed: '+s)

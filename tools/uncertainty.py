@@ -68,7 +68,7 @@ def figures(c):
 STEPS=[('recorded_journey','A source tells the journey','Una fuente cuenta el viaje'),('told_order','The speaker gives the order of the places','Quien habla da el orden de los lugares'),('from_origin','We join the birthplace or home to the next stop','Unimos el lugar de origen con la parada siguiente'),('date_order','We join two stops because one date is earlier','Unimos dos paradas porque una fecha es anterior'),('maybe_not_first','Joined to a place that may not come first','Unida a un lugar que quizá no va antes'),('order_unknown','The order is not known','No se sabe el orden')]
 DATES=[('exact_day','To the day','Al día'),('within_a_year','Within one year','Dentro de un año'),('within_ten_years','Within ten years','Dentro de diez años'),('wider','Wider than ten years','Más de diez años'),('only_before_or_after','Only before or after a date','Solo antes o después de una fecha'),('no_date','No date','Sin fecha')]
 def text(D,es):
-    f=(lambda n:f'{n:,}'.replace(',','.')) if es else (lambda n:f'{n:,}'); L=2 if es else 1; T=lambda en,sp:sp if es else en
+    f=(lambda n:str(n) if abs(n)<10000 else f'{n:,}'.replace(',','\u00a0')) if es else (lambda n:f'{n:,}'); L=2 if es else 1; T=lambda en,sp:sp if es else en
     def pc(n,t): return ('0' if not n else T('under 1','menos del 1') if 100*n/t<1 else T('over 99','más del 99') if n<t and 100*n/t>99 else f'{100*n/t:.0f}')+T('%',' %')
     def table(h,R): return ['| '+' | '.join(h)+' |','|'+'---|'*len(h)]+['| '+' | '.join(map(str,x))+' |' for x in R]+['']
     P,N=D['profile'],D['claims_read']; a=P['source_access']; near=a['image']+a['machine_text']; A=D['anomalies']; total=lambda k:sum(len(x['cases']) for x in A if x['class']==k); looked=sum('looked_at' in y for x in A for y in x['cases'])

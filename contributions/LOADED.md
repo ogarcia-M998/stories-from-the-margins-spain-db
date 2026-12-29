@@ -1474,3 +1474,17 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [correcciones-enlaces-29](correcciones-enlaces-29/report.md) | 6.0.93 | Corrections: seven officials of the Inquisition of Toledo, 1561 to 1571 and 1636 to 1637 |
 | [correcciones-enlaces-30](correcciones-enlaces-30/report.md) | 6.0.93 | Corrections: what a notice only says or supposes, and officials of the trials of Ambrosio Montes |
 | [palabras-con-su-no-01](palabras-con-su-no-01/report.md) | 6.0.93 | Eleven quotations that had lost the word that denies, in full |
+| [toledo-alonso-moreno-horro-1550-01](toledo-alonso-moreno-horro-1550-01/report.md) | 6.0.94 | Alonso Moreno, freed slave and servant of a canon of Toledo, over words said in anger, 1550 |
+| [toledo-antonia-vicencia-yepes-1596-01](toledo-antonia-vicencia-yepes-1596-01/report.md) | 6.0.94 | Antonia Vicencia, enslaved in Yepes, denounced by her owner, 1596-1598 |
+| [toledo-catalina-gitana-mejorada-1562-01](toledo-catalina-gitana-mejorada-1562-01/report.md) | 6.0.94 | Catalina, gitana, who shouted on a cold night in Mejorada, 1562 |
+| [toledo-francisco-de-gales-gitano-malagon-1559-01](toledo-francisco-de-gales-gitano-malagon-1559-01/report.md) | 6.0.94 | Francisco de Gales, gitano, arrested at an inn of Porzuna, 1559 |
+| [toledo-juan-bautista-ciego-guadalupe-1600-01](toledo-juan-bautista-ciego-guadalupe-1600-01/report.md) | 6.0.94 | Juan Bautista, blind man who begged at the fair of Guadalupe, 1600-1601 |
+| [toledo-juan-de-portillo-molinero-1548-01](toledo-juan-de-portillo-molinero-1548-01/report.md) | 6.0.94 | Juan de Portillo, who ground olives near Toledo and said that he was never a slave, 1548 |
+| [toledo-juan-garcia-esquilador-1605-01](toledo-juan-garcia-esquilador-1605-01/report.md) | 6.0.94 | Juan García, sheep shearer, 1605 |
+| [toledo-ludovico-de-pino-aguardiente-1592-01](toledo-ludovico-de-pino-aguardiente-1592-01/report.md) | 6.0.94 | Ludovico de Pino, Neapolitan seller of brandy in Madrid, 1592-1598 |
+| [toledo-juan-de-azamor-madrid-1542-01](toledo-juan-de-azamor-madrid-1542-01/report.md) | 6.0.94 | Juan de Azamor, Juan de Trujillo and Cristóbal del Arroyo, and the moriscos of Madrid who wanted to cross to Barbary, 1541-1548 |
+| [toledo-manuel-de-leon-oropesa-1700-01](toledo-manuel-de-leon-oropesa-1700-01/report.md) | 6.0.94 | Manuel de León, itinerant merchant of Oropesa, tried as a Judaizer, 1699-1701 |
+| [correcciones-enlaces-31](correcciones-enlaces-31/report.md) | 6.0.94 | Corrections: dates that were the year of a will, and prices of people |
+| [correcciones-enlaces-32](correcciones-enlaces-32/report.md) | 6.0.94 | Corrections: two harms that had no name |
+| [correcciones-enlaces-33](correcciones-enlaces-33/report.md) | 6.0.94 | Corrections: what a sum was for, and sums shared by several people |
+| [correcciones-enlaces-34](correcciones-enlaces-34/report.md) | 6.0.94 | Corrections: the life of Julia, told for somebody who does not know the case |
