@@ -667,6 +667,13 @@ def english_from_the_translations_fills_only_what_is_empty_and_only_the_very_tex
     L={s:(a,b) for s,a,b in q('select summary_es,summary_en,translation_status from persons where summary_es is not null')}
     assert L['Tejedora de Granada.']==('A weaver from Granada.','machine') and L['Hijo de Inés.']==('Son of Inés.','reviewed') and L['Juez de Toledo.']==(None,None),L
     assert q("select title_en,translation_status from events where title_es='Proceso de Inés'")==[('Trial of Inés','machine')]
+@test
+def our_english_says_places_as_the_map_does_and_leaves_names_and_quotations():
+    import place_names as PN
+    for a,b in(('Born in Sevilla, he went to Roma.','Born in Seville, he went to Rome.'),('Juana de Aragón lived in Aragón.','Juana de Aragón lived in Aragon.'),('The Audiencia de Sevilla wrote «in Sevilla».','The Audiencia de Sevilla wrote «in Sevilla».'),('The Spanish word for Roma people','The Spanish word for Roma people')): assert PN.names(a)==b,(PN.names(a),b)
+    reset(); build(); again(lambda d:d['persons']['ines'].update(summary_es='Tejedora de Sevilla.',summary_en='A weaver from Sevilla.')); build()
+    assert q("select summary_en from persons where summary_es='Tejedora de Sevilla.'")==[('A weaver from Seville.',)]
+
 
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)
