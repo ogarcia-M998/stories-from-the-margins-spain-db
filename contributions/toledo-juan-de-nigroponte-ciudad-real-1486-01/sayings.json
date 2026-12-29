@@ -1,0 +1,7462 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-de-nigroponte-ciudad-real-1486-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-de-nigroponte-ciudad-real-1486-01/report.md"
+ ],
+ "notes": "The trial of Juan de Nigroponte, a Greek Jew baptised in 1486, taken apart text by text: cover, first hearing, accusation, confession without date, reply, orders, five men of the Jewish quarter of Toledo, the fiscal of the archbishop, four witnesses of Ciudad Real, the certificate of baptism, Orgaz, the defence, four men of the prison, the conclusion and the sentence.",
+ "texts": [
+  {
+   "key": "nigroponte-cubierta",
+   "passages": [
+    "T-e3e681a16598",
+    "T-ed2dde44870e",
+    "T-36a00826996f",
+    "T-b14599e63afe",
+    "T-376788287d5d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Notes on the cover, by later hands. They call him confeso and judayzante, and never morisco.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a converso",
+     "object_group": "REL.CONVERSO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a judaizer",
+     "object_group": "REL.JUDAIZER"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a new Christian, from Jew",
+     "object_group": "REL.CONVERSO"
+    },
+    {
+     "key": "s4",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s5",
+     "relation": "belongs to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a known parish"
+    },
+    {
+     "key": "s6",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "burnt"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "confeso",
+     "claim": "H-a4b1b814586f"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "judayzante",
+     "claim": "H-fa2b8e30ce98"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es xp(ist)iano nuebo de Judio",
+     "claim": "H-8e802e01a254"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "bautizose en ciudad Real"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no parece de q(ue) perrochia sea"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "b. q(ue)m(a)do"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "Without a parish, nobody knew where to hang the memory of his sentence",
+     "why_en": "The next words, «tiene la suya», may speak of his sambenito",
+     "sure": 1
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether «q.do» means burnt",
+     "mark": "undecided"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-audiencia-6-octubre-1486",
+   "passages": [
+    "T-c5871344a954",
+    "T-267a739d830c",
+    "T-785396ca787a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first hearing, as the clerk wrote it. He answers that he is a Jew.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "pidio e Requeria e pidio e Requerio asus Reuere(n)çias"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "el d(ic)ho p(ro)mutor fiscal p(re)gu(n)to al d(ic)ho Ju(an) de nigro ponte"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      }
+     ],
+     "words": "el d(ic)ho Ju(an) de nigro ponte Respondio e dixo",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo rrespondie(n)do ala d(ic)ha acusaçio(n)",
+     "obtained": "examination"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) no(n) co(n)se(n)tia enello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan rodrigues de alfaro",
+     "subject_ids": [
+      "P-7fa9bb676f0f"
+     ],
+     "object": "Juan de nigro ponte before them"
+    },
+    {
+     "key": "s2",
+     "relation": "committed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "heresy and apostasy"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s5",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s6",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "by a Jewish name, left blank"
+    },
+    {
+     "key": "s7",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "within fifteen days"
+    },
+    {
+     "key": "s8",
+     "relation": "may have",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a term to answer",
+     "norm": "may"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "ma(n) dasen traer e p(re)sentar en su Juizyo"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el crime(n) dela heregia e apostasia"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "sy era Judio o xp(ist)iano"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "sy era Judio o xp(ist)iano"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no era xp(ist)iano"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Saluo Judio",
+     "claim": "H-4a00131993b9"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "nu(n)ca auia sydo xp(ist)iano",
+     "tells": [
+      "E-605a16e3deab"
+     ]
+    },
+    {
+     "key": "c8",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "el nu(n)ca se abia tornado xp(ist)iano"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "nego s(er) ni(n) ab(er) sido xp(ist)iano"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "era y es Judio",
+     "claim": "H-8a22f391bbce"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "se llamava por su no(n)bre"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "plaço de q(ui)nçe dias p(ar)a q(ue) rresponda"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no(n) co(n)se(n)tia enello"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The name that he gave was not written, though a space was kept for it",
+     "why_en": "The clerk writes «se llamava por su nonbre» and leaves a gap. The sentence does the same",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "His Jewish name",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-acusacion-1486",
+   "passages": [
+    "T-da96639308dc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The accusation. It tells his baptism as a kind welcome, and his begging as a Jew as apostasy.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the priests of Ciudad Real"
+      }
+     ],
+     "words": "desiendo q(ue) q(ue)ria saluar su anima",
+     "obtained": "unasked"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the priests of Ciudad Real"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "fue rrespondido por los deuotos padres cl(er)igos"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the priests of Ciudad Real"
+      }
+     ],
+     "words": "dixo q(ue) sy e p(er)sistio",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "por ellas p(re)guntado / dixo s(er) Judio",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to save his soul"
+    },
+    {
+     "key": "s2",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to be a Christian"
+    },
+    {
+     "key": "s3",
+     "relation": "asks",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "with a pure and true heart"
+    },
+    {
+     "key": "s4",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s5",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "for God, as a Christian",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "demandaua por dios limosna"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "turned from",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the faith"
+    },
+    {
+     "key": "s7",
+     "relation": "took again",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the dress and name of a Jew"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a heretic",
+     "object_group": "REL.HERETIC"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "an apostate"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s11",
+     "relation": "declare",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him a heretic and excommunicated"
+    },
+    {
+     "key": "s12",
+     "relation": "accuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "fernando rodrigues del varco, prosecutor",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "out of malice"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "q(ue)ria saluar su anima"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "pidio s(er) xp(ist)iano"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "si de puro e verdadero coraço(n) lo demandaua"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dixo q(ue) sy"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "rresçibio el d(ic)ho santo sacramento del baptismo"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "demandaua por dios limosna como xp(ist)iano"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "heretico e apostoto de n(uest)ra s(an)ta fe catolica del todo"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "rreasumyendo habito e nonbre de Judio"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "es ereje e apostota"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "es ereje e apostota"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "dixo s(er) Judio"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "nu(n)ca aver sydo baptisado"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "le declareys e p(ro)nu(n)çieys por tal erege"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "no la pongo maliçiosa mente"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "What makes the crime is the baptism: the same life was no crime before it",
+     "why_en": "He is accused because he took again what he had been",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "The welcome in Ciudad Real is told better than it was",
+     "why_en": "Luis Méndez tells of three days at the door and of a refusal (img 12, 13)",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-confesion-sin-fecha",
+   "passages": [
+    "T-ac407d35c383"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A leaf without date or signature, in the first person, by another hand. It grants the accusation and asks for mercy.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "someone who writes for him"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "digo q(ue) la conosco s(er) asy",
+     "obtained": "confession"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the accusation",
+     "object": "true"
+    },
+    {
+     "key": "s2",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "God",
+     "object": "mercy to him"
+    },
+    {
+     "key": "s3",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him a penance"
+    },
+    {
+     "key": "s4",
+     "relation": "is ready",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to do penance"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la conosco s(er) asy segund q(ue) enla dicha acusaçio(n) se co(n)tiene",
+     "tells": [
+      "E-2e872ca01a41"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "demando a n(uest)ro rredentor y saluador ih(es)uxp(ist)o piadad"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "penytençia saludable a my anyma"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "este p(re)sto de cu(n)plir"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "These are hardly his own words",
+     "why_en": "He did not have the Castilian tongue (img 11, 13), and the phrases are those of the court",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who wrote it, on what day, and whether he understood it",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-pregunta-del-ayuno-1486",
+   "passages": [
+    "T-090cfbd074eb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "One question and one answer, on 16 October 1486.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "p(re)gu(n)taro(n)le sus R(everenci)as"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) no(n) ni(n) fiso çerimonia alguna",
+     "obtained": "examination",
+     "answers": "w1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the great fast"
+    },
+    {
+     "key": "s2",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "Jewish rites after his baptism"
+    },
+    {
+     "key": "s3",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "sy ayuno el ayuno [mayor]"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "dixo q(ue) no(n)"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "ni(n) fiso çerimonia alguna"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "despues q(ue) se torno xp(ist)iano de Judio"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He now grants the baptism that he had denied ten days before",
+     "why_en": "«despues que se torno xp(ist)iano», against «nunca auia sydo xpistiano» on 6 October",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-respuesta-1486",
+   "passages": [
+    "T-c7e0c8c06ef4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The reply of the proctor, written by the advocate. Poverty, no rite, and no sense.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego telles, proctor",
+       "id": "P-5afc01d8d893"
+      },
+      {
+       "role": "writer",
+       "who": "gutierre de palma, advocate",
+       "id": "P-756aa0237c0a"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "acquits",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him"
+    },
+    {
+     "key": "s2",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "him a penance"
+    },
+    {
+     "key": "s3",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "among the Jews",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "pedir limosna"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the dress and badge of a Jew"
+    },
+    {
+     "key": "s5",
+     "relation": "lives in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "extreme misery and poverty",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobresa"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "Jewish rites after his baptism"
+    },
+    {
+     "key": "s7",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to go back to Judaism"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "out of his mind",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s9",
+     "relation": "is more",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "beast than man",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "bestia"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "cannot say",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "whether he is a Christian or a Jew"
+    },
+    {
+     "key": "s11",
+     "relation": "acts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "out of malice"
+    },
+    {
+     "key": "s12",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "penance"
+    },
+    {
+     "key": "s13",
+     "relation": "closes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Church",
+     "object": "its bosom to anybody"
+    },
+    {
+     "key": "s14",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Church",
+     "object": "many come in"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "lo ma(n)den asoluer e dar por q(ui)to"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "rreçebirlo a penite(n)çia benigna mente"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "anduuo a pedir limosna alos Judios"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en abito de Judio"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "estrema miseria e pobresa"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no fasiendo conellos rrito ni çerimonia"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no q(ue)rer tornar al Juda ysmo"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "es atan desmemoriado e de satinado"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "mas se puede desyr bestia q(ue) ome"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "q(ua)ndo le p(re)guntan sy es xp(ist)iano o Judio"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no a maliçia"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "ha pedido e pide peni tençia"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "la yglesia a ninguno çierra su gremio"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "a muchos costrine(n) entrar"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "To save him the advocate takes away his humanity",
+     "why_en": "«mas se puede desyr bestia q(ue) ome»: without reason there is no heresy",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "The two defences pull apart: he begged knowing why, and he does not know what he does",
+     "why_en": "Need explains the dress; madness explains everything",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-autos-noviembre-1486",
+   "passages": [
+    "T-adaca8b01b8f",
+    "T-5297fcf14d41",
+    "T-7cd758ce1abb",
+    "T-a83850764cea"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The case goes to proof. When they tell him, he asks for mercy.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso suares de fuentelsaus, inquisitor",
+       "id": "P-39813b4c7134"
+      }
+     ],
+     "words": "por esta s(entenci)a interloquutoria dixo"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "pedro gonçales de [ugns], notary",
+       "id": "P-46083b125f06"
+      }
+     ],
+     "words": "el q(ua)l dixo q(ue) pedia mysericordia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "prove",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "both sides",
+     "object": "what they have said"
+    },
+    {
+     "key": "s2",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "mercy to him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "ala prueva delo q(ue) por ellos e por cada vno dellos es d(ic)ho",
+     "tells": [
+      "E-6ff267f6ad9b"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "pedia mysericordia"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He answers an act of procedure with a plea",
+     "why_en": "He is told of a term to prove, and asks for mercy",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-daniel-halel-1486",
+   "passages": [
+    "T-e6cc9017c846",
+    "T-55eefb83b3d9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The host. He tells of two suppers, and that he took him for a Jew.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "daniel halel",
+       "id": "P-bd8cb403a9d5"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) sabe E vido la bisp(er)a del ayuno mayor",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the wife of daniel halel",
+       "id": "P-e4ecb68cf017"
+      }
+     ],
+     "words": "el q(ua)l demando a su muger deste t(estig)o"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the wife of daniel halel",
+       "id": "P-e4ecb68cf017"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "le p(re)gunto q(ue) donde comia"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the wife of daniel halel",
+       "id": "P-e4ecb68cf017"
+      }
+     ],
+     "words": "dixo q(ue) no a via donde çenar",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the wife of daniel halel",
+       "id": "P-e4ecb68cf017"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "le rrogo q(ue) se q(ue)dase ende a çenar"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "daniel halel",
+       "id": "P-bd8cb403a9d5"
+      }
+     ],
+     "words": "dixo su nonbr(e)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "among the Jews",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "demandar por amor del dio"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the dress and badge of a Jew"
+    },
+    {
+     "key": "s3",
+     "relation": "ate with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "daniel halel",
+     "subject_ids": [
+      "P-bd8cb403a9d5"
+     ],
+     "object": "him, of his own dishes"
+    },
+    {
+     "key": "s4",
+     "relation": "was in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the synagogue, barefoot, with the others"
+    },
+    {
+     "key": "s5",
+     "relation": "blesses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the table as Jews do"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s7",
+     "relation": "hates",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "daniel halel",
+     "subject_ids": [
+      "P-bd8cb403a9d5"
+     ],
+     "object": "Juan de nigro ponte",
+     "object_ids": [
+      "P-436bd38c6b39"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the wife of daniel halel",
+     "subject_ids": [
+      "P-e4ecb68cf017"
+     ],
+     "object": "him alms"
+    },
+    {
+     "key": "s9",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a place to eat"
+    },
+    {
+     "key": "s10",
+     "relation": "stays",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to supper"
+    },
+    {
+     "key": "s11",
+     "relation": "would mind",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "daniel halel",
+     "subject_ids": [
+      "P-bd8cb403a9d5"
+     ],
+     "object": "his staying"
+    },
+    {
+     "key": "s12",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "by a Jewish name, now forgotten"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "demandar por amor del dio vn onbre"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "andava en abito de Judio co(n) su señal colorada"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "çeno conel de sus manJares"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "le vido estar enla xjnoga",
+     "tells": [
+      "E-d96ab86d94fa"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le bendixo la mesa a modo Judayco"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "le tovo por Judio",
+     "claim": "H-f9615d0bb173"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "p(re)gu(n)tado sy es su enemigo o lo q(ui)ere mal dixo q(ue) no"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "le diesen limosna"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "donde comia"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no a via donde çenar"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "se q(ue)dase ende a çenar"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "no pesaria a su marido dello"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "el q(ua)l nonbre era de Judio"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "The wife decides, and answers for her husband",
+     "why_en": "She asks the stranger, invites him, and says that her husband will not mind",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "The name that he gave",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-symuel-corrales-1486",
+   "passages": [
+    "T-306561384eac"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The keeper of the hospital of the Jews. He tells most of what we know of his road and his family.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Symuel corrales",
+       "id": "P-dd3b7728361e"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "este t(estig)o es ospi talero de vn espital",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Symuel corrales",
+       "id": "P-dd3b7728361e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "le p(re)gunto q(ue) de donde era"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "Symuel corrales",
+       "id": "P-dd3b7728361e"
+      }
+     ],
+     "words": "le dixo q(ue) venya de hazia los turcos",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Symuel corrales",
+       "id": "P-dd3b7728361e"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "le dixo q(ue) avya or denança entre los Judios"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Symuel corrales",
+     "subject_ids": [
+      "P-dd3b7728361e"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Symuel corrales",
+     "subject_ids": [
+      "P-dd3b7728361e"
+     ],
+     "object": "the hospital of the Jews"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a foreigner",
+     "object_group": "LEG.FOREIGNER"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "an old man"
+    },
+    {
+     "key": "s5",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the dress and badge of a Jew"
+    },
+    {
+     "key": "s6",
+     "relation": "stayed in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the hospital, eight days"
+    },
+    {
+     "key": "s7",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s8",
+     "relation": "was in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the synagogue, barefoot, with the others"
+    },
+    {
+     "key": "s9",
+     "relation": "slept",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "on a bench in the synagogue"
+    },
+    {
+     "key": "s10",
+     "relation": "blesses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the table as Jews do"
+    },
+    {
+     "key": "s11",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "two shirts and two bundles"
+    },
+    {
+     "key": "s12",
+     "relation": "found",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the little girl of Symuel corrales",
+     "subject_ids": [
+      "P-d458e44f3ef7"
+     ],
+     "object": "an image of lead in his bundle"
+    },
+    {
+     "key": "s13",
+     "relation": "hates",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Symuel corrales",
+     "subject_ids": [
+      "P-dd3b7728361e"
+     ],
+     "object": "Juan de nigro ponte",
+     "object_ids": [
+      "P-436bd38c6b39"
+     ]
+    },
+    {
+     "key": "s14",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "negro ponte, in greçia"
+    },
+    {
+     "key": "s15",
+     "relation": "comes from",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "towards the Turks"
+    },
+    {
+     "key": "s16",
+     "relation": "comes from",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "very far lands"
+    },
+    {
+     "key": "s17",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "among the Jews",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "andava a demandar"
+      }
+     ]
+    },
+    {
+     "key": "s18",
+     "relation": "holds captive",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Turk",
+     "subject_ids": [
+      "C-ae1c44cfe285"
+     ],
+     "object": "his wife and a son"
+    },
+    {
+     "key": "s19",
+     "relation": "may stay",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "anybody",
+     "object": "in the hospital more than three days",
+     "norm": "may"
+    },
+    {
+     "key": "s20",
+     "relation": "leaves",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the hospital"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Symuel corral(e)s Judio v(ecin)o desta çibdad",
+     "claim": "H-01c53ef1444e"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "este t(estig)o es ospi talero"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vn onbre viejo estranjero",
+     "claim": "H-5da45c3b48df"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "vn onbre viejo estranjero"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "venya en abito de Judio E co(n) su señal"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "rreposo alli enel ospital viii(o) dias",
+     "tells": [
+      "E-dc6cd9ede991"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "vn sabado q(ue) ovo en medio le guardo"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "enlas xjnogas amas descalço"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "se echo a dormir en vn poyo"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "le vido vendezir su mesa"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "dos camysones E dos fardeles"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "fallo vna ymagen de plomo"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "lo q(ui)ere mal dixo q(ue) no"
+    },
+    {
+     "key": "c14",
+     "saying": "w2",
+     "statement": "s14",
+     "stance": "questions",
+     "words": "de donde era"
+    },
+    {
+     "key": "c15",
+     "saying": "w3",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "venya de hazia los turcos"
+    },
+    {
+     "key": "c16",
+     "saying": "w3",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "venya luengas tierras de aqui"
+    },
+    {
+     "key": "c17",
+     "saying": "w3",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "andava a demandar por las aljamas"
+    },
+    {
+     "key": "c18",
+     "saying": "w3",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "le avya el turco cabtivos",
+     "tells": [
+      "E-c20c9f733970"
+     ]
+    },
+    {
+     "key": "c19",
+     "saying": "w4",
+     "statement": "s19",
+     "stance": "denies",
+     "words": "nynguno no estoviese enel ospital mas de terçero dia"
+    },
+    {
+     "key": "c20",
+     "saying": "w4",
+     "statement": "s20",
+     "stance": "calls_for",
+     "words": "por ende q(ue) se fuese"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "The rule is remembered late: he had been there eight days",
+     "why_en": "«viii(o) dias» of stay, against «terçero dia» of the rule",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "w1",
+     "says_en": "The image of lead tells that he carried something Christian while he lived as a Jew",
+     "why_en": "The witness gives it without comment. It is the last thing that he tells",
+     "sure": 1
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-ysaque-adaroque-1486",
+   "passages": [
+    "T-41c058950e74"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The shoemaker who gave him work.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ysaque adaroque",
+       "id": "P-32a7db14a5af"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "puede aver tres meses poco mas o m(en)os q(ue) fue a su casa",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "ysaque adaroque",
+       "id": "P-32a7db14a5af"
+      }
+     ],
+     "words": "dixo q(ue) era de muy lexos desta tierra"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a foreigner",
+     "object_group": "LEG.FOREIGNER"
+    },
+    {
+     "key": "s3",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ysaque adaroque",
+     "subject_ids": [
+      "P-32a7db14a5af"
+     ],
+     "object": "him work for eight days"
+    },
+    {
+     "key": "s4",
+     "relation": "blesses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the table as Jews do"
+    },
+    {
+     "key": "s5",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "among the Jews"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a good Jew",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "bue(n) Judio"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "hates",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "ysaque adaroque",
+     "subject_ids": [
+      "P-32a7db14a5af"
+     ],
+     "object": "Juan de nigro ponte",
+     "object_ids": [
+      "P-436bd38c6b39"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "comes from",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "very far lands"
+    },
+    {
+     "key": "s9",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ysaque adaroque",
+     "subject_ids": [
+      "P-32a7db14a5af"
+     ],
+     "object": "him shoemaking work"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vn Judio viejo estran jero",
+     "claim": "H-508caf309d98"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vn Judio viejo estran jero",
+     "claim": "H-2ea7ff5a8dfe"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "le dio obra q(ue) hiziese vnos ocho dias",
+     "tells": [
+      "E-1e72e6186876"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "bendezia la mesa como Judio"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le vido enla xjnoga demandar"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "le tenya por bue(n) Judio",
+     "claim": "H-107157c81744"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "le q(ui)ere mal dixo q(ue) no"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "era de muy lexos desta tierra"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "le diese alguna obra de su ofiçio de çapatero"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "«Buen judío» is praise in his mouth, and proof of the crime in that court",
+     "why_en": "«le tenya por bue(n) Judio e q(ue) por tal se demostrava»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-cahalon-y-canamo-1486",
+   "passages": [
+    "T-bc803cfa0f29",
+    "T-4441d818cbd0"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two men who saw him in the synagogue and in the street of the Jews.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuça cahalon",
+       "id": "P-41192a88e352"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) sabe E vido q(ue) la visp(er)a dela yuno mayor",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "yuça cahalon",
+       "id": "P-41192a88e352"
+      }
+     ],
+     "words": "dezia q(ue) era de greçia"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "yuça canamo",
+       "id": "P-f017b33846a7"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "este t(estig)o vido a vn onbre q(ue) esta p(re)so",
+     "obtained": "inquiry"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "an old man"
+    },
+    {
+     "key": "s2",
+     "relation": "was in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the synagogue, barefoot, with the others"
+    },
+    {
+     "key": "s3",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the dress and badge of a Jew"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s5",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "negro ponte, in greçia"
+    },
+    {
+     "key": "s6",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s7",
+     "relation": "prayed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "with the Jews"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "vido a vn onbre viejo"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vido enla xjnoga como los otros judios"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "co(n) su señal de judio"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "por judio le tenya",
+     "claim": "H-a3b8ffb87a22"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "era de greçia"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vestido vn capo[t] de judio co(n) su señal enel onbro"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "le vido holgar el sabado"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "entrar enla oraçio(n) co(n) los judios"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "They speak of «los otros judios», though they seem to be Jews themselves",
+     "why_en": "A clerk writes it in the third person",
+     "sure": 1
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-juan-de-veteta-1486",
+   "passages": [
+    "T-5c5dafd05f30"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The fiscal of the archbishop. He tells an arrest that came before the one in Toledo.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de veteta",
+       "id": "P-c119501c1afa"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) q(ue) sabe E vido",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de mazariegos",
+       "id": "P-2af5592b7420"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de veteta",
+       "id": "P-c119501c1afa"
+      }
+     ],
+     "words": "dixo diego de mazariegos a este t(estig)o E a otros"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      },
+      {
+       "role": "addressee",
+       "who": "the vicar",
+       "id": "P-c37d47136942"
+      }
+     ],
+     "words": "diziendo q(ue) el d(ic)ho nigro ponte era xp(ist)iano"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de veteta",
+     "subject_ids": [
+      "P-c119501c1afa"
+     ],
+     "object": "him in prison, five days"
+    },
+    {
+     "key": "s2",
+     "relation": "let",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "they",
+     "object": "him go"
+    },
+    {
+     "key": "s3",
+     "relation": "is the same as",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the prisoner of Toledo",
+     "object": "the one of Ciudad Real"
+    },
+    {
+     "key": "s4",
+     "relation": "turned",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "his head at the elevation"
+    },
+    {
+     "key": "s5",
+     "relation": "prayed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "from a book in Jewish letters"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s7",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the arrest",
+     "object": "right"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "le tovo p(re)so en çibdad Real vnos çinco dias",
+     "tells": [
+      "E-eece4820e3ff"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "estonçes le soltaron"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es el mismo q(ue)l tovo p(re)so en çibdad Real"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "bolvia la cabeça atras"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "rrezava en vn libreto"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "era xp(ist)iano",
+     "claim": "H-6c44c47b9236"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "le avya bautizado"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "rreñya mucho por la d(ic)ha p(ri)syon"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "Praying in the letters that he knew is taken for Judaism",
+     "why_en": "The priest had made him write the Christian prayers in Hebrew (img 14). The little book may have held them",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "What the little book was",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-diego-calderero-1486",
+   "passages": [
+    "T-c9a885ac81ff",
+    "T-9ead4036db0a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The first godfather, asked by order of the inquisitors.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fernand martines del villar, notary",
+       "id": "P-bf4db5a19e90"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de solis",
+       "id": "P-7f51cf4f99cc"
+      }
+     ],
+     "words": "le ouieron enbiado mandar q(ue) ouiese ynformaçion"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando de solis",
+       "id": "P-7f51cf4f99cc"
+      },
+      {
+       "role": "addressee",
+       "who": "diego calderero",
+       "id": "P-de3c68258445"
+      }
+     ],
+     "words": "pregunto al d(ic)ho diego calderero"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego calderero",
+       "id": "P-de3c68258445"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de solis",
+       "id": "P-7f51cf4f99cc"
+      }
+     ],
+     "words": "el dicho diego calderero de claro e dixo",
+     "obtained": "inquiry",
+     "answers": "w2"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a certain look, age and marks"
+    },
+    {
+     "key": "s3",
+     "relation": "is a godfather of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "diego calderero",
+     "subject_ids": [
+      "P-de3c68258445"
+     ],
+     "object": "Juan de nigro ponte",
+     "object_ids": [
+      "P-436bd38c6b39"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the baptism",
+     "object": "a work of merit"
+    },
+    {
+     "key": "s5",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "Juan"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "thickset, brown and shorn"
+    },
+    {
+     "key": "s7",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "white hair and beard"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "65 years old"
+    },
+    {
+     "key": "s9",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the Castilian tongue"
+    },
+    {
+     "key": "s10",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a mark on each cheek"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "vn onbre Judio q(ue) se auia torrnado cristiano",
+     "tells": [
+      "E-28486f75d012"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "se ouiese torrnado cristiano vn onbre Judio"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "q(ue) hedad era e q(ue) gesto e cuerpo e estatura auia e q(ue) señales"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "bautiso e torrno cristiano al d(ic)ho onbre Judio"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "este testigo e lope carrillo vesino desta d(ic)ha çibdad fueron sus padrinos",
+     "claim": "H-9881a02475f9"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "hera obra meritoria"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "le pusieron por nonbre Juan"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "onbre basto de cuerpo e p(er)fondo moreno e q(ue) estaua desq(ui)lado"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "auia cana la cabeça e la barua"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "onbre de sesenta e çinco años",
+     "claim": "H-bdc219325c06"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no auia la lengua castellana"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "auia dos señales"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What had made the marks on his cheeks",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-lope-carrillo-1486",
+   "passages": [
+    "T-dd3e43daf81e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The second godfather.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fernand martines del villar, notary",
+       "id": "P-bf4db5a19e90"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "lope carrillo",
+       "id": "P-a6bc3ed2a5b3"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de solis",
+       "id": "P-7f51cf4f99cc"
+      }
+     ],
+     "words": "el d(ic)ho lope carrillo declaro e di xo",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      },
+      {
+       "role": "addressee",
+       "who": "lope carrillo",
+       "id": "P-a6bc3ed2a5b3"
+      }
+     ],
+     "words": "lo llamo luys men des çamarro"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the baptism",
+     "object": "a service to God"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "65 years old"
+    },
+    {
+     "key": "s4",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "Juan"
+    },
+    {
+     "key": "s5",
+     "relation": "stands as",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "lope carrillo",
+     "subject_ids": [
+      "P-a6bc3ed2a5b3"
+     ],
+     "object": "his godfather"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "bautiso e torrno cristiano al d(ic)ho onbre Judio"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "hera seruiçio de dios"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sesenta e çinco años",
+     "claim": "H-bdc219325c06"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "le pusieron por nonbre Juan"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "fuese su padrino de vn onbre Judio"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-luis-mendez-1486",
+   "passages": [
+    "T-40301aa3921c",
+    "T-251c24d2271d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The man who found him a priest. The fullest account of the three days at the door.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fernand martines del villar, notary",
+       "id": "P-bf4db5a19e90"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de solis",
+       "id": "P-7f51cf4f99cc"
+      }
+     ],
+     "words": "lo q(ue)l sabe del d(ic)ho caso es esto",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "people at the church door"
+      },
+      {
+       "role": "addressee",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      }
+     ],
+     "words": "le dixeron q(ue) se q(ue)ria torrnar cristiano"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the licentiate [jufre] de loaysa",
+       "id": "P-7397acd0cfb3"
+      },
+      {
+       "role": "addressee",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      }
+     ],
+     "words": "le rres pondio q(ue) hera mal fecho"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the licentiate [jufre] de loaysa",
+       "id": "P-7397acd0cfb3"
+      },
+      {
+       "role": "addressee",
+       "who": "the priest of Santa maria",
+       "id": "P-68987fe054b6"
+      }
+     ],
+     "words": "por q(ue) no q(ue)ria torrnar cristiano al d(ic)ho Judio"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the priest of Santa maria",
+       "id": "P-68987fe054b6"
+      },
+      {
+       "role": "addressee",
+       "who": "the licentiate [jufre] de loaysa",
+       "id": "P-7397acd0cfb3"
+      }
+     ],
+     "words": "le rres pondio q(ue)lo leuase otro dia",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de hoçes",
+       "id": "P-bb601421c902"
+      },
+      {
+       "role": "addressee",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      }
+     ],
+     "words": "dixo Juan de hoçes clerigo"
+    },
+    {
+     "key": "w7",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan del canpo",
+       "id": "P-284284189a5f"
+      },
+      {
+       "role": "addressee",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      }
+     ],
+     "words": "hera caso de desesperaçion"
+    },
+    {
+     "key": "w8",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      },
+      {
+       "role": "addressee",
+       "who": "the keeper of santa anna",
+       "id": "P-6a7a2c960c88"
+      }
+     ],
+     "words": "auia rrogado ala ospitalera"
+    },
+    {
+     "key": "w9",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      },
+      {
+       "role": "addressee",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      }
+     ],
+     "words": "traheldo aca e notificarle he los articulos dela fe"
+    },
+    {
+     "key": "w10",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      }
+     ],
+     "words": "toda via q(ue)ria ser cristiano"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "waited",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "three days at the door of the church"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "to help him",
+     "object": "a work of merit"
+    },
+    {
+     "key": "s3",
+     "relation": "lodges in",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the hospital of santa anna"
+    },
+    {
+     "key": "s4",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "65 years old"
+    },
+    {
+     "key": "s6",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the Castilian tongue"
+    },
+    {
+     "key": "s7",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a mark on each cheek"
+    },
+    {
+     "key": "s8",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to be a Christian"
+    },
+    {
+     "key": "s9",
+     "relation": "want",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the priests",
+     "object": "to receive him"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "not to receive him",
+     "object": "ill done"
+    },
+    {
+     "key": "s11",
+     "relation": "refuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the priest of Santa maria",
+     "subject_ids": [
+      "P-68987fe054b6"
+     ],
+     "object": "to baptise him"
+    },
+    {
+     "key": "s12",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "luys mendes",
+     "subject_ids": [
+      "P-082f6e2c1972"
+     ],
+     "object": "him another day"
+    },
+    {
+     "key": "s13",
+     "relation": "looks",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "well to him"
+    },
+    {
+     "key": "s14",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "to baptise him",
+     "object": "right"
+    },
+    {
+     "key": "s15",
+     "relation": "may",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "despair and be lost",
+     "norm": "may"
+    },
+    {
+     "key": "s16",
+     "relation": "does",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "luys mendes",
+     "subject_ids": [
+      "P-082f6e2c1972"
+     ],
+     "object": "what he can for him"
+    },
+    {
+     "key": "s17",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the keeper of santa anna",
+     "subject_ids": [
+      "P-6a7a2c960c88"
+     ],
+     "object": "him from leaving"
+    },
+    {
+     "key": "s18",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "luys mendes",
+     "subject_ids": [
+      "P-082f6e2c1972"
+     ],
+     "object": "him to santiago"
+    },
+    {
+     "key": "s19",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "burnt"
+    },
+    {
+     "key": "s20",
+     "relation": "will keep",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "what they tell him"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "auia tres dias q(ue) estaua alli",
+     "tells": [
+      "E-74f19be33e0f"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vido q(ue) hera obra meritoria"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "se llegaua e albergaua"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "auia bautisado e torrnado cristiano al d(ic)ho onbre"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "sesenta e çinco años",
+     "claim": "H-bdc219325c06"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no auya la lengua castellana"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "dos señales vna en cada carrillo"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "se q(ue)ria torrnar cristiano"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "nolo q(ue)rian rresçebir"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "hera mal fecho nolo rresçebir"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s11",
+     "stance": "questions",
+     "words": "por q(ue) no q(ue)ria torrnar cristiano al d(ic)ho Judio"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "lo leuase otro dia ala yglesia"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "denies",
+     "words": "aq(ue)l onbre nole paresçia bien"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "no era rrason de torrnarlo cristiano"
+    },
+    {
+     "key": "c15",
+     "saying": "w7",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "se podria perder"
+    },
+    {
+     "key": "c16",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "trabajase lo q(ue) pudiese enello"
+    },
+    {
+     "key": "c17",
+     "saying": "w8",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "nolo dexase yr fasta q(ue) fablase conel"
+    },
+    {
+     "key": "c18",
+     "saying": "w9",
+     "statement": "s18",
+     "stance": "calls_for",
+     "words": "traheldo aca"
+    },
+    {
+     "key": "c19",
+     "saying": "w9",
+     "statement": "s19",
+     "stance": "conditional",
+     "words": "q(ue)lo q(ue)mara(n) sy no fuere buen cristiano"
+    },
+    {
+     "key": "c20",
+     "saying": "w10",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "toda via q(ue)ria ser cristiano"
+    },
+    {
+     "key": "c21",
+     "saying": "w10",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "lo ternya e guardaria"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He was told before the baptism that he could be burnt for it",
+     "why_en": "«la pena q(ue) avra q(ue)lo q(ue)mara(n) sy no fuere buen cristiano»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Why Juan de Hoces did not like him",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-cura-carmona-1486",
+   "passages": [
+    "T-f1fa6640a39f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The priest who baptised him, before the envoy of the inquisitors.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fernand martines del villar, notary",
+       "id": "P-bf4db5a19e90"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      },
+      {
+       "role": "addressee",
+       "who": "fernando de solis",
+       "id": "P-7f51cf4f99cc"
+      }
+     ],
+     "words": "declaro e dixo q(ue) puede aver dos meses",
+     "obtained": "inquiry"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "le p(re)gunto sy q(ue)ria ser cristiano"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      }
+     ],
+     "words": "auia rrespondido q(ue) q(ue)ria ser cristiano",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      }
+     ],
+     "words": "a le pedir e demandar"
+    },
+    {
+     "key": "w5",
+     "inside": "w1",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "luys mendes",
+       "id": "P-082f6e2c1972"
+      },
+      {
+       "role": "addressee",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      }
+     ],
+     "words": "fablo conel disiendo q(ue) estaua aqui en esta çibdad vn onbre Judio"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "alfonso ferrnandes de carmona",
+     "subject_ids": [
+      "P-ad9e6a321181"
+     ],
+     "object": "him for three or four days"
+    },
+    {
+     "key": "s2",
+     "relation": "wrote",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the prayers in Hebrew"
+    },
+    {
+     "key": "s3",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "more than 60 years old"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a mark on each cheek"
+    },
+    {
+     "key": "s6",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alfonso ferrnandes de carmona",
+     "subject_ids": [
+      "P-ad9e6a321181"
+     ],
+     "object": "him a certificate"
+    },
+    {
+     "key": "s7",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to be a Christian"
+    },
+    {
+     "key": "s8",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alfonso ferrnandes de carmona",
+     "subject_ids": [
+      "P-ad9e6a321181"
+     ],
+     "object": "him a certificate"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "le Informo tres o q(ua)tro dias",
+     "tells": [
+      "E-b34b18723583"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "(ue)l lo escriuyo en lengua obrayca"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "este testigo lo bautiso e torrno cristiano"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de mas de sesenta años",
+     "claim": "H-035998183447"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "enla cara dos señales"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "le auia dado vna fe firmada de su nonbre",
+     "tells": [
+      "E-04ff81e27077"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "sy q(ue)ria ser cristiano"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "q(ue)ria ser cristiano"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "lo bautisase"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "le diese vna fe de como el lo auia bautizado"
+    },
+    {
+     "key": "c11",
+     "saying": "w5",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "por seruiçio de dios lo ouiese de faser"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-fe-de-bautismo-1486",
+   "passages": [
+    "T-4bec0229dc7b",
+    "T-04e1e7a88f3b"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The certificate that he carried. The priest signs it as notary.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      },
+      {
+       "role": "addressee",
+       "who": "whoever reads it"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      }
+     ],
+     "words": "disiendo ser Judio de lenguaje de tierra de greçia"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Saint John"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      }
+     ],
+     "words": "le avya dicho q(ue) sy se q(ue)ria saluar"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "alfonso ferrnandes de carmona",
+       "id": "P-ad9e6a321181"
+      }
+     ],
+     "words": "pidio a mi el dicho cura e not(ari)o / q(ue) selo diese por fe"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "70 years old"
+    },
+    {
+     "key": "s3",
+     "relation": "is a godfather of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernando de andujar",
+     "subject_ids": [
+      "P-bc7d2cc1bae0"
+     ],
+     "object": "Juan de nigro ponte",
+     "object_ids": [
+      "P-436bd38c6b39"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "is a godfather of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "lope carrillo",
+     "subject_ids": [
+      "P-a6bc3ed2a5b3"
+     ],
+     "object": "Juan de nigro ponte",
+     "object_ids": [
+      "P-436bd38c6b39"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "learnt",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the prayers the same day"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s7",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "negro ponte, in greçia"
+    },
+    {
+     "key": "s8",
+     "relation": "wants",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "to be a Christian"
+    },
+    {
+     "key": "s9",
+     "relation": "believes",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the articles of the faith"
+    },
+    {
+     "key": "s10",
+     "relation": "appeared to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Saint John",
+     "object": "him, three nights"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "becomes",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "saved"
+    },
+    {
+     "key": "s12",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alfonso ferrnandes de carmona",
+     "subject_ids": [
+      "P-ad9e6a321181"
+     ],
+     "object": "him a certificate"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "yole baptise e torne xpiano",
+     "tells": [
+      "E-ba638cb1e9aa"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de hedad de setenta años",
+     "claim": "H-fa6ff4c68ee5"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "fuero(n) sus padrinos / lope carrillo e fernando de andujar"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fuero(n) sus padrinos / lope carrillo e fernando de andujar"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "dicho dia / yole baptise"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ser Judio",
+     "claim": "H-3c497451158a"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "de tierra de greçia de negro pont(e)"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "q(ue)ria ser xpiano"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "todos los creya"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "pedia ser bautisado"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "tres noches le avya apareçido Sant Juan"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "se tornase xpiano e fuese baptisado"
+    },
+    {
+     "key": "c13",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "conditional",
+     "words": "sy se q(ue)ria saluar"
+    },
+    {
+     "key": "c14",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "selo diese por fe"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The vision answers the question why he is called Juan",
+     "why_en": "«se puso su nonbre Juan / por q(ue) dixo q(ue) tres noches le avya apareçido Sant Juan»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-orgaz-1486",
+   "passages": [
+    "T-c651088a4ef8",
+    "T-002dc12d6638"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Before the alcalde of Orgaz he asks for copies.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "ferrand garçia, notary",
+       "id": "P-82ed2f4da6b7"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "pero [geneso], alcalde",
+       "id": "P-87be5b56533a"
+      }
+     ],
+     "words": "se llamo por su nonbre Juan"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pero [geneso], alcalde",
+       "id": "P-87be5b56533a"
+      },
+      {
+       "role": "addressee",
+       "who": "ferrand garçia, notary",
+       "id": "P-82ed2f4da6b7"
+      }
+     ],
+     "words": "mando a mi el dicho escriuano"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "70 years old"
+    },
+    {
+     "key": "s2",
+     "relation": "is a native of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "negro ponte, in greçia"
+    },
+    {
+     "key": "s3",
+     "relation": "will carry",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the certificate to some places"
+    },
+    {
+     "key": "s4",
+     "relation": "copies",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ferrand garçia, notary",
+     "subject_ids": [
+      "P-82ed2f4da6b7"
+     ],
+     "object": "the certificate"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "de hedad de setenta años",
+     "claim": "H-fa6ff4c68ee5"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de tierra de greçia de negro pont(e)"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "entendia lleuar consygo la d(ic)ha c(ar)ta algunas p(ar)tes"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "sacase vn traslado dos o mas",
+     "tells": [
+      "E-d706d7f6af10"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "sacase vn traslado dela d(ic)ha c(ar)ta original"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He knows what a paper is worth on the road",
+     "why_en": "He asks for two or more copies, with the authority of a judge",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Where he meant to go",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-interrogatorio-1487",
+   "passages": [
+    "T-88d2ce004781",
+    "T-e4d31fdecf18",
+    "T-0aeec0f95a75",
+    "T-8d79173b0682",
+    "T-aa1410f379f3",
+    "T-71fa78ff00b7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The questions of the defence. No witness was ever asked them.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "asks",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "diego telles, proctor",
+       "id": "P-5afc01d8d893"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "people who ask him"
+      }
+     ],
+     "words": "oras desia q(ue) era Judio oras xpiano",
+     "obtained": "not_stated"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "Jewish rites after his baptism"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "an old man"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "out of his mind",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s5",
+     "relation": "lives in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "extreme misery and poverty",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobresa"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a foreigner",
+     "object_group": "LEG.FOREIGNER"
+    },
+    {
+     "key": "s7",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "among the Jews",
+     "ideas": [
+      {
+       "idea": "beggar",
+       "word": "pedir li mosna"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "puts on",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "his clothes inside out"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Jew",
+     "object_group": "REL.JEW"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Christian"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "se con virtio a n(uest)ra santa fe catolica e fue baptisado"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "nu(n)ca jamas fiso ni torrno a faser ningund rrito"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "es ome muy viejo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "questions",
+     "words": "tan desmemo riado e desatinado"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "questions",
+     "words": "grand miseria e pobresa"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "ser estrangero"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "pedir li mosna entre los Judios"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "oras se vestia la rropa al reues"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "era Judio",
+     "claim": "H-45c947c1caa4"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "oras xpiano"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The change of answer, which the court takes for denial, is here a sign of madness",
+     "why_en": "«muchas veses le preguntauan q(ue) q(ui)en era oras desia q(ue) era Judio oras xpiano»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-alegato-de-locura-1487",
+   "passages": [
+    "T-9cd8bf406e1a",
+    "T-8a488ad513c9",
+    "T-c70c770eabb1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The last writing of the defence, what the prosecutor says against it, and the proctor who brings no witness.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "gutierre de palma, advocate",
+       "id": "P-756aa0237c0a"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "digo q(ue) v(uest)ras merçedes fallaran"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "el d(ic)ho p(ro)mutor fiscal dixo q(ue) este escripto no se deve Resçibyr"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego telles, proctor",
+       "id": "P-5afc01d8d893"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) el no(n) q(ue)ria p(re)sentar testigo alguno"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "out of his mind",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a man like a beast",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "ome bestial"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "whether he is a Jew or a Christian"
+    },
+    {
+     "key": "s4",
+     "relation": "can be judged as",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a heretic",
+     "norm": "may"
+    },
+    {
+     "key": "s5",
+     "relation": "see",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "physicians",
+     "object": "him"
+    },
+    {
+     "key": "s6",
+     "relation": "must receive",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the writing",
+     "norm": "must"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the proctor",
+     "object": "punished"
+    },
+    {
+     "key": "s8",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego telles, proctor",
+     "subject_ids": [
+      "P-5afc01d8d893"
+     ],
+     "object": "witnesses"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "caresçer de sentido natural"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ser ome bestial"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "ni sabe sy es Judio ni xpiano"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no puede ni deue ser jusgado por ereje"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "mandandolo ver con fisycos",
+     "tells": [
+      "E-306eefa508d5"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "este escripto no se deve Resçibyr"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "pide q(ue) sea castigado"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no(n) q(ue)ria p(re)sentar testigo alguno"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He pleads madness and proves nothing",
+     "why_en": "Three days to bring witnesses (img 22), and then none",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether a physician ever saw him",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-testigos-de-la-carcel-1487",
+   "passages": [
+    "T-654fa2bc627a",
+    "T-335a58b30810",
+    "T-51ca430f67dc",
+    "T-5f8d9f6225f2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Four men who see him every day in prison. All say that he is sane.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "pedro de çamora, jailer",
+       "id": "P-d53f0a590ab5"
+      }
+     ],
+     "words": "p(re)gu(n)tado sy le conosçe por honbr(e) de sentido"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de çamora, jailer",
+       "id": "P-d53f0a590ab5"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) el bien sabe",
+     "obtained": "inquiry",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "alonso de pernya",
+       "id": "P-06b775d0cbc4"
+      }
+     ],
+     "words": "p(reguntad)o sy sabe q(ue) es onbre cuerdo"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso de pernya",
+       "id": "P-06b775d0cbc4"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) en todo lo q(ue) este t(estig)o ha podido conosçer",
+     "obtained": "inquiry",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "[hernangomes] de cadahalso, prisoner",
+       "id": "P-c46e5fbecc58"
+      }
+     ],
+     "words": "sy lo tiene por loco E neçio"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "[hernangomes] de cadahalso, prisoner",
+       "id": "P-c46e5fbecc58"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) enel d(ic)ho t(ien)po syenpre le ha visto",
+     "obtained": "inquiry",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "ferrando de belmonte",
+       "id": "P-f87b03f66803"
+      }
+     ],
+     "words": "sy lo conosçe por loco o neçio"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ferrando de belmonte",
+       "id": "P-f87b03f66803"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) syenp(re) le ha visto onbr(e) de buen seso",
+     "obtained": "inquiry",
+     "answers": "w7"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "of sound mind"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "lasting",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "out of his mind",
+     "object_group": "HEA.MADNESS"
+    },
+    {
+     "key": "s3",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a bad tongue, not understood"
+    },
+    {
+     "key": "s4",
+     "relation": "talks and deals",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "sensibly with the other prisoners"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "por honbr(e) de sentido e de seso"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "por loco E neçio"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "p(ar)a lo q(ue) le cunple buen seso",
+     "tells": [
+      "E-3e8673646490"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no ha fecho locura",
+     "claim": "H-ccd42e4dc65f"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tiene mala lengua q(ue) no lo entienden"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "co(n)versar e tra tar cuerda mente"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "es onbre cuerdo E de buen seso"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "sy es loco o neçio"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "es onbr(e) cuerdo e de seso"
+    },
+    {
+     "key": "c10",
+     "saying": "w4",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no le ha visto faser locura ni desatino"
+    },
+    {
+     "key": "c11",
+     "saying": "w4",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tiene lengua q(ue) no gela entienden bien"
+    },
+    {
+     "key": "c12",
+     "saying": "w5",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "por onbr(e) de seso"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "lo tiene por loco E neçio"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "honbr(e) de buen seso E rrason"
+    },
+    {
+     "key": "c15",
+     "saying": "w6",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no le ha visto faser cosas de onbr(e) desatynado"
+    },
+    {
+     "key": "c16",
+     "saying": "w7",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "onbr(e) de seso q(ue) entendiese"
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "por loco o neçio"
+    },
+    {
+     "key": "c18",
+     "saying": "w8",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "onbr(e) de buen seso e sabe bien lo q(ue) le cunple"
+    },
+    {
+     "key": "c19",
+     "saying": "w8",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "cosa de onbr(e) de mal seso ni locura ni nesçedad",
+     "claim": "H-19e5fbf10aaf"
+    },
+    {
+     "key": "c20",
+     "saying": "w8",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tener mala lengua q(ue) lo no entiende(n) byen"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "To praise his good sense is to take away his last defence",
+     "why_en": "The four speak well of him, and what they say lets the court condemn him",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "What the defence calls lack of sense may be lack of the language",
+     "why_en": "Three of the four say that he is not understood. The defence says that he does not know how to answer (img 21)",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w7",
+     "answer": "w8",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-conclusion-1487",
+   "passages": [
+    "T-d201a7479c8c",
+    "T-67fd2582c54f",
+    "T-ec654dda4375"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Publication of the witnesses, and end of the case.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) pedia a sus R(everencia)s q(ue) mandasen faser publicaçio(n)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "publishes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the witnesses"
+    },
+    {
+     "key": "s2",
+     "relation": "has proved",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the prosecutor",
+     "object": "his case"
+    },
+    {
+     "key": "s3",
+     "relation": "has proved",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "his defence"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "mandasen faser publicaçio(n) de t(estig)os",
+     "tells": [
+      "E-c6bbf09c6b49"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fallara(n) su entençio(n) bien p(ro)uada"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "la exençio(n) del dicho Jua(n) de nigro ponte no(n) s(er) p(ro)uada"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-sentencia-1487",
+   "passages": [
+    "T-123b267f293c",
+    "T-6b155a7a5cf9",
+    "T-dc51c5fac0d5",
+    "T-1928de53ce67",
+    "T-d44cc6add09c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The sentence, read aloud in the square of Toledo on 7 May 1487.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando rodrigues del varco, prosecutor",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) despues de se aver torna do xp(ist)iano"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de nigro ponte",
+       "id": "P-436bd38c6b39"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "nego muchos dias estando enla d(ic)ha carçel ser xp(ist)iano",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was baptised",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "as a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the law of Moses"
+    },
+    {
+     "key": "s3",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the dress and badge of a Jew"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a heretic",
+     "object_group": "REL.HERETIC"
+    },
+    {
+     "key": "s5",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s6",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the great fast"
+    },
+    {
+     "key": "s7",
+     "relation": "was in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the synagogue, barefoot, with the others"
+    },
+    {
+     "key": "s8",
+     "relation": "blesses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the table as Jews do"
+    },
+    {
+     "key": "s9",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "by a Jewish name, left blank"
+    },
+    {
+     "key": "s10",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s11",
+     "relation": "did",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "Jewish rites after his baptism"
+    },
+    {
+     "key": "s12",
+     "relation": "persists in",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "denying"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "an apostate turned Jew",
+     "object_group": "REL.JUDAIZER"
+    },
+    {
+     "key": "s14",
+     "relation": "has proved",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "his defence"
+    },
+    {
+     "key": "s15",
+     "relation": "are",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "his goods",
+     "object": "confiscated"
+    },
+    {
+     "key": "s16",
+     "relation": "is handed over to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "the secular arm"
+    },
+    {
+     "key": "s17",
+     "relation": "was read",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the sentence",
+     "object": "aloud, on a scaffold in the square"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Resçebido el santo sacramento del bautismo"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "siguiendo e guardando la ley de moysen"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el abito e señal e nonbre de Judio"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "era hereje e apostota"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "guardado e q(ue) guardo enesta çibdad. los sabados"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ayunado el ayuno mayor como Judio"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "estouo enla xjnoga descalço"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "bendeziendo la mesa como Judio"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "llamando se por su nonbre"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "nego muchos dias estando enla d(ic)ha carçel ser xp(ist)iano"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "a negado. aver fecho ni guardado las d(ic)has çerimonias"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "persiste enla d(ic)ha negativa"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "declaramos por ereje p(er)tinas",
+     "claim": "H-e2a6bcf325e7"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "apostota Judayzado",
+     "claim": "H-b6bacc5a11d3"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "no aver p(ro)uado ni p(ro)uo cosa"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "calls_for",
+     "words": "sus bienes ser co(n)fiscados"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "Relaxamos ala Just(iç)ia y braço seglar",
+     "tells": [
+      "E-43394af7fdcc"
+     ]
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "fue leyda a alta boz"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The court does not name death: it hands him over",
+     "why_en": "«lo devemos Relaxar e Relaxamos»: relaxation to the secular arm meant death",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "The sentence leaves out that he asked for mercy, and that his defence was madness",
+     "why_en": "He asked for it on the leaf (img 5) and on 8 November (img 8)",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether, when and where he died",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "nigroponte-diligencias-1486-1487",
+   "passages": [
+    "T-885af3489999",
+    "T-512c13aed772",
+    "T-f365616adcb7",
+    "T-d752faa8a382",
+    "T-6fd3fa044f0e",
+    "T-15618a33b8a8",
+    "T-847f52092b58",
+    "T-3ed3a3d432c4",
+    "T-9969e43c1a26"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Short acts of the clerk: who defends him, the terms, the list of witnesses, a loose note.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego telles, proctor",
+       "id": "P-5afc01d8d893"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso suares de fuentelsaus, inquisitor",
+       "id": "P-39813b4c7134"
+      }
+     ],
+     "words": "avrie consejo con su letrado sobrello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "takes as his advocate",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "gutierre de palma"
+    },
+    {
+     "key": "s2",
+     "relation": "gives power to",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "diego telles"
+    },
+    {
+     "key": "s3",
+     "relation": "became",
+     "kind": "becomes",
+     "holds": "once",
+     "subject": "Juan de nigro ponte",
+     "subject_ids": [
+      "P-436bd38c6b39"
+     ],
+     "object": "a Christian, six or seven months ago"
+    },
+    {
+     "key": "s4",
+     "relation": "lasts",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the term to prove",
+     "object": "until the middle of January"
+    },
+    {
+     "key": "s5",
+     "relation": "presents",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernando rodrigues del varco, prosecutor",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "the fiscal of Ciudad Real and six men of Toledo as witnesses"
+    },
+    {
+     "key": "s6",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "all the witnesses",
+     "object": "in due form"
+    },
+    {
+     "key": "s7",
+     "relation": "presents",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernando rodrigues del varco, prosecutor",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "the certificate of baptism"
+    },
+    {
+     "key": "s8",
+     "relation": "swore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "mose [cacamon]",
+     "subject_ids": [
+      "P-5cf6e9b9db81"
+     ],
+     "object": "as a witness"
+    },
+    {
+     "key": "s9",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego telles, proctor",
+     "subject_ids": [
+      "P-5afc01d8d893"
+     ],
+     "object": "his witnesses in three days"
+    },
+    {
+     "key": "s10",
+     "relation": "asks",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego telles, proctor",
+     "subject_ids": [
+      "P-5afc01d8d893"
+     ],
+     "object": "the advocate first"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "[tomo p(ar)a letrado] al liçençiado gut(ierr)e de palma",
+     "tells": [
+      "E-8efb424b1c78"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a di(eg)o telles al q(ua)l dio poder conplido"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ha seys o siete meses q(ue) se torno xp(ist)iano"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "fasta mediado el mes de enero"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "p(re)sento por t(estig)o",
+     "tells": [
+      "E-ad7d38c56bd9"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "todos juraro(n) en for ma"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "P(re)sentado por el d(ic)ho p(ro)mutor fiscal"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "mose [cacamon] t(estig)o p(re)sentado E jur(ad)o"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "en tres dias primeros / presentase los t(estig)os"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "avrie consejo con su letrado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The paper that he carried as protection becomes proof against him",
+     "why_en": "The prosecutor presents it on 4 December (img 17): it shows that he was baptised",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "What mose was going to say: his statement stops after «dixo que»",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de nigro ponte",
+   "name_es": "Juan de Nigroponte, judío bautizado",
+   "name_en": "Juan de Nigroponte, a baptised Jew",
+   "stands": "own",
+   "year": 1486,
+   "through_es": "según los escribanos del tribunal",
+   "through_en": "as written by the clerks of the court"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the inquisitors of Toledo",
+   "name_es": "La Inquisición de Toledo",
+   "name_en": "The Inquisition of Toledo",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernando rodrigues del varco, prosecutor",
+   "name_es": "El promotor Fernando Rodríguez del Barco",
+   "name_en": "The prosecutor Fernando Rodríguez del Barco",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "doctor alonso suares de fuentelsaus, inquisitor",
+   "name_es": "El inquisidor Alonso Suárez de Fuentelsaz",
+   "name_en": "The inquisitor Alonso Suárez de Fuentelsaz",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "gutierre de palma, advocate",
+   "name_es": "El letrado Gutierre de Palma",
+   "name_en": "The advocate Gutierre de Palma",
+   "stands": "for_them",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego telles, proctor",
+   "name_es": "El procurador Diego Téllez",
+   "name_en": "The proctor Diego Téllez",
+   "stands": "for_them",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "daniel halel",
+   "name_es": "Daniel Halel, de Toledo",
+   "name_en": "Daniel Halel, of Toledo",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the wife of daniel halel",
+   "name_es": "La mujer de Daniel Halel",
+   "name_en": "The wife of Daniel Halel",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según su marido",
+   "through_en": "as told by her husband"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Symuel corrales",
+   "name_es": "Symuel Corrales, hospitalero de los judíos",
+   "name_en": "Symuel Corrales, keeper of the hospital of the Jews",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ysaque adaroque",
+   "name_es": "Ysaque Adaroque, zapatero de Toledo",
+   "name_en": "Ysaque Adaroque, shoemaker of Toledo",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "yuça cahalon",
+   "name_es": "Yuça Cahalon, pergaminero",
+   "name_en": "Yuça Cahalon, parchment-maker",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "yuça canamo",
+   "name_es": "Yuça Canamo, pellejero",
+   "name_en": "Yuça Canamo, furrier",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de veteta",
+   "name_es": "Juan de Veteta, fiscal del arzobispo",
+   "name_en": "Juan de Veteta, fiscal of the archbishop",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego de mazariegos",
+   "name_es": "Diego de Mazariegos",
+   "name_en": "Diego de Mazariegos",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según Juan de Veteta",
+   "through_en": "as told by Juan de Veteta"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernando de solis",
+   "name_es": "Fernando de Solís, enviado de los inquisidores",
+   "name_en": "Fernando de Solís, sent by the inquisitors",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego calderero",
+   "name_es": "Diego Calderero, padrino",
+   "name_en": "Diego Calderero, godfather",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "lope carrillo",
+   "name_es": "Lope Carrillo, padrino",
+   "name_en": "Lope Carrillo, godfather",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "luys mendes",
+   "name_es": "Luis Méndez, de Ciudad Real",
+   "name_en": "Luis Méndez, of Ciudad Real",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "alfonso ferrnandes de carmona",
+   "name_es": "El cura Alfonso Fernández de Carmona",
+   "name_en": "The priest Alfonso Fernández de Carmona",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de hoçes",
+   "name_es": "El clérigo Juan de Hoces",
+   "name_en": "The cleric Juan de Hoces",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según Luis Méndez",
+   "through_en": "as told by Luis Méndez"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the priest of Santa maria",
+   "name_es": "El cura de Santa María",
+   "name_en": "The priest of Santa María",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según Luis Méndez",
+   "through_en": "as told by Luis Méndez"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the licentiate [jufre] de loaysa",
+   "name_es": "El licenciado Loaysa",
+   "name_en": "The licentiate Loaysa",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según Luis Méndez",
+   "through_en": "as told by Luis Méndez"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan del canpo",
+   "name_es": "Juan del Campo",
+   "name_en": "Juan del Campo",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según Luis Méndez",
+   "through_en": "as told by Luis Méndez"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "pero [geneso], alcalde",
+   "name_es": "El alcalde de Orgaz",
+   "name_en": "The alcalde of Orgaz",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ferrand garçia, notary",
+   "name_es": "El escribano Ferrand García",
+   "name_en": "The notary Ferrand García",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernand martines del villar, notary",
+   "name_es": "El escribano Fernando Martínez del Villar",
+   "name_en": "The notary Fernando Martínez del Villar",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "pedro de çamora, jailer",
+   "name_es": "El carcelero Pedro de Zamora",
+   "name_en": "The jailer Pedro de Zamora",
+   "stands": "other",
+   "year": 1487
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "alonso de pernya",
+   "name_es": "Alonso de Pernya, criado del alguacil",
+   "name_en": "Alonso de Pernya, servant of the alguacil",
+   "stands": "other",
+   "year": 1487
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "[hernangomes] de cadahalso, prisoner",
+   "name_es": "Un preso, de Cadahalso",
+   "name_en": "A prisoner, of Cadahalso",
+   "stands": "other",
+   "year": 1487
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ferrando de belmonte",
+   "name_es": "Ferrando de Belmonte",
+   "name_en": "Ferrando de Belmonte",
+   "stands": "other",
+   "year": 1487
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the clerk of the Inquisition",
+   "name_es": "El escribano del tribunal de Toledo",
+   "name_en": "The clerk of the court of Toledo",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the priests of Ciudad Real",
+   "name_es": "Los clérigos de Ciudad Real",
+   "name_en": "The priests of Ciudad Real",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según el promotor",
+   "through_en": "as told by the prosecutor"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "people at the church door",
+   "name_es": "Gente a la puerta de la iglesia",
+   "name_en": "People at the door of the church",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según Luis Méndez",
+   "through_en": "as told by Luis Méndez"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Saint John",
+   "name_es": "San Juan, que se le aparece",
+   "name_en": "Saint John, who appears to him",
+   "stands": "other",
+   "year": 1486,
+   "through_es": "según Juan de Nigroponte",
+   "through_en": "as told by Juan de Nigroponte"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "someone who writes for him",
+   "name_es": "Quien escribió su confesión",
+   "name_en": "Whoever wrote his confession",
+   "stands": "other",
+   "year": 1486
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego telles, proctor; gutierre de palma, advocate",
+   "name_es": "El procurador Téllez y el letrado Palma",
+   "name_en": "The proctor Téllez and the advocate Palma",
+   "stands": "for_them",
+   "year": 1486
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de nigro ponte",
+   "id": "P-436bd38c6b39",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the inquisitors of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernando rodrigues del varco, prosecutor",
+   "id": "P-9cb409e1e9f8",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "doctor alonso suares de fuentelsaus, inquisitor",
+   "id": "P-39813b4c7134",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "gutierre de palma, advocate",
+   "id": "P-756aa0237c0a",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego telles, proctor",
+   "id": "P-5afc01d8d893",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "daniel halel",
+   "id": "P-bd8cb403a9d5",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the wife of daniel halel",
+   "id": "P-e4ecb68cf017",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Symuel corrales",
+   "id": "P-dd3b7728361e",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ysaque adaroque",
+   "id": "P-32a7db14a5af",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "yuça cahalon",
+   "id": "P-41192a88e352",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "yuça canamo",
+   "id": "P-f017b33846a7",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de veteta",
+   "id": "P-c119501c1afa",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego de mazariegos",
+   "id": "P-2af5592b7420",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernando de solis",
+   "id": "P-7f51cf4f99cc",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego calderero",
+   "id": "P-de3c68258445",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "lope carrillo",
+   "id": "P-a6bc3ed2a5b3",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "luys mendes",
+   "id": "P-082f6e2c1972",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "alfonso ferrnandes de carmona",
+   "id": "P-ad9e6a321181",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de hoçes",
+   "id": "P-bb601421c902",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the priest of Santa maria",
+   "id": "P-68987fe054b6",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the licentiate [jufre] de loaysa",
+   "id": "P-7397acd0cfb3",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan del canpo",
+   "id": "P-284284189a5f",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "pero [geneso], alcalde",
+   "id": "P-87be5b56533a",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ferrand garçia, notary",
+   "id": "P-82ed2f4da6b7",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernand martines del villar, notary",
+   "id": "P-bf4db5a19e90",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "pedro de çamora, jailer",
+   "id": "P-d53f0a590ab5",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "alonso de pernya",
+   "id": "P-06b775d0cbc4",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "[hernangomes] de cadahalso, prisoner",
+   "id": "P-c46e5fbecc58",
+   "how": "is"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ferrando de belmonte",
+   "id": "P-f87b03f66803",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de nigro ponte",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "begging"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the inquisitors of Toledo",
+   "sex": "group",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernando rodrigues del varco, prosecutor",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "doctor alonso suares de fuentelsaus, inquisitor",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "gutierre de palma, advocate",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego telles, proctor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "daniel halel",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the wife of daniel halel",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Symuel corrales",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ysaque adaroque",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "yuça cahalon",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "yuça canamo",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de veteta",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego de mazariegos",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernando de solis",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego calderero",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "lope carrillo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "luys mendes",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "alfonso ferrnandes de carmona",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan de hoçes",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the priest of Santa maria",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the licentiate [jufre] de loaysa",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Juan del canpo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "pero [geneso], alcalde",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ferrand garçia, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "fernand martines del villar, notary",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "pedro de çamora, jailer",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "alonso de pernya",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "[hernangomes] de cadahalso, prisoner",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "ferrando de belmonte",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the clerk of the Inquisition",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "the priests of Ciudad Real",
+   "sex": "group",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "people at the church door",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "Saint John",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "someone who writes for him",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-22ea4c203371",
+   "speaker": "diego telles, proctor; gutierre de palma, advocate",
+   "sex": "group",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}
