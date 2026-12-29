@@ -1,0 +1,5464 @@
+{
+ "schema": 1,
+ "batch": "literatura-la-nodriza-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-29",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "literatura-la-nodriza-01/report.md"
+ ],
+ "notes": "La Nodriza, taken apart: who says what of whom, and whether they affirm it.",
+ "texts": [
+  {
+   "key": "la-famula-hedionda",
+   "work_passages": [
+    "WP-5218b9f881fa"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The feeding of the child whose mother has gone out.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "forces",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the stinking maid",
+     "object": "the pap into the child",
+     "subject_group": "OCC.SERVANT",
+     "ideas": [
+      {
+       "idea": "dirty",
+       "word": "hedionda"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "reject",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the lips of the child",
+     "object": "it"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "la fámula hedionda que la embute",
+     "same_as": [
+      "PO-f0fc48a4fa97"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "del lábio infantíl que la repugna"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "la reiterada pugna\nde la fámula hedionda que la embute,\ny del lábio infantíl que la repugna",
+     "same_as": [
+      "PO-f0fc48a4fa97"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "almacenan-el-fruto",
+   "work_passages": [
+    "WP-5f3075a37837"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Mothers who sell their milk and leave their child.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the mothers who hire themselves out",
+     "object": "fiercer than the others"
+    },
+    {
+     "key": "s2",
+     "relation": "carries away",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "greed",
+     "object": "those mothers"
+    },
+    {
+     "key": "s3",
+     "relation": "store",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "those mothers",
+     "object": "the child they bore in a public hospital",
+     "object_group": "LEG.FOUNDLING"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the child",
+     "object": "wretched",
+     "subject_ids": [
+      "CH-38252363ba67"
+     ],
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "mísero"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "rent out",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "those mothers",
+     "object": "their breast to the child of another"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s3",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "más feroces quizá"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "arrebatadas de codicia inmunda"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el que dieron á luz mísero fruto,\nya de casta coyunda,\nya de torpe concúbito, almacenan\nen público hospital",
+     "same_as": [
+      "PO-cd3582d172e8"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "mísero fruto",
+     "same_as": [
+      "PO-cd3582d172e8"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "al fruto ageno\ndespues alquilan el ingrato seno"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "almacenan\nen público hospital, y al fruto ageno\ndespues alquilan el ingrato seno",
+     "same_as": [
+      "PO-cd3582d172e8"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "quizá",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c1",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The foundling house is a store for children",
+     "why_en": "He says «almacenan», as one says of goods",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "en-serviles-manos",
+   "work_passages": [
+    "WP-863f17a161f2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "The mothers of old and those of now.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "handed over",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the mothers of Sparta",
+     "object": "their children to servile hands",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s2",
+     "relation": "hand over",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the mothers of now",
+     "object": "their children to servile hands",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the hands of the wet nurses",
+     "object": "servile",
+     "subject_group": "OCC.SERVANT",
+     "ideas": [
+      {
+       "idea": "despised",
+       "word": "serviles"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s2",
+     "from_denied": true
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No cual vosotras en serviles manos\nsus hijos entregaban"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cual vosotras en serviles manos"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "serviles manos",
+     "same_as": [
+      "PO-1ff13f989a2d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "No cual vosotras en serviles manos\nsus hijos entregaban"
+    }
+   ]
+  },
+  {
+   "key": "esguizaros-con-faldas",
+   "work_passages": [
+    "WP-98fae512bc5e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Swiss soldiers in skirts.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "infested",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the wet nurses",
+     "object": "the capital in ancient times",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "infestar"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are like",
+     "kind": "like",
+     "holds": "often",
+     "subject": "the wet nurses",
+     "object": "a swarm of Swiss soldiers in skirts",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "resold",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the wet nurses",
+     "object": "their blood and their shame to the best payer",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "infamous",
+       "word": "afrenta"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "No entonces cual enjambre\nesguizaros con faldas se veian\ninfestar la metrópoli opulenta",
+     "same_as": [
+      "PO-b8e911eedfd0"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "cual enjambre\nesguizaros con faldas",
+     "same_as": [
+      "PO-b8e911eedfd0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "su sangre y su afrenta\nal que mejor pagaba revendian",
+     "same_as": [
+      "PO-b8e911eedfd0"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "They infest it now",
+     "why_en": "He says that it did not happen then in order to say that it happens today",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "They serve for money, as hired soldiers do",
+     "why_en": "«Al que mejor pagaba»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "besugos-y-salmones",
+   "work_passages": [
+    "WP-f4e4fc7651fb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Women and fish.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "carts",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Cantabria",
+     "object": "mothers to Madrid",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "carts",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Cantabria",
+     "object": "bream and salmon"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "madres acarrear al Manzanares",
+     "same_as": [
+      "PO-a07810a500b5"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "acarrea besugos y salmones",
+     "same_as": [
+      "PO-a07810a500b5"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "cual allá de sus mares\nacarrea besugos y salmones,\nmadres acarrear al Manzanares",
+     "same_as": [
+      "PO-a07810a500b5"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "The women are one more load of goods",
+     "why_en": "One verb serves for the fish and for the mothers",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "la-pasiega-en-lando",
+   "work_passages": [
+    "WP-451e09641f57"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Yesterday and today.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "shows off in a carriage",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "a gold braid on her green skirt",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "fat-cheeked and plump",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "carried",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "eight arrobas of cloth on her back to market",
+     "subject_group": "COM.PASIEGO",
+     "amount": "8"
+    },
+    {
+     "key": "s4",
+     "relation": "carried",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "a child in the basket on her back",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "ran the risk",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the child",
+     "object": "of having his nose broken"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s1",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ostentar en landó por ese Prado\náureo galon sobre la verde falda\nla pasiega Nodriza",
+     "same_as": [
+      "PO-7fa98466fe2e"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tan mofletuda y tan rolliza",
+     "same_as": [
+      "PO-7fa98466fe2e"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ocho arrobas ayer sobre su espalda\nde coton ambulaba y de terlices",
+     "same_as": [
+      "PO-6904d8ea9901"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "un robusto mamon de añadidura\nen el cuévano inmenso postergado"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "á riesgo de romperle las narices"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "ostentar en landó por ese Prado\náureo galon sobre la verde falda\nla pasiega Nodriza,\nque ocho arrobas ayer sobre su espalda\nde coton ambulaba",
+     "same_as": [
+      "PO-7fa98466fe2e",
+      "PO-6904d8ea9901"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "She has no right to a carriage",
+     "why_en": "He sets it beside the load that she carried «ayer»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "el-dulce-nombre-de-madre",
+   "work_passages": [
+    "WP-9714473ae2bb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Whom the child calls mother.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "smiles",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the child",
+     "object": "on her breast",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "calls her",
+     "kind": "called",
+     "holds": "often",
+     "subject": "the child",
+     "object": "mother",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "pushes away",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the child",
+     "object": "the kiss of his own mother"
+    },
+    {
+     "key": "s4",
+     "relation": "bore",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "another woman",
+     "object": "the child"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "sobre su seno exorbitante\nsonreir á un infante"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el dulce nombre\nprodigarla de madre",
+     "same_as": [
+      "PO-3f4b2e1681ab"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de la propia\nalgun beso tardío\ncon desdén rechazar y con hastío"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "otra muger parió"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "el dulce nombre\nprodigarla de madre, y de la propia\nalgun beso tardío\ncon desdén rechazar",
+     "same_as": [
+      "PO-3f4b2e1681ab"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "The mother has earned it",
+     "why_en": "He calls her kiss late, «tardío»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "amas-cuadrupedas",
+   "work_passages": [
+    "WP-47a42621f82f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Donkeys and women.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "some wet nurses",
+     "object": "somewhat more rational than donkeys",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "would prefer",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "anybody",
+     "object": "the four-legged nurses for their temper",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s1",
+     "to": "s2"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "algunas de estas aciertan á ser algo mas racionales que aquellas"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por lo que respecta á la índole y á la genialidad, digámoslo asi, cualquiera daria la preferencia á las primeras; esto es, á las amas cuadrúpedas",
+     "same_as": [
+      "PO-f0add6870374"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "si es innegable que algunas de estas aciertan á ser algo mas racionales que aquellas, por lo que respecta á la índole y á la genialidad, digámoslo asi, cualquiera daria la preferencia á las primeras",
+     "same_as": [
+      "PO-f0add6870374"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Most of them do not reach that",
+     "why_en": "He grants it only of «algunas», and only «algo»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "zafias-y-descastadas",
+   "work_passages": [
+    "WP-7de49e96d257"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Why mothers hand over their children.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "entrust with great pain",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "many mothers",
+     "object": "their children to pasiegas",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "pasiegas",
+     "object": "coarse and without affection for their own",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "zafias"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "moves",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "coldness towards their children",
+     "object": "those mothers"
+    },
+    {
+     "key": "s4",
+     "relation": "move",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the laws of good taste",
+     "object": "those mothers"
+    },
+    {
+     "key": "s5",
+     "relation": "forces",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "weak health",
+     "object": "those mothers to it"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s1"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "muchas confian con harto dolor sus niños á zafias y descastadas pasiegas",
+     "same_as": [
+      "PO-01074ad914df"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "zafias y descastadas pasiegas",
+     "same_as": [
+      "PO-01074ad914df"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "no por punible desvío hácia ellos"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "ni por conformarse á las absurdas leyes del buen tono y de la elegancia"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la falta de robustez les impone tan triste necesidad"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "sino porque la falta de robustez les impone tan triste necesidad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The mothers are excused and the nurses are not",
+     "why_en": "The same sentence gives a reason for the ones and an insult for the others",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "humana-mercancia",
+   "work_passages": [
+    "WP-25f1857d9e78"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "How a place name becomes the name of a trade.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "supplies Madrid",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the northern coast",
+     "object": "with most of this human merchandise",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "wet nurses",
+     "object": "human merchandise",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "mercancía"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is produced",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "the best breed of them",
+     "object": "in the valley of Pas",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "casta"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "comes",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the name «pasiegas»",
+     "object": "from the valley of Pas"
+    },
+    {
+     "key": "s5",
+     "relation": "are called",
+     "kind": "called",
+     "holds": "lasting",
+     "subject": "all wet nurses",
+     "object": "pasiegas",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "those from el Bierzo or the hills of Oca",
+     "object": "weaker"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "El litoral de nuestro Occéano cantábrico provee en su mayor parte á Madrid de esta humana mercancía",
+     "same_as": [
+      "PO-da4f3b87e557"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esta humana mercancía",
+     "same_as": [
+      "PO-da4f3b87e557"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "cuya casta mas aventajada se produce en el famoso valle de Pas",
+     "same_as": [
+      "PO-da4f3b87e557"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "de donde se deriva el nombre de pasiegas"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el nombre de pasiegas con que designamos á todas las amas de leche",
+     "same_as": [
+      "PO-b3925ee29f42"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "aunque no sean de menos pujanza y calibre las que proceden del Vierzo ó de los montes de Oca"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c3",
+     "says_en": "They are spoken of as livestock",
+     "why_en": "«Mercancía», «casta», «se produce», «pujanza y calibre»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s5",
+     "what_en": "which of the nurses in the rest of the article come from the valley of Pas, since he calls all of them pasiegas",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "tirar-de-un-cabriole",
+   "work_passages": [
+    "WP-0bab07b377bf"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The conditions for a rich house.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the doctor"
+      },
+      {
+       "role": "addressee",
+       "who": "Los amos de la Nodriza",
+       "id": "CH-6db14574eaa7"
+      }
+     ],
+     "words": "el Ama carece de todo vicio orgánico, que su leche es fresca, sana y abundante"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has grazed",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the wet nurse",
+     "object": "on the grass of the north or the west",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "must be",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the wet nurse",
+     "object": "from the mountains to nurse a rich child",
+     "norm": "must",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "to nurse a rich child",
+     "object": "an honour"
+    },
+    {
+     "key": "s4",
+     "relation": "certifies",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the doctor",
+     "object": "her health",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "has",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the wet nurse",
+     "object": "a fault of the body",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "her milk",
+     "object": "fresh, healthy and plentiful",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s7",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "her stomach",
+     "object": "better than an ostrich's",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s8",
+     "relation": "can pull",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "a cabriolet at need",
+     "norm": "can",
+     "subject_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "leaves_open",
+     "words": "haya pacido las yerbas del Septentrion, ó las del Oeste de la Península",
+     "same_as": [
+      "PO-2a09eca8e4ba"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "es forzoso que la Nodriza sea montañesa para aspirar á la honra de dar teta al mamon que nació en dorada cuna",
+     "same_as": [
+      "PO-e1d7f1fa600f"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aspirar á la honra de dar teta al mamon que nació en dorada cuna",
+     "same_as": [
+      "PO-e1d7f1fa600f"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "conditional",
+     "words": "el médico no certifica despues de un prolijo exámen"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "el Ama carece de todo vicio orgánico"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "su leche es fresca, sana y abundante"
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "su estómago puede dar quince y falta al de un avestruz"
+    },
+    {
+     "key": "c8",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "podria en un apuro tirar de un cabriolé",
+     "same_as": [
+      "PO-813c20d688d7"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c8",
+     "says_en": "She is examined like a beast that somebody is going to buy",
+     "why_en": "Health, stomach and strength to pull",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "la-aristocracia-de-las-pasiegas",
+   "work_passages": [
+    "WP-dc4757d7a523"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What a pasiega of the first rank looks like.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "must have",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "a pasiega of the first rank",
+     "object": "regular features",
+     "norm": "must",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "must be",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "a pasiega of the first rank",
+     "object": "big, white, red and round-cheeked",
+     "norm": "must",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "must have",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "a pasiega of the first rank",
+     "object": "a long black plait on a very broad back",
+     "norm": "must",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s4",
+     "relation": "may be",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "her hands",
+     "object": "calloused and huge",
+     "norm": "may",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "wears",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "a calfskin on each of her enormous hooves",
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "patas"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el tener facciones regulares"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el ser blancotas, coloradotas y carrilludas",
+     "same_as": [
+      "PO-1f68a4bc71f6"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "sobre una espalda de vara y tercia de latitud columpie larga y trenzada la negra cabellera"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Las manos pueden ser impunemente callosas y descomunales"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "una piel de becerro para calzar cada una de sus enormes patas",
+     "same_as": [
+      "PO-cd137f1815d1"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "The rich choose her by sight",
+     "why_en": "He calls these «cualidades indispensables»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "la-plebe-de-las-nodrizas",
+   "work_passages": [
+    "WP-9e2d038e1c03"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Those who are left in the square.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the lowest nurses",
+     "object": "the rabble of the wandering nurses",
+     "subject_ids": [
+      "CH-57a8ad332dcb"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "vagrant",
+       "word": "trashumantes"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "gather",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the lowest nurses",
+     "object": "in the arcades of the plazuela de Santa Cruz",
+     "subject_ids": [
+      "CH-57a8ad332dcb"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "are like",
+     "kind": "like",
+     "holds": "often",
+     "subject": "the lowest nurses",
+     "object": "the flocks of sheep outside Madrid",
+     "subject_ids": [
+      "CH-57a8ad332dcb"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s4",
+     "relation": "are hired",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the lowest nurses",
+     "object": "for less",
+     "subject_ids": [
+      "CH-57a8ad332dcb"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "costs",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the milk of the sheep outside the walls",
+     "object": "less"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "compares",
+     "from": "s4",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "otras á la plebe de las Nodrizas trashumantes",
+     "same_as": [
+      "PO-eca7c8f8e3a5"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "agrupadas en los portales de la plazuela de Santa Cruz y accesorias"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "como en la tela y otras afueras de Madrid los rebaños de ovejas",
+     "same_as": [
+      "PO-f6edb8c542b9"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se ajustan con mas equidad"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la leche de estas, esto es, de las ovejas de extramuros, cuesta mas barata"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "asi como la leche de estas, esto es, de las ovejas de extramuros, cuesta mas barata; asi tambien aquellas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "He pretends to have to explain which milk he means",
+     "why_en": "«Esto es, de las ovejas», «quiero decir las madres de alquiler»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "su-chiquillo-en-la-inclusa",
+   "work_passages": [
+    "WP-3ab0ec52ff76"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two children for one breast, and then ten.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "wait impatiently",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the wet nurses of the plazuela de Santa Cruz",
+     "subject_ids": [
+      "CH-57a8ad332dcb"
+     ],
+     "object": "to shut up their own child in the foundling house",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "feed for a small wage",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the wet nurses of the plazuela de Santa Cruz",
+     "subject_ids": [
+      "CH-57a8ad332dcb"
+     ],
+     "object": "ten of the foundlings",
+     "object_group": "LEG.FOUNDLING",
+     "amount": "10"
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the foundlings",
+     "object": "wretched",
+     "subject_ids": [
+      "CH-38252363ba67"
+     ],
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "desventurados"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "make up for the milk",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the wet nurses of the plazuela de Santa Cruz",
+     "subject_ids": [
+      "CH-57a8ad332dcb"
+     ],
+     "object": "with sickening pap",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "die",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "most of the foundlings, if not all",
+     "object": "starved and stunted",
+     "subject_ids": [
+      "CH-38252363ba67"
+     ],
+     "subject_group": "LEG.FOUNDLING",
+     "ideas": [
+      {
+       "idea": "wretched",
+       "word": "hambrientos"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "even_if",
+     "from": "s4",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "esperando impacientes la hora de confinar en la Inclusa su chiquillo para dejarse chupar por el ageno",
+     "same_as": [
+      "PO-e6be8c3ac880"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "encargarse de alimentar con sus lacias mamilas y por un módico salario á diez de los desventurados inquilinos de aquel piadoso establecimiento",
+     "same_as": [
+      "PO-e070d911c6f0"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los desventurados inquilinos de aquel piadoso establecimiento",
+     "same_as": [
+      "PO-e070d911c6f0"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se afanen por suplir la falta de leche con sendas tazas de nauseabunda y salcochada papilla"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la mayoría, sino la totalidad de sus alumnos, fallecen hambrientos y encanijados",
+     "same_as": [
+      "PO-5341397676e2"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "aunque se afanen por suplir la falta de leche con sendas tazas de nauseabunda y salcochada papilla, la mayoría, sino la totalidad de sus alumnos, fallecen hambrientos y encanijados",
+     "same_as": [
+      "PO-5341397676e2"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The blame falls on the nurses, and not on the house that gives ten children to one woman",
+     "why_en": "He says «enjundia y osadía» of them and «piadoso» of the house",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s5",
+     "what_en": "how many foundlings died, and where he knows it from",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "solo-por-no-serlo",
+   "work_passages": [
+    "WP-71c65cea1d96"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A name that finds a place.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Encarnación Valmojado",
+       "id": "CH-38f4b157572a"
+      }
+     ],
+     "words": "Encarnacion Valmojado, natural de la villa de Alcobendas, busca cria"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "some nurses",
+     "object": "not pasiegas",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "have to",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "some nurses",
+     "object": "look for a place themselves",
+     "norm": "must"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s1",
+     "to": "s2",
+     "from_denied": true
+    },
+    {
+     "key": "s3",
+     "relation": "denies motherhood",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "heaven",
+     "object": "to those born by the Tajo, the Turia or the Guadiana"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Encarnación Valmojado",
+     "subject_ids": [
+      "CH-38f4b157572a"
+     ],
+     "object": "from Alcobendas"
+    },
+    {
+     "key": "s5",
+     "relation": "looks for",
+     "kind": "acts",
+     "holds": "for_now",
+     "subject": "Encarnación Valmojado",
+     "subject_ids": [
+      "CH-38f4b157572a"
+     ],
+     "object": "a child to nurse"
+    },
+    {
+     "key": "s6",
+     "relation": "will vouch",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a bootblack",
+     "object": "for her conduct"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "otras tales que no son pasiegas",
+     "same_as": [
+      "PO-de75d48ce9ed"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "para obtener colocacion se ven precisadas á solicitarla",
+     "same_as": [
+      "PO-de75d48ce9ed"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "solo por no serlo, para obtener colocacion se ven precisadas á solicitarla",
+     "same_as": [
+      "PO-de75d48ce9ed"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "como si el cielo negase facultades maternales á las que nacieron orillas del Tajo, del Turia, ó del Guadiana"
+    },
+    {
+     "key": "c5",
+     "saying": "y1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "natural de la villa de Alcobendas"
+    },
+    {
+     "key": "c6",
+     "saying": "y1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "busca cria"
+    },
+    {
+     "key": "c7",
+     "saying": "y1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Abonará su conducta el limpia-botas de la calle de la Paz"
+    }
+   ],
+   "markers": [
+    {
+     "words": "como si",
+     "effect": "contrary_to_fact",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c1",
+     "says_en": "Being called pasiega is worth money",
+     "why_en": "Whoever is not one has to advertise",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c7",
+     "says_en": "A poor guarantee, and he laughs at it",
+     "why_en": "He prints it in italics",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "ama-de-leche-y-ama",
+   "work_passages": [
+    "WP-808d7ad582dc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "One word with two meanings.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "rules like a despot",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "the child, the family and part of the neighbours",
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "despotismo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "her despotism",
+     "object": "enlightened",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "begins as",
+     "kind": "classed",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "a wet nurse only",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s4",
+     "relation": "ends up as",
+     "kind": "becomes",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "the mistress in the full sense of the word",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s3",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ejerce, no solo sobre su cria, sino sobre toda la familia, y parte de la vecindad, un despotismo",
+     "same_as": [
+      "PO-6b01c3b1db91"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "un despotismo que está muy lejos de ser ilustrado",
+     "same_as": [
+      "PO-6b01c3b1db91"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Empieza por ser Ama de leche únicamente"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "acaba por ser ama en toda la estension de la palabra"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Empieza por ser Ama de leche únicamente y acaba por ser ama en toda la estension de la palabra"
+    }
+   ]
+  },
+  {
+   "key": "insaciable-avaricia",
+   "work_passages": [
+    "WP-f04e856178a6"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The fear of bad milk.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "keep asking",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "wet nurses",
+     "object": "for luxuries, out of insatiable greed",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "avaricia"
+      },
+      {
+       "idea": "bad",
+       "word": "desvergonzada"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "spare",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "some masters",
+     "object": "nothing on food and treats",
+     "subject_ids": [
+      "CH-6db14574eaa7"
+     ],
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "stirs",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the luxury of some pasiegas",
+     "object": "the envy of the others",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s4",
+     "relation": "make",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the masters of the wet nurse",
+     "subject_ids": [
+      "CH-6db14574eaa7"
+     ],
+     "object": "constant sacrifices to keep them content",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "give",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "wet nurses",
+     "object": "bad milk when they are crossed",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "mala leche"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s5",
+     "to": "s4"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "sin cesar están pidiendo las Amas con insaciable avaricia y desvergonzada inconsideracion",
+     "same_as": [
+      "PO-f9a3c3cb4009"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "nada escasean los señores sobre este punto ni sobre alguna de las gollerías"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el lujo de unas pasiegas escita la envidia de las otras"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "sus amos necesitan hacer continuos y no leves sacrificios para tenerlas contentas"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "viéndose contrariadas tomen una rabieta y de sus resultas den mala leche á los inocentes chicuelos",
+     "same_as": [
+      "PO-f0b4a5067321"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "sus amos necesitan hacer continuos y no leves sacrificios para tenerlas contentas, no sea que viéndose contrariadas tomen una rabieta",
+     "same_as": [
+      "PO-f0b4a5067321"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "The milk is the only power that she has over her masters",
+     "why_en": "They give in for fear of it, and he names no other reason",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "acemilas-bautizadas",
+   "work_passages": [
+    "WP-cdf732403a82"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A warning to those who do not know it yet.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "brings",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a woman of Pas",
+     "object": "a curse into the house",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "cursed",
+       "word": "maldicion"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "wet nurses",
+     "object": "baptised mules",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "acémilas"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "wet nurses",
+     "object": "very prone to rabies",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "ill",
+       "word": "hidrofóbia"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "tames",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "constant indulgence",
+     "object": "them",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "answer",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "wet nurses",
+     "object": "the mildest rebuke with a pair of kicks",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "coces"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "are always",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "wet nurses",
+     "object": "ready to kick again",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "con una prógima de Pas no haya entrado todavía la maldicion en sus hogares",
+     "same_as": [
+      "PO-0f392600fbf7"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "esas acémilas bautizadas",
+     "same_as": [
+      "PO-6408718f532d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "son muy propensas á la hidrofóbia",
+     "same_as": [
+      "PO-6408718f532d"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "Ni basta muchas veces á domesticarlas la no interrumpida condescendencia"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "acostumbran á responder con un par de coces á las mas inofensivas amonestaciones",
+     "same_as": [
+      "PO-231b5d0e1ab8"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "siempre quedan preparadas para otro"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c2",
+     "says_en": "Baptism is all that tells them from mules",
+     "why_en": "He says «bautizadas» as the only thing that is not of an animal",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "una-muela-a-su-padre",
+   "work_passages": [
+    "WP-0e56c2c34587"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "A present for every tooth.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "find every day",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "wet nurses",
+     "object": "an excuse to conspire against the purse of their masters",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "greedy",
+       "word": "bolsillo"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "an anniversary in the house",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "there is",
+     "object": "that they do not exploit",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "asks again",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the tiresome mountain woman",
+     "object": "for each new tooth",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s4",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "often",
+     "subject": "the father",
+     "object": "a back tooth for each tooth of his heir",
+     "norm": "must"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "todos los dias tienen las consabidas un pretesto para conspirar contra el bolsillo de sus amos",
+     "same_as": [
+      "PO-8b6f26780312"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no hay en la casa aniversario, mas ó menos plausible, que no esploten en su provecho"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "á cada nuevo poblador de aquellas desiertas mandíbulas, nueva peticion de la importuna montañesa"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "á cada diente que le nace al heredero es forzoso sacar una muela á su padre"
+    }
+   ]
+  },
+  {
+   "key": "pais-conquistado",
+   "work_passages": [
+    "WP-ffc74d79dcfb"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What she says at the door and what she asks later.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Nodriza pasiega",
+       "id": "CH-0929573a4504"
+      },
+      {
+       "role": "addressee",
+       "who": "Los amos de la Nodriza",
+       "id": "CH-6db14574eaa7"
+      }
+     ],
+     "words": "protestan tener paladar de fraile y estómago de pobre"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "will look on the house",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "as a conquered country",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "the palate of a friar and the stomach of a poor woman",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "takes from the real mothers",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "the love of the children",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s4",
+     "relation": "shows little by little",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "whims and delicate tastes",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "her origin",
+     "object": "rustic",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "rústica"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "her fatness",
+     "object": "insolent",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "insolente"
+      }
+     ]
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s4",
+     "to": "s5"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "no tardarán en mirar como pais conquistado"
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tener paladar de fraile y estómago de pobre",
+     "same_as": [
+      "PO-4bd95374f28d"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "van usurpando á las madres efectivas el cariño de las criaturas"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "insinuan poco á poco dengues, apetitos y delicadezas"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "su rústica estraccion",
+     "same_as": [
+      "PO-bdbda2c29e31"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "su insolente obesidad",
+     "same_as": [
+      "PO-bdbda2c29e31"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "dengues, apetitos y delicadezas que contrastan de notable manera con su rústica estraccion y su insolente obesidad",
+     "same_as": [
+      "PO-bdbda2c29e31"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "A country woman has no right to a delicate taste",
+     "why_en": "The contrast is the whole complaint",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c1",
+     "says_en": "She makes war on the house",
+     "why_en": "«Heroinas», «pais conquistado», «usurpando»",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "azotes-de-los-demas-criados",
+   "work_passages": [
+    "WP-f2333cfa2893"
+   ],
+   "readers": 2,
+   "read_on": "2026-12-29",
+   "note_en": "The other servants.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Nodriza pasiega",
+       "id": "CH-0929573a4504"
+      },
+      {
+       "role": "addressee",
+       "who": "Los demás criados",
+       "id": "CH-5bb6142ceba5"
+      }
+     ],
+     "words": "ayudarles en sus faenas, como un dia prometieron"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La Nodriza pasiega",
+       "id": "CH-0929573a4504"
+      },
+      {
+       "role": "addressee",
+       "who": "Los amos de la Nodriza",
+       "id": "CH-6db14574eaa7"
+      }
+     ],
+     "words": "exigen por lo menos que se les ponga mesa aparte"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "the scourge of the other servants",
+     "subject_group": "COM.PASIEGO",
+     "object_group": "OCC.SERVANT",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "Azotes"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "help",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "the other servants in their work",
+     "subject_group": "COM.PASIEGO",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s3",
+     "relation": "orders them about",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "more than the masters do",
+     "subject_group": "COM.PASIEGO",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s4",
+     "relation": "robs them of the trust of the masters",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "with gossip and slander",
+     "subject_group": "COM.PASIEGO",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s5",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the other servants",
+     "subject_ids": [
+      "CH-5bb6142ceba5"
+     ],
+     "object": "worthier of trust than she",
+     "subject_group": "OCC.SERVANT",
+     "ideas": [
+      {
+       "idea": "trustworthy",
+       "word": "dignos"
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "disdains",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "to eat with them in the kitchen",
+     "subject_group": "COM.PASIEGO",
+     "object_group": "OCC.SERVANT"
+    },
+    {
+     "key": "s7",
+     "relation": "are given",
+     "kind": "undergoes",
+     "holds": "lasting",
+     "subject": "the wet nurses who do not sit with the masters",
+     "object": "a table apart",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s8",
+     "relation": "torments the masters",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "with coarse manners",
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "rustic",
+       "word": "groseros"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Azotes de los demas criados",
+     "same_as": [
+      "PO-474fd0367964"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ayudarles en sus faenas"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "lejos de ayudarles en sus faenas"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los mandan con mas autoridad y urgencia que los amos"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "con chismes y peloteras y calumnias les roban la confianza y afecto"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "son tal vez mas dignos que su tirana",
+     "same_as": [
+      "PO-43a720847218"
+     ]
+    },
+    {
+     "key": "c7",
+     "saying": "y0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "se desdeñan de alternar con ellos en la cocina"
+    },
+    {
+     "key": "c8",
+     "saying": "y2",
+     "statement": "s7",
+     "stance": "calls_for",
+     "words": "se les ponga mesa aparte"
+    },
+    {
+     "key": "c9",
+     "saying": "y0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "dándoles martirio con sus groseros modales",
+     "same_as": [
+      "PO-57dd71eb1586"
+     ]
+    }
+   ],
+   "markers": [
+    {
+     "words": "tal vez",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c6",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c6",
+     "says_en": "He takes the side of the servants only against her",
+     "why_en": "They are nowhere else in the article",
+     "sure": 2
+    }
+   ]
+  },
+  {
+   "key": "una-carcoma-perdurable",
+   "work_passages": [
+    "WP-effce8d16068"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "What she costs.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the wet nurse",
+     "object": "a horrible calamity",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "calamidad"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the wet nurse",
+     "object": "a silent file, an everlasting woodworm, a slow fever",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "harmful",
+       "word": "carcoma"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "pay off",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "ten years of fasting",
+     "object": "the debts of two years of nursing"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "tan horrible calamidad",
+     "same_as": [
+      "PO-a003105f2f2d"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "El Ama es una lima sorda, una carcoma perdurable, una calentura lenta",
+     "same_as": [
+      "PO-5503d830d7ff"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "hay cristiano que con dos lustros de abstinencia no se redime de los empeños que contrajo en dos años de lactancia"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "s3",
+     "what_en": "how much a wet nurse earned",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "esta-especie-de-palinodia",
+   "work_passages": [
+    "WP-6f4932f6594d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "He takes it back, for fear of a beating.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "some nurses",
+     "object": "very honest and God-fearing women",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "honest",
+       "word": "honradas"
+      },
+      {
+       "idea": "christian",
+       "word": "temerosas de Dios"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "rules out",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "what he has said of wet nurses in general",
+     "object": "that some are honest"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the wrath of a pasiega",
+     "object": "tremendous",
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "vengeful",
+       "word": "cólera"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "prefers",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the author",
+     "object": "to take his words back"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "reason_for",
+     "from": "s3",
+     "to": "s4"
+    },
+    {
+     "key": "s5",
+     "relation": "come to love",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "some nurses",
+     "object": "the children as if they had borne them",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "good",
+       "word": "encariñarse"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "algunas en particular sean mugeres muy honradas y temerosas de Dios",
+     "same_as": [
+      "PO-4c111e904b78"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "todo lo que he dicho de las Nodrizas en general no obsta"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la tremenda cólera de una pasiega",
+     "same_as": [
+      "PO-18a5517cf7d6"
+     ]
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "prefiero cantar esta especie de palinodia"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "Antes que incurrir en la tremenda cólera de una pasiega y de verme acaso en el duro trance de luchar con ella á brazo partido, prefiero cantar esta especie de palinodia",
+     "same_as": [
+      "PO-18a5517cf7d6"
+     ]
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "habrá algunas que lleguen á encariñarse con los chiquillos á quienes crian tanto como si los hubiesen parido",
+     "same_as": [
+      "PO-1ebc1aaf0b50"
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "He takes nothing back",
+     "why_en": "He says that he does it so as not to have to fight a pasiega",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "se-amansan-por-interes",
+   "work_passages": [
+    "WP-1f52ba8edc7c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Tame at the end.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "grow tame",
+     "kind": "becomes",
+     "holds": "often",
+     "subject": "even the harshest wet nurses",
+     "object": "when weaning draws near",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "weaning",
+     "object": "very unpleasant for them",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "weaning",
+     "object": "very pleasing for the parents"
+    },
+    {
+     "key": "s4",
+     "relation": "makes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "her dictatorship last and her parting gift larger",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "l1",
+     "kind": "link",
+     "relation": "purpose_of",
+     "from": "s1",
+     "to": "s4"
+    },
+    {
+     "key": "l2",
+     "kind": "link",
+     "relation": "contrasts",
+     "from": "s2",
+     "to": "s3"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "aun las Amas de mas áspera condicion se amansan cuando se va acercando",
+     "same_as": [
+      "PO-89c168a8aba0"
+     ]
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "para ellas muy desagradable"
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "para los padres muy lisonjero momento del destete"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "prorogar cuanto puedan su dictadura y el ser á la despedida mas liberal y generosamente remuneradas"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "l1",
+     "stance": "affirms",
+     "words": "mansedumbre que tiene el doble objeto de prorogar cuanto puedan su dictadura"
+    },
+    {
+     "key": "c6",
+     "saying": "y0",
+     "statement": "l2",
+     "stance": "affirms",
+     "words": "el para ellas muy desagradable, como para los padres muy lisonjero momento del destete"
+    }
+   ]
+  },
+  {
+   "key": "nodriza-de-raza-y-buen-trapio",
+   "work_passages": [
+    "WP-12ca3a59d823"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "How she gets milk again.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "stays",
+     "kind": "classed",
+     "holds": "often",
+     "subject": "the wet nurse of good breed",
+     "object": "long without a place",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the wet nurse",
+     "object": "of good breed and fine build",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "subject_group": "COM.PASIEGO",
+     "ideas": [
+      {
+       "idea": "beast_or_thing",
+       "word": "raza"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "has enough milk",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "for another child",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s4",
+     "relation": "becomes pregnant again",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the pasiega wet nurse",
+     "subject_ids": [
+      "CH-0929573a4504"
+     ],
+     "object": "to have milk",
+     "subject_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "helps her",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the young gentleman of the house",
+     "object": "to become pregnant",
+     "object_group": "COM.PASIEGO"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "no permanece mucho tiempo cesante"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la Nodriza de raza y de buen trapío",
+     "same_as": [
+      "PO-e666730f3edf"
+     ]
+    },
+    {
+     "key": "c3",
+     "saying": "y0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "conserva todavía bastante repuesto para abastecer á otro"
+    },
+    {
+     "key": "c4",
+     "saying": "y0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "recurre á los medios ordinarios de proveer nuevamente del almo licor las fuentes de la vida"
+    },
+    {
+     "key": "c5",
+     "saying": "y0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "contribuya al logro de sus designios el señorito de la casa"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c5",
+     "says_en": "It happens",
+     "why_en": "He says «Dios me libre de imaginar» in order to say it",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "«Raza» is said of her as of an animal",
+     "why_en": "It goes with «trapío», «repuesto» and «abastecer»",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "son-habas-contadas",
+   "work_passages": [
+    "WP-87645135c125"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-29",
+   "note_en": "Two old women talk of a third.",
+   "sayings": [
+    {
+     "key": "y0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Manuel Bretón de los Herreros"
+      },
+      {
+       "role": "addressee",
+       "who": "the readers"
+      }
+     ],
+     "voice": "yo"
+    },
+    {
+     "key": "y1",
+     "inside": "y0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La tía Mengana",
+       "id": "CH-fb95965503e7"
+      },
+      {
+       "role": "addressee",
+       "who": "La tía Fulana",
+       "id": "CH-8c8b90170ac7"
+      }
+     ],
+     "words": "no sea usted el enemigo. Pensando piadosamente"
+    },
+    {
+     "key": "y2",
+     "inside": "y0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "La tía Fulana",
+       "id": "CH-8c8b90170ac7"
+      },
+      {
+       "role": "addressee",
+       "who": "La tía Mengana",
+       "id": "CH-fb95965503e7"
+      }
+     ],
+     "words": "¡Son habas contadas! O al chico de Geroma le faltan cinco semanas para ser sietemesino",
+     "answers": "y1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "waits for her",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "her husband",
+     "object": "faithful, loving and vigorous"
+    },
+    {
+     "key": "s2",
+     "relation": "does sums",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a malicious old woman",
+     "object": "that are none of her business"
+    },
+    {
+     "key": "s3",
+     "relation": "think",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the old woman Fulana",
+     "subject_ids": [
+      "CH-8c8b90170ac7"
+     ],
+     "object": "the worst"
+    },
+    {
+     "key": "s4",
+     "relation": "is five weeks short",
+     "kind": "classed",
+     "holds": "lasting",
+     "subject": "the child of Geroma",
+     "object": "even of seven months",
+     "object_group": "COM.PASIEGO"
+    },
+    {
+     "key": "s5",
+     "relation": "must prove",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Tiburcio",
+     "subject_ids": [
+      "CH-332b1f9ed655"
+     ],
+     "object": "that he was elsewhere",
+     "norm": "must"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "Tiburcio",
+     "subject_ids": [
+      "CH-332b1f9ed655"
+     ],
+     "object": "a simpleton"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "y0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Allí la espera fiel, amoroso y lozano su marido"
+    },
+    {
+     "key": "c2",
+     "saying": "y0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "alguna vieja maligna que mas adelante ajuste con nímia escrupulosidad cuentas que no son de su incumbencia"
+    },
+    {
+     "key": "c3",
+     "saying": "y1",
+     "statement": "s3",
+     "stance": "forbids",
+     "words": "no sea usted el enemigo"
+    },
+    {
+     "key": "c4",
+     "saying": "y2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "al chico de Geroma le faltan cinco semanas para ser sietemesino",
+     "same_as": [
+      "PO-dc1c9bfcbf3a"
+     ]
+    },
+    {
+     "key": "c5",
+     "saying": "y2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "el papamoscas de Tiburcio puede y debe probar la coartada"
+    },
+    {
+     "key": "c6",
+     "saying": "y2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "el papamoscas de Tiburcio"
+    }
+   ],
+   "replies": [
+    {
+     "question": "y1",
+     "met": "answered",
+     "told_by": "text",
+     "note_en": "She refuses: the sum is clear.",
+     "answer": "y2",
+     "words": "¡Son habas contadas!"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "c4",
+     "says_en": "The child is not her husband's",
+     "why_en": "She came back from Madrid already pregnant, and the page has just named the young gentleman",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "c2",
+     "says_en": "The gossip is the author's",
+     "why_en": "He calls the old woman malicious and gives her the last word",
+     "sure": 2
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "Manuel Bretón de los Herreros",
+   "name_es": "Manuel Bretón de los Herreros",
+   "name_en": "Manuel Bretón de los Herreros",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "the doctor",
+   "name_es": "El médico",
+   "name_en": "The doctor",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "Encarnación Valmojado",
+   "name_es": "Encarnación Valmojado",
+   "name_en": "Encarnación Valmojado",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "La Nodriza pasiega",
+   "name_es": "La Nodriza pasiega",
+   "name_en": "The pasiega wet nurse",
+   "stands": "own"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "La tía Mengana",
+   "name_es": "La tía Mengana",
+   "name_en": "The old woman Mengana",
+   "stands": "other"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "La tía Fulana",
+   "name_es": "La tía Fulana",
+   "name_en": "The old woman Fulana",
+   "stands": "other"
+  }
+ ],
+ "voice_people": [
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "Encarnación Valmojado",
+   "id": "CH-38f4b157572a",
+   "how": "is"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "La Nodriza pasiega",
+   "id": "CH-0929573a4504",
+   "how": "is"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "La tía Mengana",
+   "id": "CH-fb95965503e7",
+   "how": "is"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "La tía Fulana",
+   "id": "CH-8c8b90170ac7",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "character": "CH-0929573a4504",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-57a8ad332dcb",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-38252363ba67",
+   "rank": "not_stated",
+   "living": "kept"
+  },
+  {
+   "character": "CH-38f4b157572a",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-6db14574eaa7",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-5bb6142ceba5",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-72bc1614a3b5",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "character": "CH-332b1f9ed655",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-8c8b90170ac7",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "character": "CH-fb95965503e7",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "Manuel Bretón de los Herreros",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "work": "WK-0994203c3c29",
+   "speaker": "the doctor",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "learning"
+  }
+ ],
+ "judgements": [
+  {
+   "record": "CH-0929573a4504",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-57a8ad332dcb",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-38252363ba67",
+   "matter": "treated",
+   "reading_1": "well",
+   "covers": "whole",
+   "reading_2": "well"
+  },
+  {
+   "record": "CH-38f4b157572a",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "CH-6db14574eaa7",
+   "matter": "treated",
+   "reading_1": "mixed",
+   "covers": "whole",
+   "reading_2": "well",
+   "settled": "mixed",
+   "why_en": "The author takes their side against the nurses, and also laughs at their show of wealth."
+  },
+  {
+   "record": "CH-5bb6142ceba5",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "well",
+   "settled": "well",
+   "why_en": "He takes their side against the nurse who rules them."
+  },
+  {
+   "record": "CH-72bc1614a3b5",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-332b1f9ed655",
+   "matter": "treated",
+   "reading_1": "badly",
+   "covers": "whole",
+   "reading_2": "badly"
+  },
+  {
+   "record": "CH-8c8b90170ac7",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "badly",
+   "settled": "badly",
+   "why_en": "The author presents her as malicious."
+  },
+  {
+   "record": "CH-fb95965503e7",
+   "matter": "treated",
+   "reading_1": "neither",
+   "covers": "whole",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-f0fc48a4fa97",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-f0fc48a4fa97",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cd3582d172e8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-cd3582d172e8",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-1ff13f989a2d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-1ff13f989a2d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b8e911eedfd0",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-b8e911eedfd0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a07810a500b5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-a07810a500b5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-7fa98466fe2e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-7fa98466fe2e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6904d8ea9901",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-6904d8ea9901",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-3f4b2e1681ab",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-3f4b2e1681ab",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f0add6870374",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-f0add6870374",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-01074ad914df",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-01074ad914df",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-da4f3b87e557",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-da4f3b87e557",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-b3925ee29f42",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-b3925ee29f42",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-2a09eca8e4ba",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-2a09eca8e4ba",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e1d7f1fa600f",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-e1d7f1fa600f",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-813c20d688d7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-813c20d688d7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1f68a4bc71f6",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-1f68a4bc71f6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-cd137f1815d1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-cd137f1815d1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-eca7c8f8e3a5",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-eca7c8f8e3a5",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f6edb8c542b9",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-f6edb8c542b9",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e6be8c3ac880",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-e6be8c3ac880",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e070d911c6f0",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-e070d911c6f0",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-5341397676e2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-5341397676e2",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "Pity that says who does the wrong."
+  },
+  {
+   "record": "PO-de75d48ce9ed",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-de75d48ce9ed",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "PO-6b01c3b1db91",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-6b01c3b1db91",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f9a3c3cb4009",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-f9a3c3cb4009",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-f0b4a5067321",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-f0b4a5067321",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-0f392600fbf7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-0f392600fbf7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-6408718f532d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-6408718f532d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-231b5d0e1ab8",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-231b5d0e1ab8",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-8b6f26780312",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-8b6f26780312",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4bd95374f28d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-4bd95374f28d",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "bad",
+   "settled": "bad",
+   "why_en": "He reports what they say of themselves to show it false."
+  },
+  {
+   "record": "PO-bdbda2c29e31",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-bdbda2c29e31",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-474fd0367964",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-474fd0367964",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-43a720847218",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-43a720847218",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "PO-57dd71eb1586",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-57dd71eb1586",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-a003105f2f2d",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-a003105f2f2d",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-5503d830d7ff",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-5503d830d7ff",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-4c111e904b78",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-4c111e904b78",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "PO-18a5517cf7d6",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-18a5517cf7d6",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-1ebc1aaf0b50",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-1ebc1aaf0b50",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "He grants it to some only, in a retraction made for fear."
+  },
+  {
+   "record": "PO-89c168a8aba0",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-89c168a8aba0",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-e666730f3edf",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "PO-e666730f3edf",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "PO-dc1c9bfcbf3a",
+   "matter": "power",
+   "reading_1": "self",
+   "reading_2": "beside",
+   "settled": "beside",
+   "why_en": "The old woman is a neighbour and not a wet nurse."
+  },
+  {
+   "record": "PO-dc1c9bfcbf3a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b54e8de59937",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-b54e8de59937",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-bba570aab1f3",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-bba570aab1f3",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-572476957825",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-572476957825",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-b0f205a4d0da",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-b0f205a4d0da",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-28045a84d8cc",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-28045a84d8cc",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-27fe7876e643",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-27fe7876e643",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-fe50f57f2644",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-fe50f57f2644",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-bab0f541be1e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-bab0f541be1e",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-76c43bb1482c",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-76c43bb1482c",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d1bd033565a2",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-d1bd033565a2",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6c4aabdffc62",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-6c4aabdffc62",
+   "matter": "favour",
+   "reading_1": "neither",
+   "reading_2": "neither"
+  },
+  {
+   "record": "SC-339974e21e95",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-339974e21e95",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "neither",
+   "settled": "good",
+   "why_en": "Pity that says who does the wrong."
+  },
+  {
+   "record": "SC-ad24b9d7a77a",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-ad24b9d7a77a",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-6e6787701acf",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-6e6787701acf",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ed2d784358df",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-ed2d784358df",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-0baa3416bf03",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-0baa3416bf03",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-8144fef91f6b",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-8144fef91f6b",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-5ddcaf6697c7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-5ddcaf6697c7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-ed435187c332",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-ed435187c332",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-d5a821ba92d1",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-d5a821ba92d1",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-06867e07dc78",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-06867e07dc78",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-2db662110906",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-2db662110906",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-db31b2850d47",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-db31b2850d47",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-46c69a0a0337",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-46c69a0a0337",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "good"
+  },
+  {
+   "record": "SC-f576c6e3c0ae",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-f576c6e3c0ae",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-86d88ab17970",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-86d88ab17970",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-42222af179a7",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-42222af179a7",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-469699bf4e3e",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-469699bf4e3e",
+   "matter": "favour",
+   "reading_1": "mixed",
+   "reading_2": "mixed"
+  },
+  {
+   "record": "SC-3dbccea08c01",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-3dbccea08c01",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  },
+  {
+   "record": "SC-04cc64336089",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-04cc64336089",
+   "matter": "favour",
+   "reading_1": "good",
+   "reading_2": "mixed",
+   "settled": "mixed",
+   "why_en": "He grants it to some only, in a retraction made for fear."
+  },
+  {
+   "record": "SC-766900bc5283",
+   "matter": "power",
+   "reading_1": "beside",
+   "reading_2": "tells",
+   "settled": "tells",
+   "why_en": "The author describes a type to his readers, and none of them is in his hands."
+  },
+  {
+   "record": "SC-766900bc5283",
+   "matter": "favour",
+   "reading_1": "bad",
+   "reading_2": "bad"
+  }
+ ],
+ "placed": [],
+ "trait_ideas": [
+  {
+   "record": "PO-f0fc48a4fa97",
+   "words": "hedionda",
+   "idea": "dirty"
+  },
+  {
+   "record": "PO-cd3582d172e8",
+   "words": "mísero",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-1ff13f989a2d",
+   "words": "serviles",
+   "idea": "despised"
+  },
+  {
+   "record": "PO-b8e911eedfd0",
+   "words": "infestar",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-b8e911eedfd0",
+   "words": "su afrenta",
+   "idea": "infamous"
+  },
+  {
+   "record": "PO-01074ad914df",
+   "words": "zafias",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-da4f3b87e557",
+   "words": "mercancía",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-da4f3b87e557",
+   "words": "casta mas aventajada",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-cd137f1815d1",
+   "words": "enormes patas",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-eca7c8f8e3a5",
+   "words": "trashumantes",
+   "idea": "vagrant"
+  },
+  {
+   "record": "PO-e070d911c6f0",
+   "words": "desventurados",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-5341397676e2",
+   "words": "hambrientos y encanijados",
+   "idea": "wretched"
+  },
+  {
+   "record": "PO-6b01c3b1db91",
+   "words": "despotismo",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-f9a3c3cb4009",
+   "words": "insaciable avaricia",
+   "idea": "greedy"
+  },
+  {
+   "record": "PO-f9a3c3cb4009",
+   "words": "desvergonzada",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-f0b4a5067321",
+   "words": "mala leche",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-0f392600fbf7",
+   "words": "maldicion",
+   "idea": "cursed"
+  },
+  {
+   "record": "PO-6408718f532d",
+   "words": "acémilas",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-6408718f532d",
+   "words": "propensas á la hidrofóbia",
+   "idea": "ill"
+  },
+  {
+   "record": "PO-231b5d0e1ab8",
+   "words": "coces",
+   "idea": "beast_or_thing"
+  },
+  {
+   "record": "PO-8b6f26780312",
+   "words": "conspirar contra el bolsillo",
+   "idea": "greedy"
+  },
+  {
+   "record": "PO-bdbda2c29e31",
+   "words": "rústica",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-bdbda2c29e31",
+   "words": "insolente",
+   "idea": "bad"
+  },
+  {
+   "record": "PO-474fd0367964",
+   "words": "Azotes",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-43a720847218",
+   "words": "dignos",
+   "idea": "trustworthy"
+  },
+  {
+   "record": "PO-57dd71eb1586",
+   "words": "groseros",
+   "idea": "rustic"
+  },
+  {
+   "record": "PO-a003105f2f2d",
+   "words": "calamidad",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-5503d830d7ff",
+   "words": "carcoma",
+   "idea": "harmful"
+  },
+  {
+   "record": "PO-4c111e904b78",
+   "words": "honradas",
+   "idea": "honest"
+  },
+  {
+   "record": "PO-4c111e904b78",
+   "words": "temerosas de Dios",
+   "idea": "christian"
+  },
+  {
+   "record": "PO-18a5517cf7d6",
+   "words": "tremenda cólera",
+   "idea": "vengeful"
+  },
+  {
+   "record": "PO-1ebc1aaf0b50",
+   "words": "encariñarse",
+   "idea": "good"
+  },
+  {
+   "record": "PO-e666730f3edf",
+   "words": "de raza y de buen trapío",
+   "idea": "beast_or_thing"
+  }
+ ]
+}
