@@ -1646,3 +1646,13 @@ The Santa Hermandad holds her from 6 September 1721 for petty thefts, before any
 - The case against Francisco Portilla is not in this database (find.py, 29 December 2026). It was not looked for in PARES.
 - None of the officers, witnesses and friars was found in the database under these names for these years.
 - Whether the case is published was not looked for.
+
+
+## Ideas que trae la negación
+
+In these statements the idea comes from the denial of its opposite, so a count that reads only the stance would turn it round.
+
+- `catalina-de-osses-92-23-primera-audiencia-8-noviembre-1721`, s4: `vagrant`, «sin Vezindad»
+- `catalina-de-osses-92-23-primera-audiencia-8-noviembre-1721`, s5: `idle`, «sin ofizio»
+- `catalina-de-osses-92-23-sentencia-25-octubre-1722`, s4: `vagrant`, «sin Vecindad»
+- `catalina-de-osses-92-23-sentencia-25-octubre-1722`, s5: `idle`, «ni oficio»
