@@ -608,7 +608,7 @@
      "norm": "must",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "vendre"
       }
      ]
@@ -3262,7 +3262,7 @@
      "amount": "60",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "venditus"
       }
      ]
@@ -5054,6 +5054,30 @@
      "words": "prememoratos serracenos et alios quoscunque ad eam compellendo"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-registros-04-073b",
+   "record": "dichos-registros-04-073b",
+   "field": "statements.s1.ideas",
+   "before": "beast_or_thing:venditus",
+   "after": "property:venditus",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-registros-04-054c",
+   "record": "dichos-registros-04-054c",
+   "field": "statements.s3.ideas",
+   "before": "beast_or_thing:vendre",
+   "after": "property:vendre",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
   }
  ]
 }

@@ -1628,6 +1628,7 @@ vengeful|vengativo|Bears grudges
 good|bueno|Morally good, with no more said
 at_risk|en peligro|Lives in danger, or with their life at stake
 beast_or_thing|animal o cosa|Called a dog, another animal or a thing, or likened to one|beast or thing
+property|tratado como propiedad|Sold, given, returned, priced, shared out or listed as goods, with no figure of speech. Words that both sell somebody and liken them to an animal take both ideas|treated as property
 equal|igual|As much a person as anybody, or of the same worth
 beautiful|hermoso|Fair of body or face
 brave|valiente|Has courage
@@ -1639,7 +1640,7 @@ FAMILY=dict(idea={i:f for f,t in dict(crime='thief criminal murderer bandit harm
  honour='infamous despised noble clean_blood tainted unworthy beast_or_thing outcast equal rustic admired',
  goods='rich poor beggar worker idle useful',
  faith='christian impious godkiller cursed devilish sorcerer fanatic',
- freedom='enslaved free fugitive vagrant apart outsider',
+ freedom='enslaved property free fugitive vagrant apart outsider',
  body='clever dull able beautiful dirty artist',
  suffering='wretched persecuted ill unprotected at_risk fearful').items() for i in t.split()})
 _M=VOCAB['stop_meaning']   # meanings that are put together from other codes

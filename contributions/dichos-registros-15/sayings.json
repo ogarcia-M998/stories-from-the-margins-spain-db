@@ -4452,7 +4452,7 @@
      "amount": "4",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "procedido"
       }
      ]
@@ -5714,7 +5714,7 @@
      "subject_group": "LEG.ENSLAVED",
      "ideas": [
       {
-       "idea": "beast_or_thing",
+       "idea": "property",
        "word": "restituir"
       }
      ]
@@ -6273,6 +6273,30 @@
      "words": "neveu de l’époux et Miguelcho d’Urthubie père de l’épouse"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-registros-15-458a",
+   "record": "dichos-registros-15-458a",
+   "field": "statements.s2.ideas",
+   "before": "beast_or_thing:restituir",
+   "after": "property:restituir",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "dichos-registros-15-452c",
+   "record": "dichos-registros-15-452c",
+   "field": "statements.s3.ideas",
+   "before": "beast_or_thing:procedido",
+   "after": "property:procedido",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
+   "on": "2026-12-29"
   }
  ]
 }
