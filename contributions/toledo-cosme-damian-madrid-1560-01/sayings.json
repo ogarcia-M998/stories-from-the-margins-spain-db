@@ -1,0 +1,2447 @@
+{
+ "schema": 1,
+ "batch": "toledo-cosme-damian-madrid-1560-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-cosme-damian-madrid-1560-01/report.md"
+ ],
+ "notes": "The three witnesses of January 1560, the only hearing of Cosme Damián, the charge and the sentence, taken apart as they were read.",
+ "texts": [
+  {
+   "key": "rotulo-de-la-causa-1560",
+   "passages": [
+    "T-40a5c5f2f04f",
+    "T-e957490afb24",
+    "T-8e28abc0c046"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The cover of the time and the heading of the first leaf.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the cover"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "a cord maker"
+    },
+    {
+     "key": "s2",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "Madrid"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "penanced on 2 August 1560"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Cosme damian cordonero"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "v(ecin)o de madrid",
+     "claim": "H-a21eefd08718"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "pen(itencia)do En .2. de agosto. 1560"
+    }
+   ]
+  },
+  {
+   "key": "testigo-catalina-gonzalez-1560",
+   "passages": [
+    "T-2e4d1bc6e144",
+    "T-0babc654f606"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "She comes of her own accord. She heard it through the wall of an inn.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary agustin yllan",
+       "id": "P-9bb63ba72255"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina de g(onz)ales",
+       "id": "P-0c53e9a2be0e"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ],
+     "words": "dixo q(ue) avra vn mes poco mas o menos"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "ana, the servant of cosme damian",
+       "id": "P-77068ded8d72"
+      }
+     ],
+     "words": "no creo en dios lo qual si creo e adoro"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      },
+      {
+       "role": "addressee",
+       "who": "Catalina de g(onz)ales",
+       "id": "P-0c53e9a2be0e"
+      }
+     ],
+     "words": "preguntada de odio"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Catalina de g(onz)ales",
+       "id": "P-0c53e9a2be0e"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ],
+     "words": "dixo q(ue) no se le tiene",
+     "answers": "w3"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina de g(onz)ales",
+     "subject_ids": [
+      "P-0c53e9a2be0e"
+     ],
+     "object": "without being called"
+    },
+    {
+     "key": "s2",
+     "relation": "follows",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan de morales camero e tapiçero",
+     "subject_ids": [
+      "P-a79ed4e8ee8f"
+     ],
+     "object": "the court"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "a cord maker"
+    },
+    {
+     "key": "s4",
+     "relation": "follows",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "the court"
+    },
+    {
+     "key": "s5",
+     "relation": "is staying with",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "a hosier of the street of the hat makers",
+     "object_ids": [
+      "P-68a663bbcdf3"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "quarrelled with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "ana, the servant of cosme damian",
+     "object_ids": [
+      "P-77068ded8d72"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "was",
+     "kind": "like",
+     "holds": "for_now",
+     "subject": "the wife of cosme damian",
+     "subject_ids": [
+      "P-03990d5f283a"
+     ],
+     "object": "weeping"
+    },
+    {
+     "key": "s8",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina de g(onz)ales",
+     "subject_ids": [
+      "P-0c53e9a2be0e"
+     ],
+     "object": "whether anybody else heard it"
+    },
+    {
+     "key": "s9",
+     "relation": "believes in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "God"
+    },
+    {
+     "key": "s10",
+     "relation": "hates",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Catalina de g(onz)ales",
+     "subject_ids": [
+      "P-0c53e9a2be0e"
+     ],
+     "object": "cosme damian",
+     "object_ids": [
+      "P-401fdfd00cba"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "paresçio syn ser llamada"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "q(ue) anda en la corte"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vn damian cordonero"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "que anda en la corte"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "esta con vn calçetero en la calle de la Sonbrereria"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "estava Riñendo el d(ic)ho damian con su moça"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "estaba llorando su muger del d(ic)ho damian"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "no sabe si lo oyo otra persona"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no creo en dios"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "lo qual si creo e adoro"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "questions",
+     "words": "preguntada de odio"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "dixo q(ue) no se le tiene"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Why they were quarrelling, and why the wife was weeping",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-juan-de-morales-1560",
+   "passages": [
+    "T-43b2a56f5fc7",
+    "T-aa9c2849addf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He comes the same day. He has heard it many times and has reproved him.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary agustin yllan",
+       "id": "P-9bb63ba72255"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de morales camero e tapiçero",
+       "id": "P-a79ed4e8ee8f"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ],
+     "words": "conosce a vn cosme damian cordonero"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "exclaims",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de morales camero e tapiçero",
+       "id": "P-a79ed4e8ee8f"
+      }
+     ],
+     "words": "no creo en dios el qual bien creo bien e verdaderamente"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "promises",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de morales camero e tapiçero",
+       "id": "P-a79ed4e8ee8f"
+      }
+     ],
+     "words": "el dize q(ue) se enmenda ra"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan de morales camero e tapiçero",
+       "id": "P-a79ed4e8ee8f"
+      }
+     ],
+     "words": "preguntado de odio"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan de morales camero e tapiçero",
+       "id": "P-a79ed4e8ee8f"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ],
+     "words": "dixo q(ue) no se le tiene",
+     "answers": "w4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de morales camero e tapiçero",
+     "subject_ids": [
+      "P-a79ed4e8ee8f"
+     ],
+     "object": "without being called"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "a cord maker"
+    },
+    {
+     "key": "s3",
+     "relation": "has a shop in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "the Solarejo"
+    },
+    {
+     "key": "s4",
+     "relation": "follows",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "the court"
+    },
+    {
+     "key": "s5",
+     "relation": "usually says",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "no creo en dios"
+    },
+    {
+     "key": "s6",
+     "relation": "puts his hand",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "on his mouth when he says it"
+    },
+    {
+     "key": "s7",
+     "relation": "has reproved",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Juan de morales camero e tapiçero",
+     "subject_ids": [
+      "P-a79ed4e8ee8f"
+     ],
+     "object": "cos many times"
+    },
+    {
+     "key": "s8",
+     "relation": "was alone with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan de morales camero e tapiçero",
+     "subject_ids": [
+      "P-a79ed4e8ee8f"
+     ],
+     "object": "cos last Sunday"
+    },
+    {
+     "key": "s9",
+     "relation": "has heard",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "baltasar gomez cordonero",
+     "subject_ids": [
+      "P-f46b86106590"
+     ],
+     "object": "cos say it"
+    },
+    {
+     "key": "s10",
+     "relation": "believes in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "God"
+    },
+    {
+     "key": "s11",
+     "relation": "will mend",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "hates",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan de morales camero e tapiçero",
+     "subject_ids": [
+      "P-a79ed4e8ee8f"
+     ],
+     "object": "cosme damian",
+     "object_ids": [
+      "P-401fdfd00cba"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "paresçio syn ser llamado"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "vn cosme damian cordonero"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "tiene tienda en el solarejo"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "anda en la corte"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "mu chas vezes le a oydo dezir no creo en dios"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "quando lo dize pone la mano en la boca"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "muchas vezes se lo a reprehendido"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "q(ue) estaban solos"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "q(ue) se lo an oydo dezir"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "no creo en dios"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "el qual bien creo bien e verdaderamente"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "se enmenda ra"
+    },
+    {
+     "key": "c13",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "questions",
+     "words": "preguntado de odio"
+    },
+    {
+     "key": "c14",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "dixo q(ue) no se le tiene"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He knows that he should not say it, and catches himself",
+     "why_en": "The hand goes to the mouth, the second half takes back the first, and he says that he will mend",
+     "sure": 2
+    }
+   ],
+   "replies": [
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-ana-de-morales-1560",
+   "passages": [
+    "T-99af73e5438f",
+    "T-6c6853d46b2f"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The daughter, sixteen. She adds what the servant told her.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary agustin yllan",
+       "id": "P-9bb63ba72255"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ana de morales",
+       "id": "P-d446a90080c3"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ],
+     "words": "dixo q(ue) por n(uest)ra señora de la Conçepçion proxima pasada"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "threatens",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "ana, the servant of cosme damian",
+       "id": "P-77068ded8d72"
+      }
+     ],
+     "words": "no creo en dios el qual creo e adoro sy voy a ti sy no te hago"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ana, the servant of cosme damian",
+       "id": "P-77068ded8d72"
+      },
+      {
+       "role": "addressee",
+       "who": "ana de morales",
+       "id": "P-d446a90080c3"
+      }
+     ],
+     "words": "no oystes lo q(ue) dixo my amo damyan"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      },
+      {
+       "role": "addressee",
+       "who": "ana de morales",
+       "id": "P-d446a90080c3"
+      }
+     ],
+     "words": "preg(unta)da de odio"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "ana de morales",
+       "id": "P-d446a90080c3"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      }
+     ],
+     "words": "dixo q(ue) no se le tiene",
+     "answers": "w4"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "comes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "ana de morales",
+     "subject_ids": [
+      "P-d446a90080c3"
+     ],
+     "object": "without being called"
+    },
+    {
+     "key": "s2",
+     "relation": "quarrelled with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "ana, the servant of cosme damian",
+     "object_ids": [
+      "P-77068ded8d72"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Catalina de g(onz)ales",
+     "subject_ids": [
+      "P-0c53e9a2be0e"
+     ],
+     "object": "with amo at the inn"
+    },
+    {
+     "key": "s4",
+     "relation": "believes in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "God"
+    },
+    {
+     "key": "s5",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "ana, and does something to her"
+    },
+    {
+     "key": "s6",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "no creo en dios"
+    },
+    {
+     "key": "s7",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Valladolid",
+     "subject_ids": [
+      "C-9239ef412cdb"
+     ],
+     "object": "cos prisoner, for the same words"
+    },
+    {
+     "key": "s8",
+     "relation": "hates",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "ana de morales",
+     "subject_ids": [
+      "P-d446a90080c3"
+     ],
+     "object": "cosme damian",
+     "object_ids": [
+      "P-401fdfd00cba"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "paresçio syn ser llamada"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "estaba Riñendo en su pieça el d(ic)ho damyan con vna moça"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "estaba alli su madre desta t(estig)o"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no creo en dios"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "el qual creo e adoro"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "conditional",
+     "words": "sy voy a ti sy no te hago"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "q(ue) dixo no creo en dios"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "en ball(adol)id le tubieron preso en la ynq(ui)siçion por la mysma palabra"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "preg(unta)da de odio"
+    },
+    {
+     "key": "c10",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "dixo q(ue) no se le tiene"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "What he threatens to do to her: the words break off",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "audiencia-de-cosme-damian-1-agosto-1560",
+   "passages": [
+    "T-686add74087a",
+    "T-4f461857a4b4",
+    "T-f3f82aa839b7",
+    "T-fd1926c07719",
+    "T-631bf53824c4",
+    "T-2fb31e507889",
+    "T-1ecaa792f746",
+    "T-9ca5185cd06e",
+    "T-a163dbdaea83"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The only hearing. He tells of Valladolid at once, and denies Toledo.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary bap(tis)ta yllan",
+       "id": "P-83e9089db714"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "di xo ser de Edad de mas de quarenta años"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "dixo q(ue) a confesado y comulgado la quaresma proxima pasada"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "si sabe o presume la causa por que a sido lla mado"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "dixo que no /.",
+     "answers": "w3"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "mire si a d(ic)ho este declar(ante). algunas blasphemias"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "dixo que a jurado a dios",
+     "obtained": "examination",
+     "answers": "w5"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "le mando Embie"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "mire si despues que esta En esta çibdad a dicho otras blasphemias"
+    },
+    {
+     "key": "w9",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "dixo que no lo tiene por costumbre nj se acuerda aver blasphemado",
+     "obtained": "examination",
+     "answers": "w8"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "fuele d(ic)ho que ay infor(maci)on."
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "dixo que no lo tiene por costumbre y que no lo a dicho en toledo",
+     "obtained": "examination",
+     "answers": "w10"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "from Valencia"
+    },
+    {
+     "key": "s2",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the father of cosme damian",
+     "subject_ids": [
+      "P-4f9c977a0da5"
+     ],
+     "object": "French"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "an Old Christian"
+    },
+    {
+     "key": "s4",
+     "relation": "confessed and took communion",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "last Lent"
+    },
+    {
+     "key": "s5",
+     "relation": "says",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "the Creed, the Our Father, the Salve and the Hail Mary, and crosses himself"
+    },
+    {
+     "key": "s6",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "why he is called"
+    },
+    {
+     "key": "s7",
+     "relation": "calls",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "nobody without a lawful cause"
+    },
+    {
+     "key": "s8",
+     "relation": "has said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "some blasphemies"
+    },
+    {
+     "key": "s9",
+     "relation": "has said",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "I swear to God, by the life of God, and no creo en dios"
+    },
+    {
+     "key": "s10",
+     "relation": "believes in",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "God"
+    },
+    {
+     "key": "s11",
+     "relation": "punished",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Valladolid",
+     "subject_ids": [
+      "C-9239ef412cdb"
+     ],
+     "object": "cosme damian",
+     "object_ids": [
+      "P-401fdfd00cba"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "has",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "a paper about it, and will send for it"
+    },
+    {
+     "key": "s13",
+     "relation": "sends for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "the paper"
+    },
+    {
+     "key": "s14",
+     "relation": "sent for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "the paper"
+    },
+    {
+     "key": "s15",
+     "relation": "has said it",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "in Toledo"
+    },
+    {
+     "key": "s16",
+     "relation": "usually says",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "no creo en dios"
+    },
+    {
+     "key": "s17",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "having blasphemed in Toledo"
+    },
+    {
+     "key": "s18",
+     "relation": "said it again",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "after he was punished for it"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "natu ral de valençia"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "su p(adr)e. era frances"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "es xp(ist)iano viejo",
+     "claim": "H-dd5bd09b07c1"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "a confesado y comulgado la quaresma proxima pasada"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "dixo el credo pat(er) n(oste)r salue Regina y avem(ari)a signose y santiguose"
+    },
+    {
+     "key": "c6",
+     "saying": "w3",
+     "statement": "s6",
+     "stance": "questions",
+     "words": "si sabe o presume la causa"
+    },
+    {
+     "key": "c7",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "dixo que no /."
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "no llaman a nadie sin que aya causa ligitima"
+    },
+    {
+     "key": "c9",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "a d(ic)ho este declar(ante). algunas blasphemias"
+    },
+    {
+     "key": "c10",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "a jurado a dios y dicho por vida de dios y no creo en dios"
+    },
+    {
+     "key": "c11",
+     "saying": "w6",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "lo qual si creo"
+    },
+    {
+     "key": "c12",
+     "saying": "w6",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por esto fue castigado por los .ss. inq(uisid)ores de vallid"
+    },
+    {
+     "key": "c13",
+     "saying": "w6",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "por vna çedula que de ello tiene"
+    },
+    {
+     "key": "c14",
+     "saying": "w7",
+     "statement": "s13",
+     "stance": "calls_for",
+     "words": "le mando Embie"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "asi Embio por la d(ic)ha cedula"
+    },
+    {
+     "key": "c16",
+     "saying": "w8",
+     "statement": "s15",
+     "stance": "questions",
+     "words": "despues que esta En esta çibdad a dicho otras blasphemias"
+    },
+    {
+     "key": "c17",
+     "saying": "w8",
+     "statement": "s16",
+     "stance": "questions",
+     "words": "si lo tiene por costumbre de blasphemar"
+    },
+    {
+     "key": "c18",
+     "saying": "w9",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no lo tiene por costumbre"
+    },
+    {
+     "key": "c19",
+     "saying": "w9",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "nj se acuerda aver blasphemado despues questa en t(oled)o."
+    },
+    {
+     "key": "c20",
+     "saying": "w10",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "des pues questa en t(oled)o. muchas vezes no creo en dios"
+    },
+    {
+     "key": "c21",
+     "saying": "w10",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "pareçe queste declarante tiene por costumbre el blasphemar"
+    },
+    {
+     "key": "c22",
+     "saying": "w10",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "confiesa aver sido castigado y a tornado a d(ezi)r otras muchas vezes"
+    },
+    {
+     "key": "c23",
+     "saying": "w11",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no lo tiene por costumbre"
+    },
+    {
+     "key": "c24",
+     "saying": "w11",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "no lo a dicho en toledo"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether the paper came, and what it said",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w3",
+     "answer": "w4",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w5",
+     "answer": "w6",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w8",
+     "answer": "w9",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w10",
+     "answer": "w11",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "cargo-y-publicacion-1-agosto-1560",
+   "passages": [
+    "T-c34f8c1e74c7",
+    "T-e2ef70e2f9a3",
+    "T-ed07053a9e78",
+    "T-feafb3403c28",
+    "T-bb63035a62ea",
+    "T-83bdf30872fc",
+    "T-ce18ad305d4d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The charge, the term and the witnesses, the same day.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary bap(tis)ta yllan",
+       "id": "P-83e9089db714"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "hizo cargo al d(ic)ho cosme damjan de la culpa"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "dixo que no lo sabe nj lo entiende",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      }
+     ],
+     "words": "dixo este declar(ante) que no se acuerda aver d(ic)ho lo que los testigos dizen"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "fuele mandado piense En ello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has said it",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "in Toledo"
+    },
+    {
+     "key": "s2",
+     "relation": "usually says",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "no creo en dios"
+    },
+    {
+     "key": "s3",
+     "relation": "had penanced",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "cos before for the same"
+    },
+    {
+     "key": "s4",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "within three days"
+    },
+    {
+     "key": "s5",
+     "relation": "understands",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "what he must do"
+    },
+    {
+     "key": "s6",
+     "relation": "will take",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "somebody who understands it"
+    },
+    {
+     "key": "s7",
+     "relation": "remembers",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "having said what the witnesses tell"
+    },
+    {
+     "key": "s8",
+     "relation": "asks pardon of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "God and the inquisitor, since the witnesses say so"
+    },
+    {
+     "key": "s9",
+     "relation": "thinks about it",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "and comes back tomorrow"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "algunas vezes despues questa en esta cibdad no creo en dios"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "tener costumbre de dezillo"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "a sido por lo mismo p(e)n(itencia)do. en este s(an)to off(ici)o. otra vez"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "dentro de tres dias primeros sigui(entes) se descargue"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "no lo sabe nj lo entiende"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "tomara quien lo Entienda"
+    },
+    {
+     "key": "c7",
+     "saying": "w3",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no se acuerda aver d(ic)ho lo que los testigos dizen"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "pues lo dizen el pide dello perdon a dios"
+    },
+    {
+     "key": "c9",
+     "saying": "w4",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "piense En ello y q(ue) buelua mañana"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w3",
+     "says_en": "He neither admits nor denies. He asks for pardon because the witnesses say so",
+     "why_en": "«mas que pues lo dizen el pide dello perdon»",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Whether anybody helped him with his answer: no lawyer is named",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-de-2-agosto-1560",
+   "passages": [
+    "T-4007a6a4b00c",
+    "T-7b40dbadad1e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The sentence of the two inquisitors.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the secretary Julian de alpuche",
+       "id": "P-903e58468c78"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor don diego Ramirez",
+       "id": "P-6aebe37dd0d5"
+      },
+      {
+       "role": "speaker",
+       "who": "the inquisitor brizeño",
+       "id": "P-9c62e528db64"
+      },
+      {
+       "role": "addressee",
+       "who": "cosme damian",
+       "id": "P-401fdfd00cba"
+      }
+     ],
+     "words": "ffallamos q(ue) si se oviera de seguir"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was penanced before",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "for the same blasphemies"
+    },
+    {
+     "key": "s2",
+     "relation": "could be punished",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "more gravely, if the rigour of the law were followed"
+    },
+    {
+     "key": "s3",
+     "relation": "use",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors Ramirez and brizeño",
+     "object": "mercy with cos, and hope that he will mend"
+    },
+    {
+     "key": "s4",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "a low mass this week in his parish, with the rosary three times"
+    },
+    {
+     "key": "s5",
+     "relation": "pays",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "a thousand maravedís to arg within six days"
+    },
+    {
+     "key": "s6",
+     "relation": "was present",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "cosme damian",
+     "subject_ids": [
+      "P-401fdfd00cba"
+     ],
+     "object": "when the sentence was read"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "por av(er) sido otra vez p(e)n(itencia)do."
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "conditional",
+     "words": "pudiera ser castigado mas gravemente"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "esperando la enmienda q(ue) avra de aqui adela(n)te E vsando con el de mi(sericordi)a."
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "En toda esta semana oyga vna missa Rezada En la igl(es)ia donde es parro(chia)no. muy devotamente En la q(ua)l Reze tres ve zes el Rosario"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "pague p(ar)a gastos extrahordinarios deste s(an)to. off(ici)o"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "en presençia del d(ic)ho cosme damya(n)"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "In which church he was a parishioner",
+     "mark": "not_stated"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-016574ae6530",
+   "speaker": "cosme damian",
+   "name_es": "Cosme Damián, cordonero que seguía a la corte",
+   "name_en": "Cosme Damián, cord maker who followed the court",
+   "stands": "own",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "Catalina de g(onz)ales",
+   "name_es": "Catalina de González, mujer de Juan de Morales",
+   "name_en": "Catalina de González, wife of Juan de Morales",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "Juan de morales camero e tapiçero",
+   "name_es": "Juan de Morales, camero y tapicero",
+   "name_en": "Juan de Morales, maker of field beds and tapestries",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "ana de morales",
+   "name_es": "Ana de Morales, de dieciséis años",
+   "name_en": "Ana de Morales, aged sixteen",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "ana, the servant of cosme damian",
+   "name_es": "Ana, moza de Cosme Damián",
+   "name_en": "Ana, servant of Cosme Damián",
+   "stands": "other",
+   "year": 1560,
+   "through_es": "según Ana de Morales",
+   "through_en": "as Ana de Morales tells it"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the inquisitor brizeño",
+   "name_es": "El inquisidor Francisco Briceño",
+   "name_en": "The inquisitor Francisco Briceño",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the inquisitor don diego Ramirez",
+   "name_es": "El inquisidor Diego Ramírez",
+   "name_en": "The inquisitor Diego Ramírez",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the notary agustin yllan",
+   "name_es": "El notario Agustín Yllán",
+   "name_en": "The notary Agustín Yllán",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the notary bap(tis)ta yllan",
+   "name_es": "El notario Bautista Yllán",
+   "name_en": "The notary Bautista Yllán",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the secretary Julian de alpuche",
+   "name_es": "El secretario Julián de Alpuche",
+   "name_en": "The secretary Julián de Alpuche",
+   "stands": "other",
+   "year": 1560
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the clerk of the cover",
+   "name_es": "El notario que escribe la portada",
+   "name_en": "The clerk who writes the cover",
+   "stands": "other",
+   "year": 1560
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-016574ae6530",
+   "speaker": "cosme damian",
+   "id": "P-401fdfd00cba",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "Catalina de g(onz)ales",
+   "id": "P-0c53e9a2be0e",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "Juan de morales camero e tapiçero",
+   "id": "P-a79ed4e8ee8f",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "ana de morales",
+   "id": "P-d446a90080c3",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "ana, the servant of cosme damian",
+   "id": "P-77068ded8d72",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the inquisitor brizeño",
+   "id": "P-9c62e528db64",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the inquisitor don diego Ramirez",
+   "id": "P-6aebe37dd0d5",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the notary agustin yllan",
+   "id": "P-9bb63ba72255",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the notary bap(tis)ta yllan",
+   "id": "P-83e9089db714",
+   "how": "is"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the secretary Julian de alpuche",
+   "id": "P-903e58468c78",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-016574ae6530",
+   "speaker": "cosme damian",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "Catalina de g(onz)ales",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "Juan de morales camero e tapiçero",
+   "sex": "male",
+   "rank": "commoner",
+   "living": "craft"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "ana de morales",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "ana, the servant of cosme damian",
+   "sex": "female",
+   "rank": "commoner",
+   "living": "service"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the inquisitor brizeño",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the inquisitor don diego Ramirez",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the notary agustin yllan",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the notary bap(tis)ta yllan",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the secretary Julian de alpuche",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-016574ae6530",
+   "speaker": "the clerk of the cover",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  }
+ ]
+}
