@@ -14,8 +14,8 @@ def once(M,src,n):
     shutil.copy(R+'/data/places.json',B+'/data/')
     for f in glob.glob(src+'/*.md'): shutil.copy(f,f'{M}/{n}/{x}/')
     shutil.copy(f'{src}/{x}.json',B+'/incoming/')
-    for f in('arguments','works','sayings','pass'):   # each has a folder of its own, with the name of the contribution
-        if os.path.exists(f'{src}/{f}.json'): os.makedirs(f'{B}/data/{f}',exist_ok=True); shutil.copy(f'{src}/{f}.json',f'{B}/data/{f}/{x}.json')
+    for f in('arguments','works','sayings','pass','sample'):   # each has a folder of its own, with the name of the contribution
+        if os.path.exists(f'{src}/{f}.json'): g=f if f!='sample' else 'samples'; os.makedirs(f'{B}/data/{g}',exist_ok=True); shutil.copy(f'{src}/{f}.json',f'{B}/data/{g}/{x}.json')
     run(B,'tools/build.py','--incorporate'); run(B,'tools/build.py'); run(B,'tools/export_public.py',f'{M}/{n}/out')
     return {os.path.relpath(p,f'{M}/{n}/out'):hashlib.sha256(open(p,'rb').read()).hexdigest() for p in glob.glob(f'{M}/{n}/out/**/*',recursive=True) if os.path.isfile(p)}
 def main(a):

@@ -109,6 +109,8 @@ So that nobody has to think them through again from the start. Any of them can b
 
 **Made on 30 December 2026, for the next release: people and collectives in one list.** Óscar García decided it: they are the same kind of entity with the same attributes, except that a collective has no family tree. The table `actors` takes the place of `persons`, `collectives`, `institutions` and `institution_names`, which stay as views with the same rows and columns. Collectives now get, by the same program as people, their names of groups, their dates, the number of their sources, a summary and a story if we write one. New codes: `actor_kind`, `actor_form` and the type of name `in_our_records`. No identifier changed and no claim was moved. The powers, relations and acts of institutions keep their own tables, because each has its own source and date.
 
+**Made on 30 December 2026: documents drawn by lot.** Two tables, `samples` and `sample_places`, the views `v_samples` and `v_sample_places`, and the codes `sample_how`. Until now `searches.chosen_by` could say that something was drawn at random, but not which documents, nor in what order. The first sample is that of the trials of the Inquisition of Toledo.
+
 ## How a change is made from now on
 
 1. Propose it in an issue or a pull request: the question that cannot be answered today, the field, and an example from a document.

@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 99 tablas, 1299 campos y 314 uniones. De las tablas, 88 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 101 tablas, 1332 campos y 316 uniones. De las tablas, 90 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -18,7 +18,7 @@ La flecha va de la parte que tiene el campo a la parte a la que lleva. El númer
 
 ```mermaid
 flowchart TB
-  sources["<b>Los documentos y las palabras copiadas de ellos</b><br/>13 tablas"]
+  sources["<b>Los documentos y las palabras copiadas de ellos</b><br/>15 tablas"]
   claims["<b>Lo que dice una fuente: las afirmaciones</b><br/>13 tablas"]
   people["<b>Personas, colectivos y vidas unidas</b><br/>7 tablas"]
   events["<b>Los hechos y lo que hicieron</b><br/>4 tablas"]
@@ -95,11 +95,13 @@ flowchart TB
 
 ### Los documentos y las palabras copiadas de ellos
 
-- [`sources`](data-dictionary.md#sources), [`source_read_in`](data-dictionary.md#source_read_in), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`page_numbers`](data-dictionary.md#page_numbers), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
+- [`sources`](data-dictionary.md#sources), [`samples`](data-dictionary.md#samples), [`sample_places`](data-dictionary.md#sample_places), [`source_read_in`](data-dictionary.md#source_read_in), [`source_remarks`](data-dictionary.md#source_remarks), [`primary_sources`](data-dictionary.md#primary_sources), [`readings`](data-dictionary.md#readings), [`searches`](data-dictionary.md#searches), [`page_numbers`](data-dictionary.md#page_numbers), [`passages`](data-dictionary.md#passages), [`passage_locations`](data-dictionary.md#passage_locations), [`passage_checks`](data-dictionary.md#passage_checks), [`passage_links`](data-dictionary.md#passage_links), [`unverified_quotes`](data-dictionary.md#unverified_quotes), [`support_gaps`](data-dictionary.md#support_gaps).
 
 ```mermaid
 erDiagram
   searches |o--o{ sources : "found_by"
+  samples ||--o{ sample_places : "sample_id"
+  sources |o--o{ sample_places : "source_id"
   sources ||--o{ source_read_in : "source_id"
   sources ||--o{ source_read_in : "read_in_source_id"
   batches ||--o{ source_read_in : "batch"
@@ -145,6 +147,43 @@ erDiagram
     text found_by FK
     text role
     text role_from
+  }
+  samples {
+    text id PK
+    text batch "not published, required"
+    text name_en "required"
+    text name_es "required"
+    text unit_en "required"
+    int population "required"
+    int size "required"
+    text list_en "required"
+    text list_url "required"
+    date list_taken_on "required"
+    text left_out_en
+    text rule_en "required"
+    text rule_es "required"
+    text seed "required"
+    date drawn_on "required"
+    text limits_en "required"
+    text limits_es "required"
+  }
+  sample_places {
+    text id PK
+    text batch "not published, required"
+    text sample_id FK "required"
+    int position "required"
+    text how "required"
+    json classes "required"
+    text drawn_ref "required"
+    text drawn_shelfmark
+    text drawn_title
+    text drawn_dates
+    text read_ref
+    text read_shelfmark
+    text read_title
+    text read_dates
+    text why_empty_en
+    text source_id FK
   }
   source_read_in {
     text source_id PK, FK
@@ -2091,4 +2130,4 @@ Hay dos uniones más que van por el texto y no por un identificador. Un campo co
 - `life_stops`: la vista `v_life_stops`, guardada.
 - `life_route_steps`: la vista `v_life_route_steps`, guardada.
 
-Las 73 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).
+Las 75 vistas no tienen datos propios y no se dibujan. Están en el [diccionario de datos](data-dictionary.md#views).

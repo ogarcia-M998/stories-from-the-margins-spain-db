@@ -629,6 +629,15 @@ def what_was_read_and_not_found_is_published():
     reset(); build(); again(lambda d:d.update(readings=[dict(source='s1',images_read='1-3',images_not_read='4-9',not_found='not copied: the sentence',reader='ai_model',read_on='2026-12-26')],source_remarks=[dict(source='s1',kind='misdated',value='El catálogo da otro año',speaker='researcher')])); build()
     r=subprocess.run([sys.executable,'-c','import sys;sys.path.insert(0,sys.argv[1]);import export_public as X;F,n=X.make(sys.argv[2]);print(F["tables/readings.jsonl"]+F["tables/source_remarks.jsonl"])',B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert '4-9' in r.stdout and 'not copied' in r.stdout and 'misdated' in r.stdout and '"batch"' not in r.stdout,r.stdout+r.stderr[-300:]
 @test
+def a_sample_says_how_far_it_can_be_counted():
+    reset(); d=json.load(open(B+'/incoming/one.json')); d['sources']['s1']['pares_id']='11'; put('incoming/one.json',d); build(); s=q("select id from sources where pares_id='11'")[0][0]
+    pl=lambda n,how,a,r=None,**k:dict(dict(position=n,how=how,classes=dict(offence='x',period='1601-1650'),drawn_ref=a),**({'read_ref':r} if r else {}),**k)
+    x=dict(key='k',name_en='n',name_es='n',unit_en='a file',population=9,size=4,list_en='l',list_url='https://a/b',list_taken_on='2026-12-30',rule_en='r',rule_es='r',seed='s',drawn_on='2026-12-30',limits_en='l',limits_es='l',places=[pl(1,'stand_in','10','11'),pl(2,'empty','12',why_empty_en='no images'),pl(3,'drawn','13','13'),pl(4,'drawn','14','14')])
+    j=dict(schema=1,batch='lot',created_by='t',created_on='2026-12-30',samples=[x]); put('data/samples/lot.json',j); build()
+    assert q('select position,source_id from sample_places order by 1')==[(1,s),(2,None),(3,None),(4,None)]; assert q('select population,size,unbroken,drawn,stand_ins,empty,read_further_on from v_samples')==[(9,4,2,0,1,1,0)],q('select * from v_samples')   # the first part ends where nobody has read yet
+    for f in(lambda x:x['places'].pop(1),lambda x:x['places'][1].pop('why_empty_en'),lambda x:x['places'][0].update(how='drawn'),lambda x:x['places'][3].update(drawn_ref='13'),lambda x:x['places'][2].update(classes=dict(offence='x')),lambda x:x.pop('limits_en'),lambda x:x.update(population=3)):
+        y=copy.deepcopy(j); f(y['samples'][0]); put('data/samples/lot.json',y); assert build(ok=False).returncode,'accepted'
+@test
 def people_and_collectives_are_one_list():
     reset(); batch('both',sources=dict(s1=S('PRUEBA, Cofradía 9','case_file','1610')),persons=dict(m=P('María la Prueba')),
      collectives=dict(poor=dict(description_es='Pobres que comieron en la puerta',type='people_named_together',level='main',source='s1'),gang=dict(description_es='Cuadrilla de la Prueba',type='gang',source='s1'),galley=dict(description_es='Galera Prueba',type='galley',source='s1'),

@@ -954,6 +954,10 @@ passage_not_judged|hay texto, sin comprobar|Words of the document stand beside t
 quote_unverified|cita sin confirmar|A quotation was offered but could not be confirmed
 no_transcription_yet|sin transcripción aún|Read, but the report only paraphrases it
 inferred|inferido|No document says it: we deduce it"""),
+sample_how=_v("""drawn|la sacó el sorteo|The file that the lot took is the one that is read
+stand_in|la sustituye otro igual|The file drawn cannot be read. The next one of the same classes that can stands in for it
+stand_in_near|la sustituye otro parecido|There was none of the same classes, so the nearest was taken, by the rule of the sample
+empty|sin leer|Nothing can stand in for it. The place is counted all the same, and what it holds is not known"""),
 chosen_by=_v("""word|por palabras|What the searched words brought up. It finds only what we name
 sequence|por orden|One after another, whatever they hold: the images of a box, the issues of a year
 random|al azar|Drawn by lot. The only kind that can say how common something was
