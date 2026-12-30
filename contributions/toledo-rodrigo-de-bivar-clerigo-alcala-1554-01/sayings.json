@@ -8839,7 +8839,7 @@
    "speaker": "Pedro de Saavedra, lawyer",
    "name_es": "Pedro de Saavedra, letrado",
    "name_en": "Pedro de Saavedra, lawyer",
-   "stands": "other",
+   "stands": "for_them",
    "year": 1554
   },
   {
@@ -9174,6 +9174,17 @@
    "sex": "male",
    "rank": "not_stated",
    "living": "craft"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "voice",
+   "id": "VO-92751c14e237",
+   "field": "stands",
+   "before": "other",
+   "after": "for_them",
+   "reason_es": "Es el letrado de Rodrigo de Bivar y habla por él como tarea suya. El valor se cambió en el PR 585 sin guardar aquí el anterior.",
+   "on": "2026-12-30"
   }
  ]
 }

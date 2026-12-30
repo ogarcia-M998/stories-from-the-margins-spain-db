@@ -1,0 +1,261 @@
+{
+ "schema": 1,
+ "batch": "toledo-cosme-damian-madrid-1560-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-cosme-damian-madrid-1560-01/report.md"
+ ],
+ "notes": "Whether a man who says that he does not believe in God, and that he does, has the habit of it. One reader.",
+ "texts": [
+  {
+   "key": "cd-t01",
+   "source": "F-016574ae6530",
+   "images": [
+    6,
+    7
+   ],
+   "speaker": "Juan de Morales, camero y tapicero",
+   "speaker_persons": [
+    "P-a79ed4e8ee8f"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el inquisidor Briceño",
+   "kind": "statement",
+   "date": "1560-01-10",
+   "place": "Toledo",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition"
+  },
+  {
+   "key": "cd-t02",
+   "source": "F-016574ae6530",
+   "images": [
+    8
+   ],
+   "speaker": "Cosme Damián",
+   "speaker_persons": [
+    "P-401fdfd00cba"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el inquisidor Diego Ramírez",
+   "kind": "answer",
+   "date": "1560-08-01",
+   "place": "Toledo",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition"
+  },
+  {
+   "key": "cd-t03",
+   "source": "F-016574ae6530",
+   "images": [
+    8
+   ],
+   "speaker": "El inquisidor Diego Ramírez",
+   "speaker_persons": [
+    "P-6aebe37dd0d5"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "retold",
+   "to_whom": "Cosme Damián",
+   "kind": "statement",
+   "date": "1560-08-01",
+   "place": "Toledo",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition",
+   "asks_es": "Que diga si lo tiene por costumbre",
+   "asks_en": "That he say whether it is his habit"
+  },
+  {
+   "key": "cd-t04",
+   "source": "F-016574ae6530",
+   "images": [
+    9
+   ],
+   "speaker": "Cosme Damián",
+   "speaker_persons": [
+    "P-401fdfd00cba"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el inquisidor Diego Ramírez",
+   "kind": "answer",
+   "date": "1560-08-01",
+   "place": "Toledo",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition",
+   "asks_es": "Que lo perdonen",
+   "asks_en": "That he be forgiven"
+  },
+  {
+   "key": "cd-t05",
+   "source": "F-016574ae6530",
+   "images": [
+    9
+   ],
+   "speaker": "Los inquisidores Ramírez y Briceño",
+   "speaker_persons": [
+    "P-6aebe37dd0d5",
+    "P-9c62e528db64"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "not_stated",
+   "to_whom": "Cosme Damián",
+   "kind": "ruling",
+   "date": "1560-08-02",
+   "place": "Toledo",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition",
+   "asks_es": "Que oiga una misa, rece tres rosarios y pague mil maravedís",
+   "asks_en": "That he hear a mass, say three rosaries and pay a thousand maravedís"
+  }
+ ],
+ "arguments": [
+  {
+   "key": "cd-a01",
+   "text": "cd-t01",
+   "source": "F-016574ae6530",
+   "image": 6,
+   "words": "muchas vezes se lo a reprehendido",
+   "gist_es": "Lo dice muchas veces, aunque lo reprenden.",
+   "gist_en": "He says it often, though he is reproved.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "cd-a02",
+   "text": "cd-t02",
+   "source": "F-016574ae6530",
+   "image": 8,
+   "words": "no creo en dios lo qual si creo",
+   "gist_es": "Lo ha dicho, pero sí cree en Dios.",
+   "gist_en": "He has said it, but he does believe in God.",
+   "kind": "offence",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "cd-a03",
+   "text": "cd-t02",
+   "source": "F-016574ae6530",
+   "image": 8,
+   "words": "no lo tiene por costumbre y que no lo a dicho en toledo",
+   "gist_es": "No tiene esa costumbre, y no lo ha dicho en Toledo.",
+   "gist_en": "It is not his habit, and he has not said it in Toledo.",
+   "kind": "character",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "cd-a04",
+   "text": "cd-t03",
+   "source": "F-016574ae6530",
+   "image": 8,
+   "words": "pues por Ello confiesa aver sido castigado y a tornado a d(ezi)r otras muchas vezes",
+   "gist_es": "Ya lo castigaron por eso y lo ha vuelto a decir, así que es una costumbre.",
+   "gist_en": "He was punished for it and has said it again, so it is a habit.",
+   "kind": "character",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "cd-a05",
+   "text": "cd-t04",
+   "source": "F-016574ae6530",
+   "image": 9,
+   "words": "mas que pues lo dizen el pide dello perdon",
+   "gist_es": "No se acuerda, pero pide perdón porque los testigos lo dicen.",
+   "gist_en": "He does not remember, but asks for pardon because the witnesses say so.",
+   "kind": "character",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "cd-a06",
+   "text": "cd-t05",
+   "source": "F-016574ae6530",
+   "image": 9,
+   "words": "por av(er) sido otra vez p(e)n(itencia)do.",
+   "gist_es": "Ya lo penitenciaron por las mismas blasfemias, y merecía más castigo.",
+   "gist_en": "He was penanced before for the same blasphemies, and deserved a greater punishment.",
+   "kind": "offence",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "cd-a07",
+   "text": "cd-t05",
+   "source": "F-016574ae6530",
+   "image": 9,
+   "words": "esperando la enmienda q(ue) avra de aqui adela(n)te",
+   "gist_es": "Esperan que se enmiende, y por eso lo tratan con misericordia.",
+   "gist_en": "They hope that he will mend, and so they treat him with mercy.",
+   "kind": "measure",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "cd-a03",
+   "to": "cd-a04",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "cd-a06",
+   "to": "cd-a04",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "cd-a07",
+   "to": "cd-a05",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}

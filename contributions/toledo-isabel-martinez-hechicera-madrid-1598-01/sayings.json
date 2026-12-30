@@ -17308,7 +17308,7 @@
    "speaker": "licentiate Cabello, lawyer",
    "name_es": "El licenciado Cabello, letrado",
    "name_en": "The licentiate Cabello, lawyer",
-   "stands": "other",
+   "stands": "for_them",
    "year": 1598
   },
   {
@@ -17446,7 +17446,7 @@
    "speaker": "the ensign Ortiz",
    "name_es": "El alférez Ortiz, marido de María de Vergara",
    "name_en": "The ensign Ortiz, husband of María de Vergara",
-   "stands": "other",
+   "stands": "own",
    "year": 1598,
    "through_es": "según los dos huéspedes",
    "through_en": "as told by the two lodgers"
@@ -17456,7 +17456,7 @@
    "speaker": "María Carrillo",
    "name_es": "María Carrillo, sobrina de María de Vergara",
    "name_en": "María Carrillo, niece of María de Vergara",
-   "stands": "other",
+   "stands": "own",
    "year": 1598,
    "through_es": "según los testigos",
    "through_en": "as told by the witnesses"
@@ -17496,7 +17496,7 @@
    "speaker": "Francisca Hernández",
    "name_es": "Francisca Hernández, mujer vieja",
    "name_en": "Francisca Hernández, an old woman",
-   "stands": "for_them",
+   "stands": "other",
    "year": 1598,
    "through_es": "según Isabel Martínez",
    "through_en": "as told by Isabel Martínez"
@@ -17506,7 +17506,7 @@
    "speaker": "a gitana",
    "name_es": "Una gitana, sin nombre",
    "name_en": "A gitana, not named",
-   "stands": "for_them",
+   "stands": "own",
    "year": 1598,
    "through_es": "según Isabel Martínez",
    "through_en": "as told by Isabel Martínez"
@@ -17526,7 +17526,7 @@
    "speaker": "Juana Carrillo",
    "name_es": "Juana Carrillo",
    "name_en": "Juana Carrillo",
-   "stands": "other",
+   "stands": "own",
    "year": 1598,
    "through_es": "según María de Vergara",
    "through_en": "as told by María de Vergara"
@@ -17586,7 +17586,7 @@
    "speaker": "María de Vergara; María Carrillo",
    "name_es": "María de Vergara y su sobrina",
    "name_en": "María de Vergara and her niece",
-   "stands": "other",
+   "stands": "own",
    "year": 1598,
    "through_es": "según los testigos y la acusada",
    "through_en": "as told by the witnesses and the accused"
@@ -18243,6 +18243,71 @@
    "sex": "not_stated",
    "rank": "not_stated",
    "living": "not_stated"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "voice",
+   "id": "VO-57c5c9339985",
+   "field": "stands",
+   "before": "other",
+   "after": "for_them",
+   "reason_es": "Es el letrado que el tribunal nombra a Isabel Martínez. Jura que «bien E fielmente y con todo cuidado defendera a la d(ic)ha Rea» (img 70).",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "voice",
+   "id": "VO-9253f01f51f9",
+   "field": "stands",
+   "before": "other",
+   "after": "own",
+   "reason_es": "Es el marido de María de Vergara, a la que el documento aparta. La regla cuenta como voz propia la del marido, la mujer y los hijos.",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "voice",
+   "id": "VO-c48215a050d6",
+   "field": "stands",
+   "before": "other",
+   "after": "own",
+   "reason_es": "El fiscal presenta testigos contra ella y contra su tía (img 12 y 24), las prenden a las dos, y Garavito y Quirós dicen que la vieron rezar de noche en el patio la oración de Pedro y María (img 8 y 21). Es una de las personas a las que el documento aparta.",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "voice",
+   "id": "VO-e48eef08b503",
+   "field": "stands",
+   "before": "for_them",
+   "after": "other",
+   "reason_es": "No habla por nadie como tarea suya: según Isabel Martínez, le enseñó unas palabras para tener paz con el marido. No consta que la acusaran.",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "voice",
+   "id": "VO-9952eb10ed5e",
+   "field": "stands",
+   "before": "for_them",
+   "after": "own",
+   "reason_es": "No habla por nadie como tarea suya: según Isabel Martínez, le dio unos granos de helecho y le dijo para qué servían. El documento la nombra solo como gitana.",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "voice",
+   "id": "VO-1db5f3ed545b",
+   "field": "stands",
+   "before": "other",
+   "after": "own",
+   "reason_es": "El capitán Quirós la llama «una hechizera questa desteRada desta corte» (img 16), y Garavito la denuncia con las demás (img 5). El documento la aparta.",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "voice",
+   "id": "VO-c01f566ab434",
+   "field": "stands",
+   "before": "other",
+   "after": "own",
+   "reason_es": "Hablan juntas la tía y la sobrina. Las dos están presas y acusadas de hechicerías en el mismo expediente.",
+   "on": "2026-12-30"
   }
  ]
 }
