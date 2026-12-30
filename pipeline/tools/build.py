@@ -907,6 +907,9 @@ def database(ROWS):
     db.commit(); assert cx.execute('PRAGMA integrity_check').fetchone()[0]=='ok'
     fk=cx.execute('PRAGMA foreign_key_check').fetchall()
     if fk: raise Stop(f'broken links: {collections.Counter((x[0],x[2]) for x in fk)} {fk[:5]}')
+    for t,f,k in D.OF_ONE_KIND:   # both kinds are in actors now: where only people may stand, or only collectives, the join alone no longer says so
+        x=cx.execute(f'SELECT x."{f}",COUNT(*) FROM {t} x JOIN actors a ON a.id=x."{f}" WHERE a.kind<>?',(k,)).fetchone()
+        if x[1]: raise Stop(f'{t}.{f} is only for a {k}, and {x[1]} rows point to the other kind: {x[0]}')
     db.close(); return tmp,OUT
 def graph(ROWS,folder):
     """Nodes and edges. PRIVATE: it carries names. An edge without its basis, status and speaker would pass a guess for a fact. Refuted ties and possibly_same do not go."""

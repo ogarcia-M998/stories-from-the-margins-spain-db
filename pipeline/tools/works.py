@@ -35,7 +35,10 @@ def rows(base,today):
                     if f in ONE: r[ONE[f][0]]=at(ONE[f][1],v)
                     elif f in MANY: r[MANY[f][0]]=[at(MANY[f][1],k) for k in v]
                     elif f=='order': r['story_order']=v
-                    elif f=='real_person': r['real_person_id']=real(v)
+                    elif f=='real_person': 
+                        if v[:2] not in('P-','C-'): E.append(f'{w}: real_person is a person or a collective, and {v} is neither')
+                        y=r['real_actor_id']=real(v)
+                        if y and y[:2]=='P-': r['real_person_id']=y
                     elif f=='place_id': r[f]=real(v)
                     elif f=='refers_to': r[f]=[dict(y,id=real(y['id'])) for y in v]
                     elif z=='characters' and f=='groups': r[f]=[dict({k:q for k,q in g.items() if k!='passage'},passage_id=at('passages',g['passage'])) for g in v]

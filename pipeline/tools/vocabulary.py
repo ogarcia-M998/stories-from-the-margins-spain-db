@@ -186,7 +186,7 @@ modern|moderna|A modern edition
 unknown|no se sabe|Not known"""),
 character_kind=_v("""fictional|inventado|Invented by the work
 real_person_in_fiction|persona real en una ficción|Somebody who existed, as the work imagines them
-presented_as_real|la obra dice que existe|The work tells of them as somebody who exists or existed. It is what the work claims, and nobody has checked it: a real person whom we have found goes in real_person_id
+presented_as_real|la obra dice que existe|The work tells of them as somebody who exists or existed. It is what the work claims, and nobody has checked it: a real person whom we have found goes in real_actor_id
 unclear|no está claro|The work does not let us know"""),
 character_sex=_v("""male|hombre|A man
 female|mujer|A woman

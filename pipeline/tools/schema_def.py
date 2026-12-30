@@ -908,7 +908,8 @@ summary_en T! | The same, in English
 pages T! | Where they appear
 turns_out_es T | What the work reveals at the end, in Spanish
 turns_out_en T | The same, in English
-real_person_id T >actors.id | The person of the database they are taken from. Only a pointer: what the work tells never enters that person's record
+real_actor_id T >actors.id | The person or the one particular collective of the database that they are taken from. Only a pointer: what the work tells never enters that record, and a pointer to a collective says nothing about any of its members. A whole people is not a collective: it goes in groups
+real_person_id T >actors.id | The same if it is a person; empty for a collective
 real_person_basis_es T | Who makes the identification, and how sure it is
 @episodes | What happens in a work, in order. Never events of the database. | pk id
 id T! | Identifier EP-…
@@ -1261,6 +1262,8 @@ ALSO='term_unconfirmed contrast tie_kind date_end date_said date_as_written cale
 def inside(small,large):
     "SQL: the place of one stop is written as lying in the place of the other: Ciutadella (Menorca) and Menorca. A town is no larger place: Panamá, the city, does not hold Bayano (Panamá)."
     return f"{large}.place_type IN('island','region','province','country','kingdom','district','county') AND instr({small}.place_text,' (')>0 AND instr(', '||replace(substr({small}.place_text,instr({small}.place_text,' (')+2),')','')||',',', '||substr({large}.place_text,1,instr({large}.place_text||' (',' (')-1)||',')>0"
+# fields that lead to actors and take one kind only: the program refuses the other
+OF_ONE_KIND=[(t,c['name'],'person' if c['name'].endswith('person_id') or c['name']=='linked_to' else 'collective') for t,d in TABLES.items() for c in d['columns'] if c['fk'] and c['fk'][0]=='actors' and c['name'] not in('actor_id','real_actor_id')]
 OLD_TABLES={   # what the table actors took in: whoever asks for the old tables gets the same rows and columns
 'persons':('The people of actors: one row per person. It was a table until people and collectives were put together, and keeps its columns.',"SELECT id,name,label,sex,level,study,birth_from,birth_to,birth_basis,death_from,death_to,death_basis,active_from,active_to,mentioned_until,groups,summary_es,summary_en,life_story_es,life_story_en,translation_status,story_to_check,not_to_confuse_with,verification,n_sources,disputed,note,life_id FROM actors WHERE kind='person'"),
 'collectives':('The collectives of actors: a confraternity, a gang, a tribunal, "the women of the town". It was a table until people and collectives were put together, and keeps its columns: description_es and description_en are label and label_en.',"SELECT id,label description_es,label_en description_en,type,type_disputed,sex,place,place_id,date_text,date_from,date_to,level,source_id,standing,note,batch FROM actors WHERE kind='collective'"),

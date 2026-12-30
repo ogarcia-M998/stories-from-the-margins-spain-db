@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 99 tables, 1298 fields and 313 joins. 88 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 99 tables, 1299 fields and 314 joins. 88 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -74,7 +74,7 @@ flowchart TB
   arguments -->|1| places
   works -->|3| groups
   works -->|3| sources
-  works -->|1| people
+  works -->|2| people
   works -->|1| places
   style sources fill:#2f6f8f,color:#fff,stroke:#2f6f8f
   style claims fill:#8a4b2a,color:#fff,stroke:#8a4b2a
@@ -1715,6 +1715,7 @@ erDiagram
   sources ||--o{ work_editions : "source_id"
   works ||--o{ characters : "work_id"
   groups |o..o{ characters : "groups"
+  actors |o--o{ characters : "real_actor_id"
   actors |o--o{ characters : "real_person_id"
   works ||--o{ episodes : "work_id"
   characters |o..o{ episodes : "by_ids"
@@ -1782,6 +1783,7 @@ erDiagram
     text pages "required"
     text turns_out_es
     text turns_out_en
+    text real_actor_id FK
     text real_person_id FK
     text real_person_basis_es
   }

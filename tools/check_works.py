@@ -87,7 +87,7 @@ def check(folder):
         for g in x.get('groups',[]):
             if not g.get('word') or g.get('passage') not in P: E.append(f'{w}: a group needs its "word" and the "passage" that says it'); continue
             if g['word'] not in P[g['passage']]['text']: E.append(f'{w}: the word "{g["word"]}" is not in {g["passage"]}')
-        if x.get('real_person') and x['real_person'] not in known['persons']: E.append(f'{w}: {x["real_person"]} is not in the database')
+        if x.get('real_person') and x['real_person'] not in known['persons']|known['collectives']: E.append(f'{w}: {x["real_person"]} is no person or collective of the database')
         if x.get('real_person') and not(x['kind'] in('real_person_in_fiction','presented_as_real') and x.get('real_person_basis_es')): E.append(f'{w}: "real_person" needs kind real_person_in_fiction or presented_as_real, and real_person_basis_es')
     orders=set()
     for k,x in I['episodes'].items():

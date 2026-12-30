@@ -226,6 +226,9 @@ def a_literary_work_is_nobody_real():
     put('data/works/novel.json',j); build(); Z=dump(); five={'works','work_editions','characters','episodes','portrayals'}; more={'sources','passages','passage_locations'}
     assert {t for t in A_ if A_[t]!=Z[t]}<=five|more|{'ledger','corrections'} and all(len(Z[t])==1 for t in five) and all(len(Z[t])==len(A_[t])+1 for t in more),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]; assert q('select about,before,after from corrections where batch="novel"')==[(q('select id from portrayals')[0][0],'denied','claimed')]; assert q('select level,denied from v_denials where level="literature" order by 2')==[('literature','ground'),('literature','trait')]
     assert q("select type,role,role_from,date from sources where url='https://a/b'")==[('tale','literature','rule','1613')] and q('select page,image,text from work_passages')==[('1',1,'Dijo que era gitana')]
+    batch('gang',sources=dict(s1=S('PRUEBA, Cofradía 9','case_file','1610')),collectives=dict(g=dict(description_es='Cuadrilla de la Prueba',type='gang',source='s1')),claims=[c('g','group','COM.GITANO',speaker='prosecutor',stance='affirms',modality='alleged')]); g=I('gang','g','C')
+    j['characters'][0]['real_person']=g; put('data/works/novel.json',j); build(); assert q('select real_actor_id,real_person_id from characters')==[(g,None)]   # a character that is a group may be a real collective
+    j['characters'][0]['real_person']=I('one','trial','E'); put('data/works/novel.json',j); assert build(ok=False).returncode
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def a_book_is_one_document_and_fiction_is_no_proof():

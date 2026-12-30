@@ -2,7 +2,7 @@
 
 *Lo escribe `tools/diagram.py` a partir de la definición de las tablas. No se edita a mano.* [In English](DIAGRAM.md).
 
-Tiene 99 tablas, 1298 campos y 313 uniones. De las tablas, 88 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
+Tiene 99 tablas, 1299 campos y 314 uniones. De las tablas, 88 están publicadas en [`data/`](../data/README.md). Las otras 11 son de los archivos de trabajo: se describen aquí para que cualquiera vea cómo se hace la base, pero sus filas no se publican.
 
 Qué significa cada campo está en el [diccionario de datos](data-dictionary.md), y por qué la base está hecha así, en [SCHEMA.md](SCHEMA.md) (los dos, en inglés). Si un campo se añadió después de la última versión, aquí ya sale dibujado y sus datos llegan con la siguiente.
 
@@ -74,7 +74,7 @@ flowchart TB
   arguments -->|1| places
   works -->|3| groups
   works -->|3| sources
-  works -->|1| people
+  works -->|2| people
   works -->|1| places
   style sources fill:#2f6f8f,color:#fff,stroke:#2f6f8f
   style claims fill:#8a4b2a,color:#fff,stroke:#8a4b2a
@@ -1715,6 +1715,7 @@ erDiagram
   sources ||--o{ work_editions : "source_id"
   works ||--o{ characters : "work_id"
   groups |o..o{ characters : "groups"
+  actors |o--o{ characters : "real_actor_id"
   actors |o--o{ characters : "real_person_id"
   works ||--o{ episodes : "work_id"
   characters |o..o{ episodes : "by_ids"
@@ -1782,6 +1783,7 @@ erDiagram
     text pages "required"
     text turns_out_es
     text turns_out_en
+    text real_actor_id FK
     text real_person_id FK
     text real_person_basis_es
   }

@@ -12,7 +12,7 @@ A novel, a play or a song can speak of gitanos, Jews or chuetas, invent some of 
 2. **A work is evidence of what was written, not of what happened.** A novel of 1613 shows what could be printed about gitanos in 1613. It does not show what gitanos did.
 3. **Exact words come first.** Every quotation stands letter by letter in a passage, and every passage in the report, with its page, its image and its edition.
 4. **Say who speaks.** The author, the narrator and a character are three voices. What a character says is not what the author thought.
-5. **A real person in a fiction stays apart.** Write `real_person` with the identifier, and say who makes the identification and how sure it is. What the work tells about them never goes into their record.
+5. **A real person in a fiction stays apart.** Write `real_person` with the identifier, `P-…` or, if the character is a group, `C-…` of one particular collective, only where the text makes it certain, and say who makes the identification and how sure it is. What the work tells about them never goes into their record, and a pointer to a collective says nothing about its members. A whole people is no collective: it goes in `groups`.
 6. **The number of quotations measures nothing.** These works were chosen because they speak of a group.
 7. **Rights.** A work in the public domain can be quoted at length. From a work still under copyright, take the reference, facts and short quotations with their page. Do not copy the notes of a modern edition.
 
@@ -111,7 +111,7 @@ Each entry has `basis` (a code of `grounds`), `words` (exact, inside `words` of 
 
 ## In the database
 
-Each file fills `works`, `work_editions`, `characters`, `episodes` and `portrayals`, and puts its books in `sources` and its words in `passages` and `passage_locations`. The fields have the names of this page, with these differences: a key becomes an identifier (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), a list of keys becomes a list of identifiers (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), and `order` is `story_order`. `leads` stays in the file. If a character has `real_person_id`, nothing changes in the record of that person.
+Each file fills `works`, `work_editions`, `characters`, `episodes` and `portrayals`, and puts its books in `sources` and its words in `passages` and `passage_locations`. The fields have the names of this page, with these differences: a key becomes an identifier (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_actor_id`, and `real_person_id` too if it is a person), a list of keys becomes a list of identifiers (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), and `order` is `story_order`. `leads` stays in the file. If a character has `real_person_id`, nothing changes in the record of that person.
 
 ## How to add a file
 
