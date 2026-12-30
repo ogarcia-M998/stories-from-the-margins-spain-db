@@ -2315,7 +2315,7 @@
   {
    "record": "PO-f04c0eb34b8e",
    "words": "humilde persona",
-   "idea": "despised"
+   "idea": "low_born"
   },
   {
    "record": "PO-a56d5e9f4ea0",
@@ -2681,6 +2681,19 @@
    "words": "sin mancilla",
    "group": "REL.JEW",
    "about": "person"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "trait",
+   "id": "PO-f04c0eb34b8e",
+   "words": "humilde persona",
+   "field": "idea",
+   "before": "despised",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

@@ -4302,7 +4302,7 @@
      "object": "of low ear, of less quality among the families of the Calle",
      "ideas": [
       {
-       "idea": "despised",
+       "idea": "low_born",
        "word": "oreja baja"
       }
      ]
@@ -4416,7 +4416,7 @@
      "object": "low sphere",
      "ideas": [
       {
-       "idea": "despised",
+       "idea": "low_born",
        "word": "baxa esffera"
       }
      ]
@@ -22935,6 +22935,30 @@
      "why_en": "He names a time, \"before the quarrel\", which both sides know"
     }
    ]
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "dichos-pleitos-01-009a",
+   "record": "dichos-pleitos-01-009a",
+   "field": "statements.s2.ideas",
+   "before": "despised:oreja baja",
+   "after": "low_born:oreja baja",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "text",
+   "text": "dichos-pleitos-01-009a",
+   "record": "dichos-pleitos-01-009a",
+   "field": "statements.s12.ideas",
+   "before": "despised:baxa esffera",
+   "after": "low_born:baxa esffera",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

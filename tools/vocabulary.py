@@ -1588,6 +1588,7 @@ wretched|desdichado|Unhappy, wretched, unlucky
 unprotected|desamparado|Without refuge or defence
 outcast|paria|Shut out, set apart
 noble|hidalgo|Of noble condition
+low_born|de baja condición|Of low or humble birth or condition, said as a reproach or as plain fact. Not a low deed, nor the stain of descent, nor being poor|of low birth
 clean_blood|limpio de sangre|Without the descent that the speaker counts as a stain
 unworthy|indigno|Does not deserve something
 despised|tenido en poco|Held in contempt by others
@@ -1638,7 +1639,7 @@ admired|admirado|Held up for admiration or envy"""),
 # the wider heading under which a list shows each code. FAMILY[<list>][<code>] is a code of the list <list>_family. A family tells what an idea is about, not whether it praises or blames
 FAMILY=dict(idea={i:f for f,t in dict(crime='thief criminal murderer bandit harmful suspect armed rebel innocent',
  character='honest liar good bad loyal trustworthy greedy generous brave drunk vengeful',
- honour='infamous despised noble clean_blood tainted unworthy beast_or_thing outcast equal rustic admired',
+ honour='infamous despised noble low_born clean_blood tainted unworthy beast_or_thing outcast equal rustic admired',
  goods='rich poor beggar worker idle useful',
  faith='christian impious godkiller cursed devilish sorcerer fanatic',
  freedom='enslaved property free fugitive vagrant apart outsider',

@@ -398,7 +398,7 @@
      "subject_group": "COM.BAD_BLOOD",
      "ideas": [
       {
-       "idea": "despised",
+       "idea": "low_born",
        "word": "mal nacido"
       }
      ]
@@ -13919,6 +13919,19 @@
    "words": "El pobre Moro que otro no fue siempre su desseo que acertar a seruir a su Rey",
    "group": "REL.MUSLIM",
    "about": "person"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "el-mal-nacido",
+   "record": "el-mal-nacido",
+   "field": "statements.s1.ideas",
+   "before": "despised:mal nacido",
+   "after": "low_born:mal nacido",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

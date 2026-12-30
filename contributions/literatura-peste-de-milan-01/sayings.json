@@ -9270,9 +9270,8 @@
      "object": "a villager",
      "ideas": [
       {
-       "idea": "rustic",
-       "word": "Villano naci",
-       "against": false
+       "idea": "low_born",
+       "word": "Villano naci"
       }
      ]
     },
@@ -9324,6 +9323,10 @@
        "idea": "loyal",
        "word": "agradecido",
        "against": false
+      },
+      {
+       "idea": "low_born",
+       "word": "Villano"
       }
      ]
     },
@@ -9342,6 +9345,10 @@
        "idea": "loyal",
        "word": "Solo pagan",
        "against": false
+      },
+      {
+       "idea": "low_born",
+       "word": "Villanos"
       }
      ]
     }
@@ -13805,6 +13812,19 @@
    "group": "HEA.DISABILITY",
    "stands": "other",
    "why_en": "He names a one-eyed woman and a hunchback in jokes"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "a-grateful-villager",
+   "record": "a-grateful-villager",
+   "field": "statements.s1.ideas",
+   "before": "rustic:Villano naci",
+   "after": "low_born:Villano naci",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }
