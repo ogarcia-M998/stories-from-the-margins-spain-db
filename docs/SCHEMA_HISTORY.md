@@ -111,6 +111,8 @@ So that nobody has to think them through again from the start. Any of them can b
 
 **Made on 30 December 2026: documents drawn by lot.** Two tables, `samples` and `sample_places`, the views `v_samples` and `v_sample_places`, and the codes `sample_how`. Until now `searches.chosen_by` could say that something was drawn at random, but not which documents, nor in what order. The first sample is that of the trials of the Inquisition of Toledo.
 
+**Made on 30 December 2026: "document" and not "paper".** Our own texts say document for any source, whatever it is made of. Paper stays where it is the material, or the word of a document. Codes and names of fields did not change, so `papers_made_sure` and `only_in_another_paper` are still called so. In the same change, a table of more than 50 MB is written in several files.
+
 ## How a change is made from now on
 
 1. Propose it in an issue or a pull request: the question that cannot be answered today, the field, and an example from a document.

@@ -87,10 +87,10 @@ period_as_reported|de la época, según otro|Somebody of the time says it, but w
 modern|moderna|A scholar or a cataloguer says it
 ours|nuestra|It is our own reading
 not_recorded|no consta|Nobody has noted who says it"""),
-named_by=_v("""period|de la época|Somebody of the time gives the name, in the papers of this event
+named_by=_v("""period|de la época|Somebody of the time gives the name, in the documents of this event
 period_as_reported|de la época, según otro|The same, but we have it through a catalogue, an index or a study
 in_the_passage|en el pasaje copiado|A passage copied from the document of this event has the word. Nobody has noted who says it, nor of whom: read the passage
-only_in_another_paper|solo en otro papel|Somebody of the time calls one of them so, but not in the papers of this event
+only_in_another_paper|solo en otro documento|Somebody of the time calls one of them so, but not in the documents of this event
 modern|moderna|A scholar or a cataloguer gives it
 not_recorded|no consta|Nobody has noted who gives it
 ours|nuestra|Nobody recorded in this event gives it, and no passage copied from its document has the word: it is where we file it"""),
@@ -127,14 +127,14 @@ not_stated|no consta|"""),
 reaches_us=_v("""copied|copiado|The text itself is there
 retold|contado por otro|Somebody else reports it: "he said that…"
 not_stated|no consta|"""),
-discourse=_v("""legal|legal|Courts, and the making of general rules: laws, petitions to the Cortes, ordinances. A paper copied into a lawsuit too
+discourse=_v("""legal|legal|Courts, and the making of general rules: laws, petitions to the Cortes, ordinances. A document copied into a lawsuit too
 administrative|administrativo|The crown and its officers dealing with one case
 religious|religioso|Sermons, catechisms, letters and writings of the Church
 scholarly|erudito|Studies and treatises
 press|prensa y debate público|Press and public debate, pamphlets too
 literary|literario|Novels, tales, plays, poems, sketches
 oral|oral|Songs, sayings and tales passed on by word of mouth
-private|privado|Letters and papers not meant for others"""),
+private|privado|Letters and documents not meant for others"""),
 argument_text_kind=_v("""petition|petición|
 claim|demanda|
 answer|contestación|
@@ -272,9 +272,9 @@ sketch|cuadro de costumbres|
 essay|ensayo|
 own_report|informe nuestro|A working report of this project. Not a source: the document behind it has not been identified
 other|otro|"""),
-source_role=_v("""of_the_time|papel de la época|Made when things happened, by those who took part or by those who told them then: courts, parishes, offices, letters, newspapers
+source_role=_v("""of_the_time|documento de la época|Made when things happened, by those who took part or by those who told them then: courts, parishes, offices, letters, newspapers
 literature|literatura|It carries a novel, a play, a song or the like. What it tells may be invented
-study|estudio moderno|Somebody later studies the past, or edits old papers
+study|estudio moderno|Somebody later studies the past, or edits old documents
 finding_aid|instrumento de búsqueda|A catalogue, an index or a database that leads to documents
 ours|nuestro|A working report of this project"""),
 level=_v("""main|principal|A main subject of the record: we follow this life or this event
@@ -348,7 +348,7 @@ complainant|denunciante|
 claimant|demandante|Sues or claims in a civil suit
 defendant|demandado|Is sued in a civil suit
 witness|testigo|
-summoned|citado|Called by a court or an authority, and the paper does not say in what capacity: «para la práctica de cierta diligencia». They may be a witness, a party, a relative or under suspicion, and nobody has said which
+summoned|citado|Called by a court or an authority, and the document does not say in what capacity: «para la práctica de cierta diligencia». They may be a witness, a party, a relative or under suspicion, and nobody has said which
 judge|juez|A person or an office
 enforcer|ejecutor|
 protector|protector|
@@ -399,7 +399,7 @@ date_kind=_v("""within|en algún momento entre|At some point between the two dat
 duration|de principio a fin|It lasted from the first to the last
 several_dates|varias fechas|It happened more than once in that time
 scope_only|solo el ámbito|The years a report covers. It dates nothing
-published|publicación|Date of the paper that gives the news, not of the fact
+published|publicación|Date of the document that gives the news, not of the fact
 unknown|sin saber|A range whose meaning nobody recorded"""),
 calendar=_v("""julian|juliano|Old calendar in a place or at a date where the new one was already used elsewhere
 year_from_christmas|año de la Natividad|The year begins on 25 December
@@ -722,7 +722,7 @@ status.declared_poor|declarado pobre|
 literacy.reads|lee|
 literacy.cannot_read|no sabe leer|
 literacy.writes|escribe|
-literacy.cannot_write|no sabe escribir|also when the paper says "no firma por no saber"
+literacy.cannot_write|no sabe escribir|also when the document says "no firma por no saber"
 literacy.signs|firma|
 literacy.does_not_sign|no firma|does not mean cannot write
 living.hunger|pasa hambre|said to go hungry
@@ -741,7 +741,7 @@ proof.physician|médico|
 proof.body|examen del cuerpo|
 proof.reputation|fama pública|
 proof.objects|objetos|
-proof.none|sin prueba|the paper says that none was brought
+proof.none|sin prueba|the document says that none was brought
 proof_result.accepted|prueba admitida|
 proof_result.rejected|prueba rechazada|
 proof_result.divided|prueba dividida|
@@ -789,7 +789,7 @@ propositions|proposiciones|
 blasphemy|blasfemia|
 heresy_other|otra herejía|
 other|otro|words required
-not_stated|no dicho|the paper gives none"""),
+not_stated|no dicho|the document gives none"""),
 degree=_v("""author|autor|
 accomplice|cómplice|
 harbourer|encubridor|
@@ -842,7 +842,7 @@ sale_as_slave|venta como esclavo|
 separation|separación de la pareja|
 reprimand|reprensión|
 other|otra|words required
-not_stated|no dicha|the paper mentions a punishment without saying which"""),
+not_stated|no dicha|the document mentions a punishment without saying which"""),
 penalty_unit=_v("""lash|azote|
 day|día|
 month|mes|
@@ -887,8 +887,8 @@ torture|tormento|by a court or by anyone, to make somebody speak
 poisoning|envenenamiento|
 failed_cure|mala cura|death or injury that a speaker blames on a cure
 calamity|calamidad|death or loss that nobody decided: plague, hunger, illness, flood, earthquake, shipwreck
-harm_not_stated|daño no dicho|the paper calls the person a victim without saying of what
-harm_not_coded|daño sin codificar|OUR gap: the paper says what the harm was, or may say it, and nobody has coded it yet"""),
+harm_not_stated|daño no dicho|the document calls the person a victim without saying of what
+harm_not_coded|daño sin codificar|OUR gap: the document says what the harm was, or may say it, and nobody has coded it yet"""),
 tie_kind=_v("""friendship|amistad|
 kin|parentesco|only between a person and a group of relatives who are not entered one by one: "their seven children"
 love|amor|affection or sex outside partner_of
@@ -918,7 +918,7 @@ lives_there|vive allí|"""),
 actor_kind=_v('''person|persona|One human being
 collective|colectivo|More than one, or a body: form says which'''),
 actor_form=_v('''person|persona|One human being
-people_together|personas nombradas juntas|People whom a paper names, counts or only mentions together, with their names or without them. No body, and no name of its own
+people_together|personas nombradas juntas|People whom a document names, counts or only mentions together, with their names or without them. No body, and no name of its own
 lasting_group|grupo que dura|People with something in common that lasts: a community, a family, a household with its servants, slaves and lodgers, a trade, a crew, a gang. It has nothing to do with the names in groups
 site|sitio con su gente|A place, with whoever was kept, lived or worked there: a galley, a brothel, an enclosure, a private house. Without officers of its own: with them it is an institution. When only the building is meant, it is a place and no collective
 institution|institución|A body with offices or rules that outlives its members: a court, a council, a convent, a hospital, a prison, a confraternity
@@ -946,7 +946,7 @@ gang|cuadrilla|only if the source says cuadrilla, gavilla or banda
 work_crew|cuadrilla de trabajo|
 household|casa|
 community|comunidad|people of one place or name, as the source groups them
-people_named_together|personas nombradas juntas|several people whom the paper counts but does not name
+people_named_together|personas nombradas juntas|several people whom the document counts but does not name
 other|otro|"""),
 evidence=_v("""transcribed|transcrito|Words of the document are in passages, and they say this
 described|descrito por otros|Rests on words of a cataloguer or scholar, not of the document itself
@@ -1029,7 +1029,7 @@ not_judged|sin comprobar|The words come from the same place in the document. Nob
 contradicts|contradice|"""),
 support_gap=_v("""own_deduction|deducción nuestra|No document says it. We deduce it: it is our reasoning
 no_copy|sin copia a mano|We have no link to a copy, or the site does not let our programs open it. Nobody could check it here
-words_fall_short|las palabras no bastan|We hold words of the source, and they do not say it, or not all of it. The rest of the paper may say it
+words_fall_short|las palabras no bastan|We hold words of the source, and they do not say it, or not all of it. The rest of the document may say it
 page_says_otherwise|la página dice otra cosa|The page says something else. The statement may be wrong
 not_checked|sin comprobar|A copy or some words can be reached, and nobody has compared the statement with them again. It is still to be checked: it is not a failed search"""),
 names_person=_v("""in_words|en las palabras|The quoted words name the person
@@ -1172,12 +1172,12 @@ unknown|sin orden|"""),
 name_basis=_v("""stated|lo dice la lectura|
 found_in_passage|la forma está en un texto copiado de ese documento|
 only_source|único documento de esa ficha|
-not_recorded|no consta|Nobody noted which paper writes it so"""),
+not_recorded|no consta|Nobody noted which document writes it so"""),
 concerns=_v("""marginalisation|marginación|A group name, a measure against a group, or a charge for what people believed, were or how they lived (17 codes) stands behind the event. Worked out by the program, never entered
 life|vida|None of those is recorded. There may be another charge, such as theft or killing"""),
 concerns_because=_v("""charge|un cargo|One of the 17 charges for what people believed, were or how they lived
 measure|una medida|An effect aimed at a group
-name_in_source|un nombre que da una fuente|A paper, a scholar or a catalogue gives a group name to somebody the event is about, or the words copied from its document have it
+name_in_source|un nombre que da una fuente|A document, a scholar or a catalogue gives a group name to somebody the event is about, or the words copied from its document have it
 name_our_reading|un nombre que ponemos nosotros|The group name is there only by our own reading"""),
 institution_kind=_v("""inquisition_council|Consejo de la Inquisición|The Suprema, above the tribunals
 inquisition_tribunal|tribunal de la Inquisición|One of its district courts
@@ -1210,12 +1210,12 @@ company|empresa|An employer, a mine, a theatre
 association|asociación|
 other|otra|"""),
 institution_unit=_v("""one_body|una sola|One body that can be pointed to: the tribunal of Toledo, the council of Rentería
-system|un conjunto|Several bodies that acted as one, when the paper does not say which: the Inquisition as a whole
+system|un conjunto|Several bodies that acted as one, when the document does not say which: the Inquisition as a whole
 unsure|sin saber|"""),
 institution_relation=_v("""answers_to|responde ante|The body above it, which could order it or ask it for accounts
 appeals_go_to|se apela ante|Whoever hears the appeals against it
 section_of|es parte de|A chamber, office or prison of a larger body
-seat_at|tiene su sede en|The town where it sat. A relation, because a court moves, and because its own papers often do not say where it sits
+seat_at|tiene su sede en|The town where it sat. A relation, because a court moves, and because its own documents often do not say where it sits
 jurisdiction_over|tiene jurisdicción sobre|The territory it could act in
 jurisdiction_in|entiende de|The matters or persons it could act on: matters of faith, thefts, the clergy
 continues|continúa a|The same office under another name or after a reform
@@ -1272,8 +1272,8 @@ other|otro|"""),
 act_basis=_v("""in_the_words|está en las palabras|The words of the source name the body or its officer
 from_the_case|por la causa|The source does not say it there: it is the body that was dealing with the case
 from_the_seat|por la sede|We know only the town where it was decided
-from_the_shelfmark|por la signatura|A guess from the series that keeps the paper, without the paper saying so"""),
-maker_role=_v("""made|hizo el papel|The body whose office wrote it
+from_the_shelfmark|por la signatura|A guess from the series that keeps the document, without the document saying so"""),
+maker_role=_v("""made|hizo el documento|The body whose office wrote it
 made_for|se hizo para|The body that asked for it or received it
 published|lo publicó|
 keeps|lo guarda|The archive that has it today"""),
@@ -1301,7 +1301,7 @@ gitanos_quincalleros|gitanos y quincalleros|
 quinquis|quinquis y mercheros|
 vaqueiros|vaqueiros de alzada|
 itinerants|oficios itinerantes|
-work_and_lawsuits|trabajo, conventos y pleitos|What was being read: papers of courts, convents and employers. It never says what a person was
+work_and_lawsuits|trabajo, conventos y pleitos|What was being read: documents of courts, convents and employers. It never says what a person was
 inquisition|Inquisición|
 medicine|medicina y hospitales|
 wars|guerras y bandolerismo|
@@ -1321,7 +1321,7 @@ false_name|nombre falso|
 married_name|nombre de casada|"""),
 life_clash=_v("""place|lugar|Two places on one day
 age|edad|Ages or dates of birth that cannot both hold
-sex|sexo|The papers class them differently
+sex|sexo|The documents class them differently
 date|fecha|One is dead or not yet born when the other acts
 other|otro|"""),
 hypothesis_side=_v("""for|a favor|
@@ -1572,10 +1572,10 @@ page|página|A page, and nobody said whether it is the printed number or the ord
 other|otra cosa|Something else: a number of a list, a chapter, words that are no number"""),
 page_how=_v("""words|lo dice la página|The page says so: "p. 12 del PDF", "img 3"
 file_name|por el nombre del archivo|The name of the file gives the printed pages that it holds, and the number fits only as one of the two. We did not open the file to see it"""),
-voice_stands=_v("""own|voz propia|One of those whom that paper or work sets apart speaks, or their husband, wife or child. It says who speaks and puts nobody in a group: whoever answers "we are no gitanos" is an own voice too
+voice_stands=_v("""own|voz propia|One of those whom that document or work sets apart speaks, or their husband, wife or child. It says who speaks and puts nobody in a group: whoever answers "we are no gitanos" is an own voice too
 for_them|en su favor|Somebody else speaks for them because it is their task: an attorney, a protector
 other|voz ajena|Somebody else speaks of them
-unclear|no está claro|The paper or the work does not say enough"""),
+unclear|no está claro|The document or the work does not say enough"""),
 met_told_by=_v("""text|el texto|The clerk, a witness, the judge or the person's own reported words say how it was met
 reader|quien lee|Only we see it, by setting the reply beside the question"""),
 idea_family=_v("""crime|Delito y peligro|What the idea is about: harm done or feared, and being cleared of it. Not whether it praises or blames|Crime and danger

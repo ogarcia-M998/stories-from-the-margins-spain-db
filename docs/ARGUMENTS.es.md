@@ -11,7 +11,7 @@ Un documento puede llamar a alguien gitano, esclava o vaquero. También puede da
 1. **Todo argumento es de alguien.** Nunca es un hecho sobre una persona o un grupo. ‹No tienen oficio› significa que lo dijo un fiscal.
 2. **Un argumento no pone etiquetas.** Nadie pasa a ser de un grupo porque alguien usara a su favor o en su contra un argumento sobre ese grupo.
 3. **Primero, las palabras exactas.** Cada argumento lleva palabras que están letra por letra en el documento. La paráfrasis solo ayuda a leerlas.
-4. **Un hueco se queda como hueco.** Si el papel no dice quién habló, por quién o por qué, el campo queda vacío o dice `not_stated`.
+4. **Un hueco se queda como hueco.** Si el documento no dice quién habló, por quién o por qué, el campo queda vacío o dice `not_stated`.
 5. **El número de argumentos no mide nada.** Un pleito largo tiene muchos y una carta breve tiene pocos. El recuento no dice si algo era fuerte, común o cierto.
 6. **Una lectura es una propuesta.** Lo que un argumento *hace* se guarda aparte de lo que *dice*, con el nombre de quien lo propone. Solo una persona puede aceptarla.
 
