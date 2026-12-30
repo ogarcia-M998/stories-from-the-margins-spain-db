@@ -950,9 +950,9 @@ Img 86.
 
 «diXo que El tiene dicho y Confesado La uerdad como pareçe Por sus confisiones. a que se rrefiere y niega Lo demas contenido En La dicha acusaçion y della pide ser absuelto y dado Por libre y por lo que tiene confesado ser piadosa mente Penitençiado y con esto dixo que siendole dada publicaçion de Testigos protesta alegar mas En forma / […] concluya»
 
-Margin: «[con](clusi)on del rreo»
+Margin: «[con]\(clusi)on del rreo»
 
-Margin: «[con](clusi)on del fiscal»
+Margin: «[con]\(clusi)on del fiscal»
 
 «salvo Jure ynpertinençio Et non admitendorum»
 
@@ -1070,7 +1070,7 @@ Img 96.
 
 «flaco de memoria no fueron de Una uez y arrepentido dellas. con mucho dolor y lagrimas a pedido penitençia y misericordia. pide y suplica a su s(eñori)a sean seruidos usar con el Con La benenidad y mansedunbre q(ue) se suelen auer / con los buenos confitentes E ansi concluye. En forma para difinitiua. En esta su causa»
 
-Margin: «[con](clusi)on difinit(iu)a»
+Margin: «[con]\(clusi)on difinit(iu)a»
 
 «El d(ic)ho s(eño)r Jnq(uisid)or dixo que se uera y prouehera Justi(ci)a y se notifique al fiscal d(e)ste s(an)to off(ici)o y Con tanto siendo amonestado El rreo diga uerdad y descargue su conçiençia fue m(anda)do boluer a su carçel y le lleuo El alcayde /»
 
