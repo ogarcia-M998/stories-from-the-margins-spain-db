@@ -1,0 +1,259 @@
+{
+ "schema": 1,
+ "batch": "toledo-francisco-gascon-daimiel-1530-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-francisco-gascon-daimiel-1530-01/report.md"
+ ],
+ "notes": "Whether a grandson of a condemned man may dress in silk and hold offices, and what a paper must have to free him. One reader.",
+ "texts": [
+  {
+   "key": "fg-t01",
+   "source": "F-c0f944f04faf",
+   "images": [
+    9,
+    10
+   ],
+   "speaker": "Sancho Vélez, inquisidor",
+   "speaker_persons": [
+    "P-bb13a4976ddf"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "not_stated",
+   "to_whom": "Fernán Gascón",
+   "kind": "ruling",
+   "date": "1515-03-09",
+   "place": "Daimiel",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition",
+   "asks_es": "Que Fernán quede libre y sus hijos sean hábiles",
+   "asks_en": "That Fernán be free and his children able"
+  },
+  {
+   "key": "fg-t02",
+   "source": "F-c0f944f04faf",
+   "images": [
+    9,
+    10
+   ],
+   "speaker": "Francisco Gascón",
+   "speaker_persons": [
+    "P-d1f0a50614ef"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el inquisidor Juan Yáñez",
+   "kind": "reply",
+   "date": "1530-11-15",
+   "place": "Daimiel",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition"
+  },
+  {
+   "key": "fg-t03",
+   "source": "F-c0f944f04faf",
+   "images": [
+    9,
+    10,
+    11
+   ],
+   "speaker": "Juan Yáñez, inquisidor",
+   "speaker_persons": [
+    "P-e864435ccef7"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "retold",
+   "to_whom": "Francisco Gascón",
+   "kind": "ruling",
+   "date": "1530-11-15",
+   "place": "Daimiel",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition",
+   "asks_es": "Que no use las cosas prohibidas hasta que traiga un documento válido",
+   "asks_en": "That he use none of the forbidden things until he brings a valid paper"
+  },
+  {
+   "key": "fg-t04",
+   "source": "F-c0f944f04faf",
+   "images": [
+    12,
+    13
+   ],
+   "speaker": "Quien escribe desde Daimiel",
+   "speaker_persons": [
+    "P-589bc4792edf"
+   ],
+   "composed_by": "party",
+   "reaches_us": "not_stated",
+   "to_whom": "Agustín Yllán, secretario de la Inquisición",
+   "kind": "letter",
+   "date": "1548-07-20",
+   "place": "Daimiel",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition"
+  }
+ ],
+ "arguments": [
+  {
+   "key": "fg-a01",
+   "text": "fg-t01",
+   "source": "F-c0f944f04faf",
+   "image": 10,
+   "words": "no aver vsado de cosa p(ro)hibida a los ynabiles despues de su reconçiliaçion",
+   "gist_es": "Fernán no usó nada prohibido después de reconciliarse.",
+   "gist_en": "Fernán used nothing forbidden after he was reconciled.",
+   "group_named": "ynabiles",
+   "kind": "offence",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a02",
+   "text": "fg-t01",
+   "source": "F-c0f944f04faf",
+   "image": 10,
+   "words": "por quanto fuero(n) naçidos siendo el d(ic)ho fernan gascon abilitado",
+   "gist_es": "Sus hijos nacieron cuando él ya estaba habilitado, así que son hábiles.",
+   "gist_en": "His children were born when he had already been made able, and so they are able.",
+   "group_named": "abiles",
+   "kind": "origin",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a03",
+   "text": "fg-t02",
+   "source": "F-c0f944f04faf",
+   "image": 9,
+   "words": "tiene vna sente(n)çia dada por el lic(encia)do veles ynq(ui)sidor de toledo",
+   "gist_es": "Tiene una sentencia de otro inquisidor.",
+   "gist_en": "He has a sentence of another inquisitor.",
+   "kind": "right",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a04",
+   "text": "fg-t03",
+   "source": "F-c0f944f04faf",
+   "image": 9,
+   "words": "las cosas q(ue) les fueron vedadas por la condena çion del d(ic)ho su aguelo",
+   "gist_es": "La condena del abuelo alcanza a sus nietos.",
+   "gist_en": "The condemnation of the grandfather falls on his grandchildren.",
+   "kind": "origin",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a05",
+   "text": "fg-t03",
+   "source": "F-c0f944f04faf",
+   "image": 11,
+   "words": "no estando firmado del d(ic)ho ynq(ui)sidor ni en forma de sentençia",
+   "gist_es": "El auto no está firmado ni tiene forma de sentencia.",
+   "gist_en": "The paper is not signed and has not the form of a sentence.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a06",
+   "text": "fg-t03",
+   "source": "F-c0f944f04faf",
+   "image": 11,
+   "words": "ni en presençia del fiscal contra q(ui)en se fizo",
+   "gist_es": "El fiscal no estaba cuando se hizo.",
+   "gist_en": "The prosecutor was not there when it was made.",
+   "kind": "right",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a07",
+   "text": "fg-t04",
+   "source": "F-c0f944f04faf",
+   "image": 12,
+   "words": "se a sydo veedor de conçeJo y Repartidor de alcavalas y eletor",
+   "gist_es": "Tiene oficios que no puede tener.",
+   "gist_en": "He holds offices that he may not hold.",
+   "kind": "offence",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a08",
+   "text": "fg-t04",
+   "source": "F-c0f944f04faf",
+   "image": 12,
+   "words": "es honbre Rico q(ue) le vienen munchas vezes buenos socorros de yndias",
+   "gist_es": "Es muy rico.",
+   "gist_en": "He is very rich.",
+   "group_named": "honbre Rico",
+   "kind": "worth",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "fg-a09",
+   "text": "fg-t04",
+   "source": "F-c0f944f04faf",
+   "image": 13,
+   "words": "esto digo por descargo de my conçiençia",
+   "gist_es": "Quien escribe lo cuenta por su conciencia.",
+   "gist_en": "The writer tells it for his conscience.",
+   "kind": "motive",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "fg-a05",
+   "to": "fg-a03",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}

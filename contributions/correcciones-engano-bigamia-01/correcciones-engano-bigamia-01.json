@@ -1,0 +1,237 @@
+{
+ "schema": 3,
+ "batch": "correcciones-engano-bigamia-01",
+ "study": "several",
+ "created_on": "2026-12-30",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-engano-bigamia-01/report.md"
+ ],
+ "sources": {
+  "chu": {
+   "id": "F-9a13175ce51e",
+   "shelfmark": "AHN, Inquisición, 3734, Exp.25",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3624222",
+   "type": "case_file",
+   "method": "image"
+  },
+  "sab": {
+   "id": "F-14a7c498630f",
+   "shelfmark": "AHN, Inquisición, 3735, Exp.374",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1682118",
+   "type": "case_file",
+   "method": "image"
+  },
+  "len": {
+   "id": "F-66985201aa24",
+   "shelfmark": "AHN, Inquisición, 3729, Exp.18",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3698542",
+   "type": "case_file",
+   "method": "image"
+  },
+  "die": {
+   "id": "F-78aa176ad4d1",
+   "shelfmark": "AHN, Inquisición, 3731, Exp.115",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3741517",
+   "type": "case_file",
+   "method": "image"
+  },
+  "fer": {
+   "id": "F-288329b08391",
+   "shelfmark": "AHN, Inquisición, 3721, Exp.56",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/3612708",
+   "type": "case_file",
+   "method": "image"
+  },
+  "ang": {
+   "id": "F-baf04509f413",
+   "shelfmark": "AHN, Inquisición, 23, Exp.5",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4320271",
+   "type": "case_file",
+   "method": "image",
+   "title": "Proceso de fe de Antonia de Ango"
+  },
+  "vag": {
+   "id": "F-1ee02a452e57",
+   "shelfmark": "AHN, Inquisición, 3732, Exp.385",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/1681940",
+   "type": "case_file",
+   "method": "image"
+  },
+  "ele": {
+   "id": "F-a4ac6ea7f7e2",
+   "shelfmark": "AHN, Inquisición, 234, Exp.24",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/4580314",
+   "type": "case_file",
+   "method": "image",
+   "title": "Proceso de fe de Elena de Céspedes"
+  }
+ },
+ "claims": [
+  {
+   "key": "k01",
+   "subject": "P-d48312f3ab91",
+   "predicate": "takes_part_in",
+   "source": "chu",
+   "page": "img 2",
+   "object": "E-f5a17d302bd8",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "sale para casarse con ella y le hace creer que es soltero, cuando su mujer vivía"
+    }
+   ],
+   "speaker": "family",
+   "speaker_id": "P-1d7a7904be76",
+   "modality": "alleged",
+   "quote": "su segunda muger, como sus padres creieron era soltero este reo",
+   "interpretation_confidence": 90,
+   "note": "Lo dice Esteban Chueca. Cuenta también que el padre de ella le preguntó si era soltero, y él «respondio q(ue) si» (img 2)."
+  },
+  {
+   "key": "k02",
+   "subject": "P-6d1beb54da7c",
+   "predicate": "takes_part_in",
+   "source": "sab",
+   "page": "img 7",
+   "object": "E-e61fbb2ae052",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "se casó con él creyéndolo soltero, cuando tenía mujer en Galicia"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "se caso con el reo en inteligencia de q(ue) era mozo, y s(iem)pre ha vivido en esta inteligencia",
+   "interpretation_confidence": 90,
+   "note": "Gabriel Sabugueiro dice que unas cartas le habían dado por muerta a su primera mujer. Bernardo del Corral, su cuñado, lo niega."
+  },
+  {
+   "key": "k03",
+   "subject": "P-469b55b70c0c",
+   "predicate": "takes_part_in",
+   "source": "len",
+   "page": "img 1",
+   "object": "E-f11a767e9b8b",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "él le dijo que era soltero para casarse con ella, y ya tenía mujer"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "la propuso si queria casarse con el, pues era soltero",
+   "interpretation_confidence": 95,
+   "note": "Cuando ella le dijo que lo tenían por casado, él contestó «calla q(ue) es mentira», y después «casado soi» (img 2)."
+  },
+  {
+   "key": "k04",
+   "subject": "P-8ca69620cb4d",
+   "predicate": "takes_part_in",
+   "source": "die",
+   "page": "img 1",
+   "object": "E-5a0a5e3c939c",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "se casó con ella diciéndose viudo, con una fe de muerte falsa"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "contraxo con el R(e)o, viudo q(ue) se decia",
+   "interpretation_confidence": 90,
+   "note": "Dice que se casaron la víspera de Todos los Santos de 1753 y que ella no tuvo «mala fe» (img 1). La fe de muerte era falsa: E-37b212336a3a."
+  },
+  {
+   "key": "k05",
+   "subject": "P-d3c7997a0f8e",
+   "predicate": "takes_part_in",
+   "source": "fer",
+   "page": "img 1",
+   "object": "E-b301402da912",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "supo por otros, después de cinco años en Lisboa, que su marido ya era casado"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "dio noticia à la declar(an)te de q(ue) su marido era casado en su tierra",
+   "interpretation_confidence": 75,
+   "note": "Es deducción nuestra que al casarse no lo sabía: se lo dijeron después. Su madre cuenta que él «al principio lo nego, lo confeso despues» (img 1). Francisco Fernández dice que le habían dado por muerta a su primera mujer."
+  },
+  {
+   "key": "k06",
+   "subject": "P-315000e2411f",
+   "predicate": "takes_part_in",
+   "source": "ang",
+   "page": "img 8",
+   "object": "E-8023e8a313b4",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "ella le calló que ya estaba desposada, para que no dejase de casarse"
+    }
+   ],
+   "speaker": "family",
+   "speaker_id": "P-bbe44bbd5c4b",
+   "modality": "alleged",
+   "quote": "no lo sabia ny esta declar(ante) se lo dixo porq(ue) no de xase de casarse con ella",
+   "interpretation_confidence": 90,
+   "note": "Lo dice Antona de Ango. Tampoco sabía si su primer marido vivía. De Alonso Doñoro no hay declaración."
+  },
+  {
+   "key": "k07",
+   "subject": "P-6605fc40f4a2",
+   "predicate": "takes_part_in",
+   "source": "vag",
+   "page": "img 2",
+   "object": "E-4d74f7dbed25",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "preguntó si era libre, le dijeron que sí, y se casó con ella"
+    }
+   ],
+   "speaker": "self",
+   "modality": "alleged",
+   "quote": "se avia casado con d(ic)ha Cathalina Vaguer en la buena fee de q(ue) era soltera",
+   "interpretation_confidence": 70,
+   "note": "Dudoso. Él no se llama engañado: al declarar todavía creía que era verdad. Catalina Vaguer sostiene que su primer matrimonio fue fingido. Si lo fue, no hubo engaño."
+  },
+  {
+   "key": "k08",
+   "subject": "P-245aa5f4c7b7",
+   "predicate": "takes_part_in",
+   "source": "ele",
+   "page": "img 358",
+   "object": "E-c2f59483fe8e",
+   "value": "victim",
+   "harms": [
+    {
+     "code": "sexual_deceit",
+     "our_words": "la Inquisición dice que Eleno, ya casado con un hombre, la engañó y se casó con ella"
+    }
+   ],
+   "speaker": "inquisition",
+   "speaker_id": "C-4aff01bc30ba",
+   "modality": "alleged",
+   "quote": "siendo casada Engaño a Otra muger y se caso con ella",
+   "interpretation_confidence": 80,
+   "note": "Son las palabras que manda pregonar el tribunal. María del Caño dice que, si Eleno no es hombre, «a estado engañada» (img 277): habla del sexo y no del primer matrimonio. Eleno de Céspedes dice que Cristóbal Lombardo había muerto."
+  }
+ ],
+ "corrections": []
+}
