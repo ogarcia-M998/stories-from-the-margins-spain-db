@@ -18,7 +18,7 @@ Un campo vacío solo dice una cosa: **nadie apuntó aquí la respuesta**. No dic
 | **8. No lo leímos** | Las imágenes 13 a 39 de un pleito | `readings.images_not_read` |
 | **9. No buscamos, o buscamos y no salió nada** | Buscar una palabra en un catálogo | `searches`, con sus límites, cómo se eligió lo que se miró (`chosen_by`) y cuántas unidades se leyeron de cuántas. Si no hay fila, nadie anotó una búsqueda |
 
-Solo las seis primeras tratan del papel. De la 7 a la 9 tratan de nosotros.
+Solo las seis primeras tratan del documento. De la 7 a la 9 tratan de nosotros.
 
 ## Antes de escribir «el documento no lo dice»
 

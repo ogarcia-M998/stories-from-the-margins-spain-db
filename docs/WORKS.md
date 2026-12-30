@@ -29,7 +29,7 @@ A novel, a play or a song can speak of gitanos, Jews or chuetas, invent some of 
 | `press` | Press and public debate, pamphlets too |
 | `literary` | Novels, tales, plays, poems, sketches |
 | `oral` | Songs, sayings and tales passed on by word of mouth |
-| `private` | Letters and papers not meant for others |
+| `private` | Letters and documents not meant for others |
 
 It is the setting of the words. It is not the trade of the speaker, nor the kind of book where we read them. A judge's notice in a newspaper is `legal`. If a text was really used in two settings, record two texts.
 

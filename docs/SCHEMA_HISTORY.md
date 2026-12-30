@@ -80,6 +80,7 @@ Made from the public files themselves: each release is compared with the one bef
 | 6.0.95 | 2026-12-30 | 91 | 1150 | Nothing |
 | 6.0.96 | 2026-12-30 | 91 | 1150 | new codes: `idea:low_born` |
 | 6.0.97 | 2026-12-30 | 88 | 1148 | new tables: `actors`; tables taken out: `collectives`, `institution_names`, `institutions`, `persons`; new views: `collectives`, `institution_names`, `institutions`, `persons`; new codes: `actor_form:institution`, `actor_form:lasting_group`, `actor_form:not_sorted`, `actor_form:people_together`, `actor_form:person`, `actor_form:site`, `actor_kind:collective`, `actor_kind:person`, `name_type:in_our_records`; new columns: `characters.real_actor_id`, `names.actor_id` |
+| 6.0.98 | 2026-12-30 | 90 | 1179 | new tables: `sample_places`, `samples`; new views: `v_sample_places`, `v_samples`; new codes: `sample_how:drawn`, `sample_how:empty`, `sample_how:stand_in`, `sample_how:stand_in_near` |
 <!-- end -->
 
 The file of release 6.0.6 says inside that it is 6.0.5. That was a mistake. Since then the export refuses to write when the two numbers differ.
@@ -110,6 +111,8 @@ So that nobody has to think them through again from the start. Any of them can b
 **Made on 30 December 2026, for the next release: people and collectives in one list.** Óscar García decided it: they are the same kind of entity with the same attributes, except that a collective has no family tree. The table `actors` takes the place of `persons`, `collectives`, `institutions` and `institution_names`, which stay as views with the same rows and columns. Collectives now get, by the same program as people, their names of groups, their dates, the number of their sources, a summary and a story if we write one. New codes: `actor_kind`, `actor_form` and the type of name `in_our_records`. No identifier changed and no claim was moved. The powers, relations and acts of institutions keep their own tables, because each has its own source and date.
 
 **Made on 30 December 2026: documents drawn by lot.** Two tables, `samples` and `sample_places`, the views `v_samples` and `v_sample_places`, and the codes `sample_how`. Until now `searches.chosen_by` could say that something was drawn at random, but not which documents, nor in what order. The first sample is that of the trials of the Inquisition of Toledo.
+
+**Made on 30 December 2026: "document" and not "paper".** Our own texts say document for any source, whatever it is made of. Paper stays where it is the material, or the word of a document. Codes and names of fields did not change, so `papers_made_sure` and `only_in_another_paper` are still called so. In the same change, a table of more than 50 MB is written in several files.
 
 ## How a change is made from now on
 

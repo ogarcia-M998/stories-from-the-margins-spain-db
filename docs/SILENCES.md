@@ -18,7 +18,7 @@ An empty field says one thing only: **nobody wrote the answer down here**. It do
 | **8. We did not read it** | Images 13 to 39 of a lawsuit | `readings.images_not_read` |
 | **9. We did not look, or we looked and found nothing** | A search for a word in a catalogue | `searches`, with its limits, how what was looked at was chosen (`chosen_by`), and how many units were read out of how many. If there is no row, nobody noted a search |
 
-Only 1 to 6 are about the paper. 7 to 9 are about us.
+Only 1 to 6 are about the document. 7 to 9 are about us.
 
 ## Before you write "the document does not say"
 

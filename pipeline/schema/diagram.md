@@ -348,6 +348,7 @@ erDiagram
   entities ||--o{ novelty : "about"
   batches ||--o{ novelty : "batch"
   batches ||--o{ discarded : "batch"
+  sources |o--o{ sample_places : "source_id"
   batches ||--o{ leads : "batch"
   sources ||--o{ argument_texts : "source_id"
   places |o--o{ argument_texts : "place_id"
@@ -397,7 +398,7 @@ erDiagram
   sources |o--o{ reading_pass : "source_id"
 ```
 
-No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `argument_readings`, `works`, `trait_ideas`, `profiles`, `judgements`, `passages_left_out`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
+No declared links: `withdrawn`, `translations`, `vocabulary`, `corrections`, `searches`, `samples`, `argument_readings`, `works`, `trait_ideas`, `profiles`, `judgements`, `passages_left_out`, `hypotheses`, `objections`, `decisions`, `meta`. `decisions` keeps identifiers inside its field `data`. `corrections.about`, `withdrawn.id` and `hypothesis_evidence.target_id` hold identifiers of several kinds, also of things that are no longer there.
 
 ## Reading a claim
 

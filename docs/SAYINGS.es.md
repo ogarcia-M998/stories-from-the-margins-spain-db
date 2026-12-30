@@ -4,7 +4,7 @@
 
 *Traducción del original inglés, `SAYINGS.md`, hecha por un sistema de IA y sin revisar por una persona. Si las dos versiones no coinciden, vale la inglesa.*
 
-Un papel puede decir «no era gitano». Alguien lo dice, a alguien, sobre alguien, y lo niega. Esta página explica cómo se descompone un texto para que esas cuatro cosas queden separadas.
+Un documento puede decir «no era gitano». Alguien lo dice, a alguien, sobre alguien, y lo niega. Esta página explica cómo se descompone un texto para que esas cuatro cosas queden separadas.
 
 *Óscar, dueño del proyecto, lo pidió y lo aprobó el 27 de diciembre de 2026, después de tres pruebas con 22 textos. El primer archivo es [dichos-y-declaraciones-01](../contributions/dichos-y-declaraciones-01/report.md).*
 
@@ -46,7 +46,7 @@ Va en la carpeta de la contribución, con su informe. Si un pasaje no está en l
 
 ### Dichos
 
-Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactamente uno no está dentro de ningún otro: la voz del papel o del narrador, también cuando solo la muestra el encabezamiento (entonces no lleva `words`). Un dicho necesita contenido. «Los amenazan», sin una palabra de la amenaza, es un hecho contado.
+Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactamente uno no está dentro de ningún otro: la voz del documento o del narrador, también cuando solo la muestra el encabezamiento (entonces no lleva `words`). Un dicho necesita contenido. «Los amenazan», sin una palabra de la amenaza, es un hecho contado.
 
 - `force`: `tells` (cuenta), `asks` (pregunta), `orders` (ordena), `requests` (pide), `promises` (promete), `threatens` (amenaza), `exclaims` (exclama). Una acusación o una respuesta es `tells`.
 - `roles`: `speaker` (habla), `composer` (compuso las palabras), `writer` (las escribió), `for_whom` (en nombre de quién), `addressee` (a quién). `id` lleva a una persona o a un personaje. Si no se nombra a nadie, se escribe "not named".
@@ -85,7 +85,7 @@ Empieza un dicho nuevo cuando cambia la voz, quien escucha o la fuerza. Exactame
 | `power` | vale en derecho si lo hace | no tiene efecto: «el clerigo no podia declinar» |
 | `can` | es capaz | no es capaz |
 
-«No permitido» y «prohibido» son dos cosas, porque los papeles las separan: los jueces buscaban oficios fuera de los que «les estaban permitidos» a los gitanos, y cosas que «les estaban vedadas». Lo prohibido no está permitido. Lo no permitido no siempre está prohibido.
+«No permitido» y «prohibido» son dos cosas, porque los documentos las separan: los jueces buscaban oficios fuera de los que «les estaban permitidos» a los gitanos, y cosas que «les estaban vedadas». Lo prohibido no está permitido. Lo no permitido no siempre está prohibido.
 - `amount`: `all`, `some`, `one`, `several` o un número, cuando las palabras cuentan el sujeto. «Muchas gentes» es `several`.
 - `pieces`: cuándo, dónde, cómo, con qué, para qué, excepto.
 - `subject_ids`, `subject_group` (y lo mismo para `object`): quiénes son en la base. El grupo es el que **nombran las palabras**. No mete a nadie en él.
@@ -163,7 +163,7 @@ Una fila por cada pregunta y cada respuesta a ella. **Un silencio tiene pregunta
 | `beside` | dicen algo, y lo que se preguntó sigue sin darse |
 | `answered` | se da lo que se preguntó, también si el juez no lo cree |
 
-- **Si el papel nunca escribe la pregunta** («no quiso decir su nombre»), no se hace un dicho con ella, porque esas palabras son del escribano y hablan de la respuesta. Se deja fuera `question` y se escribe `asked_en`, qué se preguntó hasta donde lo muestran las palabras («her name»), y `asked`, a quién, con `asked_id` si está en la base. `asker` es para quien preguntó, si el texto lo dice.
+- **Si el documento nunca escribe la pregunta** («no quiso decir su nombre»), no se hace un dicho con ella, porque esas palabras son del escribano y hablan de la respuesta. Se deja fuera `question` y se escribe `asked_en`, qué se preguntó hasta donde lo muestran las palabras («her name»), y `asked`, a quién, con `asked_id` si está en la base. `asker` es para quien preguntó, si el texto lo dice.
 - `told_by`: `text` si el escribano, un testigo, el juez o las propias palabras de la persona, contadas allí, dicen cómo se respondió («calló», «no quiso», «no sabe»). Entonces `words` lleva esas palabras. `reader` si solo lo ve quien lee, al poner la respuesta junto a la pregunta. Que el escribano diga que una respuesta no viene al caso, y que lo digamos nosotros, son dos cosas.
 - **Lo que el juez pensó de ello** va en la postura del juez, o en `note_en`, y nunca en `met`.
 - Una pregunta sin fila es una pregunta que nadie ha mirado. **Una respuesta que devuelve la pregunta** no tiene código propio. La primera se encontró el 29 de diciembre de 2026 en Cervantes, *El retablo de las maravillas*: «¿Véisle vos, Castrado?», «Pues ¿no le había de ver?». Sus palabras solo preguntan, así que su postura es `questions`. Lo que da a entender, aquí que sí lo ve, va en una interpretación con su seguridad. `met` se juzga por eso: aquí `answered`, o `beside` si lo deja abierto.
@@ -192,13 +192,13 @@ La vista `v_words_said` los pone al lado de las palabras de los textos descompue
 
 ### El nombre de cada voz
 
-Quien lee nombra a quien habla como el papel le deja («whoever petitions for the man who bought Catalina»), y otras tablas lo nombran en español. Para que una lista o una página lo pueda enseñar, un archivo puede llevar `voices`, junto a `texts` o sin él:
+Quien lee nombra a quien habla como el documento le deja («whoever petitions for the man who bought Catalina»), y otras tablas lo nombran en español. Para que una lista o una página lo pueda enseñar, un archivo puede llevar `voices`, junto a `texts` o sin él:
 
 `{"source": "F-…", "speaker": "Catalina", "name_es": "Catalina González", "name_en": "Catalina González", "stands": "own", "year": 1632, "through_es": "en el escrito de quien la compró", "through_en": "in the petition of the man who bought her"}`
 
-- `speaker` es el nombre tal como está en `v_words_said`, letra por letra, en un documento (`source`) o en una obra literaria (`work`). Se queda donde está. **Nunca se enseña un nombre más vago que el que da el papel.**
-- `stands`: `own` si habla una de las personas a las que el papel o la obra aparta, o su marido, su mujer o su hijo; `for_them` si alguien habla por ellas porque es su tarea, como un procurador; `other`; `unclear`. Dice quién habla, y no pone a nadie en un grupo: quien responde que no es gitano es también una voz propia.
-- **Una voz puede hablar de varios grupos y estar de un lado distinto en cada uno.** Los cautivos cristianos de un papel de 1530 hablan de los musulmanes: `own` para los cautivos, `other` para los musulmanes. `stands` es un solo valor para todo el papel, así que lo demás se dice en `sides`, una fila por grupo: `{"source": "F-…", "speaker": "…", "group": "REL.MUSLIM", "stands": "other", "why_en": "They are Christian captives, and speak of those who hold them"}`. La comprobación nombra cada voz de tus textos que habla de más de un grupo y no tiene sus lados. En la vista, `stands_here` es el lado para el grupo de esa frase, y `side_judged` dice si lo ha juzgado un lector o solo repite `stands`.
+- `speaker` es el nombre tal como está en `v_words_said`, letra por letra, en un documento (`source`) o en una obra literaria (`work`). Se queda donde está. **Nunca se enseña un nombre más vago que el que da el documento.**
+- `stands`: `own` si habla una de las personas a las que el documento o la obra aparta, o su marido, su mujer o su hijo; `for_them` si alguien habla por ellas porque es su tarea, como un procurador; `other`; `unclear`. Dice quién habla, y no pone a nadie en un grupo: quien responde que no es gitano es también una voz propia.
+- **Una voz puede hablar de varios grupos y estar de un lado distinto en cada uno.** Los cautivos cristianos de un documento de 1530 hablan de los musulmanes: `own` para los cautivos, `other` para los musulmanes. `stands` es un solo valor para todo el documento, así que lo demás se dice en `sides`, una fila por grupo: `{"source": "F-…", "speaker": "…", "group": "REL.MUSLIM", "stands": "other", "why_en": "They are Christian captives, and speak of those who hold them"}`. La comprobación nombra cada voz de tus textos que habla de más de un grupo y no tiene sus lados. En la vista, `stands_here` es el lado para el grupo de esa frase, y `side_judged` dice si lo ha juzgado un lector o solo repite `stands`.
 - `through`: de quién es el texto que nos trae las palabras, si no es suyo. En una obra literaria no se pone: la vista da el autor, porque toda voz de una novela es obra de quien la escribió.
 - `year` es el de las palabras. No se pone si el pasaje no lo da.
 
@@ -225,7 +225,7 @@ Un archivo puede llevar `profiles`: uno por cada personaje, o por cada voz que n
 - Se juzga solo por lo que el texto muestra. **Un apellido, una manera de hablar o el nombre de un grupo nunca dan una condición ni un modo de vida.** Tampoco un insulto: que a alguien lo llamen puta, ladrón o bruja no es vivir de ello. `not_stated` es una buena respuesta. `no_rank` y `no_living` son para quien no es una persona: una ciudad, un narrador, Dios.
 - `end` es solo para quien cambia en la historia o resulta ser otra persona. Los primeros códigos dicen entonces cómo aparece.
 - `words`: las palabras exactas que lo muestran. Sin ellas, el valor se apoya en nuestro resumen.
-- En un documento, esto es de la voz en ese documento y no de la persona: la misma persona puede estar en esclavitud en un papel y ser libre en otro.
+- En un documento, esto es de la voz en ese documento y no de la persona: la misma persona puede estar en esclavitud en un documento y ser libre en otro.
 
 ### Lo que juzga quien lee
 

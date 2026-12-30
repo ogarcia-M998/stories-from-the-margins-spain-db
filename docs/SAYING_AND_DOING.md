@@ -65,12 +65,12 @@ And what it does not show yet, outside those eight documents:
 
 The effect of a word still has no field there.
 
-**In release 6.0.92 (29 December 2026)** this is no longer a matter of a few texts: 7,333 texts are taken apart into 21,178 sayings, and 1,783 arguments are kept. The effect still has no field. A case where the paper itself tells it is that of [Isabel de la Peña](../contributions/toledo-isabel-de-la-pena-1644-01/report.md) (Toledo, 1644): a maid calls a child "sobrina de la que estubo presa en la ynquisicion" (niece of the woman who was held by the Inquisition), a slap follows, and then a new arrest.
+**In release 6.0.92 (29 December 2026)** this is no longer a matter of a few texts: 7,333 texts are taken apart into 21,178 sayings, and 1,783 arguments are kept. The effect still has no field. A case where the document itself tells it is that of [Isabel de la Peña](../contributions/toledo-isabel-de-la-pena-1644-01/report.md) (Toledo, 1644): a maid calls a child "sobrina de la que estubo presa en la ynquisicion" (niece of the woman who was held by the Inquisition), a slap follows, and then a new arrest.
 
 ## What we do not do
 
 - **We do not present an effect that we suppose as a fact.**
 - **We do not let an AI settle what a text means.** An AI can propose a reading. Ibáñez held that no procedure of the kind a computer uses can produce the unity of a discourse: a person has to intuit it, and then test it (1979, p. 320).
-- **We do not explain a silence by somebody's position alone.** If the paper does not say it, we write that it does not say it.
+- **We do not explain a silence by somebody's position alone.** If the document does not say it, we write that it does not say it.
 
 What else we take from Ibáñez, and what we leave, is in [Authors and terms](AUTHORS_AND_TERMS.md).

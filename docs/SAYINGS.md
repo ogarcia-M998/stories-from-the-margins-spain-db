@@ -2,7 +2,7 @@
 
 *[En español](SAYINGS.es.md)*
 
-A paper may say "he is no gitano". Somebody says it, to somebody, about somebody, and denies it. This page explains how a text is broken down so that those four things stay apart.
+A document may say "he is no gitano". Somebody says it, to somebody, about somebody, and denies it. This page explains how a text is broken down so that those four things stay apart.
 
 *Óscar, the owner of the project, asked for this and approved it on 27 December 2026, after three trials with 22 texts. The first file is [dichos-y-declaraciones-01](../contributions/dichos-y-declaraciones-01/report.md).*
 
@@ -44,7 +44,7 @@ It goes in the folder of the contribution, with its report. If a passage is not 
 
 ### Sayings
 
-A new saying begins when the voice, the listener or the force changes. Exactly one stands inside no other: the voice of the paper or of the narrator, also when only the heading shows it (then it has no `words`). A saying needs content. "They threaten them", with no word of the threat, is a deed told.
+A new saying begins when the voice, the listener or the force changes. Exactly one stands inside no other: the voice of the document or of the narrator, also when only the heading shows it (then it has no `words`). A saying needs content. "They threaten them", with no word of the threat, is a deed told.
 
 - `force`: `tells`, `asks`, `orders`, `requests`, `promises`, `threatens`, `exclaims`. An accusation or an answer is `tells`.
 - `roles`: `speaker`, `composer` (made the words), `writer` (wrote them down), `for_whom`, `addressee`. `id` leads to a person or a character. If nobody is named, write "not named".
@@ -83,7 +83,7 @@ A new saying begins when the voice, the listener or the force changes. Exactly o
 | `power` | it holds in law if they do it | it has no effect: "el clerigo no podia declinar" |
 | `can` | they are able to | unable |
 
-"Not allowed" and "banned" are two things, because the papers keep them apart: judges looked for trades outside those that "les estaban permitidos" to the gitanos, and for things that "les estaban vedadas". What is banned is not allowed. What is not allowed is not always banned.
+"Not allowed" and "banned" are two things, because the documents keep them apart: judges looked for trades outside those that "les estaban permitidos" to the gitanos, and for things that "les estaban vedadas". What is banned is not allowed. What is not allowed is not always banned.
 - `amount`: `all`, `some`, `one`, `several` or a number, when the words count the subject. "Many people" is `several`.
 - `pieces`: when, where, how, with what, for what, except.
 - `subject_ids`, `subject_group` (and the same for `object`): who they are in the database. The group is the one that **the words name**. It puts nobody in it.
@@ -161,7 +161,7 @@ One row for each question and each answer to it. **A silence has a question and 
 | `beside` | they say something, and what was asked is still not given |
 | `answered` | what was asked is given, also if the judge does not believe it |
 
-- **If the paper never writes the question** («no quiso decir su nombre»), do not make a saying of it, because those words are the clerk's about the reply. Leave `question` out and write `asked_en`, what was asked as far as the words show ("her name"), and `asked`, who was asked, with `asked_id` if they are in the database. `asker` is for who asked, if the text says so.
+- **If the document never writes the question** («no quiso decir su nombre»), do not make a saying of it, because those words are the clerk's about the reply. Leave `question` out and write `asked_en`, what was asked as far as the words show ("her name"), and `asked`, who was asked, with `asked_id` if they are in the database. `asker` is for who asked, if the text says so.
 - `told_by`: `text` if the clerk, a witness, the judge or the person's own reported words say how it was met («calló», «no quiso», «no sabe»). Then `words` has those words. `reader` if only you see it, by setting the reply beside the question. That the clerk calls a reply beside the point, and that we do, are two things.
 - **What the judge made of it** goes in the stance of the judge, or in `note_en`, and never in `met`.
 - A question without a row has not been looked at. **A reply that asks a question back** has no code of its own. The first was found on 29 December 2026 in Cervantes, *El retablo de las maravillas*: «¿Véisle vos, Castrado?», «Pues ¿no le había de ver?». Its words only ask, so its stance is `questions`. What it lets understand, here that he does see him, goes in an interpretation with its sureness. `met` is judged by that: `answered` here, or `beside` if it leaves the thing open.
@@ -190,13 +190,13 @@ The view `v_words_said` puts these beside the words of the texts broken down: wh
 
 ### The name of each voice
 
-A reader names a speaker as the paper lets them ("whoever petitions for the man who bought Catalina"), and other tables name them in Spanish. So that a list or a page can show them, a file may have `voices`, beside `texts` or without it:
+A reader names a speaker as the document lets them ("whoever petitions for the man who bought Catalina"), and other tables name them in Spanish. So that a list or a page can show them, a file may have `voices`, beside `texts` or without it:
 
 `{"source": "F-…", "speaker": "Catalina", "name_es": "Catalina González", "name_en": "Catalina González", "stands": "own", "year": 1632, "through_es": "en el escrito de quien la compró", "through_en": "in the petition of the man who bought her"}`
 
-- `speaker` is the name as `v_words_said` has it, letter by letter, in one document (`source`) or one literary work (`work`). It stays where it is. **Never show a vaguer name than the paper gives.**
-- `stands`: `own` if one of those whom the paper or the work sets apart speaks, or their husband, wife or child; `for_them` if somebody speaks for them because it is their task, such as an attorney; `other`; `unclear`. It says who speaks, and puts nobody in a group: whoever answers that they are no gitano is an own voice too.
-- **A voice may speak of several groups and stand on another side for each.** The Christian captives of a paper of 1530 speak of Muslims: `own` for the captives, `other` for the Muslims. `stands` is one value for the whole paper, so say the rest in `sides`, one row for each group: `{"source": "F-…", "speaker": "…", "group": "REL.MUSLIM", "stands": "other", "why_en": "They are Christian captives, and speak of those who hold them"}`. The check names each voice of your texts that speaks of more than one group and has no sides. In the view, `stands_here` is the side for the group of that phrase, and `side_judged` says whether a reader judged it or it only repeats `stands`.
+- `speaker` is the name as `v_words_said` has it, letter by letter, in one document (`source`) or one literary work (`work`). It stays where it is. **Never show a vaguer name than the document gives.**
+- `stands`: `own` if one of those whom the document or the work sets apart speaks, or their husband, wife or child; `for_them` if somebody speaks for them because it is their task, such as an attorney; `other`; `unclear`. It says who speaks, and puts nobody in a group: whoever answers that they are no gitano is an own voice too.
+- **A voice may speak of several groups and stand on another side for each.** The Christian captives of a document of 1530 speak of Muslims: `own` for the captives, `other` for the Muslims. `stands` is one value for the whole document, so say the rest in `sides`, one row for each group: `{"source": "F-…", "speaker": "…", "group": "REL.MUSLIM", "stands": "other", "why_en": "They are Christian captives, and speak of those who hold them"}`. The check names each voice of your texts that speaks of more than one group and has no sides. In the view, `stands_here` is the side for the group of that phrase, and `side_judged` says whether a reader judged it or it only repeats `stands`.
 - `through`: whose text carries the words to us, if it is not their own. For a literary work leave it out: the view gives the author, because every voice of a novel is the work of whoever wrote it.
 - `year` is that of the words. Leave it out if the passage does not give it. It is **not** the year of the modern edition that copies them (Michel, 1847, prints words of 1517), nor the year in which the volume or the file begins (a register of 1530 to 1536 holds a petition of 1533). For somebody who speaks in several dated passages, put the earliest. If the passages are centuries apart, leave it out.
 
@@ -223,7 +223,7 @@ A file may have `profiles`: one for each character, or for each voice that is no
 - Judge only from what the text shows. **A surname, a way of speaking or the name of a group never gives a rank or a living.** Neither does an insult: to be called whore, thief or witch is not to live from it. `not_stated` is a good answer. `no_rank` and `no_living` are for whoever is no person: a city, a narrator, God.
 - `end` is only for somebody who changes in the story, or who turns out to be somebody else. The first codes are then for how they first appear.
 - `words`: the exact words that show it. Without them, the value rests on our summary.
-- In a document this belongs to the voice in that document, and not to the person: the same person may be enslaved in one paper and free in another.
+- In a document this belongs to the voice in that document, and not to the person: the same person may be enslaved in one document and free in another.
 
 ### What a reader judges
 
