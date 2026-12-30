@@ -1496,3 +1496,5 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [toledo-gregoria-de-alfonso-pata-1779-01](toledo-gregoria-de-alfonso-pata-1779-01/report.md) | 6.0.95 | Gregoria de Alfonso Pata, accused by a healer of a bewitching, 1779 |
 | [toledo-maria-de-la-cruz-alcala-1631-01](toledo-maria-de-la-cruz-alcala-1631-01/report.md) | 6.0.95 | María de la Cruz, widow of Alcalá, accused of a bewitching, 1631 |
 | [toledo-isabel-martinez-hechicera-madrid-1598-01](toledo-isabel-martinez-hechicera-madrid-1598-01/report.md) | 6.0.95 | Isabel Martínez, widow and healer in Madrid, 1598-1599 |
+| [toledo-maria-sanchez-rosa-elena-de-tordesillas-1699-01](toledo-maria-sanchez-rosa-elena-de-tordesillas-1699-01/report.md) | 6.0.96 | María Sánchez de la Rosa and Elena de Tordesillas, mother and daughter accused of sorcery in Madrid, 1699-1701 |
+| [toledo-manuel-gil-mercader-portugues-madrid-1633-01](toledo-manuel-gil-mercader-portugues-madrid-1633-01/report.md) | 6.0.96 | Manuel Gil, Portuguese merchant and book-keeper in Madrid, reconciled as a Judaizer, 1633-1635 |

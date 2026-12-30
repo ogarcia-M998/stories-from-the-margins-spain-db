@@ -14,7 +14,7 @@ def put(p,x): os.makedirs(os.path.dirname(f'{B}/{p}'),exist_ok=True); json.dump(
 def build(*a,ok=True):
     if not a and os.path.isdir(B+'/incoming') and os.listdir(B+'/incoming'): a=('--incorporate',)
     r=subprocess.run([sys.executable,B+'/tools/build.py',*a],capture_output=True,text=True)
-    if ok and r.returncode: raise AssertionError("the build stopped: "+(r.stdout[:900]+r.stderr)[:900])
+    if ok and r.returncode: raise AssertionError("the build stopped: "+r.stdout[-250:]+r.stderr[-250:])
     return r
 def q(s,*a): c=sqlite3.connect(f'{B}/generated/marginalia.sqlite'); L=c.execute(s,a).fetchall(); c.close(); return L
 def dump(skip=('meta','decisions','sqlite_stat1')):
@@ -226,6 +226,10 @@ def a_literary_work_is_nobody_real():
     put('data/works/novel.json',j); build(); Z=dump(); five={'works','work_editions','characters','episodes','portrayals'}; more={'sources','passages','passage_locations'}
     assert {t for t in A_ if A_[t]!=Z[t]}<=five|more|{'ledger','corrections'} and all(len(Z[t])==1 for t in five) and all(len(Z[t])==len(A_[t])+1 for t in more),[t for t in A_ if A_[t]!=Z[t]]; assert q('select real_person_id from characters')==[(p,)]; assert q('select about,before,after from corrections where batch="novel"')==[(q('select id from portrayals')[0][0],'denied','claimed')]; assert q('select level,denied from v_denials where level="literature" order by 2')==[('literature','ground'),('literature','trait')]
     assert q("select type,role,role_from,date from sources where url='https://a/b'")==[('tale','literature','rule','1613')] and q('select page,image,text from work_passages')==[('1',1,'Dijo que era gitana')]
+    j['editions'][0]['role']='of_the_time'; put('data/works/novel.json',j); build(); assert q("select role,role_from from sources where url='https://a/b'")==[('of_the_time','reader')]; del j['editions'][0]['role']   # a reader can say what the book is to us
+    batch('gang',sources=dict(s1=S('PRUEBA, Cofradía 9','case_file','1610')),collectives=dict(g=dict(description_es='Cuadrilla de la Prueba',type='gang',source='s1')),claims=[c('g','group','COM.GITANO',speaker='prosecutor',stance='affirms',modality='alleged')]); g=I('gang','g','C')
+    j['characters'][0]['real_person']=g; put('data/works/novel.json',j); build(); assert q('select real_actor_id,real_person_id from characters')==[(g,None)]   # a character that is a group may be a real collective
+    j['characters'][0]['real_person']=I('one','trial','E'); put('data/works/novel.json',j); assert build(ok=False).returncode
     j['characters'][0]['real_person']='P-000000000000'; put('data/works/novel.json',j); assert build(ok=False).returncode
 @test
 def a_book_is_one_document_and_fiction_is_no_proof():
@@ -431,7 +435,7 @@ def the_public_copy_is_a_database_and_names_everybody():
     for x in('claims','events','stops','route_steps','names','cases'): assert d.execute(f'select count(*) from {x}').fetchone()==q(f'select count(*) from {x}')[0],x
     assert d.execute("select title_es,description_es from events where title_es like '%Lucía Escondida%'").fetchall(); assert os.path.getsize(o+'/DICTIONARY.md')>5000
     joins={(t,r[3],r[2]) for t, in d.execute("select name from sqlite_master where type='table'").fetchall() for r in d.execute(f'pragma foreign_key_list("{t}")')}   # whoever opens the file sees how the tables connect
-    assert {('claims','subject','entities'),('claims','source_id','sources'),('names','person_id','persons'),('stances','saying_id','sayings')}<=joins and not d.execute('pragma foreign_key_check').fetchall(),joins
+    assert {('claims','subject','entities'),('claims','source_id','sources'),('names','person_id','actors'),('actors','source_id','sources'),('stances','saying_id','sayings')}<=joins and not d.execute('pragma foreign_key_check').fetchall(),joins
     assert not [x for x in joins if x[2]=='records'],'a join to a table that is not published'
     r,a=export(); r,b=export(); assert a==b,'two copies of one database differ'
 @test
@@ -624,6 +628,37 @@ def a_question_and_its_answer_are_one_link_wherever_it_is_written():
 def what_was_read_and_not_found_is_published():
     reset(); build(); again(lambda d:d.update(readings=[dict(source='s1',images_read='1-3',images_not_read='4-9',not_found='not copied: the sentence',reader='ai_model',read_on='2026-12-26')],source_remarks=[dict(source='s1',kind='misdated',value='El catálogo da otro año',speaker='researcher')])); build()
     r=subprocess.run([sys.executable,'-c','import sys;sys.path.insert(0,sys.argv[1]);import export_public as X;F,n=X.make(sys.argv[2]);print(F["tables/readings.jsonl"]+F["tables/source_remarks.jsonl"])',B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert '4-9' in r.stdout and 'not copied' in r.stdout and 'misdated' in r.stdout and '"batch"' not in r.stdout,r.stdout+r.stderr[-300:]
+@test
+def a_sample_says_how_far_it_can_be_counted():
+    reset(); d=json.load(open(B+'/incoming/one.json')); d['sources']['s1']['pares_id']='11'; put('incoming/one.json',d); build(); s=q("select id from sources where pares_id='11'")[0][0]
+    pl=lambda n,how,a,r=None,**k:dict(dict(position=n,how=how,classes=dict(offence='x',period='1601-1650'),drawn_ref=a),**({'read_ref':r} if r else {}),**k)
+    x=dict(key='k',name_en='n',name_es='n',unit_en='a file',population=9,size=4,list_en='l',list_url='https://a/b',list_taken_on='2026-12-30',rule_en='r',rule_es='r',seed='s',drawn_on='2026-12-30',limits_en='l',limits_es='l',places=[pl(1,'stand_in','10','11'),pl(2,'empty','12',why_empty_en='no images'),pl(3,'drawn','13','13'),pl(4,'drawn','14','14')])
+    j=dict(schema=1,batch='lot',created_by='t',created_on='2026-12-30',samples=[x]); put('data/samples/lot.json',j); build()
+    assert q('select position,source_id from sample_places order by 1')==[(1,s),(2,None),(3,None),(4,None)]; assert q('select population,size,unbroken,drawn,stand_ins,empty,read_further_on from v_samples')==[(9,4,2,0,1,1,0)],q('select * from v_samples')   # the first part ends where nobody has read yet
+    for f in(lambda x:x['places'].pop(1),lambda x:x['places'][1].pop('why_empty_en'),lambda x:x['places'][0].update(how='drawn'),lambda x:x['places'][3].update(drawn_ref='13'),lambda x:x['places'][2].update(classes=dict(offence='x')),lambda x:x.pop('limits_en'),lambda x:x.update(population=3)):
+        y=copy.deepcopy(j); f(y['samples'][0]); put('data/samples/lot.json',y); assert build(ok=False).returncode,'accepted'
+@test
+def people_and_collectives_are_one_list():
+    reset(); batch('both',sources=dict(s1=S('PRUEBA, Cofradía 9','case_file','1610')),persons=dict(m=P('María la Prueba')),
+     collectives=dict(poor=dict(description_es='Pobres que comieron en la puerta',type='people_named_together',level='main',source='s1'),gang=dict(description_es='Cuadrilla de la Prueba',type='gang',source='s1'),galley=dict(description_es='Galera Prueba',type='galley',source='s1'),
+      court=dict(description_es='Audiencia de Prueba',source='s1'),odd=dict(description_es='Cosa',type='other',source='s1')),
+     claims=[c('gang','group','COM.GITANO',speaker='prosecutor',stance='affirms',modality='alleged',date='1610'),c('m','member_of',o='gang',date='1612')],
+     institutions=[dict(collective='court',kind='inquisition_tribunal',unit='one_body',names=['Real Audiencia de Prueba'])])
+    build(); n=lambda k:I('both',k,'P' if k=='m' else 'C')
+    assert dict(q("select id,form from actors where batch='both' or id=?",n('m')))=={n('m'):'person',n('poor'):'people_together',n('gang'):'lasting_group',n('galley'):'site',n('court'):'institution',n('odd'):'not_sorted'},q('select id,form from actors')
+    g=q('select groups,active_from,n_sources,birth_from,life_id,story_to_check from actors where id=?',n('gang'))[0]; assert 'COM.GITANO' in g[0] and g[1][:4]=='1610' and g[2]==1 and g[3:]==(None,None,None),g
+    assert q('select groups from actors where id=?',n('court'))==[('{}',)],q('select groups from actors where id=?',n('court'))
+    # the old tables are the same rows under their old names
+    assert q('select count(*) from persons')[0][0]+q('select count(*) from collectives')[0][0]==q('select count(*) from actors')[0][0]; assert q('select description_es,type from collectives where id=?',n('gang'))==[('Cuadrilla de la Prueba','gang')]
+    assert q('select collective_id,unit from institutions')==[(n('court'),'one_body')] and q('select collective_id,name from institution_names')==[(n('court'),'Real Audiencia de Prueba')]
+    assert q("select actor_id,person_id from names where wording='Real Audiencia de Prueba'")==[(n('court'),None)] and not q('select 1 from names where person_id is not null and person_id<>actor_id')
+    # a field that does not apply cannot be filled, and one that a kind must have cannot be left out
+    d=sqlite3.connect(B+'/generated/marginalia.sqlite')
+    for s,i in(("birth_from='1600'",n('gang')),("life_id='V-1'",n('gang')),("type='gang'",n('m')),("institution_unit='system'",n('gang')),("institution_unit=null",n('court')),("level=null",n('m')),("standing=null",n('gang'))):
+        try: d.execute(f'update actors set {s} where id=?',(i,))
+        except sqlite3.IntegrityError: continue
+        raise AssertionError('accepted: '+s)
+    d.close()
 @test
 def an_institution_is_its_collective_and_has_no_second_identity():
     open(M+'/t/in.md','w').write('# Report\n\nPRUEBA, Inquisición 7, f. 1: «gitana» «los inquisidores de Toledo mandamos prender a la dicha gitana María» «el Consejo mandó que se le diese tormento»\n')

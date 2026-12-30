@@ -80,7 +80,7 @@ This list is made from `pipeline/tools/reading_pass.py`, and is changed there.
 | `words` | What does the text say, word for word? What was read, and what was not? | `sources`, `readings`, `passages`, `passage_locations`, `passage_links` |
 | `paper` | Who wrote the paper, asked for it, published it or keeps it? | `source_makers` |
 | `about_paper` | Does anybody say that the paper is a copy, forged or misdated? Which documents does it cite or rest on? | `source_remarks`, `primary_sources` |
-| `people` | Who is named or described, also as witness, clerk, neighbour or child, and under which names? | `persons`, `names`, `records`, `entities`, `collectives` |
+| `people` | Who is named or described, also as witness, clerk, neighbour or child, and under which names? | `actors`, `names`, `records`, `entities` |
 | `life` | Birth, baptism, age, marriage, death; where they come from and where they are vecinos? | `claims` |
 | `journeys` | Where did they live, stay, go or pass, in which order, for how long and why? | `claims` |
 | `kin` | Who is whose father, mother, spouse, child, godparent or guardian? Who lives with whom? | `claims` |
@@ -98,7 +98,7 @@ This list is made from `pipeline/tools/reading_pass.py`, and is changed there.
 | `case` | Who began it and what was at stake? Charge, law applied, proof, threat, decision, ending, punishment, harm? | `claims`, `offences`, `outcomes`, `penalties`, `harms` |
 | `rules` | Which laws, privileges or customs does somebody lean on? | `rules_invoked` |
 | `sizes` | How many people, houses, places or days? | `measures`, `claims` |
-| `institutions` | Which court, council or parish did what, through which office? What could it do, and whom did it answer to? | `institutions`, `institution_names`, `institution_acts`, `institution_powers`, `institution_relations` |
+| `institutions` | Which court, council or parish did what, through which office? What could it do, and whom did it answer to? | `actors`, `names`, `institution_acts`, `institution_powers`, `institution_relations` |
 | `places` | What other name does a place have here, how is it written, and what was it part of or subject to? | `place_names`, `place_relations`, `claims` |
 | `time` | Does the document count days or years otherwise? Was it said long after the fact? | `claims` |
 | `links` | Which event or statement follows, answers, revokes, repeats or contradicts another? | `claims`, `claim_links` |

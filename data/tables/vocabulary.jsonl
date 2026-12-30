@@ -6,6 +6,14 @@
 {"vocabulary": "act_basis", "code": "from_the_seat", "label_en": "from the seat", "label_es": "por la sede", "definition_en": "We know only the town where it was decided"}
 {"vocabulary": "act_basis", "code": "from_the_shelfmark", "label_en": "from the shelfmark", "label_es": "por la signatura", "definition_en": "A guess from the series that keeps the paper, without the paper saying so"}
 {"vocabulary": "act_basis", "code": "in_the_words", "label_en": "in the words", "label_es": "está en las palabras", "definition_en": "The words of the source name the body or its officer"}
+{"vocabulary": "actor_form", "code": "institution", "label_en": "institution", "label_es": "institución", "definition_en": "A body with offices or rules that outlives its members: a court, a council, a convent, a hospital, a prison, a confraternity"}
+{"vocabulary": "actor_form", "code": "lasting_group", "label_en": "lasting group", "label_es": "grupo que dura", "definition_en": "People with something in common that lasts: a community, a family, a household with its servants, slaves and lodgers, a trade, a crew, a gang. It has nothing to do with the names in groups"}
+{"vocabulary": "actor_form", "code": "not_sorted", "label_en": "not sorted", "label_es": "sin clasificar", "definition_en": "A collective whose type is \"other\", or not said"}
+{"vocabulary": "actor_form", "code": "people_together", "label_en": "people together", "label_es": "personas nombradas juntas", "definition_en": "People whom a paper names, counts or only mentions together, with their names or without them. No body, and no name of its own"}
+{"vocabulary": "actor_form", "code": "person", "label_en": "person", "label_es": "persona", "definition_en": "One human being"}
+{"vocabulary": "actor_form", "code": "site", "label_en": "site", "label_es": "sitio con su gente", "definition_en": "A place, with whoever was kept, lived or worked there: a galley, a brothel, an enclosure, a private house. Without officers of its own: with them it is an institution. When only the building is meant, it is a place and no collective"}
+{"vocabulary": "actor_kind", "code": "collective", "label_en": "collective", "label_es": "colectivo", "definition_en": "More than one, or a body: form says which"}
+{"vocabulary": "actor_kind", "code": "person", "label_en": "person", "label_es": "persona", "definition_en": "One human being"}
 {"vocabulary": "agent_kind", "code": "army_or_police", "label_en": "army or police", "label_es": "ejército o policía"}
 {"vocabulary": "agent_kind", "code": "church", "label_en": "church", "label_es": "Iglesia"}
 {"vocabulary": "agent_kind", "code": "court", "label_en": "court", "label_es": "tribunal"}
@@ -141,7 +149,7 @@
 {"vocabulary": "case_measure", "code": "penalty", "label_en": "penalty", "label_es": "castigo", "definition_en": "A punishment asked for, ordered or carried out: read detail"}
 {"vocabulary": "case_measure", "code": "threatened_penalty", "label_en": "threatened penalty", "label_es": "castigo con que se amenaza", "definition_en": "What a law or an order threatens: it fell on nobody"}
 {"vocabulary": "character_kind", "code": "fictional", "label_en": "fictional", "label_es": "inventado", "definition_en": "Invented by the work"}
-{"vocabulary": "character_kind", "code": "presented_as_real", "label_en": "presented as real", "label_es": "la obra dice que existe", "definition_en": "The work tells of them as somebody who exists or existed. It is what the work claims, and nobody has checked it: a real person whom we have found goes in real_person_id"}
+{"vocabulary": "character_kind", "code": "presented_as_real", "label_en": "presented as real", "label_es": "la obra dice que existe", "definition_en": "The work tells of them as somebody who exists or existed. It is what the work claims, and nobody has checked it: a real person whom we have found goes in real_actor_id"}
 {"vocabulary": "character_kind", "code": "real_person_in_fiction", "label_en": "real person in fiction", "label_es": "persona real en una ficción", "definition_en": "Somebody who existed, as the work imagines them"}
 {"vocabulary": "character_kind", "code": "unclear", "label_en": "unclear", "label_es": "no está claro", "definition_en": "The work does not let us know"}
 {"vocabulary": "character_sex", "code": "female", "label_en": "female", "label_es": "mujer", "definition_en": "A woman"}
@@ -471,6 +479,7 @@
 {"vocabulary": "idea", "code": "infamous", "label_en": "infamous", "label_es": "infame", "definition_en": "Without honour", "family": "honour"}
 {"vocabulary": "idea", "code": "innocent", "label_en": "innocent", "label_es": "inocente", "definition_en": "Has done nothing to be punished for", "family": "crime"}
 {"vocabulary": "idea", "code": "liar", "label_en": "liar", "label_es": "embustero", "definition_en": "Deceives, pretends to be what they are not", "family": "character"}
+{"vocabulary": "idea", "code": "low_born", "label_en": "of low birth", "label_es": "de baja condición", "definition_en": "Of low or humble birth or condition, said as a reproach or as plain fact. Not a low deed, nor the stain of descent, nor being poor", "family": "honour"}
 {"vocabulary": "idea", "code": "loyal", "label_en": "loyal", "label_es": "leal", "definition_en": "Faithful, grateful or true to their own", "family": "character"}
 {"vocabulary": "idea", "code": "murderer", "label_en": "murderer", "label_es": "asesino", "definition_en": "Kills, or is said to", "family": "crime"}
 {"vocabulary": "idea", "code": "noble", "label_en": "noble", "label_es": "hidalgo", "definition_en": "Of noble condition", "family": "honour"}
@@ -725,6 +734,7 @@
 {"vocabulary": "name_type", "code": "alias", "label_en": "alias", "label_es": "alias"}
 {"vocabulary": "name_type", "code": "before_baptism", "label_en": "before baptism", "label_es": "antes del bautismo"}
 {"vocabulary": "name_type", "code": "false_name", "label_en": "false name", "label_es": "nombre falso"}
+{"vocabulary": "name_type", "code": "in_our_records", "label_en": "in our records", "label_es": "en nuestras fichas", "definition_en": "How our records write the name of an institution. Not the spelling of a document"}
 {"vocabulary": "name_type", "code": "main", "label_en": "main", "label_es": "principal"}
 {"vocabulary": "name_type", "code": "married_name", "label_en": "married name", "label_es": "nombre de casada"}
 {"vocabulary": "name_type", "code": "nickname", "label_en": "nickname", "label_es": "apodo"}

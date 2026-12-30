@@ -6,38 +6,57 @@ _T='''
 id T! | Identifier: P- person, E- event, C- collective. If two are joined, the one that was public first stays, and records or versions says where the other went
 kind T! | person, event or collective
 label T! | Name, title or description to show
-@persons | One row per person, after joining the records judged to be the same person. A summary worked out from the claims. | pk id
-id T! >entities.id | Identifier P-…
-name T | Name as best known; empty if the source gives none
-label T! | Name, or a description in square brackets for people without a name
-sex T #sex | Working index of sex, taken from how sources class the person. "disputed" when claims with predicate sex disagree or say that it changed. Empty = not recorded
-level T! #level | Why we follow this person: as a main subject, as somebody connected, or as background. It says nothing about being marginalised
-study J #study | Reading campaigns through which the person came in. It says what we were reading, never what the person was. Empty for background
-birth_from D | Earliest possible birth date
-birth_to D | Latest possible birth date
-birth_basis T | documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism
-death_from D | Earliest possible date of death
-death_to D | Latest possible date of death
-death_basis T #modality | Force of the claim that gives the death: recorded, alleged…
-active_from D | First date at which a source places the person in life
-active_to D | Last date at which a source places the person in life. Never after death_to
-mentioned_until D | Last date in any paper about the person, also after death
-groups J! | Names applied to the person and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it)
+@actors | Everybody and every body that a claim can speak of, in one list: people, and collectives of every kind, from the women of a street to a royal council. An actor is whoever can do something, suffer something, own something or be spoken of. The word is that of the study of networks, and not the trade of the stage. A summary worked out from the claims. kind and form say what each one is. Some fields are only for people, or only for collectives: there, empty means that it does not apply, and never that it is unknown. Never add the two kinds: a parish is not one more human being | pk id
+id T! >entities.id | Identifier: P-… for a person, C-… for a collective
+kind T! #actor_kind | person or collective
+form T! #actor_form | What sort of actor it is. A program works it out from kind, from type and from whether the body is described as an institution
+label T! | What to show. Of a person, the name, or a description in square brackets for people without a name. Of a collective, its description in Spanish, ours
+label_en T | The same in English, if it is not only a name. Empty = show label
+label_status T | How the English label was made: machine or reviewed. Empty = there is none, or we do not know who wrote it
+name T ?person | Name as best known; empty if the source gives none
+sex T #sex | Of a person, the working index of sex, taken from how sources class them; "disputed" when claims with predicate sex disagree or say that it changed. Of a collective, male, female or mixed. Empty = not recorded
+level T #level !person | Why we follow it: as a main subject, as somebody connected, or as background. It says nothing about being marginalised
+study J #study | Reading campaigns through which it came in. It says what we were reading, never what the person or the group was. Empty for background
+groups J! | Names of groups applied to it and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it)
+active_from D | First date at which a source places it in life, or shows the collective acting
+active_to D | Last date at which a source does so. Never after death_to
+mentioned_until D | Last date in any paper about it, also after a death
+verification T! | Best reading behind it: reread (a comparison is recorded), image, htr_ocr or indirect
+n_sources I! | Different sources behind the claims about it
+disputed B! | 1 if some claim about it is disputed
 summary_es T | Short summary in Spanish (the original). Written by us
 summary_en T | Its English translation
 life_story_es T | Life story in Spanish (the original). Written by us from the claims
 life_story_en T | Its English translation
-translation_status T | machine or reviewed; empty if there is no translation
-story_to_check B! | 1 if something said about the person was refuted, or lost its support, after the texts were written
-not_to_confuse_with T | Similar people who are someone else
-verification T! | Best reading behind the person: reread (a comparison is recorded), image, htr_ocr or indirect
-n_sources I! | Different sources behind the claims about the person
-disputed B! | 1 if some claim about the person is disputed
+translation_status T | Of the summary and the story: machine or reviewed; empty if there is no translation
+not_to_confuse_with T | Similar people or bodies that are another
 note T | Free note, ours
-life_id T >lives.id | The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id): the records of one life are then one
+birth_from D ?person | Earliest possible birth date
+birth_to D ?person | Latest possible birth date
+birth_basis T ?person | documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism
+death_from D ?person | Earliest possible date of death
+death_to D ?person | Latest possible date of death
+death_basis T #modality ?person | Force of the claim that gives the death: recorded, alleged…
+story_to_check B! ?person | 1 if something said about the person was refuted, or lost its support, after the texts were written
+life_id T >lives.id ?person | The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id) where kind is person: the records of one life are then one
+type T #collective_type ?collective | Kind of collective, as our records class it
+type_disputed B! ?collective | 1 if sources disagree about the kind
+place T ?collective | Where the collective is or was, by its name today. The places of a person are in stops
+place_id T >places.id ?collective | Place located
+date_text T ?collective | When the collective is described, as entered. When it is seen acting is in active_from and active_to
+date_from D ?collective | Earliest date of the description
+date_to D ?collective | Latest date of the description
+source_id T >sources.id ?collective | Source of the description
+standing B! ?collective | 1 if it can be counted
+batch T! >batches.batch ?collective | Batch of the description
+institution_kind T #institution_kind ?collective | What kind of institution. Empty = nobody has described it as one
+institution_unit T! #institution_unit ?institution | One body, or a whole that we cannot tell apart
+institution_note_es T ?institution | Note about the institution, in Spanish
+institution_note_en T ?institution | Its English translation
+institution_batch T! >batches.batch ?institution | Batch that describes it as an institution
 @lives | A joined life: two or more persons that are probably one human being, below the 95 that merges records. The persons stay apart, each with its identifier, sources and words, and undoing the life changes nothing else. | pk id
 id T! | Identifier V-…
-main_person_id T! >persons.id | The person whose name and summary stand for the life
+main_person_id T! >actors.id | The person whose name and summary stand for the life
 name T! | Name to show
 probability R! | From 80 to 100: the chance that ALL its persons are one, and not only each pair
 reason T! | Why, in Spanish. There is always something beyond the name and the title
@@ -46,25 +65,25 @@ decided_on T! | Date of the decision
 author T! | Who decided
 @life_persons | Which persons a joined life holds. | pk life_id,person_id
 life_id T! >lives.id | The life
-person_id T! >persons.id | The person. In one life at most
+person_id T! >actors.id | The person. In one life at most
 position I! | Order in time, by the first date of each
 is_main B! | 1 for the person whose name stands for the life
 probability R! | The chance that this person is the main person of the life. 100 for the main one
-linked_to T >persons.id | The person of the same life with whom the link is argued. Empty for the main one
+linked_to T >actors.id | The person of the same life with whom the link is argued. Empty for the main one
 link_probability R | The chance that these two alone are one person
 arguments J | For (+) and against (-), in Spanish
 @life_clashes | What does not fit between the persons of one joined life. Both statements stay in claims: neither is corrected. |
 life_id T! >lives.id | The life
 kind T! #life_clash | What clashes
-person_id T >persons.id | One of the persons
-other_person_id T >persons.id | The other
+person_id T >actors.id | One of the persons
+other_person_id T >actors.id | The other
 claim_id T >claims.id | One statement
 other_claim_id T >claims.id | The other
 note T | In words, in Spanish
 found_by T! | reader, or builder when the program found it by itself
 @records | One person as found in one batch of reading, before joining. Kept so that every join can be undone, and as the list that leads from any old identifier to today's person. | pk id
 id T! | Identifier P-… of the record. Never changes
-person_id T! >persons.id | Person it belongs to today
+person_id T! >actors.id | Person it belongs to today
 batch T! >batches.batch | Batch it came in
 local_key T! | Key inside the batch
 name T | Name in this record. A decision never writes over it
@@ -76,9 +95,10 @@ summary_es T | Summary in Spanish
 life_story_es T | Life story in Spanish
 not_to_confuse_with T | Similar people who are someone else
 note T | Free note
-@names | Every form of a name, for searching. |
-record_id T! >records.id | Record that gives this form
-person_id T! >persons.id | Person
+@names | Every form of a name, for searching: of people, and of the institutions that our records mention. |
+actor_id T! >actors.id | Whose name it is: a person or a collective
+person_id T >actors.id | The same if it is a person; empty for a collective
+record_id T >records.id | Record of a person that gives this form
 wording T! | A form of the name. As the document writes it only when source_basis is stated or found_in_passage
 type T! #name_type | What kind of name it is
 source_id T >sources.id | The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so
@@ -88,6 +108,7 @@ date_text T | When it was used, if the source says
 doubtful B! | 1 if the reading of the name is doubtful
 search_key T! | The same name without accents or capitals
 loose_key T! | A looser key that puts common old spellings together (Joseph and José, x and j, b and v). It finds; it does not prove
+batch T >batches.batch | Batch that gives the name of an institution
 @events | One event, after joining versions judged to be the same event. A SUMMARY: date, place, reality and size are claims, each with its source (occurred_on, occurred_at, reality_is, size). | pk id
 id T! >entities.id | Identifier E-…
 title_es T! | Title in Spanish. Ours
@@ -167,23 +188,6 @@ target T | Who or what was affected, in our words
 agent T | Who did it, in our words
 agent_kind T #agent_kind | What kind of body or person did it, as the reader found it. Empty = nobody has entered it; not_stated = the source does not say. Never guessed from the type of event. Since release 6.0.45, so older effects are empty
 note T | Free note
-@collectives | A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town". A SUMMARY: size, kind and make-up are claims (size, nature_is, sex). | pk id
-id T! >entities.id | Identifier C-…
-description_es T! | Description in Spanish. Ours
-description_en T | Description in English
-type T #collective_type | Kind of collective
-type_disputed B! | 1 if sources disagree about the kind
-sex T #sex | male, female or mixed; empty = not recorded
-place T | Place, by its name today
-place_id T >places.id | Place located
-date_text T | Date as entered
-date_from D | Earliest date
-date_to D | Latest date
-level T #level | Why we follow it
-source_id T >sources.id | Source
-standing B! | 1 if it can be counted
-note T | Free note, ours
-batch T! >batches.batch | Batch
 @claims | The centre of the database. One row = one source says one thing about a person, an event or a collective. Claims that turn out false stay, marked. | pk id
 id T! | Identifier H-…. Given once and never changed, even if the claim is corrected
 subject T! >entities.id | Who or what the claim is about
@@ -630,7 +634,7 @@ place_text T! | The place, as entered
 relation T! #place_relation | What it is to the other
 other_place_id T >places.id | The larger territory, the earlier site, the other place
 other_text T | The other place, as entered
-collective_id T >collectives.id | Or the court, lord, chapter or other body
+collective_id T >actors.id | Or the court, lord, chapter or other body
 date_text T | When it was so, as entered. 1659-11-07.. = from that day on; 1512 = it was so in 1512, and nothing more
 date_from D | Earliest date
 date_to D | Latest date. Empty with a date_from = nothing here says when it ended
@@ -645,22 +649,11 @@ our_words T | What the source says, in our words, if they cannot be copied
 sure I! | 3 the source says it outright, 2 it follows from what it says, 1 doubtful
 note T | Note
 batch T! >batches.batch | Batch
-@institutions | What a collective is as an institution: a court, a council, a tribunal, a parish. It adds to the row of collectives and has the same identifier, so a body never has two. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers, each with its source. | pk collective_id
-collective_id T! >collectives.id | The body, in collectives
-kind T! #institution_kind | What kind of institution
-unit T! #institution_unit | One body, or a whole that we cannot tell apart
-note T | Note
-batch T! >batches.batch | Batch
-@institution_names | The names under which our records mention an institution, so that the same body is found under all of them. | pk collective_id,name
-collective_id T! >institutions.collective_id | The institution
-name T! | The name, as written
-search_key T! | The name without accents or capitals
-batch T! >batches.batch | Batch
 @institution_relations | Whom an institution answered to, where its appeals went, what it was a section of, where it sat, over what territory and in what matters it could act. Each with its source and its dates. | pk id
 id T! | Identifier IR-…
-institution_id T! >institutions.collective_id | The institution
+institution_id T! >actors.id | The institution
 relation T! #institution_relation | What it is to the other
-other_id T >institutions.collective_id | The other institution
+other_id T >actors.id | The other institution
 place_id T >places.id | The town of its seat, or its territory
 place_text T | The place, as entered
 matter T | The matters or persons it could act on
@@ -680,7 +673,7 @@ note T | Note
 batch T! >batches.batch | Batch
 @institution_powers | What an institution could do to somebody, claimed that it could, or was told that it could not, each with its source. It is not a list of what it did: that is in v_institution_effects. | pk id
 id T! | Identifier IP-…
-institution_id T! >institutions.collective_id | The institution
+institution_id T! >actors.id | The institution
 power T! #power | What it could do
 stance T! #power_stance | Whether it has it, claims it or is denied it
 over_whom T | To whom
@@ -703,10 +696,10 @@ batch T! >batches.batch | Batch
 id T! | Identifier IA-…
 claim_id T >claims.id | The claim it is about
 event_id T >events.id | Or the event
-institution_id T >institutions.collective_id | The institution. Empty if only its officer is named
+institution_id T >actors.id | The institution. Empty if only its officer is named
 body_named T | The body, as the source writes it
 office T | The office of whoever acted, as written: juez de instrucción interino
-person_id T >persons.id | Whoever acted for it, if in persons
+person_id T >actors.id | Whoever acted for it, if in persons
 person_named T | Or the name, as written
 role T! #institution_role | What it did
 basis T! #act_basis | How we know that it was this body
@@ -718,7 +711,7 @@ sure I! | 3 the source says it outright, 2 it follows, 1 doubtful
 note T | Note
 batch T! >batches.batch | Batch
 @institution_mentions | Where our records already named an institution in words or by its identifier: the speaker of a claim, who decided, who caused an effect. The program writes it, by comparing those words with institution_names, letter by letter without accents. | pk field,record_id,institution_id
-institution_id T! >institutions.collective_id | The institution
+institution_id T! >actors.id | The institution
 field T! #mention_field | In which field
 record_id T! | The claim, or the effect (event_impacts)
 words T | The words that named it. Empty if it was the identifier
@@ -731,7 +724,7 @@ printed I | The number printed on the paper, if it is known. The first one if th
 in_file I | The order of that page inside the file, counting from 1, to open it there: the link of the document, and #page= with this number
 @source_makers | Which institution made a paper, asked for it, published it or keeps it. It is not who speaks in it: the writ of a court carries the words of both sides. | -
 source_id T! >sources.id | The paper
-institution_id T >institutions.collective_id | The institution
+institution_id T >actors.id | The institution
 kind T #institution_kind | Only its kind, if we do not know which one
 role T! #maker_role | What it had to do with the paper
 basis T! #act_basis | How we know
@@ -780,6 +773,41 @@ status T #search_status | How it ended
 limits T | Limits of the search
 groups J | Group codes
 report T | Report
+@samples | Lists of documents from which some were drawn by lot. Only what was drawn by lot, and read in the order of the draw, lets us say how common something was in the whole list. | pk id
+id T! | Identifier SA-…
+batch T! | File it came in
+name_en T! | Name, in English
+name_es T! | The same, in Spanish
+unit_en T! | What one unit is: a file of a trial, which may try several people, and not a person
+population I! | How many units the list had when the lots were drawn
+size I! | How many places were drawn
+list_en T! | Which list it is
+list_url T! | Link to it
+list_taken_on D! | When it was copied
+left_out_en T | What was taken out of the list before, and why
+rule_en T! | The rule, written before the draw
+rule_es T! | The same, in Spanish
+seed T! | What makes the draw repeatable
+drawn_on D! | When it was drawn
+limits_en T! | What the sample cannot show
+limits_es T! | The same, in Spanish
+@sample_places | Every place of a sample, in the order of the draw, with the document that fills it. A share is counted on the places, from the first one on and with no gap: v_samples says how far that goes. A stand-in keeps the classes in proportion and nothing else. | pk id
+id T! | Identifier SP-…
+batch T! | File it came in
+sample_id T! >samples.id | The sample
+position I! | Place in the order of the draw
+how T! #sample_how | Whether the file drawn is read, another stands in for it, or nothing does
+classes J! | What the file drawn is by the list, with the names that the sample uses: {"offence": "Bigamy", "period": "1551-1600"}. It is the sorting of the archive, and not ours
+drawn_ref T! | Number that the archive gives to the file drawn
+drawn_shelfmark T | Its shelfmark
+drawn_title T | Its title, as the archive writes it
+drawn_dates T | Its dates, as the archive writes them. Empty = none
+read_ref T | Number of the file to read. Empty if the place is empty
+read_shelfmark T | Its shelfmark
+read_title T | Its title
+read_dates T | Its dates
+why_empty_en T | Why nothing can be read for this place
+source_id T >sources.id | Our document, once it is here. The program finds it by read_ref. To be here is not to be read: v_sample_places says whether we hold words of it
 @leads | Seen only in a search engine's results or named without a source. Not data: something to open and check. | 
 what T! | What is said
 groups J | Group codes it may concern
@@ -915,7 +943,8 @@ summary_en T! | The same, in English
 pages T! | Where they appear
 turns_out_es T | What the work reveals at the end, in Spanish
 turns_out_en T | The same, in English
-real_person_id T >persons.id | The person of the database they are taken from. Only a pointer: what the work tells never enters that person's record
+real_actor_id T >actors.id | The person or the one particular collective of the database that they are taken from. Only a pointer: what the work tells never enters that record, and a pointer to a collective says nothing about any of its members. A whole people is not a collective: it goes in groups
+real_person_id T >actors.id | The same if it is a person; empty for a collective
 real_person_basis_es T | Who makes the identification, and how sure it is
 @episodes | What happens in a work, in order. Never events of the database. | pk id
 id T! | Identifier EP-…
@@ -1214,6 +1243,10 @@ in_force B! | 0: it was cancelled by another decision, which says why
 key T! | Key
 value T | Value
 '''
+ONLY=dict(person='Only for people: empty for a collective, because it does not apply',collective='Only for collectives: empty for a person, because it does not apply',institution='Only for institutions: empty for the rest, because it does not apply')
+IS=dict(person="kind='person'",collective="kind='collective'",institution='institution_kind IS NOT NULL')
+def applies(c,f):   # does this field apply to this row?
+    return not c['only'] or (bool(f.get('institution_kind')) if c['only']=='institution' else f.get('kind')==c['only'])
 TABLES={}
 for l in _T.strip().split('\n'):
     if l[0]=='@':
@@ -1221,18 +1254,22 @@ for l in _T.strip().split('\n'):
         TABLES[t]=dict(description=p[1],pk=pk,columns=[])
     else:
         a,d=l.split(' | ',1); w=a.split(); ty=w[1]
-        c=dict(name=w[0],type=ty[0],required=ty.endswith('!'),fk=None,vocab=None,description=d.strip())
+        c=dict(name=w[0],type=ty[0],required=ty.endswith('!'),fk=None,vocab=None,only=None,must=None,description=d.strip())
         for x in w[2:]:
             if x[0]=='>': c['fk']=x[1:].split('.')
             if x[0]=='#': c['vocab']=x[1:]
+            if x[0]=='?': c['only']=x[1:]; c['description']+='. '+ONLY[x[1:]]
+            if x[0]=='!': c['must']=x[1:]
         TABLES[t]['columns'].append(c)
 LAYERS={1:('Sources','The documents themselves.'),2:('Passages','Words copied from the documents, never altered.'),3:('Statements','What we say that the sources say, each one tied to its source.'),4:('Analysis','What we add: joining, summaries, links, judgements, hypotheses.'),0:('Book-keeping','Lists of codes, places and files.')}
-LAYER={**dict.fromkeys(['sources','readings'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','works','work_editions','characters','episodes','portrayals','rules_invoked','place_names','place_relations','institution_relations','institution_powers','institution_acts','source_makers','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups'],3),**dict.fromkeys(['reading_pass','passages_left_out','interpretations','unknowns','page_numbers','source_read_in','institutions','institution_names','institution_mentions','entities','persons','lives','life_persons','life_clashes','argument_readings','events','collectives','event_groups','passage_checks','passage_links','support_gaps','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
+LAYER={**dict.fromkeys(['sources','readings','samples','sample_places'],1),**dict.fromkeys(['passages','passage_locations'],2),**dict.fromkeys(['claims','claim_links','place_readings','records','names','versions','event_impacts','money','measures','claim_codes','offences','outcomes','penalties','harms','unverified_quotes','argument_texts','arguments','argument_links','works','work_editions','characters','episodes','portrayals','rules_invoked','place_names','place_relations','institution_relations','institution_powers','institution_acts','source_makers','group_bases','group_consequences','group_attributes','basis_readings','saying_texts','sayings','saying_roles','statements','stances','stance_records','stance_markers','idea_words','trait_ideas','question_replies','voices','voice_sides','voice_people','profiles','judgements','phrase_groups'],3),**dict.fromkeys(['reading_pass','passages_left_out','interpretations','unknowns','page_numbers','source_read_in','institution_mentions','entities','actors','lives','life_persons','life_clashes','argument_readings','events','event_groups','passage_checks','passage_links','support_gaps','source_remarks','primary_sources','withdrawn','claim_trades','corrections','novelty','discarded','searches','leads','hypotheses','hypothesis_evidence','objections','decisions'],4),**dict.fromkeys(['groups','vocabulary','places','place_wordings','batches','meta','translations'],0)}
 SQLTYPE=dict(T='TEXT',I='INTEGER',R='REAL',J='TEXT',B='INTEGER',D='TEXT')
 def create(t,vocab):
     d=TABLES[t]; L=[]
     for c in d['columns']:
-        s=f'"{c["name"]}" {SQLTYPE[c["type"]]}'+(' NOT NULL' if c['required'] else '')
+        s=f'"{c["name"]}" {SQLTYPE[c["type"]]}'+(' NOT NULL' if c['required'] and not c['only'] else '')
+        if c['only']: s+=f' CHECK({IS[c["only"]]} OR "{c["name"]}" IS NULL)'+(f' CHECK(NOT({IS[c["only"]]}) OR "{c["name"]}" IS NOT NULL)' if c['required'] else '')
+        if c['must']: s+=f' CHECK(NOT({IS[c["must"]]}) OR "{c["name"]}" IS NOT NULL)'
         if c['type']=='B': s+=f' CHECK("{c["name"]}" IN (0,1))'
         if c['vocab'] and c['type']!='J': s+=f' CHECK("{c["name"]}" IN ('+','.join("'"+x+"'" for x in vocab[c['vocab']])+'))'
         L.append(s)
@@ -1240,7 +1277,7 @@ def create(t,vocab):
     L+=[f'FOREIGN KEY ("{c["name"]}") REFERENCES "{c["fk"][0]}"("{c["fk"][1]}")' for c in d['columns'] if c['fk']]
     return f'CREATE TABLE "{t}" (\n  '+',\n  '.join(L)+'\n)'
 SAVED=dict(v_cases=('cases',('who_id','event_id','code','claim_id','measure,standing,code,sex,who_id')),v_event_size_range=('event_sizes',('event_id',)),v_by_sex_and_group=('by_sex_and_group',('group_code',)),v_group_counts=('group_counts',('group_code',)),v_stops=('stops',('who_id,position','place_id')),v_route_steps=('route_steps',('who_id','from_place_id','to_place_id')),v_life_stops=('life_stops',('who_id,position','person_id')),v_life_route_steps=('life_route_steps',('who_id',)))   # views that are also written as tables, because working them out for everybody is slow
-INDEXES=['reading_pass(source_id,section)','reading_pass(work_id,section)','claims(subject,predicate)','claims(predicate,value)','claims(object,predicate)','claims(batch)','passages(edition_id)','work_editions(source_id)','claims(date_from)','claims(source_id)','claims(speaker_id)','claims(said_in)','claim_links(claim_id)','claim_links(other_id)','names(search_key)','names(loose_key)','names(person_id)','records(person_id)','events(date_from)','event_groups(group_code)','event_impacts(event_id)','money(claim_id)','money(kind,system)','measures(claim_id)','measures(out_of_id)','claim_codes(claim_id)','claim_trades(code)','offences(claim_id)','offences(code)','outcomes(claim_id)','penalties(claim_id)','penalties(kind)','harms(claim_id)','harms(code)','passages(source_id)','passage_locations(passage_id)','passage_checks(passage_id)','passage_links(claim_id)','passage_links(event_id)','passage_links(passage_id)','place_readings(claim_id)','source_remarks(source_id)','argument_texts(source_id)','arguments(text_id)','arguments(source_id)','argument_links(from_id)','argument_links(to_id)','sayings(text_id)','stances(text_id)','stances(saying_id)','stances(statement_id)','stance_records(record_id)','stance_markers(stance_id)','trait_ideas(record_id)','trait_ideas(idea)','statements(subject_group)','interpretations(text_id)','unknowns(text_id)']
+INDEXES=['reading_pass(source_id,section)','sample_places(sample_id,position)','sample_places(source_id)','reading_pass(work_id,section)','claims(subject,predicate)','claims(predicate,value)','claims(object,predicate)','claims(batch)','passages(edition_id)','work_editions(source_id)','claims(date_from)','claims(source_id)','claims(speaker_id)','claims(said_in)','claim_links(claim_id)','claim_links(other_id)','actors(kind)','actors(institution_kind)','names(actor_id)','names(search_key)','names(loose_key)','names(person_id)','records(person_id)','events(date_from)','event_groups(group_code)','event_impacts(event_id)','money(claim_id)','money(kind,system)','measures(claim_id)','measures(out_of_id)','claim_codes(claim_id)','claim_trades(code)','offences(claim_id)','offences(code)','outcomes(claim_id)','penalties(claim_id)','penalties(kind)','harms(claim_id)','harms(code)','passages(source_id)','passage_locations(passage_id)','passage_checks(passage_id)','passage_links(claim_id)','passage_links(event_id)','passage_links(passage_id)','place_readings(claim_id)','source_remarks(source_id)','argument_texts(source_id)','arguments(text_id)','arguments(source_id)','argument_links(from_id)','argument_links(to_id)','sayings(text_id)','stances(text_id)','stances(saying_id)','stances(statement_id)','stance_records(record_id)','stance_markers(stance_id)','trait_ideas(record_id)','trait_ideas(idea)','statements(subject_group)','interpretations(text_id)','unknowns(text_id)']
 def voice(a):   # whose word it is, for any claim
     return f"CASE WHEN {a}.speaker='researcher' THEN 'ours' WHEN {a}.speaker IN('scholar','cataloguer') THEN 'modern' WHEN {a}.speaker IS NULL OR {a}.speaker='not_recorded' THEN 'not_recorded' WHEN {a}.method IN('catalogue','index','study','search') THEN 'period_as_reported' ELSE 'period' END"
 WORDS="(SELECT GROUP_CONCAT(k.words,' // ') FROM passage_links k WHERE k.claim_id={a}.id AND k.relation IN('supports','not_judged'))"
@@ -1260,7 +1297,14 @@ ALSO='term_unconfirmed contrast tie_kind date_end date_said date_as_written cale
 def inside(small,large):
     "SQL: the place of one stop is written as lying in the place of the other: Ciutadella (Menorca) and Menorca. A town is no larger place: Panamá, the city, does not hold Bayano (Panamá)."
     return f"{large}.place_type IN('island','region','province','country','kingdom','district','county') AND instr({small}.place_text,' (')>0 AND instr(', '||replace(substr({small}.place_text,instr({small}.place_text,' (')+2),')','')||',',', '||substr({large}.place_text,1,instr({large}.place_text||' (',' (')-1)||',')>0"
-VIEWS={
+# fields that lead to actors and take one kind only: the program refuses the other
+OF_ONE_KIND=[(t,c['name'],'person' if c['name'].endswith('person_id') or c['name']=='linked_to' else 'collective') for t,d in TABLES.items() for c in d['columns'] if c['fk'] and c['fk'][0]=='actors' and c['name'] not in('actor_id','real_actor_id')]
+OLD_TABLES={   # what the table actors took in: whoever asks for the old tables gets the same rows and columns
+'persons':('The people of actors: one row per person. It was a table until people and collectives were put together, and keeps its columns.',"SELECT id,name,label,sex,level,study,birth_from,birth_to,birth_basis,death_from,death_to,death_basis,active_from,active_to,mentioned_until,groups,summary_es,summary_en,life_story_es,life_story_en,translation_status,story_to_check,not_to_confuse_with,verification,n_sources,disputed,note,life_id FROM actors WHERE kind='person'"),
+'collectives':('The collectives of actors: a confraternity, a gang, a tribunal, "the women of the town". It was a table until people and collectives were put together, and keeps its columns: description_es and description_en are label and label_en.',"SELECT id,label description_es,label_en description_en,type,type_disputed,sex,place,place_id,date_text,date_from,date_to,level,source_id,standing,note,batch FROM actors WHERE kind='collective'"),
+'institutions':('The collectives of actors that are described as an institution: a court, a council, a tribunal, a parish. It was a table, and keeps its columns. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers.',"SELECT id collective_id,institution_kind kind,institution_unit unit,institution_note_es note,institution_batch batch FROM actors WHERE institution_kind IS NOT NULL"),
+'institution_names':('The names under which our records mention an institution: the rows of names that belong to a collective. It was a table, and keeps its columns.',"SELECT actor_id collective_id,wording name,search_key,batch FROM names WHERE person_id IS NULL")}
+VIEWS={**OLD_TABLES,
 'work_passages':('The words copied from literary works, with their page: the rows of passages that have an edition_id. It was a table until all documents were put together, and keeps its columns.',
  "SELECT pa.id,ed.batch,pa.file_order position,pa.edition_id,(SELECT lo.page FROM passage_locations lo WHERE lo.passage_id=pa.id LIMIT 1) page,COALESCE((SELECT lo.image_from FROM passage_locations lo WHERE lo.passage_id=pa.id LIMIT 1),0) image,pa.text,pa.read_from FROM passages pa JOIN work_editions ed ON ed.id=pa.edition_id"),
 'v_life':('One person, everything in order: what, when, where, who says it and from which source. ORDER BY position. Rows with standing = 0 are shown so that nobody is surprised; leave them out to count. (denied) before what means that the speaker says it is NOT so. A place where nobody says they were is named for what it was: barred_from, sent_to, bound_for, sought_in or not_there, never was_in; was_there says it for every place, as in v_stops.',
@@ -1416,6 +1460,10 @@ import reading_pass as RP_
 _ask="(SELECT 'document' of_kind,NULL section WHERE 0"+''.join(f" UNION ALL SELECT '{o}','{x['code']}'" for x in RP_.SECTIONS for o in('document','work') if x['of'] in(o,'both'))+')'
 VIEWS['v_reading_pass']=('For each document and each literary work whose words we hold, every question of the one pass and its answer: filled, nothing, not_done, or not_asked if nobody has answered. not_asked does not say that the table is empty for that text: it may have been filled before the question was put in the list. If two readings answer, the one that found something comes first.',
  "SELECT h.source_id,h.work_id,q.section,COALESCE((SELECT r.answer FROM reading_pass r WHERE r.section=q.section AND r.id IN(SELECT id FROM reading_pass WHERE source_id=h.source_id UNION ALL SELECT id FROM reading_pass WHERE work_id=h.work_id) ORDER BY CASE r.answer WHEN 'filled' THEN 0 WHEN 'nothing' THEN 1 ELSE 2 END LIMIT 1),'not_asked') answer FROM (SELECT DISTINCT source_id,NULL work_id,'document' of_kind FROM passages WHERE edition_id IS NULL UNION ALL SELECT NULL,id,'work' FROM works) h JOIN "+_ask+" q ON q.of_kind=h.of_kind")
+VIEWS['v_sample_places']=('Each place of each sample, with our document and how far it was read: passages = how many passages of it we hold, questions_answered = 1 if a reader answered every question of the one pass. ready = 1 if the place counts as done: we hold words of its document, or it is empty and will stay so. A document may have been read before the draw: that changes nothing, because only the lot put it here.',
+ "SELECT p.sample_id,p.position,p.how,p.classes,p.drawn_ref,p.read_ref,p.source_id,COALESCE(n.n,0) passages,CASE WHEN p.source_id IN(SELECT source_id FROM reading_pass WHERE source_id IS NOT NULL) THEN 1 ELSE 0 END questions_answered,CASE WHEN p.how='empty' OR n.n>0 THEN 1 ELSE 0 END ready FROM sample_places p LEFT JOIN (SELECT source_id,COUNT(*) n FROM passages GROUP BY source_id) n ON n.source_id=p.source_id")
+VIEWS['v_samples']=('How far each sample has been read. unbroken = the last place up to which every place is done, from the first one on. ONLY THE PLACES FROM 1 TO unbroken GIVE SHARES OF THE WHOLE, and the ones read further on must be left out until the gap is closed. drawn, stand_ins and empty say what those places are: give them with every share, because a stand-in keeps the classes in proportion and nothing else, and an empty place is an unknown and not a no.',
+ "WITH u AS (SELECT s.id,COALESCE((SELECT MIN(position) FROM v_sample_places v WHERE v.sample_id=s.id AND ready=0)-1,s.size) unbroken FROM samples s) SELECT s.id sample_id,s.name_en,s.name_es,s.population,s.size,u.unbroken,SUM(v.position<=u.unbroken AND v.how='drawn') drawn,SUM(v.position<=u.unbroken AND v.how IN('stand_in','stand_in_near')) stand_ins,SUM(v.position<=u.unbroken AND v.how='empty') empty,SUM(v.position<=u.unbroken AND v.questions_answered) questions_answered,SUM(v.position>u.unbroken AND v.ready AND v.how<>'empty') read_further_on FROM samples s JOIN u ON u.id=s.id JOIN v_sample_places v ON v.sample_id=s.id GROUP BY s.id")
 VIEWS['v_passages_apart']=('How much of each document and each literary work has been taken apart into who says what: passages with words of the text, those taken apart, those left out with a reason, and those still to do. It says what is left of our work, and nothing about the past. The words of an archivist or a scholar are not counted.',
  "WITH p AS (SELECT id,source_id,NULL work_id FROM passages WHERE edition_id IS NULL AND words_by NOT IN('archive_staff','scholar') UNION ALL SELECT w.id,NULL,e.work_id FROM passages w JOIN work_editions e ON e.id=w.edition_id),a AS (SELECT DISTINCT j.value id FROM saying_texts t,json_each(COALESCE(t.passage_ids,t.work_passage_ids)) j) SELECT p.source_id,p.work_id,COUNT(*) passages,COUNT(a.id) taken_apart,SUM(a.id IS NULL AND l.passage_id IS NOT NULL) left_out,SUM(a.id IS NULL AND l.passage_id IS NULL) still_to_do FROM p LEFT JOIN a ON a.id=p.id LEFT JOIN passages_left_out l ON l.passage_id=p.id GROUP BY p.source_id,p.work_id")
 VIEWS['v_words_said']=('THE NETWORK OF WORDS: who says what of whom, in the words of the paper, under one plain idea. One row for each idea in each quotation. made_from = text (broken down into who says what) or trait (kept in group_attributes or in a portrayal). level tells documents from literature: never add them. stance: affirms, denies, and also mocked, reported, calls_for, forbids and others. The stance is towards the idea: if against is 1, the words say the contrary of the idea, and affirms and denies, or calls_for and forbids, have already been turned round. The other stances have not, so read them together with against. group_code is the group that the words name; if it is empty, they speak of the persons in subject_ids. told_by: inside whose saying the voice stands. voice_es and voice_en are the name to show, year when it spoke, and carried_by whose text brings the words to us: for a work of literature, its author. stands: own if one of those whom the paper sets apart speaks, for_them if somebody speaks on their behalf, other, or unclear. An own voice in a novel is still the work of its author. If voice_en is empty, nobody has looked at that voice yet. who_id is the person, body or character that the voice is (voice_people, how = is). It is empty if several speak, or if nobody has joined it. stands_here: the side of the voice for the group in shown_under. side_judged is 1 if a reader judged that group apart (voice_sides), and 0 if stands_here only repeats stands, the side in the whole paper, which may be another for this group. shown_under is the group to show it under: group_code, or if the words name none, the group where a reader put it (phrase_groups). It is empty if nobody has. about: whether the phrase speaks of the group, of these people or of one person, as a reader judged it. It is empty if nobody has, also when the words name the group: «Juan Perez su esclavo» names one and speaks of one person. What is said of one person is not said of the group. A phrase put under two groups has two rows. power: what the speaker is to those spoken of. favour: whether these words favour them, as two readers judged it (judgements). Both are empty if nobody has judged the phrase. The ideas are ours, the texts are chosen, and this is no count of anything.',
@@ -1424,7 +1472,8 @@ VIEWS['v_voices']=('Each voice of the network of words, with what is known of wh
  "SELECT k.voice_id,k.level,k.source_id,k.work_id,k.name_es,k.name_en,k.who_id,k.stands,k.year,COALESCE(NULLIF((SELECT f.value FROM profiles f WHERE f.about_id=k.held AND f.aspect='sex' AND f.phase<>'at_end'),'not_stated'),(SELECT c.sex FROM characters c WHERE c.id=k.who_id),(SELECT p.sex FROM persons p WHERE p.id=k.who_id),(SELECT f.value FROM profiles f WHERE f.about_id=k.held AND f.aspect='sex')) sex,(SELECT f.value FROM profiles f WHERE f.about_id=k.held AND f.aspect='rank' AND f.phase<>'at_end') rank,(SELECT f.value FROM profiles f WHERE f.about_id=k.held AND f.aspect='rank' AND f.phase='at_end') rank_at_end,(SELECT f.words FROM profiles f WHERE f.about_id=k.held AND f.aspect='rank' AND f.phase<>'at_end') rank_words,(SELECT f.value FROM profiles f WHERE f.about_id=k.held AND f.aspect='living' AND f.phase<>'at_end') living,(SELECT f.value FROM profiles f WHERE f.about_id=k.held AND f.aspect='living' AND f.phase='at_end') living_at_end,(SELECT f.words FROM profiles f WHERE f.about_id=k.held AND f.aspect='living' AND f.phase<>'at_end') living_words,(SELECT j.value FROM judgements j WHERE j.record_id=k.who_id AND j.matter='treated') treated,(SELECT j.covers FROM judgements j WHERE j.record_id=k.who_id AND j.matter='treated') treated_covers FROM (SELECT v.id voice_id,CASE WHEN v.work_id IS NULL THEN 'documents' ELSE 'literature' END level,v.source_id,v.work_id,v.name_es,v.name_en,i.who_id,v.stands,v.year,CASE WHEN i.who_id LIKE 'CH-%' THEN i.who_id ELSE v.id END held FROM voices v LEFT JOIN voice_people i ON i.voice_id=v.id AND i.how='is') k")
 VIEWS['v_characters_shown']=('How each character of a work is shown: sex, rank and living, and how the work treats them. Apart from that, how others and they themselves speak of them: the number of phrases that favour them or not. The two may disagree, and that is worth looking at. treated_covers says whether the work was read whole. The characters are nobody real, and the works were chosen: this is no count of anything.',
  "SELECT c.id character_id,c.work_id,c.name,c.kind,c.sex,(SELECT f.value FROM profiles f WHERE f.about_id=c.id AND f.aspect='rank' AND f.phase<>'at_end') rank,(SELECT f.value FROM profiles f WHERE f.about_id=c.id AND f.aspect='rank' AND f.phase='at_end') rank_at_end,(SELECT f.words FROM profiles f WHERE f.about_id=c.id AND f.aspect='rank' AND f.phase<>'at_end') rank_words,(SELECT f.value FROM profiles f WHERE f.about_id=c.id AND f.aspect='living' AND f.phase<>'at_end') living,(SELECT f.value FROM profiles f WHERE f.about_id=c.id AND f.aspect='living' AND f.phase='at_end') living_at_end,(SELECT f.words FROM profiles f WHERE f.about_id=c.id AND f.aspect='living' AND f.phase<>'at_end') living_words,(SELECT j.value FROM judgements j WHERE j.record_id=c.id AND j.matter='treated') treated,(SELECT j.covers FROM judgements j WHERE j.record_id=c.id AND j.matter='treated') treated_covers,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='good' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')<>c.id) others_good,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='bad' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')<>c.id) others_bad,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='mixed' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')<>c.id) others_mixed,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='neither' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')<>c.id) others_neither,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='cannot_tell' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')<>c.id) others_cannot_tell,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='good' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')=c.id) self_good,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='bad' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')=c.id) self_bad,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='mixed' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')=c.id) self_mixed,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='neither' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')=c.id) self_neither,(SELECT COUNT(*) FROM portrayals p JOIN judgements j ON j.record_id=p.id AND j.matter='favour' AND j.value='cannot_tell' WHERE instr(p.about_ids,c.id) AND COALESCE(p.speaker_id,'')=c.id) self_cannot_tell FROM characters c")
-PUBLIC_VIEWS={'v_evidence_profile':(   # only in the public copy, whose claims have the column voice and whose redirects are a table
+_out=lambda v,*L:(OLD_TABLES[v][0],_re.sub(r',(?:'+'|'.join(L)+r')(?=[, ])','',OLD_TABLES[v][1]))   # without the columns about how we work
+PUBLIC_VIEWS={**{v:_out(v,'mentioned_until','story_to_check','note','type_disputed','batch','institution_batch batch') for v in OLD_TABLES},'v_evidence_profile':(   # only in the public copy, whose claims have the column voice and whose redirects are a table
 'What each claim rests on: one row for each claim and six questions, each with its own answer. source_access: how near the reader came to the document. transcription: whether its words are copied, and compared. relation: whether somebody judged that the words support it. statement: who says it and with what force (stated, reported, contested, our_inference, modern_author, force_not_noted). identity: whether the person is one record. coordinates: where its point on the map comes from. There is no single score, on purpose. It does not say whether the claim is right. Filter by standing = 1',
  'WITH linked AS (SELECT l.claim_id,MAX(l.relation=\'supports\') AS supports,MAX(l.relation=\'contradicts\') AS contradicts,MAX(EXISTS(SELECT 1 FROM passage_checks c WHERE l.passage_id IN (c.passage_id,c.second_passage_id))) AS compared FROM passage_links l WHERE l.claim_id IS NOT NULL GROUP BY l.claim_id), joined AS (SELECT person_id,COUNT(*) AS records FROM redirects GROUP BY person_id), doubted AS (SELECT subject AS person_id FROM claims WHERE predicate=\'possibly_same\' AND standing=1 AND undermined IS NULL UNION SELECT object FROM claims WHERE predicate=\'possibly_same\' AND standing=1 AND undermined IS NULL) SELECT k.id AS claim_id,k.subject,k.predicate,k.standing,k.made_by, CASE WHEN k.method IN (\'image\',\'blind_rereading\') THEN \'image\' WHEN k.method IN (\'ocr\',\'htr\') THEN \'machine_text\' WHEN k.method IS NULL THEN \'not_stated\' ELSE k.method END AS source_access, CASE WHEN n.compared=1 THEN \'copied_and_compared\' WHEN n.claim_id IS NOT NULL THEN \'copied\' WHEN k.evidence=\'quote_unverified\' THEN \'quotation_not_confirmed\' WHEN k.method=\'blind_rereading\' THEN \'read_twice_not_copied\' ELSE \'not_copied\' END AS transcription, CASE WHEN n.contradicts=1 THEN \'contradicts\' WHEN n.supports=1 THEN \'supports\' WHEN n.claim_id IS NOT NULL THEN \'not_judged\' ELSE \'no_words\' END AS relation, CASE WHEN k.status=\'disputed\' OR k.stance IN (\'denies\',\'doubts\',\'disputes_grounds\') THEN \'contested\' WHEN k.evidence=\'inferred\' OR k.voice=\'ours\' OR k.basis=\'inferred\' THEN \'our_inference\' WHEN k.voice=\'modern\' THEN \'modern_author\' WHEN k.modality IN (\'alleged\',\'charged\') OR k.heard_from IS NOT NULL OR k.voice=\'period_as_reported\' THEN \'reported\' WHEN instr(COALESCE(k.assumed,\'\'),\'"modality"\') THEN \'force_not_noted\' ELSE \'stated\' END AS statement, CASE WHEN p.id IS NULL THEN \'not_a_person\' WHEN d.person_id IS NOT NULL OR p.life_id IS NOT NULL THEN \'perhaps_also_another_record\' WHEN j.records>1 THEN \'joined_by_us\' WHEN p.name IS NULL THEN \'without_a_name\' ELSE \'one_record\' END AS identity, CASE WHEN k.place_id IS NULL THEN \'no_place\' WHEN l.checked=1 THEN \'gazetteer\' ELSE \'estimated\' END AS coordinates FROM claims k LEFT JOIN linked n ON n.claim_id=k.id LEFT JOIN persons p ON p.id=k.subject LEFT JOIN joined j ON j.person_id=p.id LEFT JOIN doubted d ON d.person_id=p.id LEFT JOIN places l ON l.id=k.place_id')}
 VIEWS['v_life_stops']=('SAVED also as the table life_stops. The stops of every joined life in one order: who_id is the life (V-…) and person_id says which of its persons each stop belongs to. The rest as in v_stops. Each person keeps the order of its own stops: one without a date stays right after the stop it follows there. On one same day, what had already happened by then (..date) comes before what happened on it. A person without a life is only in v_stops.',

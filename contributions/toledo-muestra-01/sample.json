@@ -1,0 +1,5583 @@
+{
+ "schema": 1,
+ "batch": "toledo-muestra-01",
+ "created_by": "Claude (claude-opus-5-6)",
+ "created_on": "2026-12-30",
+ "reports": [
+  "toledo-muestra-01/report.md"
+ ],
+ "samples": [
+  {
+   "key": "toledo-trials-2026",
+   "name_en": "Trials of the Inquisition of Toledo, drawn by lot",
+   "name_es": "Procesos de la Inquisición de Toledo, sacados a suertes",
+   "unit_en": "A file of a trial. Some files try several people, and some people have several files",
+   "population": 4267,
+   "size": 353,
+   "list_en": "Every file that PARES lists under Archivo Histórico Nacional, Inquisición, Tribunal de Toledo, \"Procesos de fe\": 4,270 files, 1,798 of them with images",
+   "list_url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/contiene/3444122",
+   "list_taken_on": "2026-12-30",
+   "left_out_en": "Three volumes that are not trials: 233, Exp. 12 (book of testimonies), 233, Exp. 13 (index of persons) and 233, Exp. 14 (letters about solicitants)",
+   "rule_en": "The order is that of the SHA-256 of the seed followed by the PARES number of the file, from the smallest up. One draw only. The offence is the section of the printed catalogue of 1903, by the number of the bundle; four files outside those bundles get it from their description in PARES. The period is the half century of the first year in PARES. If the file drawn has images and has not been used, it is read. If not, the next file in the order with images, of the same offence and period and not yet used, stands in for it; if there is none, one of the nearest period of the same offence, the earlier first when both are as near; if there is none left of that offence, the place stays empty. For a file with no year, the earliest period of its offence was taken: this happened in two places, and no rule had been written for it. The files are read in the order of the draw. Trials read before count only if the lot takes them.",
+   "rule_es": "El orden es el del SHA-256 de la semilla seguida del número que PARES da al expediente, de menor a mayor. Hay un solo sorteo. El delito es la sección del catálogo impreso de 1903, según el número del legajo; cuatro expedientes que están fuera de esos legajos lo toman de su descripción en PARES. El periodo es el medio siglo del primer año que da PARES. Si el expediente sorteado tiene imágenes y no se ha usado, se lee ese. Si no, lo sustituye el siguiente del orden que tenga imágenes, sea del mismo delito y periodo y no se haya usado; si no hay ninguno, uno del periodo más cercano del mismo delito, primero el anterior cuando los dos están igual de cerca; si no queda ninguno de ese delito, el puesto queda vacío. Para un expediente sin año se tomó el periodo más antiguo de su delito: pasó en dos puestos, y no había una regla escrita para ello. Los expedientes se leen en el orden del sorteo. Los procesos leídos antes solo cuentan si salen en el sorteo.",
+   "seed": "Toledo-2026-12-30|",
+   "drawn_on": "2026-12-30",
+   "limits_en": "With 353 files out of 4,267, a share measured on all of them is within 5 points of the true one 95 times in 100, at worst; on a first part of them it is coarser. Stand-ins keep offence and period in proportion. If the archive chose what to photograph for another reason, such as length, fame or the state of the paper, that stays in the sample. The list has the files that survive, and not every trial that was held.",
+   "limits_es": "Con 353 expedientes de 4.267, un porcentaje medido sobre todos ellos está a menos de 5 puntos del verdadero 95 veces de cada 100, en el peor caso; sobre una primera parte de ellos es más basto. Los sustitutos conservan la proporción de delitos y periodos. Si el archivo eligió qué fotografiar por otra razón, como la extensión, la fama o el estado del documento, eso queda en la muestra. La lista tiene los expedientes que se conservan, y no todos los procesos que hubo.",
+   "places": [
+    {
+     "position": 1,
+     "how": "drawn",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4450396",
+     "drawn_shelfmark": "INQUISICIÓN,110,Exp.6",
+     "drawn_title": "Proceso de fe de María de Cazalla",
+     "drawn_dates": "1531 / 1535",
+     "read_ref": "4450396",
+     "read_shelfmark": "INQUISICIÓN,110,Exp.6",
+     "read_title": "Proceso de fe de María de Cazalla",
+     "read_dates": "1531 / 1535"
+    },
+    {
+     "position": 2,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "no date"
+     },
+     "drawn_ref": "4494635",
+     "drawn_shelfmark": "INQUISICIÓN,147,Exp.14",
+     "drawn_title": "Proceso de fe de Pedro Fernández",
+     "read_ref": "4483367",
+     "read_shelfmark": "INQUISICIÓN,131,Exp.5",
+     "read_title": "Proceso de fe de Teresa de Acre",
+     "read_dates": "1493 / 1494"
+    },
+    {
+     "position": 3,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous propositions",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4566804",
+     "drawn_shelfmark": "INQUISICIÓN,218,Exp.12",
+     "drawn_title": "Proceso de fe de Tomás García Paredes y de Fernando Hoceja",
+     "drawn_dates": "1818",
+     "read_ref": "4567191",
+     "read_shelfmark": "INQUISICIÓN,219,Exp.8",
+     "read_title": "Proceso de fe de Agustín Pérez",
+     "read_dates": "1790"
+    },
+    {
+     "position": 4,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Erroneous propositions",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4565409",
+     "drawn_shelfmark": "INQUISICIÓN,213,Exp.15",
+     "drawn_title": "Proceso de fe de fray N., carmelita descalzo",
+     "drawn_dates": "1785 / 1786",
+     "read_ref": "4564473",
+     "read_shelfmark": "INQUISICIÓN,213,Exp.8",
+     "read_title": "Proceso de fe de Rodrigo de Bivar",
+     "read_dates": "1554"
+    },
+    {
+     "position": 5,
+     "how": "drawn",
+     "classes": {
+      "offence": "Obstructing the Inquisition",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4454462",
+     "drawn_shelfmark": "INQUISICIÓN,118,Exp.2",
+     "drawn_title": "Proceso de fe de Matías",
+     "drawn_dates": "1645",
+     "read_ref": "4454462",
+     "read_shelfmark": "INQUISICIÓN,118,Exp.2",
+     "read_title": "Proceso de fe de Matías",
+     "read_dates": "1645"
+    },
+    {
+     "position": 6,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4545922",
+     "drawn_shelfmark": "INQUISICIÓN,192,Exp.6",
+     "drawn_title": "Proceso de fe de Diego de la Cruz",
+     "drawn_dates": "1569",
+     "read_ref": "4545483",
+     "read_shelfmark": "INQUISICIÓN,192,Exp.4",
+     "read_title": "Proceso de fe de Francisco de Córdoba",
+     "read_dates": "1593 / 1597"
+    },
+    {
+     "position": 7,
+     "how": "drawn",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4449225",
+     "drawn_shelfmark": "INQUISICIÓN,106,Exp.1",
+     "drawn_title": "Proceso de fe de Ana Rodríguez",
+     "drawn_dates": "1724 / 1731",
+     "read_ref": "4449225",
+     "read_shelfmark": "INQUISICIÓN,106,Exp.1",
+     "read_title": "Proceso de fe de Ana Rodríguez",
+     "read_dates": "1724 / 1731"
+    },
+    {
+     "position": 8,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4559162",
+     "drawn_shelfmark": "INQUISICIÓN,206,Exp.9",
+     "drawn_title": "Proceso de fe de Francisco Martínez Aguado",
+     "drawn_dates": "1542",
+     "read_ref": "4550965",
+     "read_shelfmark": "INQUISICIÓN,200,Exp.9",
+     "read_title": "Proceso de fe de Eugenia",
+     "read_dates": "1533 / 1534"
+    },
+    {
+     "position": 9,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4321295",
+     "drawn_shelfmark": "INQUISICIÓN,24,Exp.3",
+     "drawn_title": "Proceso de fe de Francisco de Contreras",
+     "drawn_dates": "1624 / 1625",
+     "read_ref": "4321295",
+     "read_shelfmark": "INQUISICIÓN,24,Exp.3",
+     "read_title": "Proceso de fe de Francisco de Contreras",
+     "read_dates": "1624 / 1625"
+    },
+    {
+     "position": 10,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4486551",
+     "drawn_shelfmark": "INQUISICIÓN,134,Exp.12",
+     "drawn_title": "Proceso de fe de Mencía Álvarez",
+     "drawn_dates": "1500 / 1501",
+     "read_ref": "4495702",
+     "read_shelfmark": "INQUISICIÓN,150,Exp.14",
+     "read_title": "Proceso de fe de Ruy García Cachito",
+     "read_dates": "1486"
+    },
+    {
+     "position": 11,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4423247",
+     "drawn_shelfmark": "INQUISICIÓN,75,Exp.5",
+     "drawn_title": "Proceso de fe de María de San Pedro",
+     "drawn_dates": "1582",
+     "read_ref": "4421834",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.41",
+     "read_title": "Proceso de fe de Antonio Márquez",
+     "read_dates": "1565 / 1566"
+    },
+    {
+     "position": 12,
+     "how": "drawn",
+     "classes": {
+      "offence": "Forgers",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4429987",
+     "drawn_shelfmark": "INQUISICIÓN,78,Exp.11",
+     "drawn_title": "Proceso de fe de Diego Ruiz Abarca",
+     "drawn_dates": "1781 / 1786",
+     "read_ref": "4429987",
+     "read_shelfmark": "INQUISICIÓN,78,Exp.11",
+     "read_title": "Proceso de fe de Diego Ruiz Abarca",
+     "read_dates": "1781 / 1786"
+    },
+    {
+     "position": 13,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4451989",
+     "drawn_shelfmark": "INQUISICIÓN,112,Exp.12",
+     "drawn_title": "Proceso de fe de Miguel Rogier",
+     "drawn_dates": "1564 / 1565",
+     "read_ref": "4444024",
+     "read_shelfmark": "INQUISICIÓN,98,Exp.4",
+     "read_title": "Proceso de fe de Mateo de Arratia",
+     "read_dates": "1554 / 1558"
+    },
+    {
+     "position": 14,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Perjury",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4564908",
+     "drawn_shelfmark": "INQUISICIÓN,212,Exp.18",
+     "drawn_title": "Proceso de fe de Martín de Mondéjar",
+     "drawn_dates": "1553 / 1554",
+     "read_ref": "4563852",
+     "read_shelfmark": "INQUISICIÓN,212,Exp.1",
+     "read_title": "Proceso de fe de Alonso de Aguirre",
+     "read_dates": "1585 / 1586"
+    },
+    {
+     "position": 15,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4558808",
+     "drawn_shelfmark": "INQUISICIÓN,207,Exp.5",
+     "drawn_title": "Proceso de fe de Gerónimo de Orizón",
+     "drawn_dates": "1570",
+     "read_ref": "4561344",
+     "read_shelfmark": "INQUISICIÓN,208,Exp.43",
+     "read_title": "Proceso de fe de Juan Romo",
+     "read_dates": "1553"
+    },
+    {
+     "position": 16,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4492461",
+     "drawn_shelfmark": "INQUISICIÓN,143,Exp.13",
+     "drawn_title": "Proceso de fe de María Díaz",
+     "drawn_dates": "1490 / 1491",
+     "read_ref": "4498191",
+     "read_shelfmark": "INQUISICIÓN,154,Exp.28",
+     "read_title": "Proceso de fe de María González",
+     "read_dates": "1483 / 1484"
+    },
+    {
+     "position": 17,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4407940",
+     "drawn_shelfmark": "INQUISICIÓN,46,Exp.21",
+     "drawn_title": "Proceso de fe de Gonzalo de Rueda",
+     "drawn_dates": "1564 / 1568",
+     "read_ref": "4407940",
+     "read_shelfmark": "INQUISICIÓN,46,Exp.21",
+     "read_title": "Proceso de fe de Gonzalo de Rueda",
+     "read_dates": "1564 / 1568"
+    },
+    {
+     "position": 18,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4479753",
+     "drawn_shelfmark": "INQUISICIÓN,126,Exp.23",
+     "drawn_title": "Proceso de fe de Alonso el Rubio",
+     "drawn_dates": "1555",
+     "read_ref": "4479121",
+     "read_shelfmark": "INQUISICIÓN,126,Exp.15",
+     "read_title": "Proceso de fe de Alonso Rodrigo",
+     "read_dates": "1553"
+    },
+    {
+     "position": 19,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4558481",
+     "drawn_shelfmark": "INQUISICIÓN,205,Exp.13",
+     "drawn_title": "Proceso de fe de Alonso López",
+     "drawn_dates": "1616",
+     "read_ref": "4558562",
+     "read_shelfmark": "INQUISICIÓN,205,Exp.18",
+     "read_title": "Proceso de fe de Cristóbal López",
+     "read_dates": "1613"
+    },
+    {
+     "position": 20,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4390947",
+     "drawn_shelfmark": "INQUISICIÓN,36,Exp.5",
+     "drawn_title": "Proceso de fe de Tello García",
+     "drawn_dates": "1534",
+     "read_ref": "4390947",
+     "read_shelfmark": "INQUISICIÓN,36,Exp.5",
+     "read_title": "Proceso de fe de Tello García",
+     "read_dates": "1534"
+    },
+    {
+     "position": 21,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4516755",
+     "drawn_shelfmark": "INQUISICIÓN,164,Exp.15",
+     "drawn_title": "Proceso de fe de Rodrigo Marín y Catalina López",
+     "drawn_dates": "1483 / 1484",
+     "read_ref": "4496952",
+     "read_shelfmark": "INQUISICIÓN,152,Exp.11",
+     "read_title": "Proceso de fe de Leonor Gómez",
+     "read_dates": "1487 / 1488"
+    },
+    {
+     "position": 22,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4323199",
+     "drawn_shelfmark": "INQUISICIÓN,23,Exp.13",
+     "drawn_title": "Proceso de fe de Alonso Cano",
+     "drawn_dates": "1554 / 1558",
+     "read_ref": "4323199",
+     "read_shelfmark": "INQUISICIÓN,23,Exp.13",
+     "read_title": "Proceso de fe de Alonso Cano",
+     "read_dates": "1554 / 1558"
+    },
+    {
+     "position": 23,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4562521",
+     "drawn_shelfmark": "INQUISICIÓN,210,Exp.11",
+     "drawn_title": "Proceso de fe de Pedro Serrano",
+     "drawn_dates": "1564",
+     "read_ref": "4563943",
+     "read_shelfmark": "INQUISICIÓN,211,Exp.33",
+     "read_title": "Proceso de fe de Alonso de Zúñiga",
+     "read_dates": "1567 / 1569"
+    },
+    {
+     "position": 24,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4399378",
+     "drawn_shelfmark": "INQUISICIÓN,40,Exp.32",
+     "drawn_title": "Proceso de fe de Juan Martínez",
+     "drawn_dates": "1564",
+     "read_ref": "4399378",
+     "read_shelfmark": "INQUISICIÓN,40,Exp.32",
+     "read_title": "Proceso de fe de Juan Martínez",
+     "read_dates": "1564"
+    },
+    {
+     "position": 25,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4338525",
+     "drawn_shelfmark": "INQUISICIÓN,29,Exp.3",
+     "drawn_title": "Proceso de fe de Juana Rodríguez",
+     "drawn_dates": "1562",
+     "read_ref": "4338525",
+     "read_shelfmark": "INQUISICIÓN,29,Exp.3",
+     "read_title": "Proceso de fe de Juana Rodríguez",
+     "read_dates": "1562"
+    },
+    {
+     "position": 26,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4389189",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.52",
+     "drawn_title": "Proceso de fe de Cosme Damián",
+     "drawn_dates": "1560",
+     "read_ref": "4389189",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.52",
+     "read_title": "Proceso de fe de Cosme Damián",
+     "read_dates": "1560"
+    },
+    {
+     "position": 27,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4446008",
+     "drawn_shelfmark": "INQUISICIÓN,101,Exp.3",
+     "drawn_title": "Proceso de fe de Francisco Ramírez de Vado",
+     "drawn_dates": "1601 / 1603",
+     "read_ref": "4448037",
+     "read_shelfmark": "INQUISICIÓN,102,Exp.4",
+     "read_title": "Proceso de fe de Antonio de Bolívar",
+     "read_dates": "1640 / 1641"
+    },
+    {
+     "position": 28,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4502073",
+     "drawn_shelfmark": "INQUISICIÓN,162,Exp.6",
+     "drawn_title": "Proceso de fe de Isabel López",
+     "drawn_dates": "1516 / 1518",
+     "read_ref": "4538312",
+     "read_shelfmark": "INQUISICIÓN,179,Exp.1",
+     "read_title": "Proceso de fe de Isabel Rodríguez",
+     "read_dates": "1506 / 1529"
+    },
+    {
+     "position": 29,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4486045",
+     "drawn_shelfmark": "INQUISICIÓN,134,Exp.4",
+     "drawn_title": "Proceso de fe de María Álvarez",
+     "drawn_dates": "1492 / 1493",
+     "read_ref": "4540065",
+     "read_shelfmark": "INQUISICIÓN,185,Exp.6",
+     "read_title": "Proceso de fe de fray Alfonso de Toledo",
+     "read_dates": "1487 / 1488"
+    },
+    {
+     "position": 30,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4454918",
+     "drawn_shelfmark": "INQUISICIÓN,120,Exp.7",
+     "drawn_title": "Proceso de fe de Antón Rodríguez",
+     "drawn_dates": "1536 / 1557",
+     "read_ref": "4470950",
+     "read_shelfmark": "INQUISICIÓN,119,Exp.29",
+     "read_title": "Proceso de fe de Francisco Gascón",
+     "read_dates": "1530"
+    },
+    {
+     "position": 31,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4398467",
+     "drawn_shelfmark": "INQUISICIÓN,39,Exp.27",
+     "drawn_title": "Proceso de fe de Gonzalo López de Medina",
+     "drawn_dates": "1546",
+     "read_ref": "4398467",
+     "read_shelfmark": "INQUISICIÓN,39,Exp.27",
+     "read_title": "Proceso de fe de Gonzalo López de Medina",
+     "read_dates": "1546"
+    },
+    {
+     "position": 32,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4344284",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.19",
+     "drawn_title": "Proceso de fe de Luis Alfonso",
+     "drawn_dates": "1616",
+     "read_ref": "4344284",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.19",
+     "read_title": "Proceso de fe de Luis Alfonso",
+     "read_dates": "1616"
+    },
+    {
+     "position": 33,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4561344",
+     "drawn_shelfmark": "INQUISICIÓN,208,Exp.43",
+     "drawn_title": "Proceso de fe de Juan Romo",
+     "drawn_dates": "1553",
+     "read_ref": "4556984",
+     "read_shelfmark": "INQUISICIÓN,204,Exp.15",
+     "read_title": "Proceso de fe de Domingo Hernández de Solís",
+     "read_dates": "1551"
+    },
+    {
+     "position": 34,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4443746",
+     "drawn_shelfmark": "INQUISICIÓN,95,Exp.19",
+     "drawn_title": "Proceso de fe de Mari Sánchez Cebolla",
+     "drawn_dates": "1548 / 1549",
+     "read_ref": "4436083",
+     "read_shelfmark": "INQUISICIÓN,82,Exp.24",
+     "read_title": "Proceso de fe de Leonor Barzana",
+     "read_dates": "1530 / 1537"
+    },
+    {
+     "position": 35,
+     "how": "drawn",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4447127",
+     "drawn_shelfmark": "INQUISICIÓN,100,Exp.13",
+     "drawn_title": "Proceso de fe de Juan Mayoral y Barea",
+     "drawn_dates": "1760",
+     "read_ref": "4447127",
+     "read_shelfmark": "INQUISICIÓN,100,Exp.13",
+     "read_title": "Proceso de fe de Juan Mayoral y Barea",
+     "read_dates": "1760"
+    },
+    {
+     "position": 36,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4554942",
+     "drawn_shelfmark": "INQUISICIÓN,202,Exp.17",
+     "drawn_title": "Proceso de fe de Antonia García",
+     "drawn_dates": "1783 / 1784",
+     "read_ref": "4557622",
+     "read_shelfmark": "INQUISICIÓN,205,Exp.1",
+     "read_title": "Proceso de fe de Luis Laforet",
+     "read_dates": "1756 / 1757"
+    },
+    {
+     "position": 37,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4403879",
+     "drawn_shelfmark": "INQUISICIÓN,44,Exp.12",
+     "drawn_title": "Proceso de fe de Juan de Piña",
+     "drawn_dates": "1529",
+     "read_ref": "4403879",
+     "read_shelfmark": "INQUISICIÓN,44,Exp.12",
+     "read_title": "Proceso de fe de Juan de Piña",
+     "read_dates": "1529"
+    },
+    {
+     "position": 38,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4334830",
+     "drawn_shelfmark": "INQUISICIÓN,26,Exp.18",
+     "drawn_title": "Proceso de fe de Pero López de la Cañada",
+     "drawn_dates": "1542 / 1544",
+     "read_ref": "4334830",
+     "read_shelfmark": "INQUISICIÓN,26,Exp.18",
+     "read_title": "Proceso de fe de Pero López de la Cañada",
+     "read_dates": "1542 / 1544"
+    },
+    {
+     "position": 39,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4419879",
+     "drawn_shelfmark": "INQUISICIÓN,73,Exp.14",
+     "drawn_title": "Proceso de fe de Rodrigo de Montoya",
+     "drawn_dates": "1571",
+     "read_ref": "4417918",
+     "read_shelfmark": "INQUISICIÓN,70,Exp.42",
+     "read_title": "Proceso de fe de Diego García",
+     "read_dates": "1567"
+    },
+    {
+     "position": 40,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4451496",
+     "drawn_shelfmark": "INQUISICIÓN,112,Exp.5",
+     "drawn_title": "Proceso de fe de Pierres Reyner",
+     "drawn_dates": "1570 / 1574",
+     "read_ref": "4449417",
+     "read_shelfmark": "INQUISICIÓN,109,Exp.1",
+     "read_title": "Proceso de fe de Segismundo Arquer",
+     "read_dates": "1563 / 1571"
+    },
+    {
+     "position": 41,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4501113",
+     "drawn_shelfmark": "INQUISICIÓN,159,Exp.7",
+     "drawn_title": "Proceso de fe de Pedro León",
+     "drawn_dates": "1618",
+     "read_ref": "4490986",
+     "read_shelfmark": "INQUISICIÓN,140,Exp.4b",
+     "read_title": "Proceso de fe de Fernán Báez",
+     "read_dates": "1630 / 1632"
+    },
+    {
+     "position": 42,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4555929",
+     "drawn_shelfmark": "INQUISICIÓN,201,Exp.33",
+     "drawn_title": "Proceso de fe de Mateo Esteban",
+     "drawn_dates": "1612 / 1621",
+     "read_ref": "4556054",
+     "read_shelfmark": "INQUISICIÓN,203,Exp.4",
+     "read_title": "Proceso de fe de Juan García Tapial",
+     "read_dates": "1630"
+    },
+    {
+     "position": 43,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4448576",
+     "drawn_shelfmark": "INQUISICIÓN,104,Exp.4",
+     "drawn_title": "Proceso de fe de Catalina de Melgar",
+     "drawn_dates": "1601",
+     "read_ref": "4446972",
+     "read_shelfmark": "INQUISICIÓN,99,Exp.12",
+     "read_title": "Proceso de fe de Guillermo Flores",
+     "read_dates": "1623 / 1624"
+    },
+    {
+     "position": 44,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4338092",
+     "drawn_shelfmark": "INQUISICIÓN,28,Exp.10",
+     "drawn_title": "Proceso de fe de Francisco de Raillo",
+     "drawn_dates": "1566 / 1567",
+     "read_ref": "4338092",
+     "read_shelfmark": "INQUISICIÓN,28,Exp.10",
+     "read_title": "Proceso de fe de Francisco de Raillo",
+     "read_dates": "1566 / 1567"
+    },
+    {
+     "position": 45,
+     "how": "drawn",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4454611",
+     "drawn_shelfmark": "INQUISICIÓN,119,Exp.2",
+     "drawn_title": "Proceso de fe de Fernándo de Alcaraz",
+     "drawn_dates": "1551 / 1560",
+     "read_ref": "4454611",
+     "read_shelfmark": "INQUISICIÓN,119,Exp.2",
+     "read_title": "Proceso de fe de Fernándo de Alcaraz",
+     "read_dates": "1551 / 1560"
+    },
+    {
+     "position": 46,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4550320",
+     "drawn_shelfmark": "INQUISICIÓN,199,Exp.8",
+     "drawn_title": "Proceso de fe de Nicolás Alemán",
+     "drawn_dates": "1581",
+     "read_ref": "4558576",
+     "read_shelfmark": "INQUISICIÓN,205,Exp.19",
+     "read_title": "Proceso de fe de Diego López de Lara",
+     "read_dates": "1554"
+    },
+    {
+     "position": 47,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4352683",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.45",
+     "drawn_title": "Proceso de fe de Francisco de Arganda",
+     "drawn_dates": "1559 / 1563",
+     "read_ref": "4352683",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.45",
+     "read_title": "Proceso de fe de Francisco de Arganda",
+     "read_dates": "1559 / 1563"
+    },
+    {
+     "position": 48,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4444454",
+     "drawn_shelfmark": "INQUISICIÓN,97,Exp.10",
+     "drawn_title": "Proceso de fe de María de Vergara, María Carrillo e Isabel Martín",
+     "drawn_dates": "1598 / 1601",
+     "read_ref": "4440682",
+     "read_shelfmark": "INQUISICIÓN,90,Exp.16",
+     "read_title": "Proceso de fe de Isabel Martínez",
+     "read_dates": "1598"
+    },
+    {
+     "position": 49,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4444514",
+     "drawn_shelfmark": "INQUISICIÓN,97,Exp.11",
+     "drawn_title": "Proceso de fe de Clara de Villa",
+     "drawn_dates": "1716 / 1718",
+     "read_ref": "4444514",
+     "read_shelfmark": "INQUISICIÓN,97,Exp.11",
+     "read_title": "Proceso de fe de Clara de Villa",
+     "read_dates": "1716 / 1718"
+    },
+    {
+     "position": 50,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4478928",
+     "drawn_shelfmark": "INQUISICIÓN,126,Exp.12",
+     "drawn_title": "Proceso de fe de Diego del Pozo",
+     "drawn_dates": "1587 / 1588",
+     "read_ref": "4477598",
+     "read_shelfmark": "INQUISICIÓN,125,Exp.15",
+     "read_title": "Proceso de fe de Valentín Muñoz",
+     "read_dates": "1560"
+    },
+    {
+     "position": 51,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4478530",
+     "drawn_shelfmark": "INQUISICIÓN,126,Exp.4",
+     "drawn_title": "Proceso de fe de Andrés Ortiz",
+     "drawn_dates": "1543 / 1544",
+     "read_ref": "4474095",
+     "read_shelfmark": "INQUISICIÓN,123,Exp.2",
+     "read_title": "Proceso de fe de Alonso de Frías",
+     "read_dates": "1530 / 1535"
+    },
+    {
+     "position": 52,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4421834",
+     "drawn_shelfmark": "INQUISICIÓN,72,Exp.41",
+     "drawn_title": "Proceso de fe de Antonio Márquez",
+     "drawn_dates": "1565 / 1566",
+     "read_ref": "4422496",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.46",
+     "read_title": "Proceso de fe de Juan Martín",
+     "read_dates": "1575"
+    },
+    {
+     "position": 53,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4563943",
+     "drawn_shelfmark": "INQUISICIÓN,211,Exp.33",
+     "drawn_title": "Proceso de fe de Alonso de Zúñiga",
+     "drawn_dates": "1567 / 1569",
+     "read_ref": "4557042",
+     "read_shelfmark": "INQUISICIÓN,204,Exp.18",
+     "read_title": "Proceso de fe de Isabel Hernández",
+     "read_dates": "1574"
+    },
+    {
+     "position": 54,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4554246",
+     "drawn_shelfmark": "INQUISICIÓN,198,Exp.14",
+     "drawn_title": "Proceso de fe de Juan Vallestero",
+     "drawn_dates": "1542 / 1544",
+     "read_ref": "4551709",
+     "read_shelfmark": "INQUISICIÓN,194,Exp.5",
+     "read_title": "Proceso de fe de Lope de Hinestrosa",
+     "read_dates": "1525 / 1553"
+    },
+    {
+     "position": 55,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4447022",
+     "drawn_shelfmark": "INQUISICIÓN,100,Exp.9",
+     "drawn_title": "Proceso de fe de Juan López",
+     "drawn_dates": "1549 / 1550",
+     "read_ref": "4444543",
+     "read_shelfmark": "INQUISICIÓN,98,Exp.6",
+     "read_title": "Proceso de fe de Bernardino Brochero",
+     "read_dates": "1526 / 1529"
+    },
+    {
+     "position": 56,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4448037",
+     "drawn_shelfmark": "INQUISICIÓN,102,Exp.4",
+     "drawn_title": "Proceso de fe de Antonio de Bolívar",
+     "drawn_dates": "1640 / 1641",
+     "read_ref": "4450564",
+     "read_shelfmark": "INQUISICIÓN,108,Exp.13",
+     "read_title": "Proceso de fe de Tomás Vilquoques",
+     "read_dates": "1621"
+    },
+    {
+     "position": 57,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4417918",
+     "drawn_shelfmark": "INQUISICIÓN,70,Exp.42",
+     "drawn_title": "Proceso de fe de Diego García",
+     "drawn_dates": "1567",
+     "read_ref": "4415510",
+     "read_shelfmark": "INQUISICIÓN,69,Exp.28",
+     "read_title": "Proceso de fe de Alonso de Cigales",
+     "read_dates": "1578 / 1579"
+    },
+    {
+     "position": 58,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4538312",
+     "drawn_shelfmark": "INQUISICIÓN,179,Exp.1",
+     "drawn_title": "Proceso de fe de Isabel Rodríguez",
+     "drawn_dates": "1506 / 1529",
+     "read_ref": "4496799",
+     "read_shelfmark": "INQUISICIÓN,151,Exp.7",
+     "read_title": "Proceso de fe de Diego Gómez",
+     "read_dates": "1510 / 1511"
+    },
+    {
+     "position": 59,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4542962",
+     "drawn_shelfmark": "INQUISICIÓN,189,Exp.25",
+     "drawn_title": "Proceso de fe de Juan Rodríguez Casquero",
+     "drawn_dates": "1661",
+     "read_ref": "4539350",
+     "read_shelfmark": "INQUISICIÓN,182,Exp.2",
+     "read_title": "Proceso de fe de Ana María de Salazar",
+     "read_dates": "1661 / 1669"
+    },
+    {
+     "position": 60,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4574173",
+     "drawn_shelfmark": "INQUISICIÓN,231,Exp.2",
+     "drawn_title": "Proceso de fe de Antonio Ramón de Santa Olalla",
+     "drawn_dates": "1784",
+     "read_ref": "4572319",
+     "read_shelfmark": "INQUISICIÓN,227,Exp.5",
+     "read_title": "Proceso de fe de fray Antonio de Arganda",
+     "read_dates": "1782 / 1794"
+    },
+    {
+     "position": 61,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4434541",
+     "drawn_shelfmark": "INQUISICIÓN,83,Exp.5",
+     "drawn_title": "Proceso de fe de Francisca Caballero",
+     "drawn_dates": "1753",
+     "read_ref": "4434541",
+     "read_shelfmark": "INQUISICIÓN,83,Exp.5",
+     "read_title": "Proceso de fe de Francisca Caballero",
+     "read_dates": "1753"
+    },
+    {
+     "position": 62,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4559729",
+     "drawn_shelfmark": "INQUISICIÓN,206,Exp.22",
+     "drawn_title": "Proceso de fe de Pedro Monjaráz",
+     "drawn_dates": "1566 / 1567",
+     "read_ref": "4554446",
+     "read_shelfmark": "INQUISICIÓN,201,Exp.15",
+     "read_title": "Proceso de fe de Elvira Díaz",
+     "read_dates": "1567 / 1568"
+    },
+    {
+     "position": 63,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4408109",
+     "drawn_shelfmark": "INQUISICIÓN,45,Exp.24",
+     "drawn_title": "Proceso de fe de Ana Rodríguez",
+     "drawn_dates": "1559",
+     "read_ref": "4408109",
+     "read_shelfmark": "INQUISICIÓN,45,Exp.24",
+     "read_title": "Proceso de fe de Ana Rodríguez",
+     "read_dates": "1559"
+    },
+    {
+     "position": 64,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4542351",
+     "drawn_shelfmark": "INQUISICIÓN,191,Exp.1",
+     "drawn_title": "Proceso de fe de Jacome de Acosta",
+     "drawn_dates": "1592",
+     "read_ref": "4547193",
+     "read_shelfmark": "INQUISICIÓN,192,Exp.22",
+     "read_title": "Proceso de fe de Juan de Flores",
+     "read_dates": "1556 / 1557"
+    },
+    {
+     "position": 65,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4340355",
+     "drawn_shelfmark": "INQUISICIÓN,30,Exp.8",
+     "drawn_title": "Proceso de fe de Magdalena Suárez",
+     "drawn_dates": "1627 / 1629",
+     "read_ref": "4340355",
+     "read_shelfmark": "INQUISICIÓN,30,Exp.8",
+     "read_title": "Proceso de fe de Magdalena Suárez",
+     "read_dates": "1627 / 1629"
+    },
+    {
+     "position": 66,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4340798",
+     "drawn_shelfmark": "INQUISICIÓN,29,Exp.18",
+     "drawn_title": "Proceso de fe de Alonso Sánchez",
+     "drawn_dates": "1568 / 1569",
+     "read_ref": "4340798",
+     "read_shelfmark": "INQUISICIÓN,29,Exp.18",
+     "read_title": "Proceso de fe de Alonso Sánchez",
+     "read_dates": "1568 / 1569"
+    },
+    {
+     "position": 67,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Abetting",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4431755",
+     "drawn_shelfmark": "INQUISICIÓN,81,Exp.3",
+     "drawn_title": "Proceso de fe de Bartolomé Sánchez de Tembleque",
+     "drawn_dates": "1542",
+     "read_ref": "4429172",
+     "read_shelfmark": "INQUISICIÓN,79,Exp.4",
+     "read_title": "Proceso de fe de María Arias",
+     "read_dates": "1542 / 1544"
+    },
+    {
+     "position": 68,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4395820",
+     "drawn_shelfmark": "INQUISICIÓN,40,Exp.5",
+     "drawn_title": "Proceso de fe de Diego Manzanas",
+     "drawn_dates": "1559",
+     "read_ref": "4395820",
+     "read_shelfmark": "INQUISICIÓN,40,Exp.5",
+     "read_title": "Proceso de fe de Diego Manzanas",
+     "read_dates": "1559"
+    },
+    {
+     "position": 69,
+     "how": "drawn",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4556845",
+     "drawn_shelfmark": "INQUISICIÓN,193,Exp.11",
+     "drawn_title": "Proceso de fe de Hamete",
+     "drawn_dates": "1640",
+     "read_ref": "4556845",
+     "read_shelfmark": "INQUISICIÓN,193,Exp.11",
+     "read_title": "Proceso de fe de Hamete",
+     "read_dates": "1640"
+    },
+    {
+     "position": 70,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4483190",
+     "drawn_shelfmark": "INQUISICIÓN,133,Exp.1",
+     "drawn_title": "Proceso de fe de Diego Alonso",
+     "drawn_dates": "1515 / 1518",
+     "read_ref": "4537507",
+     "read_shelfmark": "INQUISICIÓN,177,Exp.4",
+     "read_title": "Proceso de fe de Beatriz Rodriguez",
+     "read_dates": "1536 / 1563"
+    },
+    {
+     "position": 71,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4388661",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.38",
+     "drawn_title": "Proceso de fe de Francisco Cide García",
+     "drawn_dates": "1782 / 1784",
+     "read_ref": "4388661",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.38",
+     "read_title": "Proceso de fe de Francisco Cide García",
+     "read_dates": "1782 / 1784"
+    },
+    {
+     "position": 72,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4540435",
+     "drawn_shelfmark": "INQUISICIÓN,183,Exp.5",
+     "drawn_title": "Proceso de fe de Manuela de Saldaña",
+     "drawn_dates": "1649 / 1651",
+     "read_ref": "4516141",
+     "read_shelfmark": "INQUISICIÓN,164,Exp.7",
+     "read_title": "Proceso de fe de Bernarda Manuel",
+     "read_dates": "1650 / 1651"
+    },
+    {
+     "position": 73,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4442603",
+     "drawn_shelfmark": "INQUISICIÓN,95,Exp.9",
+     "drawn_title": "Proceso de fe de Pedro Bernardo Jaén Chacón, Álvaro Jaén Chacón, Josefa Mudarra, Fabiana Chacón Rocas, y Felipa Jaén Chacón",
+     "drawn_dates": "1730",
+     "read_ref": "4442603",
+     "read_shelfmark": "INQUISICIÓN,95,Exp.9",
+     "read_title": "Proceso de fe de Pedro Bernardo Jaén Chacón, Álvaro Jaén Chacón, Josefa Mudarra, Fabiana Chacón Rocas, y Felipa Jaén Chacón",
+     "read_dates": "1730"
+    },
+    {
+     "position": 74,
+     "how": "drawn",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "no date"
+     },
+     "drawn_ref": "4448575",
+     "drawn_shelfmark": "INQUISICIÓN,103,Exp.3",
+     "drawn_title": "Proceso de fe de un fraile franciscano",
+     "read_ref": "4448575",
+     "read_shelfmark": "INQUISICIÓN,103,Exp.3",
+     "read_title": "Proceso de fe de un fraile franciscano"
+    },
+    {
+     "position": 75,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4474095",
+     "drawn_shelfmark": "INQUISICIÓN,123,Exp.2",
+     "drawn_title": "Proceso de fe de Alonso de Frías",
+     "drawn_dates": "1530 / 1535",
+     "read_ref": "4475151",
+     "read_shelfmark": "INQUISICIÓN,124,Exp.13",
+     "read_title": "Proceso de fe de Bartolomé López Merino",
+     "read_dates": "1524 / 1525"
+    },
+    {
+     "position": 76,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sacrilege",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4570401",
+     "drawn_shelfmark": "INQUISICIÓN,225,Exp.2",
+     "drawn_title": "Proceso de fe de Guillermo Boronel",
+     "drawn_dates": "1630 / 1631",
+     "read_ref": "4570401",
+     "read_shelfmark": "INQUISICIÓN,225,Exp.2",
+     "read_title": "Proceso de fe de Guillermo Boronel",
+     "read_dates": "1630 / 1631"
+    },
+    {
+     "position": 77,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4543948",
+     "drawn_shelfmark": "INQUISICIÓN,191,Exp.18",
+     "drawn_title": "Proceso de fe de Miguel de Baeza",
+     "drawn_dates": "1582",
+     "read_ref": "4543416",
+     "read_shelfmark": "INQUISICIÓN,191,Exp.12",
+     "read_title": "Proceso de fe de María de Andrada",
+     "read_dates": "1587"
+    },
+    {
+     "position": 78,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4404250",
+     "drawn_shelfmark": "INQUISICIÓN,42,Exp.33",
+     "drawn_title": "Proceso de fe de Francisco Noguerón",
+     "drawn_dates": "1554",
+     "read_ref": "4404250",
+     "read_shelfmark": "INQUISICIÓN,42,Exp.33",
+     "read_title": "Proceso de fe de Francisco Noguerón",
+     "read_dates": "1554"
+    },
+    {
+     "position": 79,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4518541",
+     "drawn_shelfmark": "INQUISICIÓN,171,Exp.1",
+     "drawn_title": "Proceso de fe de Juan Núñez",
+     "drawn_dates": "1496",
+     "read_ref": "4537745",
+     "read_shelfmark": "INQUISICIÓN,176,Exp.16",
+     "read_title": "Proceso de fe de Alonso Rodríguez de Seseña",
+     "read_dates": "1494 / 1653"
+    },
+    {
+     "position": 80,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4555278",
+     "drawn_shelfmark": "INQUISICIÓN,201,Exp.23",
+     "drawn_title": "Proceso de fe de Cebrián Domínguez",
+     "drawn_dates": "1564",
+     "read_ref": "4551358",
+     "read_shelfmark": "INQUISICIÓN,199,Exp.23",
+     "read_title": "Proceso de fe de Diego de Anzurez",
+     "read_dates": "1553"
+    },
+    {
+     "position": 81,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4406012",
+     "drawn_shelfmark": "INQUISICIÓN,47,Exp.2",
+     "drawn_title": "Proceso de fe de Gregorio Sánchez",
+     "drawn_dates": "1613",
+     "read_ref": "4406012",
+     "read_shelfmark": "INQUISICIÓN,47,Exp.2",
+     "read_title": "Proceso de fe de Gregorio Sánchez",
+     "read_dates": "1613"
+    },
+    {
+     "position": 82,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4550915",
+     "drawn_shelfmark": "INQUISICIÓN,196,Exp.23",
+     "drawn_title": "Proceso de fe de Francisca del Pozo",
+     "drawn_dates": "1616 / 1617",
+     "read_ref": "4554217",
+     "read_shelfmark": "INQUISICIÓN,198,Exp.12",
+     "read_title": "Proceso de fe de Juan",
+     "read_dates": "1620"
+    },
+    {
+     "position": 83,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Forgers",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4430832",
+     "drawn_shelfmark": "INQUISICIÓN,78,Exp.17",
+     "drawn_title": "Proceso de fe de Hernando de Villarreal",
+     "drawn_dates": "1586 / 1588",
+     "read_ref": "4594020",
+     "read_shelfmark": "INQUISICIÓN,52,Exp.16",
+     "read_title": "Proceso de fe de Francisco de Cristóbal Sanz",
+     "read_dates": "1597"
+    },
+    {
+     "position": 84,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4338587",
+     "drawn_shelfmark": "INQUISICIÓN,28,Exp.15",
+     "drawn_title": "Proceso de fe de Ana de los Reyes",
+     "drawn_dates": "1610",
+     "read_ref": "4338587",
+     "read_shelfmark": "INQUISICIÓN,28,Exp.15",
+     "read_title": "Proceso de fe de Ana de los Reyes",
+     "read_dates": "1610"
+    },
+    {
+     "position": 85,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4538425",
+     "drawn_shelfmark": "INQUISICIÓN,178,Exp.6",
+     "drawn_title": "Proceso de fe de Francisco Rodríguez",
+     "drawn_dates": "1643 / 1647",
+     "read_ref": "4542470",
+     "read_shelfmark": "INQUISICIÓN,189,Exp.7",
+     "read_title": "Proceso de fe de Blanca, Lucía y María Enríquez",
+     "read_dates": "1638 / 1639"
+    },
+    {
+     "position": 86,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4501012",
+     "drawn_shelfmark": "INQUISICIÓN,160,Exp.2",
+     "drawn_title": "Proceso de fe de Blanca López",
+     "drawn_dates": "1621 / 1625",
+     "read_ref": "4496402",
+     "read_shelfmark": "INQUISICIÓN,152,Exp.1",
+     "read_title": "Proceso de fe de Domingo Gómez Núñez y otros",
+     "read_dates": "1621 / 1631"
+    },
+    {
+     "position": 87,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4554596",
+     "drawn_shelfmark": "INQUISICIÓN,202,Exp.4",
+     "drawn_title": "Proceso de fe de Antón Gallego Perayle",
+     "drawn_dates": "1555 / 1561",
+     "read_ref": "4555298",
+     "read_shelfmark": "INQUISICIÓN,201,Exp.26",
+     "read_title": "Proceso de fe de Esteban Enrique",
+     "read_dates": "1589"
+    },
+    {
+     "position": 88,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Obstructing the Inquisition",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4453977",
+     "drawn_shelfmark": "INQUISICIÓN,116,Exp.5",
+     "drawn_title": "Proceso de fe de Pastor de Arcaeta",
+     "drawn_dates": "1621",
+     "read_ref": "4454750",
+     "read_shelfmark": "INQUISICIÓN,116,Exp.14",
+     "read_title": "Proceso de fe de Alberto Fernández",
+     "read_dates": "1639 / 1641"
+    },
+    {
+     "position": 89,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4558675",
+     "drawn_shelfmark": "INQUISICIÓN,205,Exp.23",
+     "drawn_title": "Proceso de fe de Francisco López",
+     "drawn_dates": "1760",
+     "read_ref": "4552332",
+     "read_shelfmark": "INQUISICIÓN,199,Exp.35",
+     "read_title": "Proceso de fe de Francisco Barcal",
+     "read_dates": "1818"
+    },
+    {
+     "position": 90,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Perjury",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4564076",
+     "drawn_shelfmark": "INQUISICIÓN,212,Exp.5",
+     "drawn_title": "Proceso de fe de Francisco de Frías",
+     "drawn_dates": "1556 / 1557",
+     "read_ref": "4564571",
+     "read_shelfmark": "INQUISICIÓN,212,Exp.13",
+     "read_title": "Proceso de fe de Alonso Hurtado de la Fuente",
+     "read_dates": "1585"
+    },
+    {
+     "position": 91,
+     "how": "drawn",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4416615",
+     "drawn_shelfmark": "INQUISICIÓN,71,Exp.14",
+     "drawn_title": "Proceso de fe de Joaquín Gil",
+     "drawn_dates": "1807",
+     "read_ref": "4416615",
+     "read_shelfmark": "INQUISICIÓN,71,Exp.14",
+     "read_title": "Proceso de fe de Joaquín Gil",
+     "read_dates": "1807"
+    },
+    {
+     "position": 92,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4472961",
+     "drawn_shelfmark": "INQUISICIÓN,121,Exp.16",
+     "drawn_title": "Proceso de fe de Diego de Bazán",
+     "drawn_dates": "1579 / 1580",
+     "read_ref": "4479155",
+     "read_shelfmark": "INQUISICIÓN,127,Exp.18",
+     "read_title": "Proceso de fe de Catalina de Vallo Anaya",
+     "read_dates": "1541 / 1542"
+    },
+    {
+     "position": 93,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4403918",
+     "drawn_shelfmark": "INQUISICIÓN,43,Exp.34",
+     "drawn_title": "Proceso de fe de Juan de la Peñuela",
+     "drawn_dates": "1564",
+     "read_ref": "4403918",
+     "read_shelfmark": "INQUISICIÓN,43,Exp.34",
+     "read_title": "Proceso de fe de Juan de la Peñuela",
+     "read_dates": "1564"
+    },
+    {
+     "position": 94,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4527341",
+     "drawn_shelfmark": "INQUISICIÓN,172,Exp.11",
+     "drawn_title": "Proceso de fe de Rodrigo Núñez de Silva",
+     "drawn_dates": "1654 / 1658",
+     "read_ref": "4483949",
+     "read_shelfmark": "INQUISICIÓN,131,Exp.10",
+     "read_title": "Proceso de fe de Francisco de Aguilar",
+     "read_dates": "1652 / 1654"
+    },
+    {
+     "position": 95,
+     "how": "drawn",
+     "classes": {
+      "offence": "False visionaries",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4453715",
+     "drawn_shelfmark": "INQUISICIÓN,114,Exp.7",
+     "drawn_title": "Proceso de fe de Juan García",
+     "drawn_dates": "1541",
+     "read_ref": "4453715",
+     "read_shelfmark": "INQUISICIÓN,114,Exp.7",
+     "read_title": "Proceso de fe de Juan García",
+     "read_dates": "1541"
+    },
+    {
+     "position": 96,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4422496",
+     "drawn_shelfmark": "INQUISICIÓN,72,Exp.46",
+     "drawn_title": "Proceso de fe de Juan Martín",
+     "drawn_dates": "1575",
+     "read_ref": "4419481",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.13",
+     "read_title": "Proceso de fe de Bartolomé de Jerez",
+     "read_dates": "1599"
+    },
+    {
+     "position": 97,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4406212",
+     "drawn_shelfmark": "INQUISICIÓN,46,Exp.8",
+     "drawn_title": "Proceso de fe de Diego de Rojas Carvajal",
+     "drawn_dates": "1550",
+     "read_ref": "4406212",
+     "read_shelfmark": "INQUISICIÓN,46,Exp.8",
+     "read_title": "Proceso de fe de Diego de Rojas Carvajal",
+     "read_dates": "1550"
+    },
+    {
+     "position": 98,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4548163",
+     "drawn_shelfmark": "INQUISICIÓN,195,Exp.9",
+     "drawn_title": "Proceso de fe de Mencía López",
+     "drawn_dates": "1596",
+     "read_ref": "4549553",
+     "read_shelfmark": "INQUISICIÓN,195,Exp.24",
+     "read_title": "Proceso de fe de Ángela de Mendoza",
+     "read_dates": "1571"
+    },
+    {
+     "position": 99,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4345682",
+     "drawn_shelfmark": "INQUISICIÓN,32,Exp.24",
+     "drawn_title": "Proceso de fe de Juan de Bruselas",
+     "drawn_dates": "1559",
+     "read_ref": "4345682",
+     "read_shelfmark": "INQUISICIÓN,32,Exp.24",
+     "read_title": "Proceso de fe de Juan de Bruselas",
+     "read_dates": "1559"
+    },
+    {
+     "position": 100,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4573566",
+     "drawn_shelfmark": "INQUISICIÓN,230,Exp.5",
+     "drawn_title": "Proceso de fe de fray Felipe Laiz",
+     "drawn_dates": "1614 / 1617",
+     "read_ref": "4574988",
+     "read_shelfmark": "INQUISICIÓN,232,Exp.12",
+     "read_title": "Proceso de fe de Juan Sánchez Lujan",
+     "read_dates": "1617"
+    },
+    {
+     "position": 101,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Posing as officials",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4482311",
+     "drawn_shelfmark": "INQUISICIÓN,129,Exp.5",
+     "drawn_title": "Proceso de fe de Francisco de Medina",
+     "drawn_dates": "1588",
+     "read_ref": "4482654",
+     "read_shelfmark": "INQUISICIÓN,129,Exp.10",
+     "read_title": "Proceso de fe de Gaspar de la Muelas",
+     "read_dates": "1643 / 1644"
+    },
+    {
+     "position": 102,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4438139",
+     "drawn_shelfmark": "INQUISICIÓN,86,Exp.20",
+     "drawn_title": "Proceso de fe de Catalina García de Castro",
+     "drawn_dates": "1731 / 1747",
+     "read_ref": "4438139",
+     "read_shelfmark": "INQUISICIÓN,86,Exp.20",
+     "read_title": "Proceso de fe de Catalina García de Castro",
+     "read_dates": "1731 / 1747"
+    },
+    {
+     "position": 103,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sacrilege",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4572255",
+     "drawn_shelfmark": "INQUISICIÓN,226,Exp.15",
+     "drawn_title": "Proceso de fe de Iñigo de Uncibay",
+     "drawn_dates": "1552 / 1567",
+     "read_ref": "4572255",
+     "read_shelfmark": "INQUISICIÓN,226,Exp.15",
+     "read_title": "Proceso de fe de Iñigo de Uncibay",
+     "read_dates": "1552 / 1567"
+    },
+    {
+     "position": 104,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4422435",
+     "drawn_shelfmark": "INQUISICIÓN,73,Exp.34",
+     "drawn_title": "Proceso de fe de Juan de la Puente",
+     "drawn_dates": "1582",
+     "read_ref": "4414783",
+     "read_shelfmark": "INQUISICIÓN,69,Exp.17",
+     "read_title": "Proceso de fe de Alonso de Burgos",
+     "read_dates": "1569 / 1570"
+    },
+    {
+     "position": 105,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4498679",
+     "drawn_shelfmark": "INQUISICIÓN,155,Exp.3",
+     "drawn_title": "Proceso de fe de María González",
+     "drawn_dates": "1528 / 1530",
+     "read_ref": "4486383",
+     "read_shelfmark": "INQUISICIÓN,134,Exp.8",
+     "read_title": "Proceso de fe de María Álvarez",
+     "read_dates": "1516 / 1521"
+    },
+    {
+     "position": 106,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4538432",
+     "drawn_shelfmark": "INQUISICIÓN,180,Exp.5",
+     "drawn_title": "Proceso de fe de Juan Rodríguez",
+     "drawn_dates": "1503 / 1504",
+     "read_ref": "4497054",
+     "read_shelfmark": "INQUISICIÓN,152,Exp.15",
+     "read_title": "Proceso de fe de Mayor Gómez",
+     "read_dates": "1530 / 1531"
+    },
+    {
+     "position": 107,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4439218",
+     "drawn_shelfmark": "INQUISICIÓN,87,Exp.15",
+     "drawn_title": "Proceso de fe de Francisca González",
+     "drawn_dates": "1698",
+     "read_ref": "4441640",
+     "read_shelfmark": "INQUISICIÓN,92,Exp.3",
+     "read_title": "Proceso de fe de Isabel de María de Montoya",
+     "read_dates": "1671"
+    },
+    {
+     "position": 108,
+     "how": "empty",
+     "classes": {
+      "offence": "Married clergy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4571302",
+     "drawn_shelfmark": "INQUISICIÓN,224,Exp.15",
+     "drawn_title": "Proceso de fe de Juan Ramírez",
+     "drawn_dates": "1562 / 1563",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 109,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4398717",
+     "drawn_shelfmark": "INQUISICIÓN,40,Exp.27",
+     "drawn_title": "Proceso de fe de Andrés Martínez",
+     "drawn_dates": "1606",
+     "read_ref": "4398717",
+     "read_shelfmark": "INQUISICIÓN,40,Exp.27",
+     "read_title": "Proceso de fe de Andrés Martínez",
+     "read_dates": "1606"
+    },
+    {
+     "position": 110,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4415510",
+     "drawn_shelfmark": "INQUISICIÓN,69,Exp.28",
+     "drawn_title": "Proceso de fe de Alonso de Cigales",
+     "drawn_dates": "1578 / 1579",
+     "read_ref": "4414875",
+     "read_shelfmark": "INQUISICIÓN,69,Exp.22",
+     "read_title": "Proceso de fe de Francisco Cabello",
+     "read_dates": "1571"
+    },
+    {
+     "position": 111,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4342443",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.5",
+     "drawn_title": "Proceso de fe de Blas de Aguilar",
+     "drawn_dates": "1530",
+     "read_ref": "4342443",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.5",
+     "read_title": "Proceso de fe de Blas de Aguilar",
+     "read_dates": "1530"
+    },
+    {
+     "position": 112,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4341056",
+     "drawn_shelfmark": "INQUISICIÓN,30,Exp.15",
+     "drawn_title": "Proceso de fe de Damián del Valle",
+     "drawn_dates": "1529 / 1531",
+     "read_ref": "4341056",
+     "read_shelfmark": "INQUISICIÓN,30,Exp.15",
+     "read_title": "Proceso de fe de Damián del Valle",
+     "read_dates": "1529 / 1531"
+    },
+    {
+     "position": 113,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4552871",
+     "drawn_shelfmark": "INQUISICIÓN,200,Exp.48",
+     "drawn_title": "Proceso de fe de Plácido Criado",
+     "drawn_dates": "1802",
+     "read_ref": "4557737",
+     "read_shelfmark": "INQUISICIÓN,203,Exp.29",
+     "read_title": "Proceso de fe de Agustín de Guardiola",
+     "read_dates": "1615 / 1621"
+    },
+    {
+     "position": 114,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Heretical propositions",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4570460",
+     "drawn_shelfmark": "INQUISICIÓN,222,Exp.12",
+     "drawn_title": "Proceso de fe de Miguel Rodríguez Sampayo",
+     "drawn_dates": "1768",
+     "read_ref": "4568312",
+     "read_shelfmark": "INQUISICIÓN,223,Exp.7",
+     "read_title": "Procesos de fe de Juan de Vergara",
+     "read_dates": "1530 / 1537"
+    },
+    {
+     "position": 115,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sacrilege",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4568882",
+     "drawn_shelfmark": "INQUISICIÓN,225,Exp.1",
+     "drawn_title": "Proceso de fe de Juan Barranquero",
+     "drawn_dates": "1620 / 1621",
+     "read_ref": "4568882",
+     "read_shelfmark": "INQUISICIÓN,225,Exp.1",
+     "read_title": "Proceso de fe de Juan Barranquero",
+     "read_dates": "1620 / 1621"
+    },
+    {
+     "position": 116,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4477604",
+     "drawn_shelfmark": "INQUISICIÓN,123,Exp.18",
+     "drawn_title": "Proceso de fe de Andrés Gómez",
+     "drawn_dates": "1537 / 1540",
+     "read_ref": "4476120",
+     "read_shelfmark": "INQUISICIÓN,122,Exp.13",
+     "read_title": "Proceso de fe de Alonso de Carcamo",
+     "read_dates": "1605"
+    },
+    {
+     "position": 117,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4391701",
+     "drawn_shelfmark": "INQUISICIÓN,36,Exp.22",
+     "drawn_title": "Proceso de fe de Eugenio Gómez",
+     "drawn_dates": "1559",
+     "read_ref": "4391701",
+     "read_shelfmark": "INQUISICIÓN,36,Exp.22",
+     "read_title": "Proceso de fe de Eugenio Gómez",
+     "read_dates": "1559"
+    },
+    {
+     "position": 118,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4324729",
+     "drawn_shelfmark": "INQUISICIÓN,23,Exp.19",
+     "drawn_title": "Proceso de fe de Juan Antonio Castaño",
+     "drawn_dates": "1646 / 1649",
+     "read_ref": "4324729",
+     "read_shelfmark": "INQUISICIÓN,23,Exp.19",
+     "read_title": "Proceso de fe de Juan Antonio Castaño",
+     "read_dates": "1646 / 1649"
+    },
+    {
+     "position": 119,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4470950",
+     "drawn_shelfmark": "INQUISICIÓN,119,Exp.29",
+     "drawn_title": "Proceso de fe de Francisco Gascón",
+     "drawn_dates": "1530",
+     "read_ref": "4454558",
+     "read_shelfmark": "INQUISICIÓN,119,Exp.1",
+     "read_title": "Proceso de fe de Diego de Alcaraz",
+     "read_dates": "1546"
+    },
+    {
+     "position": 120,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4499641",
+     "drawn_shelfmark": "INQUISICIÓN,155,Exp.11",
+     "drawn_title": "Proceso de fe de Pascual González Sánchez",
+     "drawn_dates": "1633 / 1636",
+     "read_ref": "4496022",
+     "read_shelfmark": "INQUISICIÓN,151,Exp.2",
+     "read_title": "Proceso de fe de Ana Gómez",
+     "read_dates": "1631 / 1638"
+    },
+    {
+     "position": 121,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4482705",
+     "drawn_shelfmark": "INQUISICIÓN,94,Exp.16",
+     "drawn_title": "Proceso de fe de Juan de Rojas",
+     "drawn_dates": "1746",
+     "read_ref": "4442674",
+     "read_shelfmark": "INQUISICIÓN,92,Exp.14",
+     "read_title": "Proceso de fe de José Navarro",
+     "read_dates": "1724"
+    },
+    {
+     "position": 122,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4494062",
+     "drawn_shelfmark": "INQUISICIÓN,147,Exp.3",
+     "drawn_title": "Proceso de fe de Luis Fernández",
+     "drawn_dates": "1507 / 1530",
+     "read_ref": "4491589",
+     "read_shelfmark": "INQUISICIÓN,141,Exp.13",
+     "read_title": "Proceso de fe de Blanca Díaz",
+     "read_dates": "1511 / 1513"
+    },
+    {
+     "position": 123,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4411259",
+     "drawn_shelfmark": "INQUISICIÓN,47,Exp.40",
+     "drawn_title": "Proceso de fe de Ambrosio Tablada y Ledesma",
+     "drawn_dates": "1624",
+     "read_ref": "4411259",
+     "read_shelfmark": "INQUISICIÓN,47,Exp.40",
+     "read_title": "Proceso de fe de Ambrosio Tablada y Ledesma",
+     "read_dates": "1624"
+    },
+    {
+     "position": 124,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4518310",
+     "drawn_shelfmark": "INQUISICIÓN,170,Exp.6",
+     "drawn_title": "Proceso de fe de José Núñez García",
+     "drawn_dates": "1694 / 1696",
+     "read_ref": "4492091",
+     "read_shelfmark": "INQUISICIÓN,143,Exp.2",
+     "read_title": "Proceso de fe de Guiomar Díaz Carrillo",
+     "read_dates": "1656 / 1657"
+    },
+    {
+     "position": 125,
+     "how": "drawn",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4419987",
+     "drawn_shelfmark": "INQUISICIÓN,72,Exp.21",
+     "drawn_title": "Proceso de fe de Laude",
+     "drawn_dates": "1611",
+     "read_ref": "4419987",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.21",
+     "read_title": "Proceso de fe de Laude",
+     "read_dates": "1611"
+    },
+    {
+     "position": 126,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4471735",
+     "drawn_shelfmark": "INQUISICIÓN,120,Exp.20",
+     "drawn_title": "Proceso de fe de Francisco Sánchez",
+     "drawn_dates": "1540",
+     "read_ref": "4472486",
+     "read_shelfmark": "INQUISICIÓN,120,Exp.30",
+     "read_title": "Proceso de fe de Alvaro de Villarreal",
+     "read_dates": "1548"
+    },
+    {
+     "position": 127,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4340446",
+     "drawn_shelfmark": "INQUISICIÓN,30,Exp.9",
+     "drawn_title": "Proceso de fe de Diego de Toledo",
+     "drawn_dates": "1532 / 1533",
+     "read_ref": "4340446",
+     "read_shelfmark": "INQUISICIÓN,30,Exp.9",
+     "read_title": "Proceso de fe de Diego de Toledo",
+     "read_dates": "1532 / 1533"
+    },
+    {
+     "position": 128,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4411193",
+     "drawn_shelfmark": "INQUISICIÓN,47,Exp.39",
+     "drawn_title": "Proceso de fe de un hombre desconocido",
+     "drawn_dates": "1818",
+     "read_ref": "4411193",
+     "read_shelfmark": "INQUISICIÓN,47,Exp.39",
+     "read_title": "Proceso de fe de un hombre desconocido",
+     "read_dates": "1818"
+    },
+    {
+     "position": 129,
+     "how": "drawn",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4454879",
+     "drawn_shelfmark": "INQUISICIÓN,120,Exp.3",
+     "drawn_title": "Proceso de fe de Asenjo de Rivera",
+     "drawn_dates": "1572 / 1573",
+     "read_ref": "4454879",
+     "read_shelfmark": "INQUISICIÓN,120,Exp.3",
+     "read_title": "Proceso de fe de Asenjo de Rivera",
+     "read_dates": "1572 / 1573"
+    },
+    {
+     "position": 130,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4563813",
+     "drawn_shelfmark": "INQUISICIÓN,211,Exp.31",
+     "drawn_title": "Proceso de fe de Diego Zazo",
+     "drawn_dates": "1536 / 1551",
+     "read_ref": "4559635",
+     "read_shelfmark": "INQUISICIÓN,205,Exp.41",
+     "read_title": "Proceso de fe de Diego de Madrid",
+     "read_dates": "1538"
+    },
+    {
+     "position": 131,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4475258",
+     "drawn_shelfmark": "INQUISICIÓN,124,Exp.23",
+     "drawn_title": "Proceso de fe de Miguel Martín",
+     "drawn_dates": "1566",
+     "read_ref": "4476191",
+     "read_shelfmark": "INQUISICIÓN,125,Exp.2",
+     "read_title": "Proceso de fe de Felipe Martínez",
+     "read_dates": "1630"
+    },
+    {
+     "position": 132,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4410805",
+     "drawn_shelfmark": "INQUISICIÓN,46,Exp.45",
+     "drawn_title": "Proceso de fe de Alonso Sánchez",
+     "drawn_dates": "1542",
+     "read_ref": "4410805",
+     "read_shelfmark": "INQUISICIÓN,46,Exp.45",
+     "read_title": "Proceso de fe de Alonso Sánchez",
+     "read_dates": "1542"
+    },
+    {
+     "position": 133,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4554217",
+     "drawn_shelfmark": "INQUISICIÓN,198,Exp.12",
+     "drawn_title": "Proceso de fe de Juan",
+     "drawn_dates": "1620",
+     "read_ref": "4549174",
+     "read_shelfmark": "INQUISICIÓN,195,Exp.16",
+     "read_title": "Proceso de fe de Antonio de Santa María",
+     "read_dates": "1623"
+    },
+    {
+     "position": 134,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4352814",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.47",
+     "drawn_title": "Proceso de fe de Felipe Arnaut",
+     "drawn_dates": "1620",
+     "read_ref": "4352814",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.47",
+     "read_title": "Proceso de fe de Felipe Arnaut",
+     "read_dates": "1620"
+    },
+    {
+     "position": 135,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4496694",
+     "drawn_shelfmark": "INQUISICIÓN,151,Exp.6",
+     "drawn_title": "Proceso de fe de Catalina Gómez",
+     "drawn_dates": "1515 / 1516",
+     "read_ref": "4495683",
+     "read_shelfmark": "INQUISICIÓN,149,Exp.10",
+     "read_title": "Proceso de fe de Martín de San Francisco",
+     "read_dates": "1529 / 1539"
+    },
+    {
+     "position": 136,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4538267",
+     "drawn_shelfmark": "INQUISICIÓN,177,Exp.12",
+     "drawn_title": "Proceso de fe de Diego Rodriguez de León",
+     "drawn_dates": "1661 / 1662",
+     "read_ref": "4518173",
+     "read_shelfmark": "INQUISICIÓN,169,Exp.1",
+     "read_title": "Proceso de fe de Antonio Núñez de Silva",
+     "read_dates": "1654 / 1658"
+    },
+    {
+     "position": 137,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4342504",
+     "drawn_shelfmark": "INQUISICIÓN,32,Exp.1a",
+     "drawn_title": "Proceso de fe de Diego de Baena",
+     "drawn_dates": "1546",
+     "read_ref": "4342504",
+     "read_shelfmark": "INQUISICIÓN,32,Exp.1a",
+     "read_title": "Proceso de fe de Diego de Baena",
+     "read_dates": "1546"
+    },
+    {
+     "position": 138,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4537116",
+     "drawn_shelfmark": "INQUISICIÓN,177,Exp.1",
+     "drawn_title": "Proceso de fe de Antonio Rodriguez de Amezquita",
+     "drawn_dates": "1664 / 1670",
+     "read_ref": "4501101",
+     "read_shelfmark": "INQUISICIÓN,159,Exp.6",
+     "read_title": "Proceso de fe de Manuel de León y Paz",
+     "read_dates": "1700 / 1701"
+    },
+    {
+     "position": 139,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4486344",
+     "drawn_shelfmark": "INQUISICIÓN,135,Exp.2",
+     "drawn_title": "Proceso de fe de Antonio de Ávila",
+     "drawn_dates": "1687 / 1691",
+     "read_ref": "4500336",
+     "read_shelfmark": "INQUISICIÓN,158,Exp.1",
+     "read_title": "Proceso de fe de Juan Ibáñez",
+     "read_dates": "1679 / 1680"
+    },
+    {
+     "position": 140,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4419481",
+     "drawn_shelfmark": "INQUISICIÓN,72,Exp.13",
+     "drawn_title": "Proceso de fe de Bartolomé de Jerez",
+     "drawn_dates": "1599",
+     "read_ref": "4420764",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.27",
+     "read_title": "Proceso de fe de Francisco López Cuchillero",
+     "read_dates": "1571 / 1575"
+    },
+    {
+     "position": 141,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4493257",
+     "drawn_shelfmark": "INQUISICIÓN,146,Exp.7",
+     "drawn_title": "Proceso de fe de Diego Fernández Gil",
+     "drawn_dates": "1633 / 1635",
+     "read_ref": "4516862",
+     "read_shelfmark": "INQUISICIÓN,165,Exp.10",
+     "read_title": "Proceso de fe de las familias Méndez y Madrid de Uceda (Guadalajara)",
+     "read_dates": "1631"
+    },
+    {
+     "position": 142,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4546302",
+     "drawn_shelfmark": "INQUISICIÓN,192,Exp.13",
+     "drawn_title": "Proceso de fe de Álvaro Deza",
+     "drawn_dates": "1545 / 1547",
+     "read_ref": "4554206",
+     "read_shelfmark": "INQUISICIÓN,197,Exp.17",
+     "read_title": "Proceso de fe de Brianda Suárez",
+     "read_dates": "1546 / 1547"
+    },
+    {
+     "position": 143,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4446972",
+     "drawn_shelfmark": "INQUISICIÓN,99,Exp.12",
+     "drawn_title": "Proceso de fe de Guillermo Flores",
+     "drawn_dates": "1623 / 1624",
+     "read_ref": "4445263",
+     "read_shelfmark": "INQUISICIÓN,99,Exp.6",
+     "read_title": "Proceso de fe de Juan de Eguio",
+     "read_dates": "1645 / 1649"
+    },
+    {
+     "position": 144,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4327043",
+     "drawn_shelfmark": "INQUISICIÓN,25,Exp.4",
+     "drawn_title": "Proceso de fe de Juan García",
+     "drawn_dates": "1554",
+     "read_ref": "4327043",
+     "read_shelfmark": "INQUISICIÓN,25,Exp.4",
+     "read_title": "Proceso de fe de Juan García",
+     "read_dates": "1554"
+    },
+    {
+     "position": 145,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4422636",
+     "drawn_shelfmark": "INQUISICIÓN,73,Exp.36",
+     "drawn_title": "Proceso de fe de Justo de Quicio",
+     "drawn_dates": "1580",
+     "read_ref": "4421510",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.37",
+     "read_title": "Proceso de fe de Juan de Lorca",
+     "read_dates": "1573 / 1575"
+    },
+    {
+     "position": 146,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4572319",
+     "drawn_shelfmark": "INQUISICIÓN,227,Exp.5",
+     "drawn_title": "Proceso de fe de fray Antonio de Arganda",
+     "drawn_dates": "1782 / 1794",
+     "read_ref": "4574250",
+     "read_shelfmark": "INQUISICIÓN,232,Exp.2",
+     "read_title": "Proceso de fe de Leonardo de las Rivas Balbín",
+     "read_dates": "1766"
+    },
+    {
+     "position": 147,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4346319",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.37",
+     "drawn_title": "Proceso de fe de Juan del Arco",
+     "drawn_dates": "1552",
+     "read_ref": "4346319",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.37",
+     "read_title": "Proceso de fe de Juan del Arco",
+     "read_dates": "1552"
+    },
+    {
+     "position": 148,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4548763",
+     "drawn_shelfmark": "INQUISICIÓN,195,Exp.12",
+     "drawn_title": "Proceso de fe de Lorenzo",
+     "drawn_dates": "1573 / 1576",
+     "read_ref": "4551002",
+     "read_shelfmark": "INQUISICIÓN,196,Exp.25",
+     "read_title": "Proceso de fe de Alonso Ramírez",
+     "read_dates": "1566"
+    },
+    {
+     "position": 149,
+     "how": "empty",
+     "classes": {
+      "offence": "Erroneous propositions",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4565558",
+     "drawn_shelfmark": "INQUISICIÓN,213,Exp.17",
+     "drawn_title": "Proceso de fe de fray Gregorio de Escobar",
+     "drawn_dates": "1632 / 1633",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 150,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4483367",
+     "drawn_shelfmark": "INQUISICIÓN,131,Exp.5",
+     "drawn_title": "Proceso de fe de Teresa de Acre",
+     "drawn_dates": "1493 / 1494",
+     "read_ref": "4516641",
+     "read_shelfmark": "INQUISICIÓN,165,Exp.1",
+     "read_title": "Proceso de fe de Juan Martínez de los Olivos",
+     "read_dates": "1484 / 1485"
+    },
+    {
+     "position": 151,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4440682",
+     "drawn_shelfmark": "INQUISICIÓN,90,Exp.16",
+     "drawn_title": "Proceso de fe de Isabel Martínez",
+     "drawn_dates": "1598",
+     "read_ref": "4440470",
+     "read_shelfmark": "INQUISICIÓN,91,Exp.11",
+     "read_title": "Proceso de fe de Alonso de Montenegro Rojas y otros",
+     "read_dates": "1557 / 1559"
+    },
+    {
+     "position": 152,
+     "how": "empty",
+     "classes": {
+      "offence": "Heretical propositions",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4570585",
+     "drawn_shelfmark": "INQUISICIÓN,221,Exp.16",
+     "drawn_title": "Proceso de fe de Rafael Hurtado",
+     "drawn_dates": "1675 / 1677",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 153,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous propositions",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4566435",
+     "drawn_shelfmark": "INQUISICIÓN,217,Exp.10",
+     "drawn_title": "Proceso de fe de Juan Calvo de Padilla",
+     "drawn_dates": "1573 / 1579",
+     "read_ref": "4566631",
+     "read_shelfmark": "INQUISICIÓN,219,Exp.5",
+     "read_title": "Proceso de fe de Francisco Ortiz",
+     "read_dates": "1529 / 1532"
+    },
+    {
+     "position": 154,
+     "how": "empty",
+     "classes": {
+      "offence": "Heretical propositions",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4568019",
+     "drawn_shelfmark": "INQUISICIÓN,223,Exp.3",
+     "drawn_title": "Proceso de fe de María Vicenta Santa María",
+     "drawn_dates": "1785",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 155,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4559653",
+     "drawn_shelfmark": "INQUISICIÓN,206,Exp.18",
+     "drawn_title": "Proceso de fe de Antón Merlín",
+     "drawn_dates": "1582",
+     "read_ref": "4560225",
+     "read_shelfmark": "INQUISICIÓN,207,Exp.15",
+     "read_title": "Proceso de fe de Bartolomé de Palencia",
+     "read_dates": "1553"
+    },
+    {
+     "position": 156,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4435975",
+     "drawn_shelfmark": "INQUISICIÓN,82,Exp.23",
+     "drawn_title": "Proceso de fe de María Barrera",
+     "drawn_dates": "1625",
+     "read_ref": "4435975",
+     "read_shelfmark": "INQUISICIÓN,82,Exp.23",
+     "read_title": "Proceso de fe de María Barrera",
+     "read_dates": "1625"
+    },
+    {
+     "position": 157,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4556178",
+     "drawn_shelfmark": "INQUISICIÓN,203,Exp.7",
+     "drawn_title": "Proceso de fe de Pedro García",
+     "drawn_dates": "1583",
+     "read_ref": "4560236",
+     "read_shelfmark": "INQUISICIÓN,206,Exp.28",
+     "read_title": "Proceso de fe de Antón Moreno",
+     "read_dates": "1579"
+    },
+    {
+     "position": 158,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4496799",
+     "drawn_shelfmark": "INQUISICIÓN,151,Exp.7",
+     "drawn_title": "Proceso de fe de Diego Gómez",
+     "drawn_dates": "1510 / 1511",
+     "read_ref": "4488824",
+     "read_shelfmark": "INQUISICIÓN,137,Exp.13",
+     "read_title": "Proceso de fe de Juan Beltrán",
+     "read_dates": "1516 / 1521"
+    },
+    {
+     "position": 159,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4331056",
+     "drawn_shelfmark": "INQUISICIÓN,27,Exp.2",
+     "drawn_title": "Proceso de fe de Francisco de Madrid",
+     "drawn_dates": "1577 / 1578",
+     "read_ref": "4331056",
+     "read_shelfmark": "INQUISICIÓN,27,Exp.2",
+     "read_title": "Proceso de fe de Francisco de Madrid",
+     "read_dates": "1577 / 1578"
+    },
+    {
+     "position": 160,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4551730",
+     "drawn_shelfmark": "INQUISICIÓN,200,Exp.32",
+     "drawn_title": "Proceso de fe de Alonso Cardador",
+     "drawn_dates": "1554",
+     "read_ref": "4556192",
+     "read_shelfmark": "INQUISICIÓN,201,Exp.37",
+     "read_title": "Proceso de fe de Cristóbal Falcón",
+     "read_dates": "1590 / 1610"
+    },
+    {
+     "position": 161,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Abetting",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4432601",
+     "drawn_shelfmark": "INQUISICIÓN,79,Exp.18",
+     "drawn_title": "Proceso de fe de Alonso Hernández",
+     "drawn_dates": "1591 / 1592",
+     "read_ref": "4432780",
+     "read_shelfmark": "INQUISICIÓN,80,Exp.9",
+     "read_title": "Proceso de fe de Alonso de la Orden",
+     "read_dates": "1567 / 1569"
+    },
+    {
+     "position": 162,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4559714",
+     "drawn_shelfmark": "INQUISICIÓN,208,Exp.19",
+     "drawn_title": "Proceso de fe de Juan Hernando Redondo",
+     "drawn_dates": "1553",
+     "read_ref": "4557810",
+     "read_shelfmark": "INQUISICIÓN,203,Exp.32",
+     "read_title": "Proceso de fe de Pedro Guerra",
+     "read_dates": "1570"
+    },
+    {
+     "position": 163,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4391632",
+     "drawn_shelfmark": "INQUISICIÓN,37,Exp.4",
+     "drawn_title": "Proceso de fe de Gabriel González",
+     "drawn_dates": "1606",
+     "read_ref": "4391632",
+     "read_shelfmark": "INQUISICIÓN,37,Exp.4",
+     "read_title": "Proceso de fe de Gabriel González",
+     "read_dates": "1606"
+    },
+    {
+     "position": 164,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4495702",
+     "drawn_shelfmark": "INQUISICIÓN,150,Exp.14",
+     "drawn_title": "Proceso de fe de Ruy García Cachito",
+     "drawn_dates": "1486",
+     "read_ref": "4487185",
+     "read_shelfmark": "INQUISICIÓN,134,Exp.19",
+     "read_title": "Proceso de fe de Rodrigo Alonso Aravalle",
+     "read_dates": "1485"
+    },
+    {
+     "position": 165,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4492554",
+     "drawn_shelfmark": "INQUISICIÓN,145,Exp.3",
+     "drawn_title": "Proceso de fe de Manuel Enríquez",
+     "drawn_dates": "1647",
+     "read_ref": "4494257",
+     "read_shelfmark": "INQUISICIÓN,147,Exp.7",
+     "read_title": "Proceso de fe de María Fernández Sandoval",
+     "read_dates": "1650 / 1654"
+    },
+    {
+     "position": 166,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4553592",
+     "drawn_shelfmark": "INQUISICIÓN,201,Exp.1",
+     "drawn_title": "Proceso de fe de Esteban Daganzo",
+     "drawn_dates": "1549",
+     "read_ref": "4552218",
+     "read_shelfmark": "INQUISICIÓN,200,Exp.37",
+     "read_title": "Proceso de fe de Catalina",
+     "read_dates": "1526"
+    },
+    {
+     "position": 167,
+     "how": "empty",
+     "classes": {
+      "offence": "Heretical propositions",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4568554",
+     "drawn_shelfmark": "INQUISICIÓN,223,Exp.9",
+     "drawn_title": "Proceso de fe de Carlos Vidal",
+     "drawn_dates": "1760 / 1761",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 168,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4330604",
+     "drawn_shelfmark": "INQUISICIÓN,26,Exp.13",
+     "drawn_title": "Proceso de fe de Diego López",
+     "drawn_dates": "1534 / 1536",
+     "read_ref": "4330604",
+     "read_shelfmark": "INQUISICIÓN,26,Exp.13",
+     "read_title": "Proceso de fe de Diego López",
+     "read_dates": "1534 / 1536"
+    },
+    {
+     "position": 169,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4557266",
+     "drawn_shelfmark": "INQUISICIÓN,203,Exp.20",
+     "drawn_title": "Proceso de fe de Álvaro González",
+     "drawn_dates": "1536",
+     "read_ref": "4555692",
+     "read_shelfmark": "INQUISICIÓN,202,Exp.28",
+     "read_title": "Proceso de fe de Gil García",
+     "read_dates": "1543"
+    },
+    {
+     "position": 170,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4359539",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.36",
+     "drawn_title": "Proceso de fe de Juan de Cervantes",
+     "drawn_dates": "1609",
+     "read_ref": "4359539",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.36",
+     "read_title": "Proceso de fe de Juan de Cervantes",
+     "read_dates": "1609"
+    },
+    {
+     "position": 171,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4553590",
+     "drawn_shelfmark": "INQUISICIÓN,197,Exp.10",
+     "drawn_title": "Proceso de fe de Lucía de Salazar",
+     "drawn_dates": "1607",
+     "read_ref": "4543143",
+     "read_shelfmark": "INQUISICIÓN,191,Exp.6",
+     "read_title": "Proceso de fe de Alife, Fata y Susa",
+     "read_dates": "1643"
+    },
+    {
+     "position": 172,
+     "how": "drawn",
+     "classes": {
+      "offence": "Forbidden books",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4546878",
+     "drawn_shelfmark": "INQUISICIÓN,190,Exp.37",
+     "drawn_title": "Proceso de fe de Bernardo de Tremal",
+     "drawn_dates": "1484",
+     "read_ref": "4546878",
+     "read_shelfmark": "INQUISICIÓN,190,Exp.37",
+     "read_title": "Proceso de fe de Bernardo de Tremal",
+     "read_dates": "1484"
+    },
+    {
+     "position": 173,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4410645",
+     "drawn_shelfmark": "INQUISICIÓN,46,Exp.43",
+     "drawn_title": "Proceso de fe de Felipe de Galves",
+     "drawn_dates": "1536 / 1539",
+     "read_ref": "4410645",
+     "read_shelfmark": "INQUISICIÓN,46,Exp.43",
+     "read_title": "Proceso de fe de Felipe de Galves",
+     "read_dates": "1536 / 1539"
+    },
+    {
+     "position": 174,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4549052",
+     "drawn_shelfmark": "INQUISICIÓN,196,Exp.4",
+     "drawn_title": "Procesos de fe de Antonio Moreno y de Daniel Conde",
+     "drawn_dates": "1609 / 1610",
+     "read_ref": "4556894",
+     "read_shelfmark": "INQUISICIÓN,193,Exp.12",
+     "read_title": "Proceso de fe de Hametillo",
+     "read_dates": "1640"
+    },
+    {
+     "position": 175,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4390594",
+     "drawn_shelfmark": "INQUISICIÓN,35,Exp.14",
+     "drawn_title": "Proceso de fe de Catalina García",
+     "drawn_dates": "1548 / 1549",
+     "read_ref": "4390594",
+     "read_shelfmark": "INQUISICIÓN,35,Exp.14",
+     "read_title": "Proceso de fe de Catalina García",
+     "read_dates": "1548 / 1549"
+    },
+    {
+     "position": 176,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4396735",
+     "drawn_shelfmark": "INQUISICIÓN,39,Exp.15",
+     "drawn_title": "Proceso de fe de Alonso López",
+     "drawn_dates": "1554",
+     "read_ref": "4396735",
+     "read_shelfmark": "INQUISICIÓN,39,Exp.15",
+     "read_title": "Proceso de fe de Alonso López",
+     "read_dates": "1554"
+    },
+    {
+     "position": 177,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4352554",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.9",
+     "drawn_title": "Proceso de fe de Juan del Campo Cencerrado",
+     "drawn_dates": "1694",
+     "read_ref": "4352554",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.9",
+     "read_title": "Proceso de fe de Juan del Campo Cencerrado",
+     "read_dates": "1694"
+    },
+    {
+     "position": 178,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4487065",
+     "drawn_shelfmark": "INQUISICIÓN,134,Exp.17",
+     "drawn_title": "Proceso de fe de una mujer",
+     "drawn_dates": "1801",
+     "read_ref": "4541652",
+     "read_shelfmark": "INQUISICIÓN,188,Exp.3",
+     "read_title": "Proceso de fe de Diego Ventura Pastor",
+     "read_dates": "1755 / 1760"
+    },
+    {
+     "position": 179,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4403025",
+     "drawn_shelfmark": "INQUISICIÓN,42,Exp.18",
+     "drawn_title": "Proceso de fe de Alonso de Morlanes",
+     "drawn_dates": "1538",
+     "read_ref": "4403025",
+     "read_shelfmark": "INQUISICIÓN,42,Exp.18",
+     "read_title": "Proceso de fe de Alonso de Morlanes",
+     "read_dates": "1538"
+    },
+    {
+     "position": 180,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4327940",
+     "drawn_shelfmark": "INQUISICIÓN,25,Exp.9",
+     "drawn_title": "Proceso de fe de Francisca Gómez",
+     "drawn_dates": "1716 / 1720",
+     "read_ref": "4327940",
+     "read_shelfmark": "INQUISICIÓN,25,Exp.9",
+     "read_title": "Proceso de fe de Francisca Gómez",
+     "read_dates": "1716 / 1720"
+    },
+    {
+     "position": 181,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4403953",
+     "drawn_shelfmark": "INQUISICIÓN,44,Exp.14",
+     "drawn_title": "Proceso de fe de Antonio de la Plaza",
+     "drawn_dates": "1553",
+     "read_ref": "4403953",
+     "read_shelfmark": "INQUISICIÓN,44,Exp.14",
+     "read_title": "Proceso de fe de Antonio de la Plaza",
+     "read_dates": "1553"
+    },
+    {
+     "position": 182,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4498191",
+     "drawn_shelfmark": "INQUISICIÓN,154,Exp.28",
+     "drawn_title": "Proceso de fe de María González",
+     "drawn_dates": "1483 / 1484",
+     "read_ref": "4483518",
+     "read_shelfmark": "INQUISICIÓN,133,Exp.6",
+     "read_title": "Proceso de fe de Mencía Alonso",
+     "read_dates": "1489"
+    },
+    {
+     "position": 183,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4442674",
+     "drawn_shelfmark": "INQUISICIÓN,92,Exp.14",
+     "drawn_title": "Proceso de fe de José Navarro",
+     "drawn_dates": "1724",
+     "read_ref": "4444590",
+     "read_shelfmark": "INQUISICIÓN,97,Exp.13",
+     "read_title": "Proceso de fe de Baltasar de Villanueva",
+     "read_dates": "1718 / 1719"
+    },
+    {
+     "position": 184,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4476345",
+     "drawn_shelfmark": "INQUISICIÓN,122,Exp.17",
+     "drawn_title": "Proceso de fe de Juan de Cazorla",
+     "drawn_dates": "1558",
+     "read_ref": "4477790",
+     "read_shelfmark": "INQUISICIÓN,122,Exp.29",
+     "read_title": "Proceso criminal de Alonso Fernández de Santiago",
+     "read_dates": "1601"
+    },
+    {
+     "position": 185,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4501032",
+     "drawn_shelfmark": "INQUISICIÓN,159,Exp.4",
+     "drawn_title": "Proceso de fe de Francisco de León y García",
+     "drawn_dates": "1669 / 1673",
+     "read_ref": "4539962",
+     "read_shelfmark": "INQUISICIÓN,183,Exp.4",
+     "read_title": "Proceso de fe de Teresa de Salazar",
+     "read_dates": "1672 / 1678"
+    },
+    {
+     "position": 186,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4488925",
+     "drawn_shelfmark": "INQUISICIÓN,138,Exp.16",
+     "drawn_title": "Proceso de fe de María Carlos",
+     "drawn_dates": "1651 / 1653",
+     "read_ref": "4488966",
+     "read_shelfmark": "INQUISICIÓN,137,Exp.16",
+     "read_title": "Proceso de fe de Isabel Borjes",
+     "read_dates": "1661"
+    },
+    {
+     "position": 187,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4490986",
+     "drawn_shelfmark": "INQUISICIÓN,140,Exp.4b",
+     "drawn_title": "Proceso de fe de Fernán Báez",
+     "drawn_dates": "1630 / 1632",
+     "read_ref": "4494771",
+     "read_shelfmark": "INQUISICIÓN,145,Exp.13",
+     "read_title": "Proceso de fe de Francisco del Espíritu Santo",
+     "read_dates": "1615 / 1618"
+    },
+    {
+     "position": 188,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4352999",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.16",
+     "drawn_title": "Proceso de fe de Manuel Carrán y Manuel Pajero",
+     "drawn_dates": "1707",
+     "read_ref": "4352999",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.16",
+     "read_title": "Proceso de fe de Manuel Carrán y Manuel Pajero",
+     "read_dates": "1707"
+    },
+    {
+     "position": 189,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4478003",
+     "drawn_shelfmark": "INQUISICIÓN,125,Exp.19",
+     "drawn_title": "Proceso de fe de Miguel Navarro",
+     "drawn_dates": "1616",
+     "read_ref": "4479471",
+     "read_shelfmark": "INQUISICIÓN,126,Exp.17",
+     "read_title": "Proceso de fe de Cristóbal Rodríguez Barahona",
+     "read_dates": "1649 / 1650"
+    },
+    {
+     "position": 190,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4399729",
+     "drawn_shelfmark": "INQUISICIÓN,39,Exp.38",
+     "drawn_title": "Proceso de fe de Juan Martín Lorencio",
+     "drawn_dates": "1552",
+     "read_ref": "4399729",
+     "read_shelfmark": "INQUISICIÓN,39,Exp.38",
+     "read_title": "Proceso de fe de Juan Martín Lorencio",
+     "read_dates": "1552"
+    },
+    {
+     "position": 191,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Forgers",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4427277",
+     "drawn_shelfmark": "INQUISICIÓN,76,Exp.11",
+     "drawn_title": "Proceso de fe de Juan Tomás de Garci López y de Bartolomé Estavillo",
+     "drawn_dates": "1713 / 1716",
+     "read_ref": "4428469",
+     "read_shelfmark": "INQUISICIÓN,78,Exp.1",
+     "read_title": "Proceso de fe de Ventura de Mier",
+     "read_dates": "1721 / 1722"
+    },
+    {
+     "position": 192,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4389687",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.8a",
+     "drawn_title": "Proceso de fe de Juan Camargo",
+     "drawn_dates": "1533",
+     "read_ref": "4389687",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.8a",
+     "read_title": "Proceso de fe de Juan Camargo",
+     "read_dates": "1533"
+    },
+    {
+     "position": 193,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4484401",
+     "drawn_shelfmark": "INQUISICIÓN,131,Exp.12",
+     "drawn_title": "Proceso de fe de Rodrigo Ajir",
+     "drawn_dates": "1490",
+     "read_ref": "4537435",
+     "read_shelfmark": "INQUISICIÓN,176,Exp.10",
+     "read_title": "Proceso de fe de Inés Robles",
+     "read_dates": "1486 / 1487"
+    },
+    {
+     "position": 194,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4536764",
+     "drawn_shelfmark": "INQUISICIÓN,173,Exp.14",
+     "drawn_title": "Proceso de fe de Alfonso Pavón",
+     "drawn_dates": "1502 / 1503",
+     "read_ref": "4486820",
+     "read_shelfmark": "INQUISICIÓN,134,Exp.15",
+     "read_title": "Proceso de fe de la mujer de Diego López",
+     "read_dates": "1507"
+    },
+    {
+     "position": 195,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4488128",
+     "drawn_shelfmark": "INQUISICIÓN,138,Exp.5",
+     "drawn_title": "Proceso de fe de Juan Caldes",
+     "drawn_dates": "1484 / 1485",
+     "read_ref": "4497795",
+     "read_shelfmark": "INQUISICIÓN,154,Exp.20",
+     "read_title": "Proceso de fe de Juana González",
+     "read_dates": "1485"
+    },
+    {
+     "position": 196,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4452557",
+     "drawn_shelfmark": "INQUISICIÓN,112,Exp.19",
+     "drawn_title": "Proceso de fe de Gaspar de Torralba",
+     "drawn_dates": "1531 / 1532",
+     "read_ref": "4451166",
+     "read_shelfmark": "INQUISICIÓN,112,Exp.7",
+     "read_title": "Proceso de fe de Francisco del Río",
+     "read_dates": "1545 / 1550"
+    },
+    {
+     "position": 197,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4543231",
+     "drawn_shelfmark": "INQUISICIÓN,191,Exp.9",
+     "drawn_title": "Proceso de fe de Juan Alonso",
+     "drawn_dates": "1540 / 1544",
+     "read_ref": "4543351",
+     "read_shelfmark": "INQUISICIÓN,191,Exp.11",
+     "read_title": "Proceso de fe de Isabel Álvarez",
+     "read_dates": "1533 / 1539"
+    },
+    {
+     "position": 198,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous propositions",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4566351",
+     "drawn_shelfmark": "INQUISICIÓN,219,Exp.1",
+     "drawn_title": "Proceso de fe de Alonso de San Miguel Piña",
+     "drawn_dates": "1660 / 1667",
+     "read_ref": "4566090",
+     "read_shelfmark": "INQUISICIÓN,217,Exp.7",
+     "read_title": "Proceso de fe de fray Ponciano Basurto",
+     "read_dates": "1610 / 1612"
+    },
+    {
+     "position": 199,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4345995",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.34",
+     "drawn_title": "Proceso de fe de Bartolomé de Aragón",
+     "drawn_dates": "1551",
+     "read_ref": "4345995",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.34",
+     "read_title": "Proceso de fe de Bartolomé de Aragón",
+     "read_dates": "1551"
+    },
+    {
+     "position": 200,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4493727",
+     "drawn_shelfmark": "INQUISICIÓN,146,Exp.10",
+     "drawn_title": "Proceso de fe de Gaspar Fernández",
+     "drawn_dates": "1625 / 1626",
+     "read_ref": "4495771",
+     "read_shelfmark": "INQUISICIÓN,150,Exp.18",
+     "read_title": "Proceso de fe de Manuel Gil Enríquez",
+     "read_dates": "1633 / 1634"
+    },
+    {
+     "position": 201,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4496952",
+     "drawn_shelfmark": "INQUISICIÓN,152,Exp.11",
+     "drawn_title": "Proceso de fe de Leonor Gómez",
+     "drawn_dates": "1487 / 1488",
+     "read_ref": "4542272",
+     "read_shelfmark": "INQUISICIÓN,188,Exp.13",
+     "read_title": "Proceso de fe de Fray Diego de Zamora",
+     "read_dates": "1489 / 1490"
+    },
+    {
+     "position": 202,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4537546",
+     "drawn_shelfmark": "INQUISICIÓN,176,Exp.12",
+     "drawn_title": "Proceso de fe de Rodrigo, hijo de Juan López",
+     "drawn_dates": "1500 / 1501",
+     "read_ref": "4492268",
+     "read_shelfmark": "INQUISICIÓN,143,Exp.6",
+     "read_title": "Proceso de fe de Juan Díaz",
+     "read_dates": "1489 / 1490"
+    },
+    {
+     "position": 203,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4556089",
+     "drawn_shelfmark": "INQUISICIÓN,203,Exp.6",
+     "drawn_title": "Proceso de fe de Miguel García",
+     "drawn_dates": "1558",
+     "read_ref": "4558800",
+     "read_shelfmark": "INQUISICIÓN,205,Exp.27",
+     "read_title": "Proceso de fe de Juan López",
+     "read_dates": "1553"
+    },
+    {
+     "position": 204,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4558520",
+     "drawn_shelfmark": "INQUISICIÓN,205,Exp.15",
+     "drawn_title": "Proceso de fe de Beatriz López",
+     "drawn_dates": "1537",
+     "read_ref": "4553925",
+     "read_shelfmark": "INQUISICIÓN,201,Exp.5",
+     "read_title": "Proceso de fe de Alonso Díaz",
+     "read_dates": "1537"
+    },
+    {
+     "position": 205,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4436916",
+     "drawn_shelfmark": "INQUISICIÓN,86,Exp.8",
+     "drawn_title": "Proceso de fe de Valeriano de Figueredo",
+     "drawn_dates": "1648",
+     "read_ref": "4436916",
+     "read_shelfmark": "INQUISICIÓN,86,Exp.8",
+     "read_title": "Proceso de fe de Valeriano de Figueredo",
+     "read_dates": "1648"
+    },
+    {
+     "position": 206,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4562783",
+     "drawn_shelfmark": "INQUISICIÓN,209,Exp.19",
+     "drawn_title": "Proceso de fe de Damián Sánchez",
+     "drawn_dates": "1569",
+     "read_ref": "4561738",
+     "read_shelfmark": "INQUISICIÓN,210,Exp.2",
+     "read_title": "Proceso de fe de Pedro Sánchez",
+     "read_dates": "1549"
+    },
+    {
+     "position": 207,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4560054",
+     "drawn_shelfmark": "INQUISICIÓN,205,Exp.45",
+     "drawn_title": "Proceso de fe de Magdalena",
+     "drawn_dates": "1569",
+     "read_ref": "4556087",
+     "read_shelfmark": "INQUISICIÓN,201,Exp.35",
+     "read_title": "Proceso de fe de Alonso Falcón",
+     "read_dates": "1547"
+    },
+    {
+     "position": 208,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous propositions",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4567925",
+     "drawn_shelfmark": "INQUISICIÓN,220,Exp.13",
+     "drawn_title": "Proceso de fe de Juan de Villanueva",
+     "drawn_dates": "1541",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 209,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4441966",
+     "drawn_shelfmark": "INQUISICIÓN,95,Exp.5",
+     "drawn_title": "Proceso de fe de María Ruano, Magdalena Muñoz, Florencia Rojo, Josefa Gómez, Manuela de la Soledad",
+     "drawn_dates": "1783 / 1786",
+     "read_ref": "4441966",
+     "read_shelfmark": "INQUISICIÓN,95,Exp.5",
+     "read_title": "Proceso de fe de María Ruano, Magdalena Muñoz, Florencia Rojo, Josefa Gómez, Manuela de la Soledad",
+     "read_dates": "1783 / 1786"
+    },
+    {
+     "position": 210,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4445806",
+     "drawn_shelfmark": "INQUISICIÓN,101,Exp.2",
+     "drawn_title": "Proceso de fe de Juan de la Puebla",
+     "drawn_dates": "1509 / 1525",
+     "read_ref": "4448016",
+     "read_shelfmark": "INQUISICIÓN,99,Exp.20",
+     "read_title": "Proceso de fe de Sebastián Gómez",
+     "read_dates": "1530 / 1531"
+    },
+    {
+     "position": 211,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4403124",
+     "drawn_shelfmark": "INQUISICIÓN,42,Exp.20",
+     "drawn_title": "Proceso de fe de Alonso de Moya",
+     "drawn_dates": "1552",
+     "read_ref": "4403124",
+     "read_shelfmark": "INQUISICIÓN,42,Exp.20",
+     "read_title": "Proceso de fe de Alonso de Moya",
+     "read_dates": "1552"
+    },
+    {
+     "position": 212,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4437683",
+     "drawn_shelfmark": "INQUISICIÓN,88,Exp.2",
+     "drawn_title": "Proceso de fe de Ana Hernández Naranja",
+     "drawn_dates": "1625",
+     "read_ref": "4434548",
+     "read_shelfmark": "INQUISICIÓN,82,Exp.8",
+     "read_title": "Proceso de fe de Mariana Álvarez",
+     "read_dates": "1649 / 1650"
+    },
+    {
+     "position": 213,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4440470",
+     "drawn_shelfmark": "INQUISICIÓN,91,Exp.11",
+     "drawn_title": "Proceso de fe de Alonso de Montenegro Rojas y otros",
+     "drawn_dates": "1557 / 1559",
+     "read_ref": "4439282",
+     "read_shelfmark": "INQUISICIÓN,87,Exp.20",
+     "read_title": "Proceso de fe de Prudencia Grillo y de Isabel de Rivera",
+     "read_dates": "1571"
+    },
+    {
+     "position": 214,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4557107",
+     "drawn_shelfmark": "INQUISICIÓN,204,Exp.19",
+     "drawn_title": "Proceso de fe de Juan Hernández",
+     "drawn_dates": "1556",
+     "read_ref": "4556842",
+     "read_shelfmark": "INQUISICIÓN,204,Exp.11",
+     "read_title": "Proceso de fe de Catalina Hernández",
+     "read_dates": "1537"
+    },
+    {
+     "position": 215,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4540065",
+     "drawn_shelfmark": "INQUISICIÓN,185,Exp.6",
+     "drawn_title": "Proceso de fe de fray Alfonso de Toledo",
+     "drawn_dates": "1487 / 1488",
+     "read_ref": "4499819",
+     "read_shelfmark": "INQUISICIÓN,155,Exp.17",
+     "read_title": "Proceso de fe de Sancho González de la Plazuela",
+     "read_dates": "1489 / 1490"
+    },
+    {
+     "position": 216,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4539912",
+     "drawn_shelfmark": "INQUISICIÓN,185,Exp.1",
+     "drawn_title": "Proceso de fe de Rodrigo de Talavera",
+     "drawn_dates": "1512 / 1521",
+     "read_ref": "4541205",
+     "read_shelfmark": "INQUISICIÓN,183,Exp.14",
+     "read_title": "Proceso de fe de Diego Sánchez de San Pedro",
+     "read_dates": "1509 / 1512"
+    },
+    {
+     "position": 217,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Various",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4578140",
+     "drawn_shelfmark": "INQUISICIÓN,234,Exp.15",
+     "drawn_title": "Proceso de fe de José Antonio Álvarez",
+     "drawn_dates": "1808",
+     "read_ref": "4594398",
+     "read_shelfmark": "INQUISICIÓN,49,Exp.13",
+     "read_title": "Proceso de fe de María Alfonso",
+     "read_dates": "1643"
+    },
+    {
+     "position": 218,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4575160",
+     "drawn_shelfmark": "INQUISICIÓN,231,Exp.14",
+     "drawn_title": "Proceso de fe de Manuel de la Peraleja",
+     "drawn_dates": "1757 / 1771",
+     "read_ref": "4572755",
+     "read_shelfmark": "INQUISICIÓN,227,Exp.14",
+     "read_title": "Proceso de fe de Francisco Bustamante",
+     "read_dates": "1815"
+    },
+    {
+     "position": 219,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4561892",
+     "drawn_shelfmark": "INQUISICIÓN,209,Exp.4",
+     "drawn_title": "Proceso de fe de Juan de Salas",
+     "drawn_dates": "1572",
+     "read_ref": "4562615",
+     "read_shelfmark": "INQUISICIÓN,211,Exp.13",
+     "read_title": "Proceso de fe de Alejo de Véjar",
+     "read_dates": "1545"
+    },
+    {
+     "position": 220,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4414783",
+     "drawn_shelfmark": "INQUISICIÓN,69,Exp.17",
+     "drawn_title": "Proceso de fe de Alonso de Burgos",
+     "drawn_dates": "1569 / 1570",
+     "read_ref": "4418565",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.1",
+     "read_title": "Proceso de fe de Jerónimo Hernández de Baeza",
+     "read_dates": "1565"
+    },
+    {
+     "position": 221,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous propositions",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4566012",
+     "drawn_shelfmark": "INQUISICIÓN,217,Exp.5",
+     "drawn_title": "Proceso de fe de fray Francisco de Arroyo",
+     "drawn_dates": "1673 / 1674",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 222,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4441640",
+     "drawn_shelfmark": "INQUISICIÓN,92,Exp.3",
+     "drawn_title": "Proceso de fe de Isabel de María de Montoya",
+     "drawn_dates": "1671",
+     "read_ref": "4480096",
+     "read_shelfmark": "INQUISICIÓN,94,Exp.7",
+     "read_title": "Proceso de fe de Águeda Rodríguez",
+     "read_dates": "1668 / 1669"
+    },
+    {
+     "position": 223,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4390718",
+     "drawn_shelfmark": "INQUISICIÓN,34,Exp.53",
+     "drawn_title": "Proceso de fe de Alonso Franco",
+     "drawn_dates": "1554",
+     "read_ref": "4390718",
+     "read_shelfmark": "INQUISICIÓN,34,Exp.53",
+     "read_title": "Proceso de fe de Alonso Franco",
+     "read_dates": "1554"
+    },
+    {
+     "position": 224,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4494037",
+     "drawn_shelfmark": "INQUISICIÓN,147,Exp.2",
+     "drawn_title": "Proceso de fe de Luis Fernández",
+     "drawn_dates": "1503 / 1504",
+     "read_ref": "4500465",
+     "read_shelfmark": "INQUISICIÓN,158,Exp.6",
+     "read_title": "Proceso de fe de Isabel Ortolano López",
+     "read_dates": "1501"
+    },
+    {
+     "position": 225,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4557140",
+     "drawn_shelfmark": "INQUISICIÓN,201,Exp.45",
+     "drawn_title": "Proceso de fe de Juan Francés",
+     "drawn_dates": "1536",
+     "read_ref": "4561622",
+     "read_shelfmark": "INQUISICIÓN,208,Exp.48",
+     "read_title": "Proceso de fe de Juan Ruiz",
+     "read_dates": "1550"
+    },
+    {
+     "position": 226,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4414875",
+     "drawn_shelfmark": "INQUISICIÓN,69,Exp.22",
+     "drawn_title": "Proceso de fe de Francisco Cabello",
+     "drawn_dates": "1571",
+     "read_ref": "4413948",
+     "read_shelfmark": "INQUISICIÓN,69,Exp.8",
+     "read_title": "Proceso de fe de Juan Álvarez",
+     "read_dates": "1568"
+    },
+    {
+     "position": 227,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4420764",
+     "drawn_shelfmark": "INQUISICIÓN,72,Exp.27",
+     "drawn_title": "Proceso de fe de Francisco López Cuchillero",
+     "drawn_dates": "1571 / 1575",
+     "read_ref": "4413240",
+     "read_shelfmark": "INQUISICIÓN,70,Exp.4",
+     "read_title": "Proceso de fe de Andrés Díaz",
+     "read_dates": "1568 / 1569"
+    },
+    {
+     "position": 228,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4441974",
+     "drawn_shelfmark": "INQUISICIÓN,92,Exp.8",
+     "drawn_title": "Proceso de fe de Catalina Morena",
+     "drawn_dates": "1628 / 1629",
+     "read_ref": "4437226",
+     "read_shelfmark": "INQUISICIÓN,86,Exp.11",
+     "read_title": "Proceso de fe de María Francisca",
+     "read_dates": "1649 / 1650"
+    },
+    {
+     "position": 229,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4329880",
+     "drawn_shelfmark": "INQUISICIÓN,26,Exp.11",
+     "drawn_title": "Proceso de fe de Blas López Morcillo",
+     "drawn_dates": "1718 / 1719",
+     "read_ref": "4329880",
+     "read_shelfmark": "INQUISICIÓN,26,Exp.11",
+     "read_title": "Proceso de fe de Blas López Morcillo",
+     "read_dates": "1718 / 1719"
+    },
+    {
+     "position": 230,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4497635",
+     "drawn_shelfmark": "INQUISICIÓN,153,Exp.5",
+     "drawn_title": "Proceso de fe de Alonso González",
+     "drawn_dates": "1485",
+     "read_ref": "4497829",
+     "read_shelfmark": "INQUISICIÓN,154,Exp.21",
+     "read_title": "Proceso de fe de Juana González",
+     "read_dates": "1489 / 1490"
+    },
+    {
+     "position": 231,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4402789",
+     "drawn_shelfmark": "INQUISICIÓN,42,Exp.16",
+     "drawn_title": "Proceso de fe de Sebastián Moreno",
+     "drawn_dates": "1632",
+     "read_ref": "4402789",
+     "read_shelfmark": "INQUISICIÓN,42,Exp.16",
+     "read_title": "Proceso de fe de Sebastián Moreno",
+     "read_dates": "1632"
+    },
+    {
+     "position": 232,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4405003",
+     "drawn_shelfmark": "INQUISICIÓN,44,Exp.23",
+     "drawn_title": "Proceso de fe de Antonio de Prado",
+     "drawn_dates": "1549",
+     "read_ref": "4405003",
+     "read_shelfmark": "INQUISICIÓN,44,Exp.23",
+     "read_title": "Proceso de fe de Antonio de Prado",
+     "read_dates": "1549"
+    },
+    {
+     "position": 233,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4440328",
+     "drawn_shelfmark": "INQUISICIÓN,91,Exp.9",
+     "drawn_title": "Proceso de fe de Antonia de Acosta Mejía",
+     "drawn_dates": "1632 / 1633",
+     "read_ref": "4439496",
+     "read_shelfmark": "INQUISICIÓN,90,Exp.8",
+     "read_title": "Proceso de fe de María Manzanares",
+     "read_dates": "1644 / 1646"
+    },
+    {
+     "position": 234,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4545483",
+     "drawn_shelfmark": "INQUISICIÓN,192,Exp.4",
+     "drawn_title": "Proceso de fe de Francisco de Córdoba",
+     "drawn_dates": "1593 / 1597",
+     "read_ref": "4543613",
+     "read_shelfmark": "INQUISICIÓN,191,Exp.14",
+     "read_title": "Proceso de fe de Antonio",
+     "read_dates": "1569"
+    },
+    {
+     "position": 235,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4419301",
+     "drawn_shelfmark": "INQUISICIÓN,73,Exp.6",
+     "drawn_title": "Proceso de fe de Pedro Martínez",
+     "drawn_dates": "1773 / 1774",
+     "read_ref": "4414980",
+     "read_shelfmark": "INQUISICIÓN,69,Exp.23",
+     "read_title": "Proceso de fe de Vicente Camacho",
+     "read_dates": "1790 / 1791"
+    },
+    {
+     "position": 236,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4476024",
+     "drawn_shelfmark": "INQUISICIÓN,123,Exp.10",
+     "drawn_title": "Proceso de fe de Juan García Privado",
+     "drawn_dates": "1604",
+     "read_ref": "4478608",
+     "read_shelfmark": "INQUISICIÓN,127,Exp.9",
+     "read_title": "Proceso de fe de Eugenio Sotelo",
+     "read_dates": "1605"
+    },
+    {
+     "position": 237,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4438588",
+     "drawn_shelfmark": "INQUISICIÓN,89,Exp.1",
+     "drawn_title": "Proceso de fe de Antonia de la Calle e Isabel Jimena",
+     "drawn_dates": "1625",
+     "read_ref": "4435523",
+     "read_shelfmark": "INQUISICIÓN,83,Exp.13",
+     "read_title": "Proceso de fe de María Castellanos",
+     "read_dates": "1631 / 1632"
+    },
+    {
+     "position": 238,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Abetting",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4432513",
+     "drawn_shelfmark": "INQUISICIÓN,81,Exp.7",
+     "drawn_title": "Proceso de fe de Francisco de Torrijos",
+     "drawn_dates": "1663 / 1669",
+     "read_ref": "4432953",
+     "read_shelfmark": "INQUISICIÓN,81,Exp.11",
+     "read_title": "Proceso de fe de Juan de Vergara",
+     "read_dates": "1564"
+    },
+    {
+     "position": 239,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4439282",
+     "drawn_shelfmark": "INQUISICIÓN,87,Exp.20",
+     "drawn_title": "Proceso de fe de Prudencia Grillo y de Isabel de Rivera",
+     "drawn_dates": "1571",
+     "read_ref": "4435441",
+     "read_shelfmark": "INQUISICIÓN,82,Exp.17",
+     "read_title": "Proceso de fe de María de Ayala",
+     "read_dates": "1553"
+    },
+    {
+     "position": 240,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4475239",
+     "drawn_shelfmark": "INQUISICIÓN,124,Exp.22",
+     "drawn_title": "Proceso de fe de Gaspar de San Martín",
+     "drawn_dates": "1595 / 1597",
+     "read_ref": "4478401",
+     "read_shelfmark": "INQUISICIÓN,123,Exp.24",
+     "read_title": "Proceso de fe de Francisco González de León",
+     "read_dates": "1630"
+    },
+    {
+     "position": 241,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4542308",
+     "drawn_shelfmark": "INQUISICIÓN,189,Exp.5",
+     "drawn_title": "Proceso de fe de Antonio Cardoso",
+     "drawn_dates": "1627 / 1634",
+     "read_ref": "4491687",
+     "read_shelfmark": "INQUISICIÓN,141,Exp.15",
+     "read_title": "Proceso de fe de Duarte Díaz Montesinos",
+     "read_dates": "1632 / 1633"
+    },
+    {
+     "position": 242,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4527588",
+     "drawn_shelfmark": "INQUISICIÓN,173,Exp.7",
+     "drawn_title": "Proceso de fe de Beatriz de Olmos",
+     "drawn_dates": "1489",
+     "read_ref": "4497592",
+     "read_shelfmark": "INQUISICIÓN,153,Exp.4",
+     "read_title": "Proceso de fe de Aldonza González",
+     "read_dates": "1487 / 1488"
+    },
+    {
+     "position": 243,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4557152",
+     "drawn_shelfmark": "INQUISICIÓN,203,Exp.18",
+     "drawn_title": "Proceso de fe de Juan Gómez Herrero",
+     "drawn_dates": "1551",
+     "read_ref": "4556226",
+     "read_shelfmark": "INQUISICIÓN,201,Exp.38",
+     "read_title": "Proceso de fe de Juan Falcón",
+     "read_dates": "1549"
+    },
+    {
+     "position": 244,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4493314",
+     "drawn_shelfmark": "INQUISICIÓN,146,Exp.8",
+     "drawn_title": "Proceso de fe de Enrique Fernández de Miranda",
+     "drawn_dates": "1568 / 1569",
+     "read_ref": "4515874",
+     "read_shelfmark": "INQUISICIÓN,164,Exp.1",
+     "read_title": "Proceso de fe de Lope Machado, María Vaez, Fernando Arias e Inés Méndez",
+     "read_dates": "1567 / 1594"
+    },
+    {
+     "position": 245,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4493990",
+     "drawn_shelfmark": "INQUISICIÓN,147,Exp.1",
+     "drawn_title": "Proceso de fe de Jorge Fernández de Castro",
+     "drawn_dates": "1663 / 1665",
+     "read_ref": "4539602",
+     "read_shelfmark": "INQUISICIÓN,182,Exp.3",
+     "read_title": "Proceso de fe de Beatriz María de Salazar",
+     "read_dates": "1659 / 1661"
+    },
+    {
+     "position": 246,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4472856",
+     "drawn_shelfmark": "INQUISICIÓN,121,Exp.14",
+     "drawn_title": "Proceso de fe de Francisco de Ávila",
+     "drawn_dates": "1526 / 1535",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 247,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4491072",
+     "drawn_shelfmark": "INQUISICIÓN,140,Exp.4d",
+     "drawn_title": "Proceso de fe de Violante Méndez",
+     "drawn_dates": "1630 / 1632",
+     "read_ref": "4492935",
+     "read_shelfmark": "INQUISICIÓN,144,Exp.7",
+     "read_title": "Proceso de fe de Cecilia Enríquez",
+     "read_dates": "1633 / 1634"
+    },
+    {
+     "position": 248,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4537507",
+     "drawn_shelfmark": "INQUISICIÓN,177,Exp.4",
+     "drawn_title": "Proceso de fe de Beatriz Rodriguez",
+     "drawn_dates": "1536 / 1563",
+     "read_ref": "4515258",
+     "read_shelfmark": "INQUISICIÓN,163,Exp.13",
+     "read_title": "Proceso de fe de Teresa de Lucena",
+     "read_dates": "1530 / 1534"
+    },
+    {
+     "position": 249,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4492430",
+     "drawn_shelfmark": "INQUISICIÓN,143,Exp.12",
+     "drawn_title": "Proceso de fe de María Díaz",
+     "drawn_dates": "1490",
+     "read_ref": "4497421",
+     "read_shelfmark": "INQUISICIÓN,154,Exp.4",
+     "read_title": "Proceso de fe de Inés González",
+     "read_dates": "1489"
+    },
+    {
+     "position": 250,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4451221",
+     "drawn_shelfmark": "INQUISICIÓN,110,Exp.13",
+     "drawn_title": "Proceso de fe de Maese Gil",
+     "drawn_dates": "1568",
+     "read_ref": "4445848",
+     "read_shelfmark": "INQUISICIÓN,99,Exp.8b",
+     "read_title": "Proceso de fe de Ricardo Martínez",
+     "read_dates": "1587"
+    },
+    {
+     "position": 251,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4477480",
+     "drawn_shelfmark": "INQUISICIÓN,125,Exp.13",
+     "drawn_title": "Proceso de fe de Francisco Morcillo",
+     "drawn_dates": "1690",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 252,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4573195",
+     "drawn_shelfmark": "INQUISICIÓN,230,Exp.2",
+     "drawn_title": "Proceso de fe de fray José de Jesús María",
+     "drawn_dates": "1713",
+     "read_ref": "4573352",
+     "read_shelfmark": "INQUISICIÓN,229,Exp.7",
+     "read_title": "Proceso de fe de Juan Girón",
+     "read_dates": "1676 / 1693"
+    },
+    {
+     "position": 253,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4486383",
+     "drawn_shelfmark": "INQUISICIÓN,134,Exp.8",
+     "drawn_title": "Proceso de fe de María Álvarez",
+     "drawn_dates": "1516 / 1521",
+     "read_ref": "4483291",
+     "read_shelfmark": "INQUISICIÓN,133,Exp.2",
+     "read_title": "Proceso de fe de Elvira Alonso",
+     "read_dates": "1504 / 1506"
+    },
+    {
+     "position": 254,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4562817",
+     "drawn_shelfmark": "INQUISICIÓN,209,Exp.20",
+     "drawn_title": "Proceso de fe de Garci Sánchez",
+     "drawn_dates": "1553",
+     "read_ref": "4558658",
+     "read_shelfmark": "INQUISICIÓN,206,Exp.1",
+     "read_title": "Proceso de fe de Pedro Martín",
+     "read_dates": "1536"
+    },
+    {
+     "position": 255,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4449607",
+     "drawn_shelfmark": "INQUISICIÓN,106,Exp.3",
+     "drawn_title": "Proceso de fe de Catalina Ruiz",
+     "drawn_dates": "1645 / 1646",
+     "read_ref": "4448513",
+     "read_shelfmark": "INQUISICIÓN,103,Exp.2",
+     "read_title": "Proceso de fe de Isabel de Caparroso",
+     "read_dates": "1645 / 1647"
+    },
+    {
+     "position": 256,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4551709",
+     "drawn_shelfmark": "INQUISICIÓN,194,Exp.5",
+     "drawn_title": "Proceso de fe de Lope de Hinestrosa",
+     "drawn_dates": "1525 / 1553",
+     "read_ref": "4550751",
+     "read_shelfmark": "INQUISICIÓN,196,Exp.20",
+     "read_title": "Proceso de fe de Francisco el Pini",
+     "read_dates": "1542 / 1547"
+    },
+    {
+     "position": 257,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4559535",
+     "drawn_shelfmark": "INQUISICIÓN,208,Exp.14",
+     "drawn_title": "Proceso de fe de Marina Ramos",
+     "drawn_dates": "1542",
+     "read_ref": "4555547",
+     "read_shelfmark": "INQUISICIÓN,202,Exp.27",
+     "read_title": "Proceso de fe de Francisco García de Dueñas",
+     "read_dates": "1649"
+    },
+    {
+     "position": 258,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Forbidden books",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4544762",
+     "drawn_shelfmark": "INQUISICIÓN,190,Exp.19",
+     "drawn_title": "Proceso de fe de Juan Teodoro Molgatino y Pedro Albacina",
+     "drawn_dates": "1784",
+     "read_ref": "4545441",
+     "read_shelfmark": "INQUISICIÓN,190,Exp.25",
+     "read_title": "Proceso de fe de Antonio Palacios",
+     "read_dates": "1796 / 1802"
+    },
+    {
+     "position": 259,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Various",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4578845",
+     "drawn_shelfmark": "INQUISICIÓN,234,Exp.19",
+     "drawn_title": "Proceso de fe de fray Miguel de Ayuso",
+     "drawn_dates": "1711",
+     "read_ref": "4580314",
+     "read_shelfmark": "INQUISICIÓN,234,Exp.24",
+     "read_title": "Proceso de fe de Elena de Céspedes",
+     "read_dates": "1587 / 1589"
+    },
+    {
+     "position": 260,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4444590",
+     "drawn_shelfmark": "INQUISICIÓN,97,Exp.13",
+     "drawn_title": "Proceso de fe de Baltasar de Villanueva",
+     "drawn_dates": "1718 / 1719",
+     "read_ref": "4439245",
+     "read_shelfmark": "INQUISICIÓN,89,Exp.4",
+     "read_title": "Proceso de fe de Ana Lares",
+     "read_dates": "1701 / 1718"
+    },
+    {
+     "position": 261,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4561267",
+     "drawn_shelfmark": "INQUISICIÓN,206,Exp.36",
+     "drawn_title": "Proceso de fe de María Muñoz de la Calle",
+     "drawn_dates": "1551",
+     "read_ref": "4561753",
+     "read_shelfmark": "INQUISICIÓN,210,Exp.4",
+     "read_title": "Proceso de fe de El Santero",
+     "read_dates": "1608"
+    },
+    {
+     "position": 262,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4477328",
+     "drawn_shelfmark": "INQUISICIÓN,123,Exp.15",
+     "drawn_title": "Proceso de fe de Juan Godínez",
+     "drawn_dates": "1537",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 263,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4516141",
+     "drawn_shelfmark": "INQUISICIÓN,164,Exp.7",
+     "drawn_title": "Proceso de fe de Bernarda Manuel",
+     "drawn_dates": "1650 / 1651",
+     "read_ref": "4542970",
+     "read_shelfmark": "INQUISICIÓN,189,Exp.26",
+     "read_title": "Proceso de fe de Leonor y María Rodríguez",
+     "read_dates": "1630"
+    },
+    {
+     "position": 264,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4329341",
+     "drawn_shelfmark": "INQUISICIÓN,26,Exp.9",
+     "drawn_title": "Proceso de fe de Alonso López",
+     "drawn_dates": "1605",
+     "read_ref": "4329341",
+     "read_shelfmark": "INQUISICIÓN,26,Exp.9",
+     "read_title": "Proceso de fe de Alonso López",
+     "read_dates": "1605"
+    },
+    {
+     "position": 265,
+     "how": "drawn",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4471944",
+     "drawn_shelfmark": "INQUISICIÓN,119,Exp.38",
+     "drawn_title": "Proceso de fe de Constanza López",
+     "drawn_dates": "1573",
+     "read_ref": "4471944",
+     "read_shelfmark": "INQUISICIÓN,119,Exp.38",
+     "read_title": "Proceso de fe de Constanza López",
+     "read_dates": "1573"
+    },
+    {
+     "position": 266,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4483613",
+     "drawn_shelfmark": "INQUISICIÓN,133,Exp.8",
+     "drawn_title": "Proceso de fe de Alfonso de Alvar Sánchez",
+     "drawn_dates": "1487 / 1488",
+     "read_ref": "4539856",
+     "read_shelfmark": "INQUISICIÓN,184,Exp.2",
+     "read_title": "Proceso de fe de Mari Sánchez",
+     "read_dates": "1485"
+    },
+    {
+     "position": 267,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4541945",
+     "drawn_shelfmark": "INQUISICIÓN,188,Exp.8",
+     "drawn_title": "Proceso de fe de María Petronila Norberta de Villarreal Patiño González",
+     "drawn_dates": "1718 / 1721",
+     "read_ref": "4500897",
+     "read_shelfmark": "INQUISICIÓN,159,Exp.1",
+     "read_title": "Proceso de fe de Francisco Laguna",
+     "read_dates": "1737 / 1740"
+    },
+    {
+     "position": 268,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4355599",
+     "drawn_shelfmark": "INQUISICIÓN,34,Exp.13",
+     "drawn_title": "Proceso de fe de Fernando Díaz",
+     "drawn_dates": "1539 / 1542",
+     "read_ref": "4355599",
+     "read_shelfmark": "INQUISICIÓN,34,Exp.13",
+     "read_title": "Proceso de fe de Fernando Díaz",
+     "read_dates": "1539 / 1542"
+    },
+    {
+     "position": 269,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4539350",
+     "drawn_shelfmark": "INQUISICIÓN,182,Exp.2",
+     "drawn_title": "Proceso de fe de Ana María de Salazar",
+     "drawn_dates": "1661 / 1669",
+     "read_ref": "4500824",
+     "read_shelfmark": "INQUISICIÓN,156,Exp.15",
+     "read_title": "Proceso de fe de Domingo de Guzmán",
+     "read_dates": "1654 / 1655"
+    },
+    {
+     "position": 270,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4403402",
+     "drawn_shelfmark": "INQUISICIÓN,42,Exp.23",
+     "drawn_title": "Proceso de fe de Juan Munguía Moya",
+     "drawn_dates": "1624",
+     "read_ref": "4403402",
+     "read_shelfmark": "INQUISICIÓN,42,Exp.23",
+     "read_title": "Proceso de fe de Juan Munguía Moya",
+     "read_dates": "1624"
+    },
+    {
+     "position": 271,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4421510",
+     "drawn_shelfmark": "INQUISICIÓN,72,Exp.37",
+     "drawn_title": "Proceso de fe de Juan de Lorca",
+     "drawn_dates": "1573 / 1575",
+     "read_ref": "4419262",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.7",
+     "read_title": "Proceso de fe de Juan de Hita",
+     "read_dates": "1584 / 1588"
+    },
+    {
+     "position": 272,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4343173",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.11",
+     "drawn_title": "Proceso de fe de Alonso de Alarcón",
+     "drawn_dates": "1635 / 1637",
+     "read_ref": "4343173",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.11",
+     "read_title": "Proceso de fe de Alonso de Alarcón",
+     "read_dates": "1635 / 1637"
+    },
+    {
+     "position": 273,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Posing as officials",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4482745",
+     "drawn_shelfmark": "INQUISICIÓN,129,Exp.14",
+     "drawn_title": "Proceso de fe de José del Rosario",
+     "drawn_dates": "1764 / 1765",
+     "read_ref": "4482356",
+     "read_shelfmark": "INQUISICIÓN,129,Exp.6",
+     "read_title": "Proceso de fe de Diego Moljorí",
+     "read_dates": "1652"
+    },
+    {
+     "position": 274,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4546857",
+     "drawn_shelfmark": "INQUISICIÓN,192,Exp.18",
+     "drawn_title": "Proceso de fe de José Esgura",
+     "drawn_dates": "1750",
+     "read_ref": "4557153",
+     "read_shelfmark": "INQUISICIÓN,193,Exp.13",
+     "read_title": "Proceso de fe de Juan Bautista",
+     "read_dates": "1697 / 1699"
+    },
+    {
+     "position": 275,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Various",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4578477",
+     "drawn_shelfmark": "INQUISICIÓN,234,Exp.18",
+     "drawn_title": "Proceso de fe de Urbano Ardevin",
+     "drawn_dates": "1794",
+     "read_ref": "4577048",
+     "read_shelfmark": "INQUISICIÓN,234,Exp.8",
+     "read_title": "Proceso de fe de Juan de Encinas",
+     "read_dates": "1545"
+    },
+    {
+     "position": 276,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4515874",
+     "drawn_shelfmark": "INQUISICIÓN,164,Exp.1",
+     "drawn_title": "Proceso de fe de Lope Machado, María Vaez, Fernando Arias e Inés Méndez",
+     "drawn_dates": "1567 / 1594",
+     "read_ref": "4488343",
+     "read_shelfmark": "INQUISICIÓN,138,Exp.8",
+     "read_title": "Proceso de fe de Juan del Campo",
+     "read_dates": "1590 / 1594"
+    },
+    {
+     "position": 277,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4560554",
+     "drawn_shelfmark": "INQUISICIÓN,206,Exp.37",
+     "drawn_title": "Proceso de fe de Juan de Narváez",
+     "drawn_dates": "1573 / 1574",
+     "read_ref": "4559388",
+     "read_shelfmark": "INQUISICIÓN,207,Exp.9",
+     "read_title": "Proceso de fe de Leonardo de Oviedo",
+     "read_dates": "1615"
+    },
+    {
+     "position": 278,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4390916",
+     "drawn_shelfmark": "INQUISICIÓN,36,Exp.4",
+     "drawn_title": "Proceso de fe de Pedro García de las Parrillas",
+     "drawn_dates": "1550",
+     "read_ref": "4390916",
+     "read_shelfmark": "INQUISICIÓN,36,Exp.4",
+     "read_title": "Proceso de fe de Pedro García de las Parrillas",
+     "read_dates": "1550"
+    },
+    {
+     "position": 279,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4399986",
+     "drawn_shelfmark": "INQUISICIÓN,41,Exp.10",
+     "drawn_title": "Proceso de fe de Pedro Mendiola",
+     "drawn_dates": "1558",
+     "read_ref": "4399986",
+     "read_shelfmark": "INQUISICIÓN,41,Exp.10",
+     "read_title": "Proceso de fe de Pedro Mendiola",
+     "read_dates": "1558"
+    },
+    {
+     "position": 280,
+     "how": "drawn",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4438277",
+     "drawn_shelfmark": "INQUISICIÓN,88,Exp.10",
+     "drawn_title": "Proceso de fe de Manuela Herrera",
+     "drawn_dates": "1780 / 1783",
+     "read_ref": "4438277",
+     "read_shelfmark": "INQUISICIÓN,88,Exp.10",
+     "read_title": "Proceso de fe de Manuela Herrera",
+     "read_dates": "1780 / 1783"
+    },
+    {
+     "position": 281,
+     "how": "drawn",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4447297",
+     "drawn_shelfmark": "INQUISICIÓN,99,Exp.15",
+     "drawn_title": "Proceso de fe de Diego García",
+     "drawn_dates": "1488 / 1490",
+     "read_ref": "4447297",
+     "read_shelfmark": "INQUISICIÓN,99,Exp.15",
+     "read_title": "Proceso de fe de Diego García",
+     "read_dates": "1488 / 1490"
+    },
+    {
+     "position": 282,
+     "how": "empty",
+     "classes": {
+      "offence": "Erroneous propositions",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4564496",
+     "drawn_shelfmark": "INQUISICIÓN,213,Exp.9",
+     "drawn_title": "Proceso de fe de Bobadilla y de Marcelo de Aponte",
+     "drawn_dates": "1625",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 283,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4498743",
+     "drawn_shelfmark": "INQUISICIÓN,155,Exp.10",
+     "drawn_title": "Proceso de fe de Mencía González",
+     "drawn_dates": "1492 / 1493",
+     "read_ref": "4485897",
+     "read_shelfmark": "INQUISICIÓN,132,Exp.10",
+     "read_title": "Proceso de fe de Mencía Alfonso",
+     "read_dates": "1485"
+    },
+    {
+     "position": 284,
+     "how": "drawn",
+     "classes": {
+      "offence": "False visionaries",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4453544",
+     "drawn_shelfmark": "INQUISICIÓN,114,Exp.4",
+     "drawn_title": "Proceso de fe de María Cotanilla",
+     "drawn_dates": "1675 / 1676",
+     "read_ref": "4453544",
+     "read_shelfmark": "INQUISICIÓN,114,Exp.4",
+     "read_title": "Proceso de fe de María Cotanilla",
+     "read_dates": "1675 / 1676"
+    },
+    {
+     "position": 285,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4500736",
+     "drawn_shelfmark": "INQUISICIÓN,158,Exp.18",
+     "drawn_title": "Proceso de fe de Juan de San Juan",
+     "drawn_dates": "1505 / 1508",
+     "read_ref": "4516711",
+     "read_shelfmark": "INQUISICIÓN,165,Exp.7",
+     "read_title": "Proceso de fe de Mayor Meléndez",
+     "read_dates": "1520 / 1521"
+    },
+    {
+     "position": 286,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous propositions",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4566249",
+     "drawn_shelfmark": "INQUISICIÓN,218,Exp.2",
+     "drawn_title": "Proceso de fe de Antonio Catalá",
+     "drawn_dates": "1817 / 1818",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 287,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4473671",
+     "drawn_shelfmark": "INQUISICIÓN,122,Exp.3",
+     "drawn_title": "Proceso de fe de Juan Blasco Barba",
+     "drawn_dates": "1629 / 1631",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 288,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4418565",
+     "drawn_shelfmark": "INQUISICIÓN,72,Exp.1",
+     "drawn_title": "Proceso de fe de Jerónimo Hernández de Baeza",
+     "drawn_dates": "1565",
+     "read_ref": "4422237",
+     "read_shelfmark": "INQUISICIÓN,72,Exp.44",
+     "read_title": "Proceso de fe de Antón Martín",
+     "read_dates": "1575 / 1577"
+    },
+    {
+     "position": 289,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4410995",
+     "drawn_shelfmark": "INQUISICIÓN,46,Exp.48",
+     "drawn_title": "Proceso de fe de Alonso Sánchez de la Ramona",
+     "drawn_dates": "1558",
+     "read_ref": "4410995",
+     "read_shelfmark": "INQUISICIÓN,46,Exp.48",
+     "read_title": "Proceso de fe de Alonso Sánchez de la Ramona",
+     "read_dates": "1558"
+    },
+    {
+     "position": 290,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4562297",
+     "drawn_shelfmark": "INQUISICIÓN,211,Exp.6",
+     "drawn_title": "Proceso de fe de Alonso Turiso",
+     "drawn_dates": "1621 / 1622",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 291,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4413948",
+     "drawn_shelfmark": "INQUISICIÓN,69,Exp.8",
+     "drawn_title": "Proceso de fe de Juan Álvarez",
+     "drawn_dates": "1568",
+     "read_ref": "4414839",
+     "read_shelfmark": "INQUISICIÓN,71,Exp.5",
+     "read_title": "Proceso de fe de Juan García",
+     "read_dates": "1585 / 1586"
+    },
+    {
+     "position": 292,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4557692",
+     "drawn_shelfmark": "INQUISICIÓN,205,Exp.2",
+     "drawn_title": "Proceso de fe de Marín de Lalera",
+     "drawn_dates": "1560",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 293,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4573813",
+     "drawn_shelfmark": "INQUISICIÓN,229,Exp.13",
+     "drawn_title": "Proceso de fe de Luís Ilarregui",
+     "drawn_dates": "1783",
+     "read_ref": "4572719",
+     "read_shelfmark": "INQUISICIÓN,228,Exp.3",
+     "read_title": "Proceso de fe de fray Bernardo del Castillo",
+     "read_dates": "1698 / 1699"
+    },
+    {
+     "position": 294,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4518264",
+     "drawn_shelfmark": "INQUISICIÓN,169,Exp.5",
+     "drawn_title": "Proceso de fe de Duarte Núñez",
+     "drawn_dates": "1611",
+     "read_ref": "4496304",
+     "read_shelfmark": "INQUISICIÓN,151,Exp.4",
+     "read_title": "Proceso de fe de Antonio Gómez",
+     "read_dates": "1636 / 1637"
+    },
+    {
+     "position": 295,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Posing as officials",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4481786",
+     "drawn_shelfmark": "INQUISICIÓN,128,Exp.12",
+     "drawn_title": "Proceso de fe de Antonio Hernández",
+     "drawn_dates": "1557",
+     "read_ref": "4481370",
+     "read_shelfmark": "INQUISICIÓN,128,Exp.8",
+     "read_title": "Proceso de fe de Jerónimo del Santísimo Sacramento",
+     "read_dates": "1633"
+    },
+    {
+     "position": 296,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Abetting",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4432066",
+     "drawn_shelfmark": "INQUISICIÓN,79,Exp.13",
+     "drawn_title": "Proceso de fe de Francisco Fernández Trancoso",
+     "drawn_dates": "1636 / 1645",
+     "read_ref": "4431679",
+     "read_shelfmark": "INQUISICIÓN,80,Exp.3",
+     "read_title": "Proceso de fe de Francisco Méndez de Luna",
+     "read_dates": "1598"
+    },
+    {
+     "position": 297,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4479536",
+     "drawn_shelfmark": "INQUISICIÓN,126,Exp.19",
+     "drawn_title": "Proceso de fe de Miguel Rodríguez",
+     "drawn_dates": "1573 / 1574",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 298,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4558688",
+     "drawn_shelfmark": "INQUISICIÓN,205,Exp.24",
+     "drawn_title": "Proceso de fe de Gabriel López",
+     "drawn_dates": "1570 / 1571",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 299,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4391728",
+     "drawn_shelfmark": "INQUISICIÓN,37,Exp.8",
+     "drawn_title": "Proceso de fe de Juan González",
+     "drawn_dates": "1636 / 1637",
+     "read_ref": "4391728",
+     "read_shelfmark": "INQUISICIÓN,37,Exp.8",
+     "read_title": "Proceso de fe de Juan González",
+     "read_dates": "1636 / 1637"
+    },
+    {
+     "position": 300,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4540084",
+     "drawn_shelfmark": "INQUISICIÓN,185,Exp.8",
+     "drawn_title": "Proceso de fe de Francisco de Toledo",
+     "drawn_dates": "1501 / 1503",
+     "read_ref": "4515277",
+     "read_shelfmark": "INQUISICIÓN,163,Exp.16",
+     "read_title": "Proceso de fe de Juan Luis",
+     "read_dates": "1515 / 1534"
+    },
+    {
+     "position": 301,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4559313",
+     "drawn_shelfmark": "INQUISICIÓN,208,Exp.11",
+     "drawn_title": "Proceso de fe de Juan Ramírez",
+     "drawn_dates": "1563",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 302,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1801-1850"
+     },
+     "drawn_ref": "4325829",
+     "drawn_shelfmark": "INQUISICIÓN,24,Exp.26",
+     "drawn_title": "Proceso de fe de Manuel Fernández Collado",
+     "drawn_dates": "1817",
+     "read_ref": "4325829",
+     "read_shelfmark": "INQUISICIÓN,24,Exp.26",
+     "read_title": "Proceso de fe de Manuel Fernández Collado",
+     "read_dates": "1817"
+    },
+    {
+     "position": 303,
+     "how": "drawn",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4470423",
+     "drawn_shelfmark": "INQUISICIÓN,119,Exp.26",
+     "drawn_title": "Proceso de fe de Cristóbal García de la Zarza",
+     "drawn_dates": "1584 / 1586",
+     "read_ref": "4470423",
+     "read_shelfmark": "INQUISICIÓN,119,Exp.26",
+     "read_title": "Proceso de fe de Cristóbal García de la Zarza",
+     "read_dates": "1584 / 1586"
+    },
+    {
+     "position": 304,
+     "how": "stand_in",
+     "classes": {
+      "offence": "False visionaries",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4453275",
+     "drawn_shelfmark": "INQUISICIÓN,114,Exp.3",
+     "drawn_title": "Proceso de fe de Ana de Baroja",
+     "drawn_dates": "1625",
+     "read_ref": "4454001",
+     "read_shelfmark": "INQUISICIÓN,114,Exp.9",
+     "read_title": "Proceso de fe de Juana Bautista",
+     "read_dates": "1636"
+    },
+    {
+     "position": 305,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4550729",
+     "drawn_shelfmark": "INQUISICIÓN,199,Exp.15",
+     "drawn_title": "Proceso de fe de Pero Alonso",
+     "drawn_dates": "1532",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 306,
+     "how": "drawn",
+     "classes": {
+      "offence": "Indecency",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4415666",
+     "drawn_shelfmark": "INQUISICIÓN,71,Exp.21",
+     "drawn_title": "Proceso de fe de Bartolomé González de Liébana",
+     "drawn_dates": "1618",
+     "read_ref": "4415666",
+     "read_shelfmark": "INQUISICIÓN,71,Exp.21",
+     "read_title": "Proceso de fe de Bartolomé González de Liébana",
+     "read_dates": "1618"
+    },
+    {
+     "position": 307,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4434548",
+     "drawn_shelfmark": "INQUISICIÓN,82,Exp.8",
+     "drawn_title": "Proceso de fe de Mariana Álvarez",
+     "drawn_dates": "1649 / 1650",
+     "read_ref": "4443833",
+     "read_shelfmark": "INQUISICIÓN,96,Exp.10",
+     "read_title": "Proceso de fe de Antonio de Siscara",
+     "read_dates": "1649"
+    },
+    {
+     "position": 308,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4497054",
+     "drawn_shelfmark": "INQUISICIÓN,152,Exp.15",
+     "drawn_title": "Proceso de fe de Mayor Gómez",
+     "drawn_dates": "1530 / 1531",
+     "read_ref": "4518425",
+     "read_shelfmark": "INQUISICIÓN,172,Exp.3",
+     "read_title": "Proceso de fe de Juana Núñez",
+     "read_dates": "1515 / 1516"
+    },
+    {
+     "position": 309,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4397515",
+     "drawn_shelfmark": "INQUISICIÓN,38,Exp.33",
+     "drawn_title": "Proceso de fe de Alonso de Hurones",
+     "drawn_dates": "1533",
+     "read_ref": "4397515",
+     "read_shelfmark": "INQUISICIÓN,38,Exp.33",
+     "read_title": "Proceso de fe de Alonso de Hurones",
+     "read_dates": "1533"
+    },
+    {
+     "position": 310,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4553993",
+     "drawn_shelfmark": "INQUISICIÓN,198,Exp.9",
+     "drawn_title": "Proceso de fe de Juan de Trujillo",
+     "drawn_dates": "1670",
+     "read_ref": "4553918",
+     "read_shelfmark": "INQUISICIÓN,197,Exp.14",
+     "read_title": "Proceso de fe de Solimán y Alí de Argel",
+     "read_dates": "1668 / 1669"
+    },
+    {
+     "position": 311,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4401396",
+     "drawn_shelfmark": "INQUISICIÓN,41,Exp.21",
+     "drawn_title": "Proceso de fe de Francisco Millán",
+     "drawn_dates": "1673",
+     "read_ref": "4401396",
+     "read_shelfmark": "INQUISICIÓN,41,Exp.21",
+     "read_title": "Proceso de fe de Francisco Millán",
+     "read_dates": "1673"
+    },
+    {
+     "position": 312,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4391486",
+     "drawn_shelfmark": "INQUISICIÓN,35,Exp.34",
+     "drawn_title": "Proceso de fe de Juan García Sierra",
+     "drawn_dates": "1631 / 1632",
+     "read_ref": "4391486",
+     "read_shelfmark": "INQUISICIÓN,35,Exp.34",
+     "read_title": "Proceso de fe de Juan García Sierra",
+     "read_dates": "1631 / 1632"
+    },
+    {
+     "position": 313,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4557736",
+     "drawn_shelfmark": "INQUISICIÓN,205,Exp.3",
+     "drawn_title": "Proceso de fe de Francisco de Lara",
+     "drawn_dates": "1564",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 314,
+     "how": "empty",
+     "classes": {
+      "offence": "Posing as officials",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4482235",
+     "drawn_shelfmark": "INQUISICIÓN,129,Exp.4",
+     "drawn_title": "Proceso de fe de Juan de Santo Matía",
+     "drawn_dates": "1660 / 1661",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 315,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Moriscos",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4557761",
+     "drawn_shelfmark": "INQUISICIÓN,193,Exp.19",
+     "drawn_title": "Proceso de fe de Juana Hernández",
+     "drawn_dates": "1550",
+     "read_ref": "4543841",
+     "read_shelfmark": "INQUISICIÓN,191,Exp.16",
+     "read_title": "Proceso de fe de Juan de Azamor, Juan de Trujillo y Cirstobal del Arroyo",
+     "read_dates": "1542 / 1544"
+    },
+    {
+     "position": 316,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4538958",
+     "drawn_shelfmark": "INQUISICIÓN,180,Exp.19",
+     "drawn_title": "Proceso de fe de Marquesa Rodríguez",
+     "drawn_dates": "1490 / 1491",
+     "read_ref": "4489269",
+     "read_shelfmark": "INQUISICIÓN,137,Exp.22",
+     "read_title": "Proceso de fe de Diego de Burgos",
+     "read_dates": "1487 / 1540"
+    },
+    {
+     "position": 317,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4442700",
+     "drawn_shelfmark": "INQUISICIÓN,95,Exp.10",
+     "drawn_title": "Proceso de fe de Catalina de Salazar",
+     "drawn_dates": "1540",
+     "read_ref": "4436684",
+     "read_shelfmark": "INQUISICIÓN,82,Exp.28",
+     "read_title": "Proceso de fe de Baltasar Benavente",
+     "read_dates": "1538"
+    },
+    {
+     "position": 318,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4475121",
+     "drawn_shelfmark": "INQUISICIÓN,124,Exp.10",
+     "drawn_title": "Proceso de fe de Catalina de León",
+     "drawn_dates": "1538",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 319,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4491589",
+     "drawn_shelfmark": "INQUISICIÓN,141,Exp.13",
+     "drawn_title": "Proceso de fe de Blanca Díaz",
+     "drawn_dates": "1511 / 1513",
+     "read_ref": "4541195",
+     "read_shelfmark": "INQUISICIÓN,183,Exp.13",
+     "read_title": "Proceso de fe de Diego Sánchez de San Pedro",
+     "read_dates": "1509 / 1511"
+    },
+    {
+     "position": 320,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4434855",
+     "drawn_shelfmark": "INQUISICIÓN,82,Exp.14",
+     "drawn_title": "Proceso de fe de un auditor del conde de Benavente",
+     "drawn_dates": "1622",
+     "read_ref": "4439579",
+     "read_shelfmark": "INQUISICIÓN,90,Exp.9",
+     "read_title": "Proceso de fe de María y Magdalena",
+     "read_dates": "1623"
+    },
+    {
+     "position": 321,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4537745",
+     "drawn_shelfmark": "INQUISICIÓN,176,Exp.16",
+     "drawn_title": "Proceso de fe de Alonso Rodríguez de Seseña",
+     "drawn_dates": "1494 / 1653",
+     "read_ref": "4497500",
+     "read_shelfmark": "INQUISICIÓN,154,Exp.6",
+     "read_title": "Procesos de fe de Isabel González",
+     "read_dates": "1485 / 1488"
+    },
+    {
+     "position": 322,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Abetting",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4432387",
+     "drawn_shelfmark": "INQUISICIÓN,81,Exp.6",
+     "drawn_title": "Proceso de fe de Diego de Sopeña",
+     "drawn_dates": "1536",
+     "read_ref": "4432324",
+     "read_shelfmark": "INQUISICIÓN,79,Exp.16",
+     "read_title": "Proceso de fe de Luis González",
+     "read_dates": "1521 / 1525"
+    },
+    {
+     "position": 323,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4557327",
+     "drawn_shelfmark": "INQUISICIÓN,204,Exp.24",
+     "drawn_title": "Proceso de fe de Gonzalo Herrador",
+     "drawn_dates": "1546",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 324,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4329426",
+     "drawn_shelfmark": "INQUISICIÓN,26,Exp.10",
+     "drawn_title": "Proceso de fe de Benita López",
+     "drawn_dates": "1567 / 1569",
+     "read_ref": "4329426",
+     "read_shelfmark": "INQUISICIÓN,26,Exp.10",
+     "read_title": "Proceso de fe de Benita López",
+     "read_dates": "1567 / 1569"
+    },
+    {
+     "position": 325,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4345741",
+     "drawn_shelfmark": "INQUISICIÓN,31,Exp.33",
+     "drawn_title": "Proceso de fe de Pedro de Aparicio",
+     "drawn_dates": "1644",
+     "read_ref": "4345741",
+     "read_shelfmark": "INQUISICIÓN,31,Exp.33",
+     "read_title": "Proceso de fe de Pedro de Aparicio",
+     "read_dates": "1644"
+    },
+    {
+     "position": 326,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4337300",
+     "drawn_shelfmark": "INQUISICIÓN,28,Exp.3",
+     "drawn_title": "Proceso de fe de Bartolomé París",
+     "drawn_dates": "1645 / 1650",
+     "read_ref": "4337300",
+     "read_shelfmark": "INQUISICIÓN,28,Exp.3",
+     "read_title": "Proceso de fe de Bartolomé París",
+     "read_dates": "1645 / 1650"
+    },
+    {
+     "position": 327,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4454558",
+     "drawn_shelfmark": "INQUISICIÓN,119,Exp.1",
+     "drawn_title": "Proceso de fe de Diego de Alcaraz",
+     "drawn_dates": "1546",
+     "read_ref": "4454927",
+     "read_shelfmark": "INQUISICIÓN,120,Exp.8",
+     "read_title": "Proceso de fe de Diego Rodríguez de Pisa",
+     "read_dates": "1549"
+    },
+    {
+     "position": 328,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4448680",
+     "drawn_shelfmark": "INQUISICIÓN,104,Exp.3",
+     "drawn_title": "Proceso de fe de Antonio de Medrano",
+     "drawn_dates": "1526 / 1539",
+     "read_ref": "4451995",
+     "read_shelfmark": "INQUISICIÓN,111,Exp.14",
+     "read_title": "Proceso de fe de Petronila Lucena",
+     "read_dates": "1534 / 1535"
+    },
+    {
+     "position": 329,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4560766",
+     "drawn_shelfmark": "INQUISICIÓN,208,Exp.32",
+     "drawn_title": "Proceso de fe de Elvira Rodríguez",
+     "drawn_dates": "1536",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 330,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4475161",
+     "drawn_shelfmark": "INQUISICIÓN,124,Exp.17",
+     "drawn_title": "Proceso de fe de Martín Llorente",
+     "drawn_dates": "1569",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 331,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1701-1750"
+     },
+     "drawn_ref": "4334629",
+     "drawn_shelfmark": "INQUISICIÓN,27,Exp.6",
+     "drawn_title": "Proceso de fe de Domingo Martínez",
+     "drawn_dates": "1713",
+     "read_ref": "4334629",
+     "read_shelfmark": "INQUISICIÓN,27,Exp.6",
+     "read_title": "Proceso de fe de Domingo Martínez",
+     "read_dates": "1713"
+    },
+    {
+     "position": 332,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4388742",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.41",
+     "drawn_title": "Proceso de fe de Catalina de Cisneros",
+     "drawn_dates": "1570",
+     "read_ref": "4388742",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.41",
+     "read_title": "Proceso de fe de Catalina de Cisneros",
+     "read_dates": "1570"
+    },
+    {
+     "position": 333,
+     "how": "stand_in_near",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4576359",
+     "drawn_shelfmark": "INQUISICIÓN,233,Exp.7",
+     "drawn_title": "Proceso de fe de Juan de Villacastín",
+     "drawn_dates": "1585 / 1586",
+     "read_ref": "4573830",
+     "read_shelfmark": "INQUISICIÓN,231,Exp.11",
+     "read_title": "Proceso de fe de Antonio de Pareja",
+     "read_dates": "1530 / 1532"
+    },
+    {
+     "position": 334,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1451-1500"
+     },
+     "drawn_ref": "4516641",
+     "drawn_shelfmark": "INQUISICIÓN,165,Exp.1",
+     "drawn_title": "Proceso de fe de Juan Martínez de los Olivos",
+     "drawn_dates": "1484 / 1485",
+     "read_ref": "4537186",
+     "read_shelfmark": "INQUISICIÓN,176,Exp.6",
+     "read_title": "Proceso de fe de María de Ribera",
+     "read_dates": "1487 / 1490"
+    },
+    {
+     "position": 335,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4558820",
+     "drawn_shelfmark": "INQUISICIÓN,208,Exp.1",
+     "drawn_title": "Proceso de fe de Juan de Poblete",
+     "drawn_dates": "1556",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 336,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sacrilege",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4571059",
+     "drawn_shelfmark": "INQUISICIÓN,226,Exp.4",
+     "drawn_title": "Proceso de fe de Miguel Portero",
+     "drawn_dates": "1522",
+     "read_ref": "4572219",
+     "read_shelfmark": "INQUISICIÓN,225,Exp.26",
+     "read_title": "Proceso de fe de Juan de Madrid",
+     "read_dates": "1550"
+    },
+    {
+     "position": 337,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous propositions",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4566634",
+     "drawn_shelfmark": "INQUISICIÓN,217,Exp.12",
+     "drawn_title": "Proceso de fe de Cortés",
+     "drawn_dates": "1682 / 1683",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 338,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4324172",
+     "drawn_shelfmark": "INQUISICIÓN,23,Exp.17",
+     "drawn_title": "Proceso de fe de Juan Casado",
+     "drawn_dates": "1659 / 1663",
+     "read_ref": "4324172",
+     "read_shelfmark": "INQUISICIÓN,23,Exp.17",
+     "read_title": "Proceso de fe de Juan Casado",
+     "read_dates": "1659 / 1663"
+    },
+    {
+     "position": 339,
+     "how": "empty",
+     "classes": {
+      "offence": "Scandalous words",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4551158",
+     "drawn_shelfmark": "INQUISICIÓN,200,Exp.15",
+     "drawn_title": "Proceso de fe de Andrés de Bustos",
+     "drawn_dates": "1628 / 1629",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 340,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Heresy (illuminists, Lutherans and others)",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4446086",
+     "drawn_shelfmark": "INQUISICIÓN,101,Exp.4",
+     "drawn_title": "Proceso de fe de Juan Ramírez",
+     "drawn_dates": "1517 / 1518",
+     "read_ref": "4448389",
+     "read_shelfmark": "INQUISICIÓN,102,Exp.3",
+     "read_title": "Proceso de fe de Luis de Beteta",
+     "read_dates": "1538 / 1539"
+    },
+    {
+     "position": 341,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4483738",
+     "drawn_shelfmark": "INQUISICIÓN,133,Exp.9",
+     "drawn_title": "Proceso de fe de Diego Álvarez, Alonso Álvarez, Manuel Enríquez y Diego Enríquez",
+     "drawn_dates": "1654 / 1657",
+     "read_ref": "4518406",
+     "read_shelfmark": "INQUISICIÓN,172,Exp.1",
+     "read_title": "Proceso de fe de Juan Núñez",
+     "read_dates": "1678 / 1681"
+    },
+    {
+     "position": 342,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4471431",
+     "drawn_shelfmark": "INQUISICIÓN,119,Exp.32",
+     "drawn_title": "Proceso de fe de Alonso Gutiérrez",
+     "drawn_dates": "1545",
+     "read_ref": "4472634",
+     "read_shelfmark": "INQUISICIÓN,119,Exp.43",
+     "read_title": "Proceso de fe de Fernando de Madrid",
+     "read_dates": "1528 / 1529"
+    },
+    {
+     "position": 343,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4406826",
+     "drawn_shelfmark": "INQUISICIÓN,46,Exp.18",
+     "drawn_title": "Proceso de fe de Juan Rubio",
+     "drawn_dates": "1568",
+     "read_ref": "4406826",
+     "read_shelfmark": "INQUISICIÓN,46,Exp.18",
+     "read_title": "Proceso de fe de Juan Rubio",
+     "read_dates": "1568"
+    },
+    {
+     "position": 344,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Sorcery",
+      "period": "1601-1650"
+     },
+     "drawn_ref": "4439726",
+     "drawn_shelfmark": "INQUISICIÓN,89,Exp.12",
+     "drawn_title": "Proceso de fe de Isabel López y Úrsula Zamora",
+     "drawn_dates": "1625",
+     "read_ref": "4443390",
+     "read_shelfmark": "INQUISICIÓN,92,Exp.19",
+     "read_title": "Proceso de fe de Juana de Olivares",
+     "read_dates": "1616 / 1618"
+    },
+    {
+     "position": 345,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4353521",
+     "drawn_shelfmark": "INQUISICIÓN,33,Exp.25",
+     "drawn_title": "Proceso de fe de Jerónimo de Castejón",
+     "drawn_dates": "1538",
+     "read_ref": "4353521",
+     "read_shelfmark": "INQUISICIÓN,33,Exp.25",
+     "read_title": "Proceso de fe de Jerónimo de Castejón",
+     "read_dates": "1538"
+    },
+    {
+     "position": 346,
+     "how": "empty",
+     "classes": {
+      "offence": "Soliciting in confession",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4574790",
+     "drawn_shelfmark": "INQUISICIÓN,230,Exp.12",
+     "drawn_title": "Proceso de fe de Gabriel Martínez",
+     "drawn_dates": "1581 / 1599",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 347,
+     "how": "drawn",
+     "classes": {
+      "offence": "Bigamy",
+      "period": "1501-1550"
+     },
+     "drawn_ref": "4327425",
+     "drawn_shelfmark": "INQUISICIÓN,25,Exp.7",
+     "drawn_title": "Proceso de fe de Alonso Gómez",
+     "drawn_dates": "1549",
+     "read_ref": "4327425",
+     "read_shelfmark": "INQUISICIÓN,25,Exp.7",
+     "read_title": "Proceso de fe de Alonso Gómez",
+     "read_dates": "1549"
+    },
+    {
+     "position": 348,
+     "how": "empty",
+     "classes": {
+      "offence": "Insults to the Inquisition",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4478652",
+     "drawn_shelfmark": "INQUISICIÓN,126,Exp.7",
+     "drawn_title": "Proceso de fe de Pedro de Paladinas",
+     "drawn_dates": "1557",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 349,
+     "how": "drawn",
+     "classes": {
+      "offence": "Blasphemy",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4399454",
+     "drawn_shelfmark": "INQUISICIÓN,40,Exp.34",
+     "drawn_title": "Proceso de fe de Pedro Mata",
+     "drawn_dates": "1760",
+     "read_ref": "4399454",
+     "read_shelfmark": "INQUISICIÓN,40,Exp.34",
+     "read_title": "Proceso de fe de Pedro Mata",
+     "read_dates": "1760"
+    },
+    {
+     "position": 350,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4483949",
+     "drawn_shelfmark": "INQUISICIÓN,131,Exp.10",
+     "drawn_title": "Proceso de fe de Francisco de Aguilar",
+     "drawn_dates": "1652 / 1654",
+     "read_ref": "4515048",
+     "read_shelfmark": "INQUISICIÓN,161,Exp.6",
+     "read_title": "Proceso de fe de Francisco López Pereira",
+     "read_dates": "1658 / 1664"
+    },
+    {
+     "position": 351,
+     "how": "stand_in",
+     "classes": {
+      "offence": "Judaizing",
+      "period": "1651-1700"
+     },
+     "drawn_ref": "4488770",
+     "drawn_shelfmark": "INQUISICIÓN,138,Exp.12",
+     "drawn_title": "Proceso de fe de Aldonza Cardosa de Velasco",
+     "drawn_dates": "1668 / 1670",
+     "read_ref": "4496474",
+     "read_shelfmark": "INQUISICIÓN,152,Exp.3",
+     "read_title": "Proceso de fe de Enrique Gómez de Fonseca",
+     "read_dates": "1654 / 1658"
+    },
+    {
+     "position": 352,
+     "how": "empty",
+     "classes": {
+      "offence": "Heretical propositions",
+      "period": "1751-1800"
+     },
+     "drawn_ref": "4568047",
+     "drawn_shelfmark": "INQUISICIÓN,223,Exp.4",
+     "drawn_title": "Proceso de fe de Pedro de Torres",
+     "drawn_dates": "1788 / 1790",
+     "why_empty_en": "PARES shows no images of the file drawn, and no file of the same offence with images was left to stand in for it."
+    },
+    {
+     "position": 353,
+     "how": "drawn",
+     "classes": {
+      "offence": "Unfit for office",
+      "period": "1551-1600"
+     },
+     "drawn_ref": "4454864",
+     "drawn_shelfmark": "INQUISICIÓN,120,Exp.2",
+     "drawn_title": "Proceso de fe de Mateo Ramírez",
+     "drawn_dates": "1573",
+     "read_ref": "4454864",
+     "read_shelfmark": "INQUISICIÓN,120,Exp.2",
+     "read_title": "Proceso de fe de Mateo Ramírez",
+     "read_dates": "1573"
+    }
+   ]
+  }
+ ]
+}

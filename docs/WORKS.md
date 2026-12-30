@@ -12,7 +12,7 @@ A novel, a play or a song can speak of gitanos, Jews or chuetas, invent some of 
 2. **A work is evidence of what was written, not of what happened.** A novel of 1613 shows what could be printed about gitanos in 1613. It does not show what gitanos did.
 3. **Exact words come first.** Every quotation stands letter by letter in a passage, and every passage in the report, with its page, its image and its edition.
 4. **Say who speaks.** The author, the narrator and a character are three voices. What a character says is not what the author thought.
-5. **A real person in a fiction stays apart.** Write `real_person` with the identifier, and say who makes the identification and how sure it is. What the work tells about them never goes into their record.
+5. **A real person in a fiction stays apart.** Write `real_person` with the identifier, `P-…` or, if the character is a group, `C-…` of one particular collective, only where the text makes it certain, and say who makes the identification and how sure it is. What the work tells about them never goes into their record, and a pointer to a collective says nothing about its members. A whole people is no collective: it goes in `groups`.
 6. **The number of quotations measures nothing.** These works were chosen because they speak of a group.
 7. **Rights.** A work in the public domain can be quoted at length. From a work still under copyright, take the reference, facts and short quotations with their page. Do not copy the notes of a modern edition.
 
@@ -49,7 +49,7 @@ It is the setting of the words. It is not the trade of the speaker, nor the kind
 
 The copy that was opened: place, printer, year, link, and how a page is found among the images. `edition_kind` is `first`, `later`, `collected`, `facsimile`, `modern` or `unknown`. A passage gives the `page`, the `image` and the `text`. `read_from` is `image` or `ocr`, and `ocr` means that nobody has yet looked at the image. For an edition known only by its text, `image` is 0.
 
-The program makes a document from each edition, by its link: a row of `sources`, with `type` taken from `form` and `role` = `literature`. The passages go into `passages`, with all the others. So a book counts once, also when several works are read in it, and a work read in two books is one work in two documents. You do nothing for this: hand in the works as this page says. In the public tables the edition is `work_editions`, with `source_id` for its book, and `work_passages` is a view.
+The program makes a document from each edition, by its link: a row of `sources`, with `type` taken from `form` and `role` = `literature`. If `discourse` is neither `literary` nor `oral`, no rule knows the role: write `role` in the edition (`of_the_time`, `study`…), as in the `sources` of a batch. The passages go into `passages`, with all the others. So a book counts once, also when several works are read in it, and a work read in two books is one work in two documents. You do nothing for this: hand in the works as this page says. In the public tables the edition is `work_editions`, with `source_id` for its book, and `work_passages` is a view.
 
 **A book can also be the source of facts**, such as the notes of whoever collected the songs. Then name it in the `sources` of a batch, with the same link, and copy those words there as `passages`. If the work presents itself as invented, no statement may rest on its words, and the build stops. If it is `presented_as_true` or `mixed`, a reader may join a statement to one of its passages (`WP-…`) with a `link` that gives the reason.
 
@@ -111,7 +111,7 @@ Each entry has `basis` (a code of `grounds`), `words` (exact, inside `words` of 
 
 ## In the database
 
-Each file fills `works`, `work_editions`, `characters`, `episodes` and `portrayals`, and puts its books in `sources` and its words in `passages` and `passage_locations`. The fields have the names of this page, with these differences: a key becomes an identifier (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), a list of keys becomes a list of identifiers (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), and `order` is `story_order`. `leads` stays in the file. If a character has `real_person_id`, nothing changes in the record of that person.
+Each file fills `works`, `work_editions`, `characters`, `episodes` and `portrayals`, and puts its books in `sources` and its words in `passages` and `passage_locations`. The fields have the names of this page, with these differences: a key becomes an identifier (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_actor_id`, and `real_person_id` too if it is a person), a list of keys becomes a list of identifiers (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), and `order` is `story_order`. `leads` stays in the file. If a character has `real_person_id`, nothing changes in the record of that person.
 
 ## How to add a file
 

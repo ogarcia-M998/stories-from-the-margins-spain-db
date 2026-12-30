@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Looks things up in the published database.
   python3 tools/find.py person "Juan de Egipto Menor"   people, by any spelling
+  python3 tools/find.py who "Lanaja"                    people and collectives together, by any name or word of their description
   python3 tools/find.py event "salvoconducto 1425"      events with all those words, or that year
   python3 tools/find.py source "AHN, Inquisición, 3727" documents, by shelfmark or title
   python3 tools/find.py place "Écija"                   places with their coordinates
@@ -59,6 +60,13 @@ def source_rows(s,exact=False):
     return [r for r in q('SELECT * FROM sources') if k and k in norm_shelfmark(r['shelfmark']) or w and all(x in norm(f"{r['shelfmark'] or ''} {r['title'] or ''} {r['id']}") for x in w)]
 def years(a,b): a,b=(a or '')[:4],(b or '')[:4]; return a if a==b else f'{a or "?"}-{b or "?"}'
 def line_person(r): return f"{r['id']}  {r['label']}  [{years(r['active_from'],r['active_to'])}]  {cut(r['summary_es'])}"
+def who(t):
+    """People and collectives in one list, each marked with what it is"""
+    P=person_rows(t); seen={r['id'] for r in P}; C=matching('SELECT * FROM collectives',t,('description_es','description_en'))
+    P+=[r for r in matching('SELECT * FROM persons',t,('label',)) if r['id'] not in seen]
+    if cols('actors'):   # an institution is found by every name that it has had
+        have={r['id'] for r in C}; C+=[r for r in q('SELECT DISTINCT c.* FROM names n JOIN collectives c ON c.id=n.actor_id WHERE n.search_key=?',norm(t)) if r['id'] not in have]
+    show_list([('person',r) for r in P]+[('collective',r) for r in C],lambda x:f'{x[0]:<11}'+(line_person(x[1]) if x[0]=='person' else f"{x[1]['id']}  {x[1]['description_es']}  [{x[1]['type'] or 'no type'}]"))
 def line_event(r): return f"{r['id']}  {r['date_text'] or 'no date'}  {r['title_es']}  | {r['place'] or 'no place'} ({r['place_role'] or '-'})"
 def line_source(r): return f"{r['id']}  {r['shelfmark'] or ''} {r['title'] or ''}  {r['date'] or ''}  {r['url'] or ''}"
 def show_list(L,f,n=40):
@@ -121,9 +129,10 @@ def words(t):
     for n,s,f,l in(('PEOPLE','SELECT * FROM persons',('label','summary_es','life_story_es'),line_person),('EVENTS','SELECT * FROM events',('title_es','description_es','place','date_text'),line_event),('GROUPS OF PEOPLE','SELECT * FROM collectives',('description_es','place'),lambda r:r['id']+'  '+cut(r['description_es'])),('SOURCES','SELECT * FROM sources',('shelfmark','title'),line_source),('WORDS OF DOCUMENTS','SELECT * FROM passages',('text',),lambda r:f"{r['id']}  {r['source_id']}  {cut(r['text'],220)}")):
         print(n); show_list(matching(s,t,f),l,15)
 def main(a):
-    if not a or a[0] not in('person','event','source','place','group','words','show','codes','gaps') or len(a)<2 and a[0] not in('codes','gaps'): print(__doc__); return 2
+    if not a or a[0] not in('person','who','event','source','place','group','words','show','codes','gaps') or len(a)<2 and a[0] not in('codes','gaps'): print(__doc__); return 2
     t=' '.join(a[1:])
     if a[0]=='person': show_list(person_rows(t),line_person)
+    elif a[0]=='who': who(t)
     elif a[0]=='event': show_list(matching('SELECT * FROM events',t,('title_es','description_es','place','date_text')),line_event)
     elif a[0]=='source': show_list(source_rows(t),line_source)
     elif a[0]=='place': show_list(matching('SELECT * FROM places',t,('name','province','country')),lambda r:f"{r['id']}  {r['name']} ({r['type']}), {r['province'] or r['country']}  {r['lat']}, {r['lon']}  within {r['radius_km']} km")

@@ -15,18 +15,18 @@ erDiagram
   passages ||--o{ passage_links : "passage_id"
   claims |o--o{ passage_links : "claim_id"
   events |o--o{ passage_links : "event_id"
-  entities ||--o{ persons : "id"
-  persons ||--o{ records : "person_id"
-  records ||--o{ names : "record_id"
-  persons ||--o{ names : "person_id"
+  entities ||--o{ actors : "id"
+  places |o--o{ actors : "place_id"
+  sources |o--o{ actors : "source_id"
+  actors ||--o{ records : "person_id"
+  actors ||--o{ names : "actor_id"
+  actors |o--o{ names : "person_id"
+  records |o--o{ names : "record_id"
   sources |o--o{ names : "source_id"
   entities ||--o{ events : "id"
   places |o--o{ events : "place_id"
   places |o--o{ events : "place_affected_id"
   sources ||--o{ events : "source_id"
-  entities ||--o{ collectives : "id"
-  places |o--o{ collectives : "place_id"
-  sources |o--o{ collectives : "source_id"
   entities ||--o{ claims : "subject"
   entities |o--o{ claims : "object"
   places |o--o{ claims : "place_id"
@@ -59,16 +59,24 @@ erDiagram
     text relation
     text decided_by
   }
-  persons {
+  actors {
     text id PK
+    text kind
+    text form
     text label
-    text level
     json groups
-    bool story_to_check
     text verification
     int n_sources
     bool disputed
+    bool story_to_check
     text life_id FK
+    bool type_disputed
+    text place_id FK
+    text source_id FK
+    bool standing
+    text batch FK
+    text institution_unit
+    text institution_batch FK
   }
   records {
     text id PK
@@ -78,8 +86,9 @@ erDiagram
     text level
   }
   names {
-    text record_id FK
+    text actor_id FK
     text person_id FK
+    text record_id FK
     text wording
     text type
     text source_id FK
@@ -87,6 +96,7 @@ erDiagram
     bool doubtful
     text search_key
     text loose_key
+    text batch FK
   }
   events {
     text id PK
@@ -105,15 +115,6 @@ erDiagram
     text status
     bool standing
     int n_versions
-    text batch FK
-  }
-  collectives {
-    text id PK
-    text description_es
-    bool type_disputed
-    text place_id FK
-    text source_id FK
-    bool standing
     text batch FK
   }
   claims {
@@ -200,22 +201,28 @@ How each person or event keeps the records it was built from, and what was searc
 
 ```mermaid
 erDiagram
-  entities ||--o{ persons : "id"
-  lives |o--o{ persons : "life_id"
-  persons ||--o{ lives : "main_person_id"
+  entities ||--o{ actors : "id"
+  lives |o--o{ actors : "life_id"
+  places |o--o{ actors : "place_id"
+  sources |o--o{ actors : "source_id"
+  batches ||--o{ actors : "batch"
+  batches ||--o{ actors : "institution_batch"
+  actors ||--o{ lives : "main_person_id"
   lives ||--o{ life_persons : "life_id"
-  persons ||--o{ life_persons : "person_id"
-  persons |o--o{ life_persons : "linked_to"
+  actors ||--o{ life_persons : "person_id"
+  actors |o--o{ life_persons : "linked_to"
   lives ||--o{ life_clashes : "life_id"
-  persons |o--o{ life_clashes : "person_id"
-  persons |o--o{ life_clashes : "other_person_id"
+  actors |o--o{ life_clashes : "person_id"
+  actors |o--o{ life_clashes : "other_person_id"
   claims |o--o{ life_clashes : "claim_id"
   claims |o--o{ life_clashes : "other_claim_id"
-  persons ||--o{ records : "person_id"
+  actors ||--o{ records : "person_id"
   batches ||--o{ records : "batch"
-  records ||--o{ names : "record_id"
-  persons ||--o{ names : "person_id"
+  actors ||--o{ names : "actor_id"
+  actors |o--o{ names : "person_id"
+  records |o--o{ names : "record_id"
   sources |o--o{ names : "source_id"
+  batches |o--o{ names : "batch"
   entities ||--o{ events : "id"
   places |o--o{ events : "place_id"
   places |o--o{ events : "place_affected_id"
@@ -228,10 +235,6 @@ erDiagram
   groups ||--o{ event_groups : "group_code"
   events ||--o{ event_impacts : "event_id"
   groups |o--o{ event_impacts : "group_code"
-  entities ||--o{ collectives : "id"
-  places |o--o{ collectives : "place_id"
-  sources |o--o{ collectives : "source_id"
-  batches ||--o{ collectives : "batch"
   entities ||--o{ claims : "subject"
   entities |o--o{ claims : "object"
   places |o--o{ claims : "place_id"
@@ -317,34 +320,30 @@ erDiagram
   batches ||--o{ place_names : "batch"
   places |o--o{ place_relations : "place_id"
   places |o--o{ place_relations : "other_place_id"
-  collectives |o--o{ place_relations : "collective_id"
+  actors |o--o{ place_relations : "collective_id"
   events |o--o{ place_relations : "event_id"
   sources ||--o{ place_relations : "source_id"
   batches ||--o{ place_relations : "batch"
-  collectives ||--o{ institutions : "collective_id"
-  batches ||--o{ institutions : "batch"
-  institutions ||--o{ institution_names : "collective_id"
-  batches ||--o{ institution_names : "batch"
-  institutions ||--o{ institution_relations : "institution_id"
-  institutions |o--o{ institution_relations : "other_id"
+  actors ||--o{ institution_relations : "institution_id"
+  actors |o--o{ institution_relations : "other_id"
   places |o--o{ institution_relations : "place_id"
   events |o--o{ institution_relations : "event_id"
   sources ||--o{ institution_relations : "source_id"
   batches ||--o{ institution_relations : "batch"
-  institutions ||--o{ institution_powers : "institution_id"
+  actors ||--o{ institution_powers : "institution_id"
   events |o--o{ institution_powers : "rule_event_id"
   sources ||--o{ institution_powers : "source_id"
   batches ||--o{ institution_powers : "batch"
   claims |o--o{ institution_acts : "claim_id"
   events |o--o{ institution_acts : "event_id"
-  institutions |o--o{ institution_acts : "institution_id"
-  persons |o--o{ institution_acts : "person_id"
+  actors |o--o{ institution_acts : "institution_id"
+  actors |o--o{ institution_acts : "person_id"
   sources ||--o{ institution_acts : "source_id"
   batches ||--o{ institution_acts : "batch"
-  institutions ||--o{ institution_mentions : "institution_id"
+  actors ||--o{ institution_mentions : "institution_id"
   sources ||--o{ page_numbers : "source_id"
   sources ||--o{ source_makers : "source_id"
-  institutions |o--o{ source_makers : "institution_id"
+  actors |o--o{ source_makers : "institution_id"
   batches ||--o{ source_makers : "batch"
   entities ||--o{ novelty : "about"
   batches ||--o{ novelty : "batch"
@@ -357,7 +356,8 @@ erDiagram
   arguments ||--o{ argument_links : "from_id"
   arguments ||--o{ argument_links : "to_id"
   sources ||--o{ work_editions : "source_id"
-  persons |o--o{ characters : "real_person_id"
+  actors |o--o{ characters : "real_actor_id"
+  actors |o--o{ characters : "real_person_id"
   places |o--o{ episodes : "place_id"
   passages ||--o{ portrayals : "passage_id"
   characters |o--o{ portrayals : "speaker_id"
