@@ -1,0 +1,137 @@
+{
+ "schema": 1,
+ "batch": "toledo-matias-mujer-de-alabardero-madrid-1645-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-matias-mujer-de-alabardero-madrid-1645-01/report.md"
+ ],
+ "notes": "What two women say for and against the wife of a prisoner. She herself is never heard. One reader.",
+ "texts": [
+  {
+   "key": "f-t01",
+   "source": "F-ed74610993cf",
+   "images": [
+    5,
+    6
+   ],
+   "speaker": "Quiteria López",
+   "speaker_persons": [
+    "P-d2a43ba39b67"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "El comisario Medrano",
+   "kind": "statement",
+   "date": "1645-12-19",
+   "place": "Madrid",
+   "reasons": "given",
+   "discourse": "religious",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition"
+  },
+  {
+   "key": "f-t02",
+   "source": "F-ed74610993cf",
+   "images": [
+    6,
+    7
+   ],
+   "speaker": "Isabel de Otero",
+   "speaker_persons": [
+    "P-4f9ffa999848"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "El comisario Medrano",
+   "kind": "statement",
+   "date": "1645-12-20",
+   "place": "Madrid",
+   "reasons": "given",
+   "discourse": "religious",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición",
+   "discourse_why_en": "Said to the Inquisition"
+  }
+ ],
+ "arguments": [
+  {
+   "key": "f-a01",
+   "text": "f-t01",
+   "source": "F-ed74610993cf",
+   "image": 5,
+   "words": "para hazer q(ue) La cruzasen La cara",
+   "gist_es": "Buscaba a la testigo para que le cruzaran la cara.",
+   "gist_en": "She looked for the witness to have her face slashed.",
+   "kind": "offence",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "f-a02",
+   "text": "f-t01",
+   "source": "F-ed74610993cf",
+   "image": 6,
+   "words": "estaua ruinada su caussa por hauer dicho con tra el d(ic)ho su marido",
+   "gist_es": "Lo hacía porque la testigo había hablado contra su marido.",
+   "gist_en": "She did it because the witness had spoken against her husband.",
+   "kind": "motive",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "f-a03",
+   "text": "f-t02",
+   "source": "F-ed74610993cf",
+   "image": 7,
+   "words": "no oyo tal cosa",
+   "gist_es": "No amenazó a nadie, que ella oyera.",
+   "gist_en": "She threatened nobody that the witness heard.",
+   "kind": "offence",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "f-a04",
+   "text": "f-t02",
+   "source": "F-ed74610993cf",
+   "image": 7,
+   "words": "no era para hazerla mal",
+   "gist_es": "Dijo que no la buscaba para hacerle mal.",
+   "gist_en": "She said that she did not look for her to do her harm.",
+   "kind": "motive",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "f-a03",
+   "to": "f-a01",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "f-a04",
+   "to": "f-a02",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}

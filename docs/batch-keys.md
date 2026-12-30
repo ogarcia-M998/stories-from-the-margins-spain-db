@@ -759,7 +759,7 @@ Goes in: `institution_acts`, a list: what it did in a claim or an event, through
 
 ## source_maker
 
-Goes in: `source_makers`, a list: who made a paper.
+Goes in: `source_makers`, a list: who made a document.
 
 | Key | Type | Required |
 |---|---|---|

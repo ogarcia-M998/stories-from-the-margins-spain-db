@@ -1,0 +1,6575 @@
+{
+ "schema": 1,
+ "batch": "toledo-maria-gonzalez-panpana-ciudad-real-1483-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-maria-gonzalez-panpana-ciudad-real-1483-01/report.md"
+ ],
+ "notes": "The trial of María González, la Panpana, taken apart as it was read: her confession, the accusation, her answers, thirteen witnesses and the sentence.",
+ "texts": [
+  {
+   "key": "cubierta-de-la-panpana-1484",
+   "passages": [
+    "T-c7ae7a886d6a",
+    "T-1fe53171a750",
+    "T-aa9b166604f1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The cover of the time. It is the only place that says that she was burned.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "burned"
+    },
+    {
+     "key": "s2",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "juan gonçales panpan",
+     "object_ids": [
+      "P-58752e47ad12"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "la panpana",
+     "pieces": {
+      "name": "la panpana"
+     }
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "quemada"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "mug(e)r de Ju(an) panpano"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "m(a)ri g(onçale)s la panpana"
+    }
+   ]
+  },
+  {
+   "key": "confesion-de-la-panpana-9-octubre-1483",
+   "passages": [
+    "T-078f46f1ae37",
+    "T-acb899ec4b8c",
+    "T-6908ae13178c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "Her written confession. She tells a marriage: he turned to Jewish ceremonies, wounded her until she followed, and left.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "e dixo q(ue) su marido se degollava las aves",
+     "obtained": "confession"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "repents of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her sins"
+    },
+    {
+     "key": "s2",
+     "relation": "married",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "jua, twenty-five years ago"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "a good Christian when they married",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "bue(n) xp(ist)iano"
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "Jewish ceremonies"
+    },
+    {
+     "key": "s5",
+     "relation": "wanted to follow",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the bad road of jua",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "malo",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "wounded",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "maria gonçales, la panpana",
+     "object_ids": [
+      "P-25a6bd835ede"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "forced",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "mar to keep Jewish ceremonies"
+    },
+    {
+     "key": "s8",
+     "relation": "cooks on Friday for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Saturday"
+    },
+    {
+     "key": "s9",
+     "relation": "lived as and brought her up as",
+     "kind": "acts",
+     "holds": "lasting",
+     "subject": "the father of maria gonçales",
+     "subject_ids": [
+      "P-5d6e369613f8"
+     ],
+     "object": "a good Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "bue(n) xp(ist)iano"
+      }
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "ate",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "meat that was not from the public butcher, forced by wounds"
+    },
+    {
+     "key": "s11",
+     "relation": "has lived without",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "jua for ten years"
+    },
+    {
+     "key": "s12",
+     "relation": "wanted to go with",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "juan gonçales panpan",
+     "object_ids": [
+      "P-58752e47ad12"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "begged",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "mar to go with him"
+    },
+    {
+     "key": "s14",
+     "relation": "let in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "jua, one night six years ago"
+    },
+    {
+     "key": "s15",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "unleavened bread"
+    },
+    {
+     "key": "s16",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "mar a bad life",
+     "ideas": [
+      {
+       "idea": "persecuted",
+       "word": "mala vida"
+      }
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "works",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "on Saturdays"
+    },
+    {
+     "key": "s18",
+     "relation": "ordered",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the priest of Santiago",
+     "object": "mar to spin"
+    },
+    {
+     "key": "s19",
+     "relation": "has spun and worked",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "like a good Christian, since then",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "buena xp(ist)iana"
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "sold",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "the houses and beehives of mar"
+    },
+    {
+     "key": "s21",
+     "relation": "wanted to leave",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "mar poor"
+    },
+    {
+     "key": "s22",
+     "relation": "consented to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "that sale"
+    },
+    {
+     "key": "s23",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors in Ciudad Real",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "mar a penance"
+    },
+    {
+     "key": "s24",
+     "relation": "slaughters",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "the birds that he eats"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "paresco co(n) gra(n)d arrepe(n)timi(ent)o e co(n)triçio(n) de mis pecados"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "puede av(er) v(eyn)te e çinco años q(ue) yo case co(n) el"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "al t(ien)po q(ue) yo co(n) el case era bue(n) xp(ist)iano"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fiso çerimonias judaycas"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "yo no q(ue)ria seguir su camino malo q(ue)l levava"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "me dio muchas feridas"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "me fiso co(n)tra mi volu(n)tad q(ue) no filase el sabado"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "guisase de comer el viernes p(ar)a el sabado e alg(un)as veses comia dello"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "mi padre sie(n)pre bivyo e me crio como bue(n) xp(ist)iano"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "por muchas feridas q(ue) me dio alg(un)a ves me la fasia comer"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "e yo ha dies años q(ue) bivo syn el p(or) q(ue)l se fue desta çibdad"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "e yo nu(n)ca q(ui)se yr co(n) el"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "a me rrogar q(ue) me fuese co(n) el"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "denies",
+     "words": "no le q(ui)se acoger en mi casa"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "me fiso coçer pan çençeño dos o tres veses"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "mala vida q(ue) co(n)tinuame(n)te me daua"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "yo no filaua algunos sabados"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "co(n)feselo co(n) el cura de santiago e me ma(n)do q(ue) filase"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "sye(n)pre he filado e fecho mis fasiendas como buena xp(ist)iana"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "me vendio dos pares de casas q(ue) me dio mi padre e vnas posadas de colmenas"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "affirms",
+     "words": "p(or) me dexar pobre"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "yo nu(n)ca lo co(n)senti"
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "calls_for",
+     "words": "me deys penite(n)çia"
+    },
+    {
+     "key": "c24",
+     "saying": "w1",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "su marido se degollava las aves q(ue) el avia de comer"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "She did it out of fear and not out of belief",
+     "why_en": "Each act is told with the blows or the bad life that went before it",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "He came back for a time after he left",
+     "why_en": "She has lived ten years without him, but the bread was two years ago, and she speaks of «la segunda ves» that he left",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Where her husband went, and whether he lives",
+     "mark": "not_stated"
+    },
+    {
+     "about": "n0",
+     "what_en": "Six short places are not read",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "presentacion-de-la-acusacion-1483",
+   "passages": [
+    "T-03a36f009663",
+    "T-58a500da30f9",
+    "T-881f07bbcf0d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The two entries of the clerk. The month of the second is wrong: it says January.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "handed in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her confession on 9 October 1483"
+    },
+    {
+     "key": "s2",
+     "relation": "accused",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernand Rodrigues del barco",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "mar before the inquisitors"
+    },
+    {
+     "key": "s3",
+     "relation": "is of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the accusation",
+     "object": "26 January 1483"
+    },
+    {
+     "key": "s4",
+     "relation": "is of",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the accusation",
+     "object": "26 November"
+    },
+    {
+     "key": "s5",
+     "relation": "is vezina of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Ciudad Real"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "a nueve de otubre de lxxxiij años ante los señores padres paresçio p(re)sente"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "presento vna Acusaçio(n) co(n)t(ra) la dicha m(ari) g(onçale)s"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "En veynte y seys dias del mes de enero"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "en xxvj de novie(n)bre"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "v(ezin)a y morador a en esta çibdad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "The accusation is of November",
+     "why_en": "The confession is of October, and the answer of 1 December",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "acusacion-contra-la-panpana-26-noviembre-1483",
+   "passages": [
+    "T-8738191b2e03",
+    "T-a99ebf3406fc",
+    "T-a1229f7d7938",
+    "T-820dd2db9cf9",
+    "T-1b4aca1f6d46",
+    "T-31e5ac99811a",
+    "T-aeb07aa65438",
+    "T-347a514080b6",
+    "T-034957c0f936",
+    "T-e1ffab49a6e6"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The prosecutor turns her confession against her: it was false, and she kept the law of Moses by her own will.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "disye(n)do solame(n)te en su co(n)fesyo(n)",
+     "obtained": "confession"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "hid",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her errors when she confessed",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "symulada e cabtelosa"
+      }
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "everything, and sincerely"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s4",
+     "relation": "forced",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "mar to keep Jewish ceremonies"
+    },
+    {
+     "key": "s5",
+     "relation": "cooks on Friday for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Saturday"
+    },
+    {
+     "key": "s6",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "unleavened bread"
+    },
+    {
+     "key": "s7",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the law of Moses"
+    },
+    {
+     "key": "s8",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Jewish prayers"
+    },
+    {
+     "key": "s9",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "clean and festive clothes on Saturdays"
+    },
+    {
+     "key": "s10",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the feasts of the Jews"
+    },
+    {
+     "key": "s11",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s12",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the children the law of Moses"
+    },
+    {
+     "key": "s13",
+     "relation": "ate",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a hen on Good Friday"
+    },
+    {
+     "key": "s14",
+     "relation": "hold",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Jews",
+     "object": "hadas for their children at birth"
+    },
+    {
+     "key": "s15",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a heretic and apostate",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "heretyca"
+      }
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "declares",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors in Ciudad Real",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "mar a heretic, with the penalties of the law"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "encubrio y no ma(n)yfesto los tal(e)s heretycos errores y eregias"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "por ser enga ñosa me(n)te f(ec)ha e no co(n) v(er)dadero coraço(n)"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(ue) guardo algunos sabados"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "subjecta del d(ic)ho su m(ari)do e co(n)t(ra) su volu(n)tad"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "guiso de come(r) del vie(r)nes p(ar)a el sabado"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "coçio pan çençeño por ma(n)dado del d(ic)ho su m(ari)do"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "judayso heretico e apostato e g(uar)do la ley de moyse(n)"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "oyo las oraçiones judaycas"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "g(uar)do los sabados / çesando toda obra"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "vistio Ropas linpias de lino e Ropas de fiesta"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "g(uar)do las pascuas de los judios"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "fiso hadas a sus fijos"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "dotrino a sus fijos segund la ley de moyse(n)"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "espeçialme(n)te el v(ier)nes s(an)to vna gallyna"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "como lo fasen los judios a sus fijos"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "por tal heretyca e apostata la declareys"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "calls_for",
+     "words": "por tal heretyca e apostata la declareys"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "He does not believe that a husband can be the reason",
+     "why_en": "He repeats her words about the husband and calls the confession deceitful",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "peticion-de-letrado-de-la-panpana",
+   "passages": [
+    "T-8c43e261298a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "She asks for a copy, an attorney and a lawyer, and is given them.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) pidia y pidio traslado"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      },
+      {
+       "role": "addressee",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      }
+     ],
+     "words": "los dichos señores le mandaro(n) dar y diero(n)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a copy, an attorney and a lawyer"
+    },
+    {
+     "key": "s2",
+     "relation": "is the attorney of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "alonso aluares, attorney",
+     "subject_ids": [
+      "P-7309569fab99"
+     ],
+     "object": "maria gonçales, la panpana",
+     "object_ids": [
+      "P-25a6bd835ede"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is the lawyer of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "bachiller gonçalo munos",
+     "subject_ids": [
+      "P-a3439823ccaa"
+     ],
+     "object": "maria gonçales, la panpana",
+     "object_ids": [
+      "P-25a6bd835ede"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "within nine days"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "pidia y pidio traslado y procurador y Abogado"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "por procurador A Al(ons)o aluares"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por letrado Al bachille(r) gonçalo munos"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "q(ue) R(e)sp(o)ndiese A nueve dias"
+    }
+   ]
+  },
+  {
+   "key": "respuesta-de-la-panpana-1-diciembre-1483",
+   "passages": [
+    "T-9534762a81a6",
+    "T-f558232d1aed",
+    "T-4b4111a43dba",
+    "T-91a8d25201e7"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The answer written by her lawyer, in her name. She denies the charges one by one, and puts the ceremonies on her husband.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "bachiller gonçalo munos",
+       "id": "P-a3439823ccaa"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "yo la dicha m(ar)ia g(onçale)s muger de iohan g(onçale)s"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a prisoner of the Inquisition"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a good Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "buena fiel xp(ist)iana"
+      }
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a heretic and apostate",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "ereje",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "everything, and sincerely"
+    },
+    {
+     "key": "s5",
+     "relation": "forgot",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "what she left out of the confession"
+    },
+    {
+     "key": "s6",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Jewish prayers"
+    },
+    {
+     "key": "s7",
+     "relation": "made her hear",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "Jewish prayers"
+    },
+    {
+     "key": "s8",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the feasts of the Jews"
+    },
+    {
+     "key": "s9",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s10",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s11",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the children the law of Moses"
+    },
+    {
+     "key": "s12",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "the children the law of Moses"
+    },
+    {
+     "key": "s13",
+     "relation": "reproved",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her children or her husband for the teaching"
+    },
+    {
+     "key": "s14",
+     "relation": "teaches",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "a father",
+     "object": "his children",
+     "norm": "must"
+    },
+    {
+     "key": "s15",
+     "relation": "ate",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a hen on Good Friday"
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the witness of the hen",
+     "object": "false"
+    },
+    {
+     "key": "s17",
+     "relation": "frees",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors in Ciudad Real",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "mar and gives back her goods"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "presa en la carçel de la santa yn q(ui)syçion"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "yo soy catolica buena fiel xp(ist)iana",
+     "claim": "H-9a6945c2dfa6"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "& no ereje ni apostota"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fue entera v(er)dadera q(uan)to mi juysio & discriçion basto"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "fue p(or) q(ue) mas dello no(n) se me acordo"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "niego Av(er) oydo las dichas oraçiones judaycas"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "q(ue)l dicho mi marido me las faria oyr del"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "q(ue)l dicho mi marido me Atruxo / guarda(r) alguna"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "no(n) q(ue) yo lo ma(n)dase e niegolo"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "q(ue)l dicho mi m(ari)do las fiso"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "la Reçibiria(n) de su padre & no(n) de mi"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "la Reçibiria(n) de su padre"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "& Antes yo gelo Reprehendia"
+    },
+    {
+     "key": "c14",
+     "saying": "w1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "como el padre convenga dotrinar A los fijos"
+    },
+    {
+     "key": "c15",
+     "saying": "w1",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "yo tal gallina comi en tal d(i)a"
+    },
+    {
+     "key": "c16",
+     "saying": "w1",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "sera falso testimonio q(ue) me fue"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "me den por libre e quita"
+    }
+   ],
+   "markers": [
+    {
+     "words": "podria ser",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c8",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "A wife is not to blame for what a father teaches",
+     "why_en": "She says that teaching belongs to the father",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Whom she reproved: «gelo» may be the children or the husband",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "auto-de-prueba-1-diciembre-1483",
+   "passages": [
+    "T-c976c00ae515"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "Both sides close, and the inquisitors open the time for proof: nine days.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) pues por parte de la dicha m(ari) g(onçale)s"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso aluares, attorney",
+       "id": "P-7309569fab99"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "El qual dixo q(ue) sy co(n)cluya"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "les diero(n) termino de nueve dias"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "denied",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the accusation"
+    },
+    {
+     "key": "s2",
+     "relation": "admits",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors in Ciudad Real",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the prosecutor to proof"
+    },
+    {
+     "key": "s3",
+     "relation": "closes",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso aluares, attorney",
+     "subject_ids": [
+      "P-7309569fab99"
+     ],
+     "object": "her side"
+    },
+    {
+     "key": "s4",
+     "relation": "prove",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "both sides",
+     "object": "their case within nine days"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "le era negada la dicha su Acusaçio(n)"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le Resçibiesen A prueva de su jntençio(n)"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dixo q(ue) sy co(n)cluya"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "les diero(n) termino de nueve dias"
+    }
+   ]
+  },
+  {
+   "key": "interrogatorio-de-la-panpana-3-diciembre-1483",
+   "passages": [
+    "T-9c2a2165d2b1",
+    "T-af83c0161ad0",
+    "T-83f7fb9f9b8c",
+    "T-d7191e4b8188",
+    "T-7ee0dc4ca643",
+    "T-83e4244c895a",
+    "T-3a36ce7d574f",
+    "T-e429cee1e062",
+    "T-ac92c223469f",
+    "T-e71cd5a19789",
+    "T-817ec88a6aac",
+    "T-6ffc5a84d478"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "Her eight questions. Each says what she wants her witnesses to confirm.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "asks",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her children the creed and the Salve, and took them to mass"
+    },
+    {
+     "key": "s2",
+     "relation": "works",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "on Saturdays"
+    },
+    {
+     "key": "s3",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the same clothes on Saturday as on other days"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the feasts of the Jews"
+    },
+    {
+     "key": "s5",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s6",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Lent, with fish"
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a good Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "catolica xpiana"
+      }
+     ]
+    },
+    {
+     "key": "s9",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "church and mass"
+    },
+    {
+     "key": "s10",
+     "relation": "puts",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the inquisitors in Ciudad Real",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "these questions to her witnesses"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "amostrandoles el credo e la salue Regina"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "questions",
+     "words": "aya fecho e obrado los dias de los sabados todas e q(ua)les q(ui)er fasiendas"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "questions",
+     "words": "no(n) fasiendo diferençia de los dichos dias sabados a los dias de entre semana"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no(n) curando de guardar pascuas de los judios"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "denies",
+     "words": "yo no(n) los fade ni mande fadar"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "q(ue) los mandaria o faria fadar ioha(n) g(onçale)s"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "questions",
+     "words": "yo aya guardado las q(ua)resmas"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "questions",
+     "words": "aya tratado conv(er)sado & obrado como catolica xpiana"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "yendo a las yglesias desta çibdad a las misas"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "les fagan e ma(n)de(n) faser al Reçebir las p(re)guntas seguientes"
+    }
+   ]
+  },
+  {
+   "key": "juramento-de-los-testigos-de-la-panpana",
+   "passages": [
+    "T-ea026dce7bb5",
+    "T-8458bf4d9ee5",
+    "T-37420ff1b9b9"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "Seven witnesses are named and sworn. The statements of Martín el Negro and Juan Sánchez are not there.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso aluares, attorney",
+       "id": "P-7309569fab99"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "p(re)sentaba & p(re)sento por testigos"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "lope malara",
+       "id": "P-4a73b73265f6"
+      },
+      {
+       "role": "speaker",
+       "who": "juan de villa Real",
+       "id": "P-2620c153ee7f"
+      },
+      {
+       "role": "speaker",
+       "who": "martin el negro",
+       "id": "P-e5836832a6d4"
+      },
+      {
+       "role": "speaker",
+       "who": "alonso garçia mantero",
+       "id": "P-a622672afe20"
+      },
+      {
+       "role": "speaker",
+       "who": "juan sanches, vicario",
+       "id": "P-64512bc744ce"
+      },
+      {
+       "role": "speaker",
+       "who": "maria de pedrosa",
+       "id": "P-da88d4eab5ae"
+      },
+      {
+       "role": "speaker",
+       "who": "diego sanches, cura",
+       "id": "P-e960ac1ae199"
+      }
+     ],
+     "words": "dixeron q(ue) juravan & jura ron a dios"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are sent by",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan de hoçes and juan sanches, vicario",
+     "subject_ids": [
+      "P-bb601421c902",
+      "P-64512bc744ce"
+     ],
+     "object": "the inquisitors to take the oaths"
+    },
+    {
+     "key": "s2",
+     "relation": "are witnesses for",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "lope malara and juan de villa Real and martin el negro and alonso garçia mantero and juan sanches, vicario and maria de pedrosa and diego sanches, cura",
+     "subject_ids": [
+      "P-4a73b73265f6",
+      "P-2620c153ee7f",
+      "P-e5836832a6d4",
+      "P-a622672afe20",
+      "P-64512bc744ce",
+      "P-da88d4eab5ae",
+      "P-e960ac1ae199"
+     ],
+     "object": "maria gonçales, la panpana",
+     "object_ids": [
+      "P-25a6bd835ede"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "will tell",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the witnesses",
+     "object": "the truth"
+    },
+    {
+     "key": "s4",
+     "relation": "is punished by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "whoever swears falsely",
+     "object": "God, body and soul"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dados & deputados por los dichos Reverendos señores padres"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "a lope malara & a ju(an) de villa Real & a m(arti)n el negro"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "dirian la verdad de lo q(ue) supiesen"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "q(ue) dios gelo demande mal & cara mente"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Why the statements of Martín el Negro and of Juan Sánchez are not in the file",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "testigo-maria-de-pedrosa-1483",
+   "passages": [
+    "T-00ecdc7a1a70",
+    "T-feb5e4962f55",
+    "T-b262bfbe7ec6",
+    "T-d1e38e1a2e42",
+    "T-8115b6d931ff",
+    "T-22445bc6980c",
+    "T-4eb154752c4f",
+    "T-ee76feb044c4"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "She lends a cloak and a candle for a daughter’s first communion, but saw no communion. She sent her maid to spy on Saturdays.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      },
+      {
+       "role": "addressee",
+       "who": "maria de pedrosa",
+       "id": "P-da88d4eab5ae"
+      }
+     ],
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria de pedrosa",
+       "id": "P-da88d4eab5ae"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      }
+     ],
+     "words": "dixo q(ue) conosçe a la d(ic)ha mari g(onçale)s",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the maid of maria de pedrosa",
+       "id": "P-7a58faa8fc77"
+      },
+      {
+       "role": "addressee",
+       "who": "maria de pedrosa",
+       "id": "P-da88d4eab5ae"
+      }
+     ],
+     "words": "la moça le dixo q(ue) la fallava"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives as",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "has known",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "maria de pedrosa",
+     "subject_ids": [
+      "P-da88d4eab5ae"
+     ],
+     "object": "mar for thirty years"
+    },
+    {
+     "key": "s3",
+     "relation": "asked for",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a cloak, to take a daughter to confess"
+    },
+    {
+     "key": "s4",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria de pedrosa",
+     "subject_ids": [
+      "P-da88d4eab5ae"
+     ],
+     "object": "the daughter confess or take communion"
+    },
+    {
+     "key": "s5",
+     "relation": "spoke with",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the priest about it"
+    },
+    {
+     "key": "s6",
+     "relation": "entered",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria de pedrosa",
+     "subject_ids": [
+      "P-da88d4eab5ae"
+     ],
+     "object": "the house of mar"
+    },
+    {
+     "key": "s7",
+     "relation": "suspected",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria de pedrosa",
+     "subject_ids": [
+      "P-da88d4eab5ae"
+     ],
+     "object": "what they did on Saturdays"
+    },
+    {
+     "key": "s8",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria de pedrosa",
+     "subject_ids": [
+      "P-da88d4eab5ae"
+     ],
+     "object": "what clothes mar wore on Saturdays"
+    },
+    {
+     "key": "s9",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria de pedrosa",
+     "subject_ids": [
+      "P-da88d4eab5ae"
+     ],
+     "object": "mar keep a feast of the Jews"
+    },
+    {
+     "key": "s10",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "church and mass"
+    },
+    {
+     "key": "s11",
+     "relation": "works",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "on Saturdays"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de treynta años a esta p(ar)te"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "demando vn manto p(ar)a vna su fija"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "no(n) la vido comulgar"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la vido fablar con el cura çerca dello"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "no entrabava en su casa este t(estig)o"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "por algun(a) sospecha en bio algunas veses"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "denies",
+     "words": "non myraba en ello"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "nunca le vido guar(dar) pascua de judios"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "la vido yr a mysa algunos dias de domi(n)gos"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "la fallava sienp(re) filando"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "A neighbour watches the house because she suspects it",
+     "why_en": "She sends the maid «por alguna sospecha»",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-alonso-garcia-mantero-1483",
+   "passages": [
+    "T-f209d9d4198f",
+    "T-325b700e6c0a",
+    "T-2b715effe813",
+    "T-6f2980eae82c",
+    "T-6cd7c678af2b",
+    "T-40635b684410",
+    "T-59a46d43b5c6",
+    "T-533c714777bd",
+    "T-fdfba32b5fd2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The blanket maker. He knows about the prayers from the daughters.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      },
+      {
+       "role": "addressee",
+       "who": "alonso garçia mantero",
+       "id": "P-a622672afe20"
+      }
+     ],
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso garçia mantero",
+       "id": "P-a622672afe20"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      }
+     ],
+     "words": "dixo q(ue) la conosçe de tres años a esta p(ar)te",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the children of maria gonçales",
+       "id": "C-5827194858f0"
+      },
+      {
+       "role": "addressee",
+       "who": "alonso garçia mantero",
+       "id": "P-a622672afe20"
+      }
+     ],
+     "words": "oyo desir a sus fijas q(ue) su madre"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives as",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "has known",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "alonso garçia mantero",
+     "subject_ids": [
+      "P-a622672afe20"
+     ],
+     "object": "mar for three years"
+    },
+    {
+     "key": "s3",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her daughters to church, to confess"
+    },
+    {
+     "key": "s4",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "clean and festive clothes on Saturdays"
+    },
+    {
+     "key": "s5",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the feasts of the Christians"
+    },
+    {
+     "key": "s6",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the feasts of the Jews"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Lent, with fish"
+    },
+    {
+     "key": "s8",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "church and mass"
+    },
+    {
+     "key": "s9",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "alonso garçia mantero",
+     "subject_ids": [
+      "P-a622672afe20"
+     ],
+     "object": "whether hadas were held for her children"
+    },
+    {
+     "key": "s10",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her daughters the Our Father, the creed and the Salve"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "de tres años a esta p(ar)te"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "vido a la d(ic)ha mari g(onçale)s llevar a las d(ic)has sus fijas a la yglesia a co(n)fesar"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "nunca en el d(ic)ho tienpo la vido façer diferençia en el vestir"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "g(uar)daba las pascuas de los xpanos"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "nunca la vido q(ue) g(uar)dase pascuas de judios"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "g(uar)daba las q(ua)resmas"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "yr a la yglesia a mysa"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "a la sesta p(regunta) dixo q(ue) no(n) lo sabe"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "su madre las avia mos trado el pat(er) n(oste)r"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-diego-sanchez-cura-1483",
+   "passages": [
+    "T-26badc4019f4",
+    "T-37dd491a773c",
+    "T-acf6806e4162",
+    "T-ba5f65303d9f",
+    "T-77e802e57d7a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "Her priest. He knows only that she and her daughters confess and take communion.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      },
+      {
+       "role": "addressee",
+       "who": "diego sanches, cura",
+       "id": "P-e960ac1ae199"
+      }
+     ],
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego sanches, cura",
+       "id": "P-e960ac1ae199"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      }
+     ],
+     "words": "dixo q(ue) la conosçe",
+     "obtained": "examination",
+     "answers": "w1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives as",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "diego sanches, cura",
+     "subject_ids": [
+      "P-e960ac1ae199"
+     ],
+     "object": "whether she taught her children"
+    },
+    {
+     "key": "s3",
+     "relation": "confessed and gave communion to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "diego sanches, cura",
+     "subject_ids": [
+      "P-e960ac1ae199"
+     ],
+     "object": "mar and her daughters, in 1482 and 1483"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a good Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "buenas xpanas"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "church and mass"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no(n) la sabe"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la co(n)feso este testigo & la comulgo a ella & a sus fijas"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "como a buenas xpanas",
+     "claim": "H-7a5c73696b0a"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la vido co(n)tinuar la yglesia"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-lope-malara-1483",
+   "passages": [
+    "T-30b714436330",
+    "T-dfbc9f08c6c8",
+    "T-45eb07660cad",
+    "T-9a8a90de4a81",
+    "T-ae4b7e9ff808",
+    "T-c424b1e52a3e",
+    "T-f3a6b1db165e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "A neighbour and compadre. He saw her go to her workers on Saturdays.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      },
+      {
+       "role": "addressee",
+       "who": "lope malara",
+       "id": "P-4a73b73265f6"
+      }
+     ],
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "lope malara",
+       "id": "P-4a73b73265f6"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      }
+     ],
+     "words": "dixo q(ue) la conosçe q(ue) ha sido su vesina",
+     "obtained": "examination",
+     "answers": "w1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives as",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "is a compadre and neighbour of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "lope malara",
+     "subject_ids": [
+      "P-4a73b73265f6"
+     ],
+     "object": "maria gonçales, la panpana",
+     "object_ids": [
+      "P-25a6bd835ede"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her workers in the vineyards on Saturdays"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "lope malara",
+     "subject_ids": [
+      "P-4a73b73265f6"
+     ],
+     "object": "what she did at home"
+    },
+    {
+     "key": "s5",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "church and mass"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "su vesina de treynta años a esta p(ar)te & es su comadre"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el dia del sabado yr a las viñas ver sus obreros"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "de su casa no(n) lo sabe"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "la vido yr algunas veses a la yglesia"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-juan-de-villarreal-1483",
+   "passages": [
+    "T-51b083cba33f",
+    "T-01bc21ff4714",
+    "T-42f6565b4a03",
+    "T-099ff7576544",
+    "T-b63cf7e92d07",
+    "T-920acdfbceaa",
+    "T-cd1660447673",
+    "T-db74894dcbcd",
+    "T-1f5bdcff1d34"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He knows only that she goes to church.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de villa Real",
+       "id": "P-2620c153ee7f"
+      }
+     ],
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "juan de villa Real",
+       "id": "P-2620c153ee7f"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de hoçes",
+       "id": "P-bb601421c902"
+      }
+     ],
+     "words": "dixo q(ue) la conosçe de tres años",
+     "obtained": "examination",
+     "answers": "w1"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lives as",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a Christian"
+    },
+    {
+     "key": "s2",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de villa Real",
+     "subject_ids": [
+      "P-2620c153ee7f"
+     ],
+     "object": "what clothes mar wore on Saturdays"
+    },
+    {
+     "key": "s3",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "church and mass"
+    },
+    {
+     "key": "s4",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "juan de villa Real",
+     "subject_ids": [
+      "P-2620c153ee7f"
+     ],
+     "object": "whether she kept Lent"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "p(re)guntas"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "no(n) lo myro ni lo sabe"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "munchas veses la vido yr a la yglesia"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "a la setima p(regunta) dixo q(ue) no(n) lo sabe"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "answered",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "testigo-fernando-falcon-1483",
+   "passages": [
+    "T-9a54349577a1",
+    "T-ec92a766f437",
+    "T-3439acb81188"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He swears, and repeats what he said on 3 November in the general inquiry.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernando falcon",
+       "id": "P-532fac1dcd8d"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "conosçio A juan gonçales pa(n)pan & A su muger",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the husband of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "fernando falcon",
+     "subject_ids": [
+      "P-532fac1dcd8d"
+     ],
+     "object": "briolan gel",
+     "object_ids": [
+      "P-b1522e9f027b"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "are sent by",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maestro ju(an) Ruys de cordo va and ju(an) m(arti)nes de villa Real",
+     "subject_ids": [
+      "P-71876d0b52ba",
+      "P-78d51057e18c"
+     ],
+     "object": "the inquisitors to take the oaths"
+    },
+    {
+     "key": "s3",
+     "relation": "had spoken",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernando falcon",
+     "subject_ids": [
+      "P-532fac1dcd8d"
+     ],
+     "object": "on 3 November 1483"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a Jew"
+    },
+    {
+     "key": "s5",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "a Jew"
+    },
+    {
+     "key": "s6",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "the Sabbath"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ferna(n)do falco(n) m(ari)do de briolan gel"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "deputados por los dichos Señores jnq(ui)sydores"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "en tres dias de novie(n)bre de ochenta y tres"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "q(ue) sabe q(ue) son judios"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "q(ue) sabe q(ue) son judios"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "les vido guardar los sabados"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "les vido guardar los sabados"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w1",
+     "says_en": "He calls them Jews because they keep the Sabbath",
+     "why_en": "The Sabbath is the only thing that he says he saw",
+     "sure": 3
+    }
+   ]
+  },
+  {
+   "key": "testigo-alonso-de-la-serna-1483",
+   "passages": [
+    "T-f1f1d92f13f3",
+    "T-799acce3ee5e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He tells what the dyer Sancho Díaz said under torture about nine years before.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alfonso de la serna",
+       "id": "P-a184a60c5dc3"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "q(ue) lo q(ue) desto fecho sabe es lo siguiente",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "sancho dias, tintor",
+       "id": "P-6eeef86ad209"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de la torre, fiscal",
+       "id": "P-a13f62a025df"
+      }
+     ],
+     "words": "estando en el dixo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was tortured",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "sancho dias, tintor",
+     "subject_ids": [
+      "P-6eeef86ad209"
+     ],
+     "object": "in the prison of the archbishop, nine years ago"
+    },
+    {
+     "key": "s2",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de la torre, fiscal",
+     "subject_ids": [
+      "P-a13f62a025df"
+     ],
+     "object": "sancho dias, tintor",
+     "object_ids": [
+      "P-6eeef86ad209"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alfonso de la serna",
+     "subject_ids": [
+      "P-a184a60c5dc3"
+     ],
+     "object": "the torture"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "butcher of the converts"
+    },
+    {
+     "key": "s5",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "sancho dias, tintor",
+     "subject_ids": [
+      "P-6eeef86ad209"
+     ],
+     "object": "meat from the house of jua"
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the converts of Ciudad Real",
+     "subject_ids": [
+      "C-2e924172185f"
+     ],
+     "object": "all Jews"
+    },
+    {
+     "key": "s7",
+     "relation": "confess with",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the converts of Ciudad Real",
+     "subject_ids": [
+      "C-2e924172185f"
+     ],
+     "object": "alonso escogido and gonçalo podrido",
+     "object_ids": [
+      "P-0ae6e71d56f9",
+      "P-71382f16d20d"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dar tormento"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en poder de ju(an) de la torre fiscal"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "Al qual vido este testigo dar tormento"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "era carniçero de los conuersos",
+     "claim": "H-68d2b81f99a7"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "carne de su casa"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "todos eran judios los conuersos desta çibdad"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "todos se confesaua(n) con a(lons)o escogido & con gonçalo podrido"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "What he said was said under torture",
+     "why_en": "«estando en el» refers to the torment",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w2",
+     "what_en": "Who asked him, and what was asked",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "testigo-pascual-borceguinero-1483",
+   "passages": [
+    "T-a587c8ccf2a9",
+    "T-3c1a812488be"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He speaks of the husband and of the meat.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pascual borseguiero",
+       "id": "P-f0a059d3fb42"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "dixo q(ue) sabe & vido q(ue) lle uauan",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "take",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "converts who took meat",
+     "subject_ids": [
+      "C-50d627323e4a"
+     ],
+     "object": "meat from the house of mar"
+    },
+    {
+     "key": "s2",
+     "relation": "slaughters",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "meat in the Jewish way"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "lle uauan munchos conuersos & conuersas munchas veses de casa de la panpana"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "carne degollada con çerimonia judayca la qual degollaua su marido"
+    }
+   ]
+  },
+  {
+   "key": "testigo-mari-lopez-1483",
+   "passages": [
+    "T-902dfd815774"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "A woman who lived opposite, and went in and out of the house.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "mari lopes",
+       "id": "P-3f0bbd817e44"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "dixo q(ue) este t(estig)o ovo morado en frente",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lived opposite",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "mari lopes",
+     "subject_ids": [
+      "P-3f0bbd817e44"
+     ],
+     "object": "mar and jua"
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "costança and aldonça and ynes",
+     "subject_ids": [
+      "P-a37aa31f192c",
+      "P-32806fd431b1",
+      "P-2e43c4a8abc9"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s5",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "clean and festive clothes on Saturdays"
+    },
+    {
+     "key": "s6",
+     "relation": "cooks on Friday for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Saturday"
+    },
+    {
+     "key": "s7",
+     "relation": "entered",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "mari lopes",
+     "subject_ids": [
+      "P-3f0bbd817e44"
+     ],
+     "object": "their house many times"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ovo morado en frente de las casas donde moraua"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "guardauan el sabado"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "guardauan el sabado"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "guardauan el sabado"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "vestian camisas linpias"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "comian el sabado de lo guisado del viernes"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "entrando munchas veses en su casa"
+    }
+   ]
+  },
+  {
+   "key": "testigo-anton-martinez-castellano-1483",
+   "passages": [
+    "T-88e936738723"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He compares her Saturdays with her Sundays, and tells what she said about spinning on Sundays.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "anton martines castellano",
+       "id": "P-38d731cabacd"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "dixo q(ue) avra dos años poco mas o menos",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "anton martines castellano",
+       "id": "P-38d731cabacd"
+      }
+     ],
+     "words": "q(ue) sy filaua los do mingos"
+    },
+    {
+     "key": "w3",
+     "inside": "w2",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "pedro de pedrosa",
+       "id": "P-794431f3c76e"
+      },
+      {
+       "role": "addressee",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      }
+     ],
+     "words": "q(ue) pedro de pedrosa gelo desia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lived opposite",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "anton martines castellano",
+     "subject_ids": [
+      "P-38d731cabacd"
+     ],
+     "object": "mar for two years"
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "costança and aldonça and ynes",
+     "subject_ids": [
+      "P-a37aa31f192c",
+      "P-32806fd431b1",
+      "P-2e43c4a8abc9"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s4",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "clean and festive clothes on Saturdays"
+    },
+    {
+     "key": "s5",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "clean lamps on Friday night"
+    },
+    {
+     "key": "s6",
+     "relation": "rises early and has the distaff ready",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "on Sundays"
+    },
+    {
+     "key": "s7",
+     "relation": "spins",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "on Sundays"
+    },
+    {
+     "key": "s8",
+     "relation": "earns",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "her food by spinning"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "poor",
+     "ideas": [
+      {
+       "idea": "poor",
+       "word": "pobres"
+      }
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fronteço de la q(ua)l moro dos años"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "guardauan el sabado"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "guardauan el sabado"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "se vestian de fiesta"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "les vido ençender candiles lin pios el viernes en la noche"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "los domingos posadas de mañana & las Ruecas cabo ellas"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "sy filaua los do mingos"
+    },
+    {
+     "key": "c8",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "calls_for",
+     "words": "q(ue) ganase de comer & filase"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "pues q(ue) eran pobres"
+    }
+   ]
+  },
+  {
+   "key": "testigo-diego-de-poblete-1483",
+   "passages": [
+    "T-ff4a8b7736d4",
+    "T-88b39f4b7308",
+    "T-ad7085c6a476"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The regidor tells the same torture, almost in the same words.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "diego de poblete",
+       "id": "P-86c8b84f88c3"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "dixo q(ue) avia nueve años",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "sancho dias, tintor",
+       "id": "P-6eeef86ad209"
+      },
+      {
+       "role": "addressee",
+       "who": "juan de la torre, fiscal",
+       "id": "P-a13f62a025df"
+      }
+     ],
+     "words": "estando en el dixo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was tortured",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "sancho dias, tintor",
+     "subject_ids": [
+      "P-6eeef86ad209"
+     ],
+     "object": "in the prison of the archbishop, nine years ago"
+    },
+    {
+     "key": "s2",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan de la torre, fiscal",
+     "subject_ids": [
+      "P-a13f62a025df"
+     ],
+     "object": "sancho dias, tintor",
+     "object_ids": [
+      "P-6eeef86ad209"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "saw",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "diego de poblete",
+     "subject_ids": [
+      "P-86c8b84f88c3"
+     ],
+     "object": "the torture"
+    },
+    {
+     "key": "s4",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "butcher of the converts"
+    },
+    {
+     "key": "s5",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "sancho dias, tintor",
+     "subject_ids": [
+      "P-6eeef86ad209"
+     ],
+     "object": "meat from the house of jua"
+    },
+    {
+     "key": "s6",
+     "relation": "are",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "the converts of Ciudad Real",
+     "subject_ids": [
+      "C-2e924172185f"
+     ],
+     "object": "all Jews"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dar tormento"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "en poder de ju(an) de la torre fiscal"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "al qual vido este t(estig)o dar tormento"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "era carniçero de los conuersos",
+     "claim": "H-68d2b81f99a7"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "carne de su casa"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "todos eran judios los conuersos desta çibdad"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "What he said was said under torture",
+     "why_en": "«estando en el» refers to the torment",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w2",
+     "what_en": "Who asked him, and what was asked",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "testigo-rodrigo-alvarez-1483",
+   "passages": [
+    "T-f8c4c00f4873"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He speaks only of the husband.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Rodrigo aluares",
+       "id": "P-90b670a499fc"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "dixo q(ue) quando mercaua(n) algund carnero",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "slaughters",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "meat in the Jewish way"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "lo de gollaua ju(an) g(onçale)s pa(n)pan con la çerimonia de judios"
+    }
+   ]
+  },
+  {
+   "key": "testigo-maria-gonzalez-herradora-1483",
+   "passages": [
+    "T-7480cbcba852"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The longest statement against her. She lived nine years with the family.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria gonçales, wife of the farrier",
+       "id": "P-6c0a4533dc09"
+      },
+      {
+       "role": "addressee",
+       "who": "maestro ju(an) Ruys de cordo va",
+       "id": "P-71876d0b52ba"
+      }
+     ],
+     "words": "dixo q(ue) avra treynta años poco mas o menos",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a daughter of mar"
+      },
+      {
+       "role": "addressee",
+       "who": "maria gonçales, wife of the farrier",
+       "id": "P-6c0a4533dc09"
+      }
+     ],
+     "words": "oyo este t(estig)o a vna su fija como"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lived with",
+     "kind": "tied",
+     "holds": "for_now",
+     "subject": "maria gonçales, wife of the farrier",
+     "subject_ids": [
+      "P-6c0a4533dc09"
+     ],
+     "object": "mar and jua for nine years, from thirty years ago"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "a merchant of linen"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s5",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "clean and festive clothes on Saturdays"
+    },
+    {
+     "key": "s6",
+     "relation": "cooks on Friday for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Saturday"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the feasts of the Jews"
+    },
+    {
+     "key": "s8",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the fasts of the Jews"
+    },
+    {
+     "key": "s9",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "unleavened bread"
+    },
+    {
+     "key": "s10",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the household",
+     "object": "meat in Lent"
+    },
+    {
+     "key": "s11",
+     "relation": "prays from",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "Jewish books every day"
+    },
+    {
+     "key": "s12",
+     "relation": "read with",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "Jews with the badge and the converted cousins of juan gonçales panpan",
+     "subject_ids": [
+      "C-c6ebe8abab10",
+      "C-b0f2b2cf2203"
+     ],
+     "object": "juan gonçales panpan",
+     "object_ids": [
+      "P-58752e47ad12"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "are present at",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana and the children of maria gonçales",
+     "subject_ids": [
+      "P-25a6bd835ede",
+      "C-5827194858f0"
+     ],
+     "object": "the reading"
+    },
+    {
+     "key": "s14",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s15",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s16",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "rabbit and hare"
+    },
+    {
+     "key": "s17",
+     "relation": "takes the fat off",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the household",
+     "object": "the meat"
+    },
+    {
+     "key": "s18",
+     "relation": "ate",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a hen on Good Friday"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "con el q(ua)l moro nueve años"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "mercader y lençero",
+     "claim": "H-e3dea2218395"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "guardauan el sabado"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "guardauan el sabado"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "se vestian de Ropas linpias & de fiesta"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "guisauan de comer del viernes p(ar)a el sabado"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "guardauan las pascuas de los judios"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ayunauan sus a yunos"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "comian pan çençeño en su t(ien)po"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "comian carne la cuaresma"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "Resauan el dicho ju(an) g(onçale)s en libros juday cos"
+    },
+    {
+     "key": "c12",
+     "saying": "w1",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "venian a el munchas veses judios de señal a leer con el & otros sus primos conuersos"
+    },
+    {
+     "key": "c13",
+     "saying": "w1",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "q(ue) estaua a aq(ue)l leer su muger & sus fijos & fijas"
+    },
+    {
+     "key": "c14",
+     "saying": "w1",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "fasian las fadas"
+    },
+    {
+     "key": "c15",
+     "saying": "w1",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "fasian las fadas"
+    },
+    {
+     "key": "c16",
+     "saying": "w1",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "no comian en aq(ue)lla casa conejo ni liebre"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "q(ue) la purgauan antes q(ue) la comiesen"
+    },
+    {
+     "key": "c18",
+     "saying": "w2",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "avian comido vna gallina"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "Which daughter spoke of the hen",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "publicacion-de-testigos-22-diciembre-1483",
+   "passages": [
+    "T-84464e249257"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "She gets the statements without the names.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "speaker",
+       "who": "alonso aluares, attorney",
+       "id": "P-7309569fab99"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "pidieron publicaçion de t(estig)os"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "mandaron dar treslado a la p(ar)te"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "are published",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the statements",
+     "object": "to both sides"
+    },
+    {
+     "key": "s2",
+     "relation": "receives",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "each side",
+     "object": "the statements, without the names of the witnesses"
+    },
+    {
+     "key": "s3",
+     "relation": "contradicts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "each side",
+     "object": "the witnesses within six days",
+     "norm": "may"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "pidieron publicaçion de t(estig)os"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "sin los non bres de los t(estig)os"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "co(n) termi(n)o de seyss dias p(ar)a q(ue) contra diga(n)"
+    }
+   ]
+  },
+  {
+   "key": "respuesta-a-los-testigos-26-enero-1484",
+   "passages": [
+    "T-9c226fa472b4",
+    "T-2bae5a8de8e9",
+    "T-f7227eb67570",
+    "T-72b9bb1bab01",
+    "T-3acd6cfdbdfd"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "She answers eight witnesses by number, without their names. Most speak of her husband, and she has already confessed the rest.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the first witness, not named to her"
+      }
+     ],
+     "words": "dise q(ue) so judia por q(ue) g(uar)de el sabado"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "everything, and sincerely"
+    },
+    {
+     "key": "s2",
+     "relation": "forgot",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "what she left out of the confession"
+    },
+    {
+     "key": "s3",
+     "relation": "forced",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "mar to keep Jewish ceremonies"
+    },
+    {
+     "key": "s4",
+     "relation": "did it",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "of her own will"
+    },
+    {
+     "key": "s5",
+     "relation": "is the cause of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "all of it"
+    },
+    {
+     "key": "s6",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a good Christian",
+     "ideas": [
+      {
+       "idea": "christian",
+       "word": "fiel & catolica xpiana"
+      }
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "her witnesses",
+     "object": "of good repute",
+     "ideas": [
+      {
+       "idea": "trustworthy",
+       "word": "buena fama"
+      }
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "are",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the witnesses against her",
+     "object": "single and give no reasons"
+    },
+    {
+     "key": "s9",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a Jew"
+    },
+    {
+     "key": "s10",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s11",
+     "relation": "speak of",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the witnesses 2, 3, 6 and 7",
+     "object": "jua and not of mar"
+    },
+    {
+     "key": "s12",
+     "relation": "cooks on Friday for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Saturday"
+    },
+    {
+     "key": "s13",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "unleavened bread"
+    },
+    {
+     "key": "s14",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "rabbit and hare"
+    },
+    {
+     "key": "s15",
+     "relation": "was for",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the meat without fat",
+     "object": "juan gonçales panpan",
+     "object_ids": [
+      "P-58752e47ad12"
+     ]
+    },
+    {
+     "key": "s16",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "many Jewish ceremonies"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "todas las q(ue) a mi memoria vinieron co(n)fese"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "fue a cabsa de las aver olvidado"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "fue contra mi volu(n)tad a yndusimi(ent)o del d(ic)ho mi marido"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "denies",
+     "words": "me fasya faser lo q(ue) no(n) era de mi volu(n)tad"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "q(ui)en fue la cabsa de todo ello"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "obrar tratar & conv(er)sar como fiel & catolica xpiana"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "son p(er)sonas de buena fama trato & conv(er)saçion"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ser como son syngulares en sus d(ic)hos"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "denies",
+     "words": "en mas este ser judia vna p(er)sona q(ue) no(n) solo en g(uar)dar el sabado"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "lo del sabado ya lo co(n) fese"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "fablan de mi marido & no(n) de mi"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "el guisar de comer del viernes p(ar)a el sabado & comer pan çençeno ya lo co(n)fese"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "comer pan çençeno ya lo co(n)fese"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "& conejo digo q(ue) lo como"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "seria p(ar)a q(ue) comyese el d(ic)ho mi marido"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "avia fecho munchas & diuersas çerimonias judaycas"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "dise q(ue) so judia"
+    },
+    {
+     "key": "c18",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "por q(ue) g(uar)de el sabado"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "To be a Jew is more than to keep the Sabbath",
+     "why_en": "She says that the reason of the first witness is weaker than the name that he gives her",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "She answers in the order of the file: the first is Fernando Falcón and the eighth is the farrier’s wife",
+     "why_en": "What she says of each number fits the eight statements in their order",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Some words before «concluyo» and one after «quando por» are not read",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "conclusion-6-febrero-1484",
+   "passages": [
+    "T-9479b59e5f94",
+    "T-e2facaf9b732"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "Both sides close.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the inquisitors"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dixo q(ue) por sus Reverençias bien visto lo p(ro)çesado"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alonso aluares, attorney",
+       "id": "P-7309569fab99"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "el q(ua)l dixo q(ue) sus Reverençias fallarian"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "q(ue) pues las d(ic)has p(ar)tes avian co(n)cluydo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernand Rodrigues del barco",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "his accusation"
+    },
+    {
+     "key": "s2",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "alonso aluares, attorney",
+     "subject_ids": [
+      "P-7309569fab99"
+     ],
+     "object": "her case"
+    },
+    {
+     "key": "s3",
+     "relation": "is given",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the sentence",
+     "object": "at the next audience or later"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "bien & cunplida mente p(ro)uada su entinçion & acusaçion"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "su entinçion bien p(ro)uada"
+    },
+    {
+     "key": "c3",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "asygnaron termino p(ar)a dar s(entenci)a"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-de-la-panpana-23-febrero-1484",
+   "passages": [
+    "T-7bf8c3d76442",
+    "T-258e475229da",
+    "T-b50382b86cb2",
+    "T-eb120b593a56",
+    "T-cb13289fffb2"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "They tell the case, and decide that she acted by her own free will.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "orders",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "pero dias de la costana",
+       "id": "P-cdd032a6e7e4"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "el dicho p(ro)mutor denunçio della & la acuso"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "maria gonçales, la panpana",
+       "id": "P-25a6bd835ede"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitors in Ciudad Real",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "alego en su defension algunas Rasones"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "sign",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "pero dias de la costana and françisco sanches de la fuente",
+     "subject_ids": [
+      "P-cdd032a6e7e4",
+      "P-2d0e25122591"
+     ],
+     "object": "the sentence together"
+    },
+    {
+     "key": "s2",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the law of Moses"
+    },
+    {
+     "key": "s3",
+     "relation": "confessed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "everything, and sincerely",
+     "ideas": [
+      {
+       "idea": "liar",
+       "word": "simulada",
+       "against": true
+      }
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "Jewish prayers"
+    },
+    {
+     "key": "s5",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the Sabbath"
+    },
+    {
+     "key": "s6",
+     "relation": "wears",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "clean and festive clothes on Saturdays"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the feasts of the Jews"
+    },
+    {
+     "key": "s8",
+     "relation": "held",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "hadas for the children at their birth"
+    },
+    {
+     "key": "s9",
+     "relation": "taught",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the children the law of Moses"
+    },
+    {
+     "key": "s10",
+     "relation": "ate",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a hen on Good Friday"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "a heretic and apostate"
+    },
+    {
+     "key": "s12",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernand Rodrigues del barco",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "his accusation"
+    },
+    {
+     "key": "s13",
+     "relation": "works",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "on Sundays"
+    },
+    {
+     "key": "s14",
+     "relation": "did it",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "of her own will"
+    },
+    {
+     "key": "s15",
+     "relation": "forced",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "juan gonçales panpan",
+     "subject_ids": [
+      "P-58752e47ad12"
+     ],
+     "object": "mar to keep Jewish ceremonies"
+    },
+    {
+     "key": "s16",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "excommunicated"
+    },
+    {
+     "key": "s17",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "all her goods"
+    },
+    {
+     "key": "s18",
+     "relation": "is handed to",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "maria gonçales, la panpana",
+     "subject_ids": [
+      "P-25a6bd835ede"
+     ],
+     "object": "the corregidor bad"
+    },
+    {
+     "key": "s19",
+     "relation": "proceeds against",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the corregidor",
+     "object": "mar by law"
+    },
+    {
+     "key": "s20",
+     "relation": "advised",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "lawyers and religious men",
+     "subject_ids": [
+      "C-28cf1a397535"
+     ],
+     "object": "the judges"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "petr(us) lic(encia)t(us) fran(ciscus) doctor"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "aviendo segui do la ley de muysen"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "simulada & cabtelosa mente fingio venirse a Reconçiliar"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Resando oraçiones judaycas & oyendolas Resar"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "guardaua los saba dos çesando toda obra"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "vestia Ropas linpias de lino & de fiesta"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "guardo las pascuas de los judios"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "fiso fadas a sus fijos"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "dotrino a sus fijos segund la ley de muysen"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "vn viernes santo comyo vna gallina"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "fuese declarada por hereje"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s11",
+     "stance": "denies",
+     "words": "en fin nego la dicha acusaçion"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "fue p(ro)uada bien & entera mente su acusaçion"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "syguio & fiso todas las çerimonias q(ue) pudo de la ley de muysen"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "q(ue)brantaua los domingos"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "todo lo fasia de su propia & libre voluntad"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "denies",
+     "words": "no(n) conpulsa ni apremiada del dicho su marido"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "en su fingida Reconçiliaçion"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "aver seydo & ser hereje & apostota"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "jncurrido en sen tençia de excomunion mayor"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "calls_for",
+     "words": "en perdimi(ent)o & confiscaçion de sus bienes"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "calls_for",
+     "words": "la devemos Relaxar & Relaxamos al virtuoso cauallero ju(an) peres de barradas"
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "p(ar)a q(ue) proçedan contra ella segund & como fallaren"
+    },
+    {
+     "key": "c24",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "avido n(uest)ro acuerdo con letrados & p(er)sonas Religio sas"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "They hand her over to be put to death, and do not say so",
+     "why_en": "«para que procedan contra ella segund e como fallaren por derecho»; the cover says «quemada»",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "n0",
+     "says_en": "They answer her whole defence in one sentence",
+     "why_en": "Nothing is said of the wounds that she told",
+     "sure": 3
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria gonçales, la panpana",
+   "name_es": "María González, la Panpana, de Ciudad Real",
+   "name_en": "María González, la Panpana, of Ciudad Real",
+   "stands": "own",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "bachiller gonçalo munos",
+   "name_es": "El letrado Gonzalo Muñoz, por la Panpana",
+   "name_en": "The lawyer Gonzalo Muñoz, for the Panpana",
+   "stands": "for_them",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alonso aluares, attorney",
+   "name_es": "El procurador Alonso Álvarez, por la Panpana",
+   "name_en": "The attorney Alonso Álvarez, for the Panpana",
+   "stands": "for_them",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "sancho dias, tintor",
+   "name_es": "Sancho Díaz, tintor, en el tormento",
+   "name_en": "Sancho Díaz, a dyer, under torture",
+   "stands": "own",
+   "year": 1474,
+   "through_es": "según dos testigos de 1483",
+   "through_en": "as told by two witnesses of 1483"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the children of maria gonçales",
+   "name_es": "Las hijas de la Panpana",
+   "name_en": "The daughters of the Panpana",
+   "stands": "own",
+   "year": 1483,
+   "through_es": "según el mantero Alonso García",
+   "through_en": "as told by the blanket maker Alonso García"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "a daughter of mar",
+   "name_es": "Una hija de la Panpana",
+   "name_en": "A daughter of the Panpana",
+   "stands": "own",
+   "year": 1453,
+   "through_es": "según María González, mujer del herrador",
+   "through_en": "as told by María González, the farrier’s wife"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "fernand Rodrigues del barco",
+   "name_es": "El fiscal Fernando Rodríguez del Barco",
+   "name_en": "The prosecutor Fernando Rodríguez del Barco",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pero dias de la costana",
+   "name_es": "El inquisidor Pero Díaz de la Costana",
+   "name_en": "The inquisitor Pero Díaz de la Costana",
+   "stands": "other",
+   "year": 1484
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the clerk of the inquisitors",
+   "name_es": "El notario de los inquisidores, sin nombre",
+   "name_en": "The clerk of the inquisitors, not named",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the inquisitors in Ciudad Real",
+   "name_es": "Los inquisidores en Ciudad Real",
+   "name_en": "The inquisitors in Ciudad Real",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "juan de hoçes",
+   "name_es": "Juan de Hoces, clérigo",
+   "name_en": "Juan de Hoces, a cleric",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria de pedrosa",
+   "name_es": "María de Pedrosa, vecina",
+   "name_en": "María de Pedrosa, a neighbour",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alonso garçia mantero",
+   "name_es": "Alonso García, mantero",
+   "name_en": "Alonso García, a blanket maker",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "diego sanches, cura",
+   "name_es": "Diego Sánchez, cura de Santiago",
+   "name_en": "Diego Sánchez, priest of Santiago",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "lope malara",
+   "name_es": "Lope Malara, compadre de la Panpana",
+   "name_en": "Lope Malara, compadre of the Panpana",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "juan de villa Real",
+   "name_es": "Juan de Villarreal, vecino",
+   "name_en": "Juan de Villarreal, a townsman",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "fernando falcon",
+   "name_es": "Fernando Falcón, testigo del fiscal",
+   "name_en": "Fernando Falcón, a witness for the prosecutor",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alfonso de la serna",
+   "name_es": "Alonso de la Serna, testigo del fiscal",
+   "name_en": "Alonso de la Serna, a witness for the prosecutor",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pascual borseguiero",
+   "name_es": "Pascual, borceguinero",
+   "name_en": "Pascual, a buskin maker",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "mari lopes",
+   "name_es": "Mari López, vecina de enfrente",
+   "name_en": "Mari López, who lived opposite",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "anton martines castellano",
+   "name_es": "Antón Martínez Castellano, labrador",
+   "name_en": "Antón Martínez Castellano, a farmer",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "diego de poblete",
+   "name_es": "Diego de Poblete, regidor",
+   "name_en": "Diego de Poblete, a regidor",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "Rodrigo aluares",
+   "name_es": "Rodrigo Álvarez, vecino",
+   "name_en": "Rodrigo Álvarez, a townsman",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria gonçales, wife of the farrier",
+   "name_es": "María González, mujer del herrador",
+   "name_en": "María González, the farrier’s wife",
+   "stands": "other",
+   "year": 1483
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the maid of maria de pedrosa",
+   "name_es": "La moza de María de Pedrosa",
+   "name_en": "The maid of María de Pedrosa",
+   "stands": "other",
+   "year": 1483,
+   "through_es": "según su ama",
+   "through_en": "as told by her mistress"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pedro de pedrosa",
+   "name_es": "Pedro de Pedrosa, vecino",
+   "name_en": "Pedro de Pedrosa, a townsman",
+   "stands": "other",
+   "year": 1483,
+   "through_es": "según la Panpana, por boca de Antón Martínez",
+   "through_en": "as told by the Panpana to Antón Martínez"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the first witness, not named to her",
+   "name_es": "El primer testigo, sin nombre para ella",
+   "name_en": "The first witness, whose name she was not given",
+   "stands": "other",
+   "year": 1484,
+   "through_es": "según la Panpana",
+   "through_en": "as answered by the Panpana"
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria gonçales, la panpana",
+   "id": "P-25a6bd835ede",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "bachiller gonçalo munos",
+   "id": "P-a3439823ccaa",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alonso aluares, attorney",
+   "id": "P-7309569fab99",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "sancho dias, tintor",
+   "id": "P-6eeef86ad209",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the children of maria gonçales",
+   "id": "C-5827194858f0",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "fernand Rodrigues del barco",
+   "id": "P-9cb409e1e9f8",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pero dias de la costana",
+   "id": "P-cdd032a6e7e4",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the inquisitors in Ciudad Real",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "juan de hoçes",
+   "id": "P-bb601421c902",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria de pedrosa",
+   "id": "P-da88d4eab5ae",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alonso garçia mantero",
+   "id": "P-a622672afe20",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "diego sanches, cura",
+   "id": "P-e960ac1ae199",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "lope malara",
+   "id": "P-4a73b73265f6",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "juan de villa Real",
+   "id": "P-2620c153ee7f",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "fernando falcon",
+   "id": "P-532fac1dcd8d",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alfonso de la serna",
+   "id": "P-a184a60c5dc3",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pascual borseguiero",
+   "id": "P-f0a059d3fb42",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "mari lopes",
+   "id": "P-3f0bbd817e44",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "anton martines castellano",
+   "id": "P-38d731cabacd",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "diego de poblete",
+   "id": "P-86c8b84f88c3",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "Rodrigo aluares",
+   "id": "P-90b670a499fc",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria gonçales, wife of the farrier",
+   "id": "P-6c0a4533dc09",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the maid of maria de pedrosa",
+   "id": "P-7a58faa8fc77",
+   "how": "is"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pedro de pedrosa",
+   "id": "P-794431f3c76e",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria gonçales, la panpana",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "craft"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "bachiller gonçalo munos",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alonso aluares, attorney",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "sancho dias, tintor",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "craft"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the children of maria gonçales",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "a daughter of mar",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "fernand Rodrigues del barco",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pero dias de la costana",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the clerk of the inquisitors",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the inquisitors in Ciudad Real",
+   "sex": "male",
+   "rank": "no_rank",
+   "living": "no_living"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "juan de hoçes",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria de pedrosa",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alonso garçia mantero",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "craft"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "diego sanches, cura",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "church"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "lope malara",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "juan de villa Real",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "fernando falcon",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "alfonso de la serna",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pascual borseguiero",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "craft"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "mari lopes",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "anton martines castellano",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "land"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "diego de poblete",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "Rodrigo aluares",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "maria gonçales, wife of the farrier",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the maid of maria de pedrosa",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "pedro de pedrosa",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-d624f1e26168",
+   "speaker": "the first witness, not named to her",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ]
+}
