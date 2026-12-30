@@ -58,7 +58,7 @@ BY={x['code']:x for x in SECTIONS}
 OUTSIDE={**dict.fromkeys('groups vocabulary places place_wordings translations batches meta'.split(),'A list or a file of the project, common to all texts'),
  **dict.fromkeys('page_numbers source_read_in entities records versions event_groups claim_links claim_trades institution_mentions unverified_quotes passage_links lives life_persons life_clashes reading_pass passages_left_out'.split(),'The program makes it from what was entered'),
  **dict.fromkeys('passage_checks argument_readings corrections withdrawn decisions objections novelty discarded hypotheses hypothesis_evidence support_gaps'.split(),'It comes later, from whoever checks, corrects or discusses'),
- **dict.fromkeys('searches leads'.split(),'It belongs to the search, and not to one text')}
+ **dict.fromkeys('searches leads samples sample_places'.split(),'It belongs to the search, and not to one text')}
 # Blocks of a batch, and fields of a claim or an event, that no question asks for: they go with every row, or with the work of entering it
 ORDINARY=dict(root='schema batch study created_on created_by model reports notes sources persons collectives events claims corrections novelty discarded not_same links checks leads objections searches'.split(),
  claim='id key subject predicate object value term term_unconfirmed date date_end date_kind place source page method quote quote_language quote_en reading_confidence interpretation_confidence modality speaker speaker_id stance basis arguments status reason exclude_from_dates assumed note'.split(),
