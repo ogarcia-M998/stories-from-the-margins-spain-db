@@ -1,0 +1,1481 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-romo-penalver-1553-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-romo-penalver-1553-01/report.md"
+ ],
+ "notes": "The two hearings and the sentence of Juan Romo, taken apart as they were read.",
+ "texts": [
+  {
+   "key": "rotulo-de-la-causa-1553",
+   "passages": [
+    "T-72ea9f88543e",
+    "T-1e0c131a2186"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The cover and the head of the first page.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary Julian de alpuche",
+       "id": "P-903e58468c78"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "penanced on 12 October 1553"
+    },
+    {
+     "key": "s2",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "Peñalver"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "Ju(an) Romo el moço pen(itencia)do a 12 de oct(ubr)e 1553"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "v(ecin)o de Peñalver"
+    }
+   ]
+  },
+  {
+   "key": "primera-audiencia-11-octubre-1553",
+   "passages": [
+    "T-09adf7e71e64",
+    "T-d9cbf8e1b6e8",
+    "T-a3719037b33b",
+    "T-8139adaf56d2",
+    "T-4e10d52b4c09",
+    "T-d676265369bd",
+    "T-3254d6b6114c",
+    "T-ce0663b16e0c",
+    "T-1471ce2653a4",
+    "T-01e50c4efde0",
+    "T-3b8e24f25a6e",
+    "T-4f757a60c09a"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He tells his family, is read the words, and swears that he never said them.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary Julian de alpuche",
+       "id": "P-903e58468c78"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      }
+     ],
+     "words": "dixo llamarse Ju(an) Romo el moço",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      }
+     ],
+     "words": "si fue alg(un)o de los suso d(ic)hos tocado de la Inq(uisici)on"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      }
+     ],
+     "words": "dixo q(ue) de sus aguelos bie(n) sabe",
+     "obtained": "examination",
+     "answers": "w2"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      }
+     ],
+     "words": "fue p(regunta)do. si sabe o p(re)sume la causa"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      }
+     ],
+     "words": "dixo q(ue) no la sabe",
+     "obtained": "examination",
+     "answers": "w4"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      }
+     ],
+     "words": "fuele d(ic)ho q(ue) ning(un)o se llama"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      }
+     ],
+     "words": "dixo q(ue) por el Juramento q(ue) ha hecho",
+     "obtained": "examination"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      }
+     ],
+     "words": "le dixo q(ue) ay infor(maci)on. en este s(an)to. off(ici)o"
+    },
+    {
+     "key": "w9",
+     "inside": "w8",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "witnesses not named"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      }
+     ],
+     "words": "q(ue) avra seis años poco mas o m(en)os"
+    },
+    {
+     "key": "w10",
+     "inside": "w9",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      },
+      {
+       "role": "addressee",
+       "who": "the people on the road",
+       "id": "C-f41816003506"
+      }
+     ],
+     "words": "no Creo q(ue) tiene dios p(ar)te en el"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      }
+     ],
+     "words": "dixo con muchos Juramentos",
+     "obtained": "examination"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      }
+     ],
+     "words": "fuele d(ic)ho q(ue) piense en ello"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "a farmer who trades with his own pack animals"
+    },
+    {
+     "key": "s2",
+     "relation": "is vezino of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "Peñalver"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "38 or 40 years old"
+    },
+    {
+     "key": "s4",
+     "relation": "is the father of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Juan Romo, his father",
+     "subject_ids": [
+      "P-9064cf38568b"
+     ],
+     "object": "Juan Romo, el moço",
+     "object_ids": [
+      "P-e237cc9eac28"
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "is the mother of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "maria la Roma",
+     "subject_ids": [
+      "P-491e150246d7"
+     ],
+     "object": "Juan Romo, el moço",
+     "object_ids": [
+      "P-e237cc9eac28"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "is a grandfather of",
+     "kind": "tied",
+     "holds": "lasting",
+     "subject": "Pero dominguez el viejo",
+     "subject_ids": [
+      "P-f85b8b68078c"
+     ],
+     "object": "Juan Romo, el moço",
+     "object_ids": [
+      "P-e237cc9eac28"
+     ]
+    },
+    {
+     "key": "s7",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "the names of his other grandparents"
+    },
+    {
+     "key": "s8",
+     "relation": "is called",
+     "kind": "called",
+     "holds": "not_said",
+     "subject": "his grandfather lopez",
+     "subject_ids": [
+      "P-046da3c15900"
+     ],
+     "object": "lopez"
+    },
+    {
+     "key": "s9",
+     "relation": "were touched by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the forebears of rom",
+     "object": "the Inquisition of Toledo",
+     "object_ids": [
+      "C-4aff01bc30ba"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "were touched by",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the grandparents of rom",
+     "object": "the Inquisition of Toledo",
+     "object_ids": [
+      "C-4aff01bc30ba"
+     ]
+    },
+    {
+     "key": "s11",
+     "relation": "was condemned by",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "a great-grandparent of Juan Romo",
+     "subject_ids": [
+      "P-dd8821a07158"
+     ],
+     "object": "the Inquisition of Toledo",
+     "object_ids": [
+      "C-4aff01bc30ba"
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "why he was called"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "there",
+     "object": "information against whoever is called"
+    },
+    {
+     "key": "s14",
+     "relation": "confesses",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "what he did or said"
+    },
+    {
+     "key": "s15",
+     "relation": "uses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "mercy with rom"
+    },
+    {
+     "key": "s16",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "anything to confess"
+    },
+    {
+     "key": "s17",
+     "relation": "spoke of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "the illness of a son, on a road, about six years ago"
+    },
+    {
+     "key": "s18",
+     "relation": "asked",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the people on the road",
+     "object": "what illness the son had"
+    },
+    {
+     "key": "s19",
+     "relation": "remembers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "what he said"
+    },
+    {
+     "key": "s20",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "the words about his son and the devil"
+    },
+    {
+     "key": "s21",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "what illness his son has"
+    },
+    {
+     "key": "s22",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "God",
+     "object": "a part in hij"
+    },
+    {
+     "key": "s23",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "the sick son of Juan Romo",
+     "subject_ids": [
+      "P-6b6cb9a02912"
+     ],
+     "object": "of the devil",
+     "ideas": [
+      {
+       "idea": "devilish",
+       "word": "diablo"
+      }
+     ]
+    },
+    {
+     "key": "s24",
+     "relation": "left",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the devil",
+     "object": "the sick son of Juan Romo",
+     "object_ids": [
+      "P-6b6cb9a02912"
+     ]
+    },
+    {
+     "key": "s25",
+     "relation": "took",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the devil",
+     "object": "the son who was born to rom"
+    },
+    {
+     "key": "s26",
+     "relation": "shows",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "God",
+     "object": "a miracle about it"
+    },
+    {
+     "key": "s27",
+     "relation": "forgives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "God",
+     "object": "rom all his sins but this one, if he said it"
+    },
+    {
+     "key": "s28",
+     "relation": "thinks about",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "it at home"
+    },
+    {
+     "key": "s29",
+     "relation": "stays in",
+     "kind": "undergoes",
+     "holds": "for_now",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "Peñalver as his prison"
+    },
+    {
+     "key": "s30",
+     "relation": "pays",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "10,000 maravedís if he leaves"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "labrador y tratante con su Recua",
+     "claim": "H-b97739d88ae8"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "v(ecin)o de penalver",
+     "claim": "H-353e3bb0b8dc"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "de hedad de treinta y ocho años o quarenta",
+     "claim": "H-818ab4066993"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "padres / Ju(an) Romo.",
+     "claim": "H-bf57e062d377"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "maria la Roma v(ecin)os de penalver",
+     "claim": "H-48c778693edb"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Pero dominguez el viejo ha oydo d(e)z(ir) q(ue) se llamaua"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "no sabe como se lla maua su aguela"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "cree q(ue) se dezian / de lopez"
+    },
+    {
+     "key": "c9",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "questions",
+     "words": "si fue alg(un)o de los suso d(ic)hos tocado de la Inq(uisici)on"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "denies",
+     "words": "de sus aguelos bie(n) sabe q(ue) ning(un)o fue tocado por la Inq(uisici)on"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "ha oydo d(e)z(ir) q(ue) fue co(n)denado por la Inq(uisici)on"
+    },
+    {
+     "key": "c12",
+     "saying": "w4",
+     "statement": "s12",
+     "stance": "questions",
+     "words": "si sabe o p(re)sume la causa porq(ue) ha sydo llamado"
+    },
+    {
+     "key": "c13",
+     "saying": "w5",
+     "statement": "s12",
+     "stance": "denies",
+     "words": "dixo q(ue) no la sabe"
+    },
+    {
+     "key": "c14",
+     "saying": "w6",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "ning(un)o se llama a este s(an)to. off(ici)o sino es por av(er) infor(maci)on"
+    },
+    {
+     "key": "c15",
+     "saying": "w6",
+     "statement": "s14",
+     "stance": "calls_for",
+     "words": "q(ue) la diga y co(n)fiesse y descargue su co(n) çiençia"
+    },
+    {
+     "key": "c16",
+     "saying": "w6",
+     "statement": "s15",
+     "stance": "conditional",
+     "words": "haz(ien)dolo ansi se vsara co(n) el de la mi(sericordi)a"
+    },
+    {
+     "key": "c17",
+     "saying": "w7",
+     "statement": "s16",
+     "stance": "denies",
+     "words": "q(ue) ning(un)a cosa sabe"
+    },
+    {
+     "key": "c18",
+     "saying": "w8",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "vino a hablar este declar(ant)e En la Enfermedad de vn hijo"
+    },
+    {
+     "key": "c19",
+     "saying": "w8",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "preguntandole q(ue) Enfermedad hera la q(ue) tenia"
+    },
+    {
+     "key": "c20",
+     "saying": "w8",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "Recorra su mem(ori)a e descargue su co(n)çien çia"
+    },
+    {
+     "key": "c21",
+     "saying": "w9",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "dixo este declar(ant)e / no se q(ue) Enfermedad es"
+    },
+    {
+     "key": "c22",
+     "saying": "w10",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "no se q(ue) Enfermedad es"
+    },
+    {
+     "key": "c23",
+     "saying": "w10",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "no Creo q(ue) tiene dios p(ar)te en el"
+    },
+    {
+     "key": "c24",
+     "saying": "w10",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "no Creo q(ue) tiene dios p(ar)te en el sino el diablo"
+    },
+    {
+     "key": "c25",
+     "saying": "w10",
+     "statement": "s24",
+     "stance": "affirms",
+     "words": "el diablo me dexo este q(ue) tengo"
+    },
+    {
+     "key": "c26",
+     "saying": "w10",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "me llevo el q(ue) me avia nacido"
+    },
+    {
+     "key": "c27",
+     "saying": "w11",
+     "statement": "s20",
+     "stance": "denies",
+     "words": "nunca tal palabra dixo"
+    },
+    {
+     "key": "c28",
+     "saying": "w11",
+     "statement": "s26",
+     "stance": "calls_for",
+     "words": "y q(ue) dios"
+    },
+    {
+     "key": "c29",
+     "saying": "w11",
+     "statement": "s27",
+     "stance": "calls_for",
+     "words": "q(ue) todos sus pecados le p(er)done y no est[e]"
+    },
+    {
+     "key": "c30",
+     "saying": "w12",
+     "statement": "s28",
+     "stance": "calls_for",
+     "words": "piense en ello y se vaya a su casa"
+    },
+    {
+     "key": "c31",
+     "saying": "w12",
+     "statement": "s29",
+     "stance": "calls_for",
+     "words": "tenga la v(illa) d[e] penalv(er) por carçel y no salga della"
+    },
+    {
+     "key": "c32",
+     "saying": "w12",
+     "statement": "s30",
+     "stance": "conditional",
+     "words": "so p(en)a de diez mill mrs"
+    }
+   ],
+   "markers": [
+    {
+     "words": "ha oydo d(e)z(ir)",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c6",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "cree",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c8",
+       "sure": "stated"
+      }
+     ]
+    },
+    {
+     "words": "ha oydo d(e)z(ir)",
+     "effect": "hearsay",
+     "reach": [
+      {
+       "stance": "c11",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w10",
+     "says_en": "He holds that this child is not his own, and that the devil exchanged it",
+     "why_en": "«el que me avia nacido» and «este que tengo» are two different sons in the sentence",
+     "sure": 3
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w6",
+     "what_en": "What happens if he does not confess: the words after «lo» are doubtful",
+     "mark": "not_stated"
+    },
+    {
+     "about": "w9",
+     "what_en": "Who told the Inquisition, and how many heard it",
+     "mark": "not_stated"
+    },
+    {
+     "about": "w10",
+     "what_en": "What the illness was, how old the son was and whether he was still alive in 1553",
+     "mark": "not_stated"
+    }
+   ],
+   "replies": [
+    {
+     "question": "w2",
+     "answer": "w3",
+     "met": "answered",
+     "told_by": "reader"
+    },
+    {
+     "question": "w4",
+     "answer": "w5",
+     "met": "cannot_say",
+     "told_by": "reader"
+    }
+   ]
+  },
+  {
+   "key": "segunda-audiencia-y-sentencia-12-octubre-1553",
+   "passages": [
+    "T-3f36c48b51dd",
+    "T-03864e14fad4",
+    "T-70ede4c8665c",
+    "T-2825dae17312",
+    "T-2ceee3ec5d85",
+    "T-258b8072e58c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "He neither owns nor denies the words. He is sentenced on the same day.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the notary Julian de alpuche",
+       "id": "P-903e58468c78"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      }
+     ],
+     "words": "pregunto q(ue) ha acordado En este su neg(oci)o"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      },
+      {
+       "role": "addressee",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      }
+     ],
+     "words": "Dixo que el ha pensado En lo q(ue) se le ha preg(unta)do",
+     "obtained": "examination",
+     "answers": "w1"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the inquisitor Horozco de Arce",
+       "id": "P-21f7275ea63a"
+      },
+      {
+       "role": "addressee",
+       "who": "Juan Romo, el moço",
+       "id": "P-e237cc9eac28"
+      }
+     ],
+     "words": "Fallamos q(ue) si el Rigor del d(e)r(ech)o ovieramos de seguir"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "remembers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "what he said"
+    },
+    {
+     "key": "s2",
+     "relation": "is",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "memory",
+     "object": "brittle"
+    },
+    {
+     "key": "s3",
+     "relation": "said",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "the words about his son and the devil"
+    },
+    {
+     "key": "s4",
+     "relation": "relies on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "the information against him"
+    },
+    {
+     "key": "s5",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "rom a penance with mercy"
+    },
+    {
+     "key": "s6",
+     "relation": "defends",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "himself"
+    },
+    {
+     "key": "s7",
+     "relation": "speaks against",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "the witnesses"
+    },
+    {
+     "key": "s8",
+     "relation": "could punish",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "rom more heavily",
+     "norm": "can"
+    },
+    {
+     "key": "s9",
+     "relation": "hears",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "a mass on his knees in the church of Peñalver"
+    },
+    {
+     "key": "s10",
+     "relation": "prays",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "five times the Our Father and the Hail Mary"
+    },
+    {
+     "key": "s11",
+     "relation": "pays",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "three ducats to arg"
+    },
+    {
+     "key": "s12",
+     "relation": "refrains from",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "Juan Romo, el moço",
+     "subject_ids": [
+      "P-e237cc9eac28"
+     ],
+     "object": "such words"
+    },
+    {
+     "key": "s13",
+     "relation": "punishes",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "rom with all rigour"
+    },
+    {
+     "key": "s14",
+     "relation": "is a servant of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Ju(an) de moratalla",
+     "subject_ids": [
+      "P-fa623e2028a1"
+     ],
+     "object": "the inquisitor Horozco de Arce",
+     "object_ids": [
+      "P-21f7275ea63a"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "is a servant of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "p(edr)o de oliver",
+     "subject_ids": [
+      "P-5eef0336d29b"
+     ],
+     "object": "the inquisitor Horozco de Arce",
+     "object_ids": [
+      "P-21f7275ea63a"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "questions",
+     "words": "pregunto q(ue) ha acordado En este su neg(oci)o"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "a el no se le ha podido acordar de lo av(er) d(ic)ho"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "la mem(ori)a. es deleznable"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "podria av(er)lo d(ic)ho"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "si ay ynfor(maci)on. co(n)tra el el se Remite a ella"
+    },
+    {
+     "key": "c6",
+     "saying": "w2",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "le de p(e)ni(tenci)a de su culpa co(n) mi(sericordi)a"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s6",
+     "stance": "denies",
+     "words": "el no quiere dez(ir) ni alega[r] cosa alg(un)a. ni se defend(er)"
+    },
+    {
+     "key": "c8",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "denies",
+     "words": "ni d(e)z(ir) co(n)tra las p(er)sonas de los t(estig)os cosa alg(un)a"
+    },
+    {
+     "key": "c9",
+     "saying": "w3",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "por av(er) d(ic)ho las palabras de q(ue) esta testificado"
+    },
+    {
+     "key": "c10",
+     "saying": "w3",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "pudieramos castigar mas grave m(en)te. al d(ic)ho Ju(an) Romo"
+    },
+    {
+     "key": "c11",
+     "saying": "w3",
+     "statement": "s9",
+     "stance": "calls_for",
+     "words": "oyga vna missa Rezad[a] En la ygl(es)ia de la v(ill)a de penalv(er) devotam(en)te. de Rodillas"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "Reze cinco vezes el p(ate)r n(oste)r co(n) el auemaria"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "tres ducados dentro de nueve dias"
+    },
+    {
+     "key": "c14",
+     "saying": "w3",
+     "statement": "s12",
+     "stance": "calls_for",
+     "words": "se g(uar)de de dez(ir) las d(ic)has palabras ni otras semejantes"
+    },
+    {
+     "key": "c15",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "conditional",
+     "words": "q(ue) sera castigado por todo Rigor"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "t(estig)os Ju(an) de moratalla y p(edr)o de oliver cria dos"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "p(edr)o de oliver cria dos del d(ic)ho s(eñ)or Inq(uisid)or"
+    }
+   ],
+   "markers": [
+    {
+     "words": "podria",
+     "effect": "weakens",
+     "reach": [
+      {
+       "stance": "c4",
+       "sure": "stated"
+      }
+     ]
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "w2",
+     "says_en": "He gives way without confessing",
+     "why_en": "He asks for a penance «de su culpa» and still does not say that he spoke the words",
+     "sure": 3
+    },
+    {
+     "key": "i2",
+     "about": "w3",
+     "says_en": "He is sentenced on what witnesses said, not on a confession",
+     "why_en": "«las palabras de que esta testificado»: the sentence does not say that he owned them",
+     "sure": 3
+    }
+   ],
+   "replies": [
+    {
+     "question": "w1",
+     "answer": "w2",
+     "met": "cannot_say",
+     "told_by": "reader"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "Juan Romo, el moço",
+   "name_es": "Juan Romo, labrador y arriero de Peñalver",
+   "name_en": "Juan Romo, a farmer and carrier of Peñalver",
+   "stands": "own",
+   "year": 1553
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "the inquisitor Horozco de Arce",
+   "name_es": "El inquisidor Horozco de Arce",
+   "name_en": "The inquisitor Horozco de Arce",
+   "stands": "other",
+   "year": 1553
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "the notary Julian de alpuche",
+   "name_es": "El notario Julián de Alpuche",
+   "name_en": "The notary Julián de Alpuche",
+   "stands": "other",
+   "year": 1553
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "witnesses not named",
+   "name_es": "Los que lo oyeron por el camino, sin nombre",
+   "name_en": "Those who heard him on the road, not named",
+   "stands": "other",
+   "year": 1553,
+   "through_es": "según leyó el inquisidor",
+   "through_en": "as the inquisitor read it out"
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "Juan Romo, el moço",
+   "id": "P-e237cc9eac28",
+   "how": "is"
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "the inquisitor Horozco de Arce",
+   "id": "P-21f7275ea63a",
+   "how": "is"
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "the notary Julian de alpuche",
+   "id": "P-903e58468c78",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "Juan Romo, el moço",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "land"
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "the inquisitor Horozco de Arce",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "the notary Julian de alpuche",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-02f21d4da969",
+   "speaker": "witnesses not named",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ]
+}
