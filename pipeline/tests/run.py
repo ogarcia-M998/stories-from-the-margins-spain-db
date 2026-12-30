@@ -729,7 +729,7 @@ def a_loss_without_a_reason_fails_the_release():
 def whatever_is_joined_leaves_its_old_identifier_in_redirects():
     reset(); build(); again(lambda d:(d.update(collectives=dict(a=dict(description_es='Cárcel de Toledo',type='office',level='background',source='s1'),b=dict(description_es='Cárceles, en Toledo',type='office',level='background',source='s1'))),d['events'].update(t2=dict({k:v for k,v in d['events']['trial'].items() if k!='id'},title_es='Causa de Inés')),d['persons'].update(j2=P('Pedro Juez','male')))); build()
     a,b=I('one','a','C'),I('one','b','C'); e,f=I('one','trial','E'),I('one','t2','E'); j,k=I('one','judge'),I('one','j2')
-    look="import sys,json;sys.path.insert(0,sys.argv[1]);import export_public as X;print(X.make(sys.argv[2])[0]['tables/redirects.jsonl'])"
+    look="import sys,json;sys.path.insert(0,sys.argv[1]);sys.path.append(sys.argv[2]);import export_public as X;print(X.make(sys.argv[2])[0]['tables/redirects.jsonl'])"
     def red(): r=subprocess.run([sys.executable,'-c',look,B+'/tools',B+'/generated/marginalia.sqlite'],capture_output=True,text=True); assert not r.returncode,r.stderr[-400:]; return {x['record_id']:x for x in map(json.loads,filter(None,r.stdout.splitlines()))}
     L=red(); assert {x['kind'] for x in L.values()}<={'person','place'} and L[j]==dict(record_id=j,person_id=j,entity_id=j,kind='person'),L
     dec(dict(id='c',type='same_collective',ids=[a,b],probability=97),dict(id='e',type='same_event',ids=[e,f],probability=97),dict(id='p',type='same_person',ids=[j,k],probability=97)); build(); L=red()
@@ -748,8 +748,8 @@ def two_folders_that_repeat_or_contradict_each_other_are_seen_before_the_build()
 @test
 def a_body_with_powers_and_no_description_is_seen_before_the_build():
     K=R+'/public-kit' if os.path.isdir(R+'/public-kit') else os.path.dirname(R)
-    look="import sys,json;sys.path.insert(0,sys.argv[1]);import check_batch as C;p=[dict(institution=i) for i in('ours','kept','C-000000000000')];d=dict(batch='x-01',collectives={k:{} for k in('ours','kept')},institutions=[dict(collective='ours')],institution_powers=p,institution_acts=p[2:]);print(json.dumps([C.undescribed(d),C.undescribed(d,[dict(batch='x-01',institutions=[dict(collective='kept')]),dict(batch='x-02',institutions=[dict(collective='C-000000000000')])])]))"
-    r=subprocess.run([sys.executable,'-c',look,K+'/tools'],capture_output=True,text=True); assert not r.returncode,r.stderr[-400:]; a,b=json.loads(r.stdout); assert len(a)==2 and a[0].startswith('kept is in institution_powers and not') and 'institution_acts, institution_powers' in a[1] and b==[],(a,b)
+    look="import sys,json;sys.path.insert(0,sys.argv[1]);sys.path.append(sys.argv[2]);import check_batch as C;p=[dict(institution=i) for i in('ours','kept','C-000000000000')];d=dict(batch='x-01',collectives={k:{} for k in('ours','kept')},institutions=[dict(collective='ours')],institution_powers=p,institution_acts=p[2:]);print(json.dumps([C.undescribed(d),C.undescribed(d,[dict(batch='x-01',institutions=[dict(collective='kept')]),dict(batch='x-02',institutions=[dict(collective='C-000000000000')])])]))"
+    r=subprocess.run([sys.executable,'-c',look,K+'/tools',R+'/tools'],capture_output=True,text=True); assert not r.returncode,r.stderr[-400:]; a,b=json.loads(r.stdout); assert len(a)==2 and a[0].startswith('kept is in institution_powers and not') and 'institution_acts, institution_powers' in a[1] and b==[],(a,b)
 @test
 def a_sum_of_naples_in_several_coins_has_one_figure():
     from lib import parse_amount as A; import vocabulary as V; assert A('4 ducado 2 tarin 10 grano','NAP',V.UNITS)[:3]==A('4.5 ducado','NAP',V.UNITS)[:3]==(450,450,'grano') and A('4 ducado 2 tarin',None,V.UNITS)[0] is None
