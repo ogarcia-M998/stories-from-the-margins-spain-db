@@ -11,7 +11,7 @@ A document can call somebody a gitano, a slave or a vaquero. It can also give **
 1. **Every argument is somebody's.** It is never a fact about a person or a group. "They have no trade" means that a prosecutor said so.
 2. **An argument gives nobody a label.** Nobody becomes a member of a group because an argument about that group was used for or against them.
 3. **Exact words come first.** Every argument carries words that stand letter by letter in the document. The short paraphrase only helps to read them.
-4. **A gap stays a gap.** If the paper does not say who spoke, for whom or why, the field stays empty or says `not_stated`.
+4. **A gap stays a gap.** If the document does not say who spoke, for whom or why, the field stays empty or says `not_stated`.
 5. **The number of arguments measures nothing.** A long lawsuit has many and a short letter has few. Never use the count to say how strong, common or true something was.
 6. **A reading is a proposal.** What an argument *does* is kept apart from what it *says*, with the name of whoever proposed it. Only a person can accept it.
 

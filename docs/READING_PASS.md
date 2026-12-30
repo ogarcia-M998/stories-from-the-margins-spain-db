@@ -78,8 +78,8 @@ This list is made from `pipeline/tools/reading_pass.py`, and is changed there.
 | Section | Question | Tables |
 |---|---|---|
 | `words` | What does the text say, word for word? What was read, and what was not? | `sources`, `readings`, `passages`, `passage_locations`, `passage_links` |
-| `paper` | Who wrote the paper, asked for it, published it or keeps it? | `source_makers` |
-| `about_paper` | Does anybody say that the paper is a copy, forged or misdated? Which documents does it cite or rest on? | `source_remarks`, `primary_sources` |
+| `paper` | Who wrote the document, asked for it, published it or keeps it? | `source_makers` |
+| `about_paper` | Does anybody say that the document is a copy, forged or misdated? Which documents does it cite or rest on? | `source_remarks`, `primary_sources` |
 | `people` | Who is named or described, also as witness, clerk, neighbour or child, and under which names? | `actors`, `names`, `records`, `entities` |
 | `life` | Birth, baptism, age, marriage, death; where they come from and where they are vecinos? | `claims` |
 | `journeys` | Where did they live, stay, go or pass, in which order, for how long and why? | `claims` |

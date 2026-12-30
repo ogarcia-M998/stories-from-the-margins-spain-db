@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The public copy, made by the program from the finished database and never by hand.
   python3 tools/export_public.py <new folder>
-- Every person keeps their name, as the papers give it, victims included (a rule of the project since 24 December 2026). Nothing is covered.
-- Only the tables and columns in PUBLIC leave. What stays inside is how we work (batches, reports, leads), not what the papers say. The corrections do leave: a reader must be able to see what a record said before and why it changed, and tools/no_worse.py needs them.
+- Every person keeps their name, as the documents give it, victims included (a rule of the project since 24 December 2026). Nothing is covered.
+- Only the tables and columns in PUBLIC leave. What stays inside is how we work (batches, reports, leads), not what the documents say. The corrections do leave: a reader must be able to see what a record said before and why it changed, and tools/no_worse.py needs them.
 - The text of a modern edition or study is somebody else's: only the reference leaves (`text_state`).
 - Identifiers are those of the working database.
 The database inside is not touched."""
@@ -100,7 +100,7 @@ def database(path,F):
     for v,(d,s) in {**D_.VIEWS,**D_.PUBLIC_VIEWS}.items():
         try:
             s=s.replace("(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM records r WHERE r.person_id=p.id)","json_extract(p.study,'$[0]')").replace("(SELECT MIN(rtrim(rtrim(r.batch,'0123456789'),'-')) FROM versions r WHERE r.entity_id=k.id)",'NULL')   # here the area is the study through which the person was reached
-            s=re.sub(r'\b([a-z])\.(?:batch|report|words_by_basis)\b(?! )',r'NULL',re.sub(r'\b([a-z])\.(batch|report|words_by_basis)\b(?= FROM)',r'NULL \2',re.sub(r'(?<=,)([a-z])\.(batch|report|words_by_basis)(?=,)',r'NULL \2',s)))   # how we work, not what the papers say
+            s=re.sub(r'\b([a-z])\.(?:batch|report|words_by_basis)\b(?! )',r'NULL',re.sub(r'\b([a-z])\.(batch|report|words_by_basis)\b(?= FROM)',r'NULL \2',re.sub(r'(?<=,)([a-z])\.(batch|report|words_by_basis)(?=,)',r'NULL \2',s)))   # how we work, not what the documents say
             c.execute(f'CREATE VIEW {v} AS '+(f'SELECT * FROM {saved[v]}' if saved.get(v) in T else s)); c.execute(f'EXPLAIN SELECT * FROM {v}'); V[v]=d
         except sqlite3.OperationalError as x: c.execute(f'DROP VIEW IF EXISTS {v}'); left.append((v,str(x)))
     works=[]
@@ -111,7 +111,7 @@ def database(path,F):
     if lost: raise SystemExit(f'the public copy has joins that lead nowhere: {dict(lost)}')
     c.commit(); c.execute('ANALYZE'); c.commit(); c.execute('VACUUM'); c.close()
     joined='one person, event, collective or place' if 'entity_id' in T['redirects'] else 'one person'   # up to 6.0.93 only people were there
-    o=['# What is in this public copy','','`marginalia-public.sqlite` holds the same rows as `tables/*.jsonl`, with views and indexes. Every person appears with the names that the papers give. `text_state` says whether the text of a passage is here, or was left out because it belongs to a modern edition or study.','','Two cautions before counting: this is what we have read, not a sample of the past; and a name in `groups` or `v_group_claims` is what somebody called somebody.','',
+    o=['# What is in this public copy','','`marginalia-public.sqlite` holds the same rows as `tables/*.jsonl`, with views and indexes. Every person appears with the names that the documents give. `text_state` says whether the text of a passage is here, or was left out because it belongs to a modern edition or study.','','Two cautions before counting: this is what we have read, not a sample of the past; and a name in `groups` or `v_group_claims` is what somebody called somebody.','',
      '## Identifiers','',f'The same thing has the same identifier in every copy, also when its texts change. When two records are found to be {joined}, the old identifier leads to the new one in `redirects`. What is withdrawn as a mistake disappears.','',
      '## How to search a name in any spelling','','`names.search_key`: small letters, no accents, one space between words. `names.loose_key` puts old spellings together. To compare, do the same to what the reader types: first small letters without accents, with ç read as z; then these replacements, in this order; then double letters become one.','','```']+[f'{a}  ->  {b!r}' for a,b in LOOSE_RULES]+['```','','For example: '+'; '.join(f'"{x}" gives `{loose(x)}`' for x in('Joseph Cortés','Ximénez','Catharina Bonnín','Hernández'))+'. It finds candidates; it proves nothing.','']
     for t,cols in sorted(T.items()):
@@ -121,6 +121,22 @@ def database(path,F):
     for part,title,why,s in works: o+=[f'### {title}','',why,'','```sql',s,'```','']
     o+=['## Not in the public copy','','These need columns about how we work, which only matter to whoever works on the database:','']+[f'- {x}' for x,_ in left]
     return '\n'.join(o)+'\n',len(V),len(works),left
+BIG=50_000_000   # GitHub warns at 50 MB and refuses a file over 100
+def parts(F,big=BIG):
+    """The files as they are written: a table that is too long for one goes in several, tables/claims.1.jsonl, claims.2.jsonl… A row is always in the same part, by the first figure of the identifier it begins with, so a new
+    release does not move the rows about. Put one after another, the parts are the table: tools/packed.py reads them so."""
+    O={}
+    for f,b in F.items():
+        size=len(b.encode())
+        if not f.endswith('.jsonl') or size<=big: O[f]=b; continue
+        n=4 if size<3*big else 16; P=[[] for _ in range(n)]; L=[(re.match(r'\{"\w+": ?"([A-Z]+)-([0-9a-f])',x),x+'\n') for x in b.split('\n')[:-1]]   # not splitlines: it also cuts at signs that a text may hold
+        most=collections.Counter(m[1] for m,_ in L if m).most_common(1)[0][0] if L[0][0] else ''   # stops holds people, events and collectives: people are divided, and the few others go in the part beside them
+        for m,l in L:
+            if not m: raise SystemExit(f'{f} is too long for one file, and its rows do not begin with an identifier: say in parts() how to divide it')
+            P[int(m[2],16)*n//16 if m[1]==most else 0 if m[1]<most else n-1].append(l)
+        if ''.join(l for p in P for l in p)!=b: raise SystemExit(f'{f}: the parts do not give the table again')
+        O.update({f'{f[:-6]}.{i:0{len(str(n))}d}.jsonl':''.join(p) for i,p in enumerate(P,1)})
+    return O
 def main(a):
     if not a or a[0].startswith('--'): sys.exit(__doc__)
     out=os.path.abspath(a[0]); db=BASE+'generated/marginalia.sqlite'
@@ -129,8 +145,9 @@ def main(a):
     if has!=want: sys.exit(f'NOTHING WAS WRITTEN: the database was built as release {has} and schema/release.json says {want}. Run build.py first.')
     F,n=make(db); print(json.dumps(n,indent=1,ensure_ascii=False))
     tmp=out+'.part'; shutil.rmtree(tmp,ignore_errors=True)
-    for f,b in F.items(): os.makedirs(os.path.dirname(f'{tmp}/{f}'),exist_ok=True); open(f'{tmp}/{f}','w',encoding='utf-8').write(b)
+    W=parts(F)
+    for f,b in W.items(): os.makedirs(os.path.dirname(f'{tmp}/{f}'),exist_ok=True); open(f'{tmp}/{f}','w',encoding='utf-8').write(b)
     text,nv,nq,left=database(tmp+'/marginalia-public.sqlite',F); open(tmp+'/DICTIONARY.md','w',encoding='utf-8').write(text); print(f'SQLite file: {nv} views and {nq} example queries work; left out: '+'; '.join(f'{x} ({y})' for x,y in left))
     if os.path.isdir(out): os.rmdir(out)
-    os.replace(tmp,out); print('written',len(F),'files'); return 0
+    os.replace(tmp,out); print('written',len(W),'files'); return 0
 if __name__=='__main__': sys.exit(main(sys.argv[1:]))

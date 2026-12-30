@@ -21,7 +21,7 @@ ids, probability 95 or more.
   "P-0000000000a2"
  ],
  "probability": 97,
- "reason": "Same name, trade, wife and street in both papers"
+ "reason": "Same name, trade, wife and street in both documents"
 }
 ```
 
@@ -221,7 +221,7 @@ person and the new text.
   "P-0000000000a2"
  ],
  "summary_es": "…",
- "reason": "One summary from both papers"
+ "reason": "One summary from both documents"
 }
 ```
 
@@ -240,7 +240,7 @@ targets (claims), from and to: moves claims after a joining is undone.
  ],
  "from": "P-0000000000a1",
  "to": "P-0000000000a2",
- "reason": "The paper is about the other person of that name"
+ "reason": "The document is about the other person of that name"
 }
 ```
 
@@ -273,7 +273,7 @@ cancels: the decision that no longer holds.
  "decided_on": "2026-12-24",
  "author": "Name of the person",
  "cancels": "the-id-of-the-decision",
- "reason": "The second paper shows two different men"
+ "reason": "The second document shows two different men"
 }
 ```
 

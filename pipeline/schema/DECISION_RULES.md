@@ -1,6 +1,6 @@
 # When you doubt between two ways: decision rules
 
-These are the forks where two careful people entered the same paper differently. Follow the rule even if you would have chosen otherwise: agreement matters more than elegance.
+These are the forks where two careful people entered the same document differently. Follow the rule even if you would have chosen otherwise: agreement matters more than elegance.
 
 | The doubt | Rule |
 |---|---|
@@ -16,16 +16,16 @@ These are the forks where two careful people entered the same paper differently.
 | Ordered or done? | `ordered` unless a source says that it was done |
 | Wanted by a court, never found | Event with subtype `requisitoria`, `place_role: decided`, for the court. Where they were sought: `was_in` with `presence: sought_in` |
 | `resides_in`, `vecino_of` or `was_in`? | "Vecino de": `vecino_of`. Lives there or has a house: `resides_in`. Anything else: `was_in` with `presence` |
-| Only a town after the name ("Juan Núñez, de Ocaña") | `vecino_of` for a free adult. It is a domicile, not a presence. Never `resides_in` with the day of the paper |
+| Only a town after the name ("Juan Núñez, de Ocaña") | `vecino_of` for a free adult. It is a domicile, not a presence. Never `resides_in` with the day of the document |
 | The text shows that they were there and does not say it | In an event: `presence: present` on `takes_part_in`. Otherwise `was_in` or `resides_in`, `modality: deduced`, `basis: inferred`, with `probability` and `arguments` |
 | Tried by a court: were they at its seat? | Only if the text brings them there: a hearing, a prison, a sentence heard. Then `presence: present`. A notice that looks for them never does |
-| Two papers tell one journey differently | The same `journey`, each with its own numbers and source: the program draws one line for each |
+| Two documents tell one journey differently | The same `journey`, each with its own numbers and source: the program draws one line for each |
 | Sent to the galleys or to a presidio | Penalty with `places` and `place_sense: sent_to`. If a source finds them there: also `stays_in` |
 | Order of stops not told | Leave `sequence` out. The order of the lines on the page is not an order in time |
 | Decided in one town for another | `place` with `place_role: decided` for the seat, and `places_affected` for where it fell. Never only the seat |
 | Two possible places | `places` with both, and in `value` the words that hold for either ("Lima o Cuzco"). Never choose |
 | Somebody is called gitano, and is a gypsy blacksmith | `group` with the word in `term`, and `occupation` with the word of the trade. Two claims |
-| A charge that sounds like a name ("hechicera") | Charged with it, or sentenced for it: `charged_with` or `offences`. Called so by a neighbour, a witness or a paper: `group`, with the word in `term`. The word for the act ("hechicería", "amancebamiento") is never a name. `called` is for words that are in no group |
+| A charge that sounds like a name ("hechicera") | Charged with it, or sentenced for it: `charged_with` or `offences`. Called so by a neighbour, a witness or a document: `group`, with the word in `term`. The word for the act ("hechicería", "amancebamiento") is never a name. `called` is for words that are in no group |
 | What is the case about? | `offences` on the event: a list of codes, no speaker. Never `groups` for a charge |
 | Which means (`mechanism`)? | Arrest before the sentence: `confine`. The sentence: `punish`. A denunciation or an inquiry: `accuse`. Blows, rape or killing with no sentence: `attack`. Goods or pay taken with no sentence: `dispossess`. Bad words: `insult`. Forced to live there, or forbidden to leave: `settle`. Asked and refused: `refuse`. None fits: leave it out |
 | Does it concern marginalisation? | Only if a group name, a charge or a measure against a group stands behind it. Setting apart, and undoing it, both count. A woman who reports an assault, with no name on anybody: `life` |
@@ -36,7 +36,7 @@ These are the forks where two careful people entered the same paper differently.
 | The place where a letter, licence or safe-conduct was issued | Only in the event, with `place_role: decided`. Never `was_in` for whoever received it |
 | A levy that everybody pays | An effect with no `mechanism`. `tax` is only a tribute because of who they are, and names the group |
 | Two witnesses tell a journey in a different order | Each their own numbers, with their own `speaker` and `speaker_id`. Never one order made from the two |
-| We work out that somebody belonged to a group | `speaker: researcher`, `modality: deduced`. Never the voice of the paper |
+| We work out that somebody belonged to a group | `speaker: researcher`, `modality: deduced`. Never the voice of the document |
 | Two sentences, one after the other | Two claims. `superseded_by` on the one that no longer stands, never on both |
 | We think that somebody belonged to a group | `speaker: researcher`, `modality: deduced`, `grounds`, `probability` and `arguments`. A surname is not a ground |
 | "De la Calle" (Mallorca) | As the name of the group, by a judge, a witness or the person: `group` with `term`. Only where they live: `resides_in` |
@@ -58,7 +58,7 @@ These are the forks where two careful people entered the same paper differently.
 | Whoever writes the statement down | The clerk is a participant with value `clerk`, never the speaker |
 | A person denies a charge | Two claims `charged_with`: the charge, and the same with `stance: denies` and them as speaker. Do not add outcomes or penalties to the denial |
 | Bigamy, theft or any offence told in passing in a statement | `alleged`, not `charged`, until a judge or a complaint makes it a charge. The second marriage is also a claim `spouse_of` |
-| Selling goods that were not allowed | `smuggling` only if the paper speaks of contraband or of goods brought in without paying. Otherwise `other`, with the words |
+| Selling goods that were not allowed | `smuggling` only if the document speaks of contraband or of goods brought in without paying. Otherwise `other`, with the words |
 | Money obtained by threats | `robbery`. By deceit: `fraud_forgery` |
 | "Tiene la misma gracia", "cura con palabras" | `occupation` only if somebody calls it their trade or they are paid for it. Otherwise `testimony` or `called`, with the words |
 | The report proposes that two records are one person | `possibly_same`, the speaker `researcher` and the probability that the report gives. If the doubt is that of the source: its speaker and `stance: doubts`, with no probability |
@@ -66,7 +66,7 @@ These are the forks where two careful people entered the same paper differently.
 | A place that the source leaves vague and a scholar identifies | `place_words` as in the source, `place` as the scholar says, `speaker` whoever said the fact, and the scholar in `note` with `place_confidence` |
 | A catalogue gives a wrong date | `source_remarks` with `misdated`. The right date goes on the event. Not `refuted`, which is for our own mistakes |
 | A tax that a court removes | The tax is an event with an effect `tax`. The ruling is another, with an effect `exempt` or `recognise`. If a name was denied with it, the claim `group` becomes `overruled` |
-| Taken by corsairs, then sold | `LEG.CAPTIVE` while somebody may ransom them; `LEG.ENSLAVED` once they are sold, or the paper says esclavo. Both, if the paper uses both |
+| Taken by corsairs, then sold | `LEG.CAPTIVE` while somebody may ransom them; `LEG.ENSLAVED` once they are sold, or the document says esclavo. Both, if the document uses both |
 | Were they a member, or did they only offer to join? | What somebody offered or promised is `testimony`. A `group` needs a speaker who calls them so |
 | A study tells the fact and cites the document | Look for the document and read it. If you cannot reach it: the study is the source (`method: study`, `speaker: scholar` where the fact is the scholar's), and the document goes in `primary_sources` with `stated_by: scholar` |
 | Is it better to correct or to leave as it is? | Correct only with a reason that somebody can check. A change that cuts, blurs or simplifies what is here is not a correction |

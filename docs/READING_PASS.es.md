@@ -78,8 +78,8 @@ Esta lista se hace a partir de `pipeline/tools/reading_pass.py`, y se cambia all
 | Apartado | Pregunta | Tablas |
 |---|---|---|
 | `words` | ¿Qué dice el texto, palabra por palabra? ¿Qué se leyó y qué no? | `sources`, `readings`, `passages`, `passage_locations`, `passage_links` |
-| `paper` | ¿Quién escribió el papel, lo pidió, lo publicó o lo guarda? | `source_makers` |
-| `about_paper` | ¿Dice alguien que el papel es copia, falso o de otra fecha? ¿Qué documentos cita o en cuáles se apoya? | `source_remarks`, `primary_sources` |
+| `paper` | ¿Quién escribió el documento, lo pidió, lo publicó o lo guarda? | `source_makers` |
+| `about_paper` | ¿Dice alguien que el documento es copia, falso o de otra fecha? ¿Qué documentos cita o en cuáles se apoya? | `source_remarks`, `primary_sources` |
 | `people` | ¿Quién aparece, con nombre o descrito, también testigos, escribanos, vecinos o niños, y con qué nombres? | `actors`, `names`, `records`, `entities` |
 | `life` | Nacimiento, bautismo, edad, matrimonio, muerte; ¿de dónde vienen y de dónde son vecinos? | `claims` |
 | `journeys` | ¿Dónde vivieron, estuvieron, fueron o pasaron, en qué orden, cuánto tiempo y por qué? | `claims` |
