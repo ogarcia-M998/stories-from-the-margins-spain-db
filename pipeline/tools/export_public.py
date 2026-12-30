@@ -14,7 +14,7 @@ PUBLIC=dict(
 actors='id kind form label label_en label_status name sex level study groups active_from active_to verification n_sources disputed summary_es summary_en life_story_es life_story_en translation_status not_to_confuse_with birth_from birth_to birth_basis death_from death_to death_basis life_id type place place_id date_text date_from date_to source_id standing institution_kind institution_unit institution_note_es institution_note_en',
 lives='id main_person_id name probability reason n_persons decided_on',life_persons='life_id person_id position is_main probability linked_to link_probability arguments',life_clashes='life_id kind person_id other_person_id claim_id other_claim_id note found_by',
 redirects='record_id person_id entity_id kind',names='actor_id person_id wording type source_id source_basis speaker date_text doubtful search_key loose_key',
-events='id title_es title_en type subtype date_text sort_date date_from date_to date_end_to date_kind date_disputed place place_id place_role place_affected place_affected_id place_disputed reality concerns concerns_because offences speaker level description_es description_en translation_status source_id page method status standing n_versions response',
+events='id title_es title_en type subtype freedom date_text sort_date date_from date_to date_end_to date_kind date_disputed place place_id place_role place_affected place_affected_id place_disputed reality concerns concerns_because offences speaker level description_es description_en translation_status source_id page method status standing n_versions response',
 claims='id subject predicate object value term term_unconfirmed contrast sort_date tie_kind date_text date_from date_to date_kind date_end date_end_to date_said said_from said_to date_as_written calendar date_basis sequence presence journey duration place_words place_text place_id place_confidence source_id page method reading_confidence interpretation_confidence modality speaker speaker_id speaker_name on_behalf_of coercion stance grounds said_in decided_by basis probability arguments status undermined standing evidence reason alternative_reading assumed made_by voice why heard_from',
 claim_links='claim_id relation other_id',place_readings='claim_id place_text place_id confidence reason',offences='claim_id code words our_words act degree derived',outcomes='claim_id code date_text words our_words derived',
 penalties='claim_id kind amount quantity_min quantity_max unit each joint state condition words our_words derived',harms='claim_id code words our_words',claim_codes='claim_id code figure words',claim_trades='claim_id code basis',unverified_quotes='claim_id event_id source_id page why',support_gaps='claim_id code decided_by report',translations='text_es text_en status kind',
@@ -122,6 +122,7 @@ def database(path,F):
     o+=['## Not in the public copy','','These need columns about how we work, which only matter to whoever works on the database:','']+[f'- {x}' for x,_ in left]
     return '\n'.join(o)+'\n',len(V),len(works),left
 BIG=50_000_000   # GitHub warns at 50 MB and refuses a file over 100
+CUT_AT={'tables/translations.jsonl':[f'{{"text_es": "{w}' for w in('En la','Médico','despu')]}
 def parts(F,big=BIG):
     """The files as they are written: a table that is too long for one goes in several, tables/claims.1.jsonl, claims.2.jsonl… A row is always in the same part, by the first figure of the identifier it begins with, so a new
     release does not move the rows about. Put one after another, the parts are the table: tools/packed.py reads them so."""
@@ -129,6 +130,10 @@ def parts(F,big=BIG):
     for f,b in F.items():
         size=len(b.encode())
         if not f.endswith('.jsonl') or size<=big: O[f]=b; continue
+        if f in CUT_AT:   # its rows begin with a text and not with an identifier: they are in the order of the alphabet, and each part begins at a fixed point of it
+            L=[x+'\n' for x in b.split('\n')[:-1]]; P=[[] for _ in range(len(CUT_AT[f])+1)]; [P[sum(l>=c for c in CUT_AT[f])].append(l) for l in L]
+            if ''.join(l for q in P for l in q)!=b: raise SystemExit(f'{f}: the parts do not give the table again')
+            O.update({f'{f[:-6]}.{i}.jsonl':''.join(q) for i,q in enumerate(P,1)}); continue
         n=4 if size<3*big else 16; P=[[] for _ in range(n)]; L=[(re.match(r'\{"\w+": ?"([A-Z]+)-([0-9a-f])',x),x+'\n') for x in b.split('\n')[:-1]]   # not splitlines: it also cuts at signs that a text may hold
         most=collections.Counter(m[1] for m,_ in L if m).most_common(1)[0][0] if L[0][0] else ''   # stops holds people, events and collectives: people are divided, and the few others go in the part beside them
         for m,l in L:

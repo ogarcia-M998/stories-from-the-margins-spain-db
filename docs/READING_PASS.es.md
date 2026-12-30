@@ -93,7 +93,7 @@ Esta lista se hace a partir de `pipeline/tools/reading_pass.py`, y se cambia all
 | `group_traits` | ¿Qué se dice que son o hacen quienes llevan el nombre? ¿Lo niega alguien? | `group_attributes` |
 | `group_follows` | ¿Qué debe seguirse, o se ordena, por llevar el nombre? | `group_consequences` |
 | `gender` | ¿Qué liga el texto a ser mujer u hombre? | `claims`, `event_impacts` |
-| `events` | ¿Qué pasó, dónde y cuándo, quién intervino y cómo? ¿Hay dos versiones? | `events`, `versions`, `claims` |
+| `events` | ¿Qué pasó, dónde y cuándo, quién intervino y cómo? ¿Hay dos versiones? ¿Sale alguien de la esclavitud o del cautiverio, y de qué modo? ¿Muere alguien mientras lo tienen encerrado? | `events`, `versions`, `claims` |
 | `effects` | ¿Qué cambió cada decisión o suceso para un grupo? ¿Tuvo efecto en otro lugar? | `event_impacts`, `claims` |
 | `case` | ¿Quién lo empezó y qué se jugaba? ¿Cargo, ley aplicada, prueba, amenaza, decisión, final, pena, daño? | `claims`, `offences`, `outcomes`, `penalties`, `harms` |
 | `rules` | ¿En qué leyes, privilegios o costumbres se apoya alguien? | `rules_invoked` |

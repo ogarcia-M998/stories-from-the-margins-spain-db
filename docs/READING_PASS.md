@@ -93,7 +93,7 @@ This list is made from `pipeline/tools/reading_pass.py`, and is changed there.
 | `group_traits` | What are those who bear the name said to be or to do? Does anybody deny it? | `group_attributes` |
 | `group_follows` | What must follow, or is ordered, because of the name? | `group_consequences` |
 | `gender` | What does the text tie to being a woman or a man? | `claims`, `event_impacts` |
-| `events` | What happened, where and when, who took part and how? Are there two versions? | `events`, `versions`, `claims` |
+| `events` | What happened, where and when, who took part and how? Are there two versions? Does anybody get out of slavery or captivity, and in what way? Does anybody die while held? | `events`, `versions`, `claims` |
 | `effects` | What did each decision or event change for a group? Did it have its effect somewhere else? | `event_impacts`, `claims` |
 | `case` | Who began it and what was at stake? Charge, law applied, proof, threat, decision, ending, punishment, harm? | `claims`, `offences`, `outcomes`, `penalties`, `harms` |
 | `rules` | Which laws, privileges or customs does somebody lean on? | `rules_invoked` |

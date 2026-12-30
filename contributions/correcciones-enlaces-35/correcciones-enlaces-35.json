@@ -1,0 +1,112 @@
+{
+ "schema": 3,
+ "batch": "correcciones-enlaces-35",
+ "study": "several",
+ "created_on": "2026-12-30",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "notes": "Negativas que se mostraban con las palabras de la acusación. Ningún documento nuevo.",
+ "reports": [
+  "correcciones-enlaces-35/report.md"
+ ],
+ "sources": {},
+ "links": [
+  {
+   "claim": "H-b90fad98ac48",
+   "passage": "T-9de425940d02",
+   "relation": "supports",
+   "words": "negava que ellos ubiesen tenido ni tubiesen rraça ni casta de judios",
+   "reason": "Son las palabras que lo niegan.",
+   "page": "imágenes 2-8"
+  },
+  {
+   "claim": "H-b90fad98ac48",
+   "passage": "T-fcf2e33caeba",
+   "relation": "contradicts",
+   "words": "eran de rraça y casta de judios y del linage dellos",
+   "reason": "Son las palabras de quien lo afirma: dicen lo contrario de esta afirmación.",
+   "page": "imagen 7"
+  },
+  {
+   "claim": "H-c35e946862a9",
+   "passage": "T-31de1113daf9",
+   "relation": "supports",
+   "words": "nunca en la d(ic)ha villa avia avido linaxe [de] que se ubiese llamado Çapata",
+   "reason": "Son las palabras que lo niegan.",
+   "page": "img. 12-13"
+  },
+  {
+   "claim": "H-c35e946862a9",
+   "passage": "T-1a34294b71c2",
+   "relation": "contradicts",
+   "words": "hera desçendiente de judios confesos y xpianos nuebos",
+   "reason": "Son las palabras de quien lo afirma: dicen lo contrario de esta afirmación.",
+   "page": "imágenes 10 y 11, izquierda"
+  },
+  {
+   "claim": "H-d20099aaca20",
+   "passage": "T-11c94074081e",
+   "relation": "supports",
+   "words": "no dixo que a dios",
+   "reason": "Son las palabras que lo niegan."
+  },
+  {
+   "claim": "H-d20099aaca20",
+   "passage": "T-304445ca3ca2",
+   "relation": "contradicts",
+   "words": "por aver dicho la blasphemya de q(ue) esta testificado",
+   "reason": "Son las palabras de quien lo afirma: dicen lo contrario de esta afirmación.",
+   "page": "img 36-38"
+  },
+  {
+   "claim": "H-fc2fee061b9c",
+   "passage": "T-44509bd4a297",
+   "relation": "supports",
+   "words": "era hombre de un juycio, y entendimiento regular",
+   "reason": "Son las palabras que lo niegan.",
+   "page": "img 103"
+  },
+  {
+   "claim": "H-fc2fee061b9c",
+   "passage": "T-831c9edd18ed",
+   "relation": "contradicts",
+   "words": "fue hombre de poca capasidad, casi fatuo",
+   "reason": "Son las palabras de quien lo afirma: dicen lo contrario de esta afirmación.",
+   "page": "imgs 28, 55 y 62-63"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "H-b90fad98ac48",
+   "what": "passage_links",
+   "before": "T-fcf2e33caeba supports",
+   "after": "T-fcf2e33caeba contradicts; T-9de425940d02 supports",
+   "cause": "wrong_inference",
+   "reason": "La afirmación es una negativa, y se mostraban como apoyo las palabras de la acusación. La negativa está en otro pasaje ya copiado del mismo documento."
+  },
+  {
+   "about": "H-c35e946862a9",
+   "what": "passage_links",
+   "before": "T-1a34294b71c2 supports",
+   "after": "T-1a34294b71c2 contradicts; T-31de1113daf9 supports",
+   "cause": "wrong_inference",
+   "reason": "La afirmación es una negativa, y se mostraban como apoyo las palabras de la acusación. La negativa está en otro pasaje ya copiado del mismo documento."
+  },
+  {
+   "about": "H-d20099aaca20",
+   "what": "passage_links",
+   "before": "T-304445ca3ca2 supports",
+   "after": "T-304445ca3ca2 contradicts; T-11c94074081e supports",
+   "cause": "wrong_inference",
+   "reason": "La afirmación es una negativa, y se mostraban como apoyo las palabras de la acusación. La negativa está en otro pasaje ya copiado del mismo documento."
+  },
+  {
+   "about": "H-fc2fee061b9c",
+   "what": "passage_links",
+   "before": "T-831c9edd18ed supports",
+   "after": "T-831c9edd18ed contradicts; T-44509bd4a297 supports",
+   "cause": "wrong_inference",
+   "reason": "La afirmación es una negativa, y se mostraban como apoyo las palabras de la acusación. La negativa está en otro pasaje ya copiado del mismo documento."
+  }
+ ]
+}
