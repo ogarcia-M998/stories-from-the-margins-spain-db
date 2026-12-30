@@ -5,7 +5,7 @@ by letter in its passage, and whether everything it points to is in the database
 A passage, a person, an event or a claim may also come in a batch of the same folder, and a literary work with its characters in works.json of
 the same folder: use the identifiers that python3 tools/check_pass.py --ids contributions/<folder> prints. A voice or a
 judgement may also be about a text broken down in another folder of contributions/ that is not in the database yet. --show prints each text in plain lines, to compare it with the words."""
-import sys,os,json,glob,copy,sqlite3
+import sys,os,json,glob,copy,sqlite3,functools
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,source_key,IDS
 import find,sayings as SY,passages as PS,stamp as ST
@@ -25,12 +25,16 @@ def waiting(batch,passages,_read={}):
                 if home and said: who.add((home,'; '.join(said)))
             ids|={hid('SC',b,x['key'],s['key']) for s in x.get('stances') or [] if 'key' in s}
     return who,ids
+@functools.lru_cache(None)
+def words_kept():
+    """The passages of the documents and of the works, read once for all the files of a run"""
+    return {r['id']:(r['source_id'],r['text']) for r in find.q('SELECT id,source_id,text FROM passages')},{r['id']:(r['edition_id'],r['text']) for r in find.q('SELECT id,edition_id,text FROM work_passages')}
 def check(folder):
     """-> (errors, notes, tables, the file)"""
     p=folder if folder.endswith('.json') else os.path.join(folder,'sayings.json')
     try: j=json.load(open(p,encoding='utf-8'))
     except (OSError,ValueError) as x: return [f'{p}: {x}'],[],None,None
-    P={r['id']:(r['source_id'],r['text']) for r in find.q('SELECT id,source_id,text FROM passages')}; Q={r['id']:(r['edition_id'],r['text']) for r in find.q('SELECT id,edition_id,text FROM work_passages')}; E=[]
+    P,Q=map(dict,words_kept()); E=[]
     for i in Q: P.pop(i,None)   # the words of a work are among the passages too: here they belong to its edition
     fresh=set()   # people, events, bodies and claims of a batch that waits in the same folder: they have no identifier yet, and these are the ones they will be given
     for f in glob.glob(os.path.join(os.path.dirname(p),'*.json')):   # what waits in the same folder

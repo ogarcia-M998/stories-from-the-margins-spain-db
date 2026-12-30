@@ -36,10 +36,15 @@ AGAINST_FROM='2026-12-30'   # from this day a file says of each idea of a statem
 DAY=re.compile(r'\d{4}-\d\d-\d\d')
 @functools.lru_cache(maxsize=None)   # the same words of the database are compared again for every file
 def letters(t): return re.sub(r'[\W_]+','',str(t or '')).lower()   # two readers part words and write commas in their own way: "ning(un)o", "xitano, no por esso"
+@functools.lru_cache(maxsize=None)
+def in_passages(arguments,passages):
+    """Which passages of one document hold the words of which arguments. Kept, because every file of a run asks it again of the whole database"""
+    return [(i,x,w) for x,w in arguments if letters(w) for i,t in passages if letters(w) in t]
 def kept(passages,work_passages,arguments,portrayals):
     """What the database already keeps of each passage in another table: {passage: [(identifier, words, [(words, stance) of each trait])]}"""
     K=collections.defaultdict(list); of=collections.defaultdict(list); ours={a['source_id'] for a in arguments}; [of[s].append((i,letters(t))) for i,(s,t) in passages.items() if t and s in ours]
-    for a in arguments: [K[i].append((a['id'],a['words'],[])) for i,t in of[a['source_id']] if letters(a['words']) and letters(a['words']) in t]
+    by=collections.defaultdict(list); [by[a['source_id']].append((a['id'],a['words'])) for a in arguments]
+    for src,L in by.items(): [K[i].append((x,w,[])) for i,x,w in in_passages(tuple(L),tuple(of[src]))]
     for a in portrayals:
         L=a.get('attributes') or []; L=json.loads(L) if isinstance(L,str) else L
         K[a['passage_id']].append((a['id'],a['words'],[(x.get('words'),x.get('stance')) for x in L]))

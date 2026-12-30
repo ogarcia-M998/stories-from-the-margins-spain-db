@@ -34,6 +34,7 @@ def q(s,*a): return db().execute(s,a).fetchall()
 def cols(t): return {r[1] for r in q(f'PRAGMA table_info({t})')}
 def cut(s,n=150): s=re.sub(r'\s+',' ',str(s or '')); return s if len(s)<=n else s[:n-1]+'…'
 REDIRECTS='SELECT record_id,'+('entity_id' if any(r[1]=='entity_id' for r in q('PRAGMA table_info(redirects)')) else 'person_id')+' FROM redirects'   # up to 6.0.93 only people were there
+@functools.lru_cache(None)
 def identifiers(): return {r[0] for t in('persons','events','collectives','sources','claims','passages') for r in q(f'SELECT id FROM {t}')}|{r[0] for r in q('SELECT record_id FROM redirects')}   # somebody joined to another is still somebody
 def loose(s):   # b/v, c/z/s, g/j/x, i/y and h sound alike; small words do not count
     s=norm(s)

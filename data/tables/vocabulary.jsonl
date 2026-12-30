@@ -234,7 +234,7 @@
 {"vocabulary": "collective_type", "code": "leper_house", "label_en": "leper house", "label_es": "leprosería"}
 {"vocabulary": "collective_type", "code": "office", "label_en": "office", "label_es": "autoridad u oficina", "definition_en": "a tribunal, court, council or magistrate's office that decides"}
 {"vocabulary": "collective_type", "code": "other", "label_en": "other", "label_es": "otro"}
-{"vocabulary": "collective_type", "code": "people_named_together", "label_en": "people named together", "label_es": "personas nombradas juntas", "definition_en": "several people whom the document counts but does not name"}
+{"vocabulary": "collective_type", "code": "people_named_together", "label_en": "people named together", "label_es": "personas contadas o nombradas juntas", "definition_en": "several people whom the document counts or names together, and whom nothing more joins"}
 {"vocabulary": "collective_type", "code": "prison", "label_en": "prison", "label_es": "cárcel"}
 {"vocabulary": "collective_type", "code": "private_place", "label_en": "private place", "label_es": "casa o posada como encierro", "definition_en": "an inn, a house, a locked room"}
 {"vocabulary": "collective_type", "code": "refuge", "label_en": "refuge", "label_es": "recogimiento", "definition_en": "house for women sheltered or confined"}
@@ -256,6 +256,7 @@
 {"vocabulary": "consequence_stance", "code": "contested", "label_en": "contested", "label_es": "discutida", "definition_en": "The speaker says that it does not follow, or must not"}
 {"vocabulary": "consequence_stance", "code": "undone", "label_en": "undone", "label_es": "deshecha", "definition_en": "A later act takes it back. undoes says which"}
 {"vocabulary": "correction_cause", "code": "already_published", "label_en": "already published", "label_es": "ya publicado"}
+{"vocabulary": "correction_cause", "code": "better_code", "label_en": "better code", "label_es": "clase más exacta", "definition_en": "The old value was the nearest that the list had. The list has a more exact one now"}
 {"vocabulary": "correction_cause", "code": "catalogue", "label_en": "catalogue", "label_es": "catálogo"}
 {"vocabulary": "correction_cause", "code": "entry", "label_en": "entry", "label_es": "error al introducir", "definition_en": "A slip in entering what the report says"}
 {"vocabulary": "correction_cause", "code": "identity", "label_en": "identity", "label_es": "identidad"}
@@ -330,10 +331,13 @@
 {"vocabulary": "event_size_state", "code": "size_of_a_group_in_it", "label_en": "size of a group in it", "label_es": "tamaño de un grupo que participó", "definition_en": "The recorded size of a group that took part, not of the event"}
 {"vocabulary": "event_size_state", "code": "words_only", "label_en": "words only", "label_es": "solo palabras", "definition_en": "\"Many\", \"some\": no number"}
 {"vocabulary": "event_type", "code": "ASSOCIATION", "label_en": "association", "label_es": "asociación", "definition_en": "Confraternity, guild, company"}
-{"vocabulary": "event_type", "code": "CATASTROPHE", "label_en": "catastrophe", "label_es": "catástrofe", "definition_en": "Epidemic, earthquake, plague, famine, shipwreck"}
+{"vocabulary": "event_type", "code": "CATASTROPHE", "label_en": "catastrophe", "label_es": "catástrofe", "definition_en": "Epidemic, earthquake, plague, famine, shipwreck: what falls on a place or on many at once"}
+{"vocabulary": "event_type", "code": "DEATH", "label_en": "death", "label_es": "muerte", "definition_en": "Somebody dies outside custody, of illness, accident, hunger or by their own hand, and the death is what is told. A disaster for a whole place is CATASTROPHE"}
+{"vocabulary": "event_type", "code": "DEATH_IN_CUSTODY", "label_en": "death in custody", "label_es": "muerte bajo custodia", "definition_en": "One person or many die while an authority or an institution holds them or has them in its charge: prison, galleys, fortress, torture, workhouse, foundling home. It does not say whose fault it was: that is a claim, with its source. An execution stays PROSECUTION and a killing stays VIOLENCE"}
 {"vocabulary": "event_type", "code": "EVERYDAY", "label_en": "everyday", "label_es": "cotidiano", "definition_en": "Work, trade, food, rite, business"}
 {"vocabulary": "event_type", "code": "EXPEDITION", "label_en": "expedition", "label_es": "expedición", "definition_en": "Voyage, conquest, exploration"}
-{"vocabulary": "event_type", "code": "GRACE", "label_en": "favour or pardon", "label_es": "gracia", "definition_en": "Licence, safe-conduct, pardon, privilege: the legal form of the act. Whether it helped is in the impacts"}
+{"vocabulary": "event_type", "code": "FREEDOM", "label_en": "freedom", "label_es": "libertad", "definition_en": "Somebody stops being enslaved or captive, or is said to: a court or a government declares them free, the owner frees them, or a ransom is paid. In what way is in the field freedom. The suit itself stays LAWSUIT, and a licence to beg for a ransom stays GRACE"}
+{"vocabulary": "event_type", "code": "GRACE", "label_en": "favour or pardon", "label_es": "gracia", "definition_en": "Licence, safe-conduct, pardon, privilege: the legal form of the act. Whether it helped is in the impacts. Not a freedom: that is FREEDOM"}
 {"vocabulary": "event_type", "code": "JURISDICTION", "label_en": "jurisdiction", "label_es": "competencia", "definition_en": "Clash between jurisdictions"}
 {"vocabulary": "event_type", "code": "LAWSUIT", "label_en": "lawsuit", "label_es": "pleito", "definition_en": "Suit over freedom, descent, goods, vecindad or honour"}
 {"vocabulary": "event_type", "code": "MEASURE", "label_en": "measure", "label_es": "medida", "definition_en": "Expulsion, levy, distribution, confiscation, registration"}
@@ -341,7 +345,7 @@
 {"vocabulary": "event_type", "code": "PROSECUTION", "label_en": "prosecution", "label_es": "causa", "definition_en": "Inquisitorial or criminal case, wanted notice, auto de fe"}
 {"vocabulary": "event_type", "code": "RELIEF", "label_en": "relief", "label_es": "asistencia", "definition_en": "Hospital, alms"}
 {"vocabulary": "event_type", "code": "RULE", "label_en": "rule", "label_es": "norma", "definition_en": "Pragmatic, general order, ordinance, statute"}
-{"vocabulary": "event_type", "code": "TRAFFICKING", "label_en": "trafficking", "label_es": "trata", "definition_en": "Capture, sale, ransom, manumission"}
+{"vocabulary": "event_type", "code": "TRAFFICKING", "label_en": "trafficking", "label_es": "trata", "definition_en": "Capture, sale, bequest and transfer of people. Ransom and manumission are FREEDOM"}
 {"vocabulary": "event_type", "code": "VIOLENCE", "label_en": "violence", "label_es": "violencia", "definition_en": "Assault, robbery, rape, abduction, lynching"}
 {"vocabulary": "evidence", "code": "described", "label_en": "described", "label_es": "descrito por otros", "definition_en": "Rests on words of a cataloguer or scholar, not of the document itself"}
 {"vocabulary": "evidence", "code": "inferred", "label_en": "inferred", "label_es": "inferido", "definition_en": "No document says it: we deduce it"}
@@ -356,6 +360,14 @@
 {"vocabulary": "figure_origin", "code": "calculated", "label_en": "calculated", "label_es": "calculado", "definition_en": "obtained by adding or dividing other figures or a full list; formula required"}
 {"vocabulary": "figure_origin", "code": "estimated", "label_en": "estimated", "label_es": "estimado", "definition_en": "a judgement by a scholar or by us; formula says on what"}
 {"vocabulary": "figure_origin", "code": "stated", "label_en": "stated", "label_es": "dicho", "definition_en": "the speaker gives the figure, true or not"}
+{"vocabulary": "freedom", "code": "by_law", "label_en": "by law", "label_es": "por ley", "definition_en": "A rule frees everybody of a class"}
+{"vocabulary": "freedom", "code": "denied", "label_en": "denied", "label_es": "negada", "definition_en": "A court or an owner refuses it. In a lawsuit, how it ends as far as we know"}
+{"vocabulary": "freedom", "code": "given", "label_en": "given by whoever held them", "label_es": "dada por quien los tenía", "definition_en": "A letter, a will or the word of whoever held them"}
+{"vocabulary": "freedom", "code": "not_said", "label_en": "not said how", "label_es": "no se dice cómo", "definition_en": "They come out free, and the source does not say how"}
+{"vocabulary": "freedom", "code": "on_condition", "label_en": "with a condition, or for later", "label_es": "con condición o para más tarde", "definition_en": "After so many years of service, when somebody dies, or if a sum is paid. Nobody says here that the day came"}
+{"vocabulary": "freedom", "code": "paid_for", "label_en": "paid for", "label_es": "pagada", "definition_en": "A price or a ransom is paid, by themselves, their kin, alms or anybody else"}
+{"vocabulary": "freedom", "code": "recognised", "label_en": "recognised", "label_es": "reconocida", "definition_en": "A court, a government or another authority declares that somebody is free. It states a right, and is not a favour. In a lawsuit, how it ends as far as we know"}
+{"vocabulary": "freedom", "code": "some_not", "label_en": "some freed and others not", "label_es": "a unos sí y a otros no", "definition_en": "The same decision frees some and not others, or says nothing of them"}
 {"vocabulary": "grammatical_voice", "code": "nobody", "label_en": "nobody", "label_es": "nadie", "definition_en": "No first person in the words"}
 {"vocabulary": "grammatical_voice", "code": "we_group", "label_en": "we group", "label_es": "nosotros, un grupo", "definition_en": "The we of a group of people"}
 {"vocabulary": "grammatical_voice", "code": "we_office", "label_en": "we office", "label_es": "nosotros, un cargo", "definition_en": "The we of a king, a bishop or a court"}
@@ -870,7 +882,7 @@
 {"vocabulary": "pass_section", "code": "doubts", "label_en": "doubts", "label_es": "¿Quién puede ser la misma persona? ¿Qué lugar, lazo o lectura es dudoso, y qué otra cosa podría ser?", "definition_en": "Who may be the same person? Which place, tie or reading is doubtful, and what else could it be?"}
 {"vocabulary": "pass_section", "code": "effects", "label_en": "effects", "label_es": "¿Qué cambió cada decisión o suceso para un grupo? ¿Tuvo efecto en otro lugar?", "definition_en": "What did each decision or event change for a group? Did it have its effect somewhere else?"}
 {"vocabulary": "pass_section", "code": "episodes", "label_en": "episodes", "label_es": "¿Qué pasa, en qué orden y dónde?", "definition_en": "What happens, in which order and where?"}
-{"vocabulary": "pass_section", "code": "events", "label_en": "events", "label_es": "¿Qué pasó, dónde y cuándo, quién intervino y cómo? ¿Hay dos versiones?", "definition_en": "What happened, where and when, who took part and how? Are there two versions?"}
+{"vocabulary": "pass_section", "code": "events", "label_en": "events", "label_es": "¿Qué pasó, dónde y cuándo, quién intervino y cómo? ¿Hay dos versiones? ¿Sale alguien de la esclavitud o del cautiverio, y de qué modo? ¿Muere alguien mientras lo tienen encerrado?", "definition_en": "What happened, where and when, who took part and how? Are there two versions? Does anybody get out of slavery or captivity, and in what way? Does anybody die while held?"}
 {"vocabulary": "pass_section", "code": "gender", "label_en": "gender", "label_es": "¿Qué liga el texto a ser mujer u hombre?", "definition_en": "What does the text tie to being a woman or a man?"}
 {"vocabulary": "pass_section", "code": "goods", "label_en": "goods", "label_es": "¿Qué sumas, precios, jornales, deudas, casas y bienes, y quién paga?", "definition_en": "Which sums, prices, wages, debts, houses and goods, and who pays?"}
 {"vocabulary": "pass_section", "code": "group_basis", "label_en": "group basis", "label_es": "¿Qué hace que alguien sea uno de ellos, para quien habla? ¿O nadie lo dice?", "definition_en": "What makes somebody one of them, for whoever speaks? Or does nobody say it?"}

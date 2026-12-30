@@ -958,7 +958,7 @@ gang|cuadrilla|only if the source says cuadrilla, gavilla or banda
 work_crew|cuadrilla de trabajo|
 household|casa|
 community|comunidad|people of one place or name, as the source groups them
-people_named_together|personas nombradas juntas|several people whom the document counts but does not name
+people_named_together|personas contadas o nombradas juntas|several people whom the document counts or names together, and whom nothing more joins
 other|otro|"""),
 evidence=_v("""transcribed|transcrito|Words of the document are in passages, and they say this
 described|descrito por otros|Rests on words of a cataloguer or scholar, not of the document itself

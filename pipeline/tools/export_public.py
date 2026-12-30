@@ -122,6 +122,7 @@ def database(path,F):
     o+=['## Not in the public copy','','These need columns about how we work, which only matter to whoever works on the database:','']+[f'- {x}' for x,_ in left]
     return '\n'.join(o)+'\n',len(V),len(works),left
 BIG=50_000_000   # GitHub warns at 50 MB and refuses a file over 100
+CUT_AT={'tables/translations.jsonl':[f'{{"text_es": "{w}' for w in('En la','Médico','despu')]}
 def parts(F,big=BIG):
     """The files as they are written: a table that is too long for one goes in several, tables/claims.1.jsonl, claims.2.jsonl… A row is always in the same part, by the first figure of the identifier it begins with, so a new
     release does not move the rows about. Put one after another, the parts are the table: tools/packed.py reads them so."""
@@ -129,6 +130,10 @@ def parts(F,big=BIG):
     for f,b in F.items():
         size=len(b.encode())
         if not f.endswith('.jsonl') or size<=big: O[f]=b; continue
+        if f in CUT_AT:   # its rows begin with a text and not with an identifier: they are in the order of the alphabet, and each part begins at a fixed point of it
+            L=[x+'\n' for x in b.split('\n')[:-1]]; P=[[] for _ in range(len(CUT_AT[f])+1)]; [P[sum(l>=c for c in CUT_AT[f])].append(l) for l in L]
+            if ''.join(l for q in P for l in q)!=b: raise SystemExit(f'{f}: the parts do not give the table again')
+            O.update({f'{f[:-6]}.{i}.jsonl':''.join(q) for i,q in enumerate(P,1)}); continue
         n=4 if size<3*big else 16; P=[[] for _ in range(n)]; L=[(re.match(r'\{"\w+": ?"([A-Z]+)-([0-9a-f])',x),x+'\n') for x in b.split('\n')[:-1]]   # not splitlines: it also cuts at signs that a text may hold
         most=collections.Counter(m[1] for m,_ in L if m).most_common(1)[0][0] if L[0][0] else ''   # stops holds people, events and collectives: people are divided, and the few others go in the part beside them
         for m,l in L:

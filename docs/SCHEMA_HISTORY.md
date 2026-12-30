@@ -82,6 +82,7 @@ Made from the public files themselves: each release is compared with the one bef
 | 6.0.97 | 2026-12-30 | 88 | 1148 | new tables: `actors`; tables taken out: `collectives`, `institution_names`, `institutions`, `persons`; new views: `collectives`, `institution_names`, `institutions`, `persons`; new codes: `actor_form:institution`, `actor_form:lasting_group`, `actor_form:not_sorted`, `actor_form:people_together`, `actor_form:person`, `actor_form:site`, `actor_kind:collective`, `actor_kind:person`, `name_type:in_our_records`; new columns: `characters.real_actor_id`, `names.actor_id` |
 | 6.0.98 | 2026-12-30 | 90 | 1179 | new tables: `sample_places`, `samples`; new views: `v_sample_places`, `v_samples`; new codes: `sample_how:drawn`, `sample_how:empty`, `sample_how:stand_in`, `sample_how:stand_in_near` |
 | 6.0.99 | 2026-12-30 | 90 | 1179 | Nothing |
+| 6.0.100 | 2026-12-30 | 90 | 1180 | new codes: `correction_cause:better_code`, `event_type:DEATH`, `event_type:DEATH_IN_CUSTODY`, `event_type:FREEDOM`, `freedom:by_law`, `freedom:denied`, `freedom:given`, `freedom:not_said`, `freedom:on_condition`, `freedom:paid_for`, `freedom:recognised`, `freedom:some_not`; new columns: `events.freedom` |
 <!-- end -->
 
 The file of release 6.0.6 says inside that it is 6.0.5. That was a mistake. Since then the export refuses to write when the two numbers differ.

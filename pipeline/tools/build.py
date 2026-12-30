@@ -97,6 +97,13 @@ def nearer(L):   # of dates that agree with the first, the most exact goes first
     if not f or not(f['date_from'] and f['date_to']): return L
     k=min((h for h in L if h['status']==f['status'] and h['predicate']==f['predicate'] and h['date_from'] and h['date_to'] and f['date_from']<=h['date_from'] and h['date_to']<=f['date_to']),key=lambda h:(precision(h),h is not f))
     return [k]+[h for h in L if h is not k]
+def midway(t,a,b):
+    """the middle of a range for putting it in order. "1585~..1586-04~" lies between those two years: the margin that ~ adds is wider on one side, and would send it back to 1583"""
+    if t and '~' in t and '..' in t.strip('.') and a and b:
+        try: x,y=parse_date(t.replace('~',''))[:2]
+        except Exception: x=y=None
+        if x and y and a<=x<=y<=b: return middle(x,y)
+    return middle(a,b)
 def middle(a,b):
     if not(a and b): return a or b
     f=lambda s:datetime.date(int(s[:4]),int(s[5:7]),min(int(s[8:]),28))
@@ -463,7 +470,7 @@ def compute(batches,today,known_ledger,public,av):
         aft,afi=(b.get('place_affected') or ', '.join(sorted({h['place_text'] for h in afs})),None) if several else (aff and aff['place_text'],aff and aff['place_id'])
         ev2.append(dict(b,id=c,title_en=one('title_en',evs,m),description_en=one('description_en',evs,m),subtype=one('subtype',evs,m),freedom=one('freedom',evs,m),response=one('response',evs,m),date_text=tx or b['date'],date_from=a,date_to=z,date_end_to=max(en) if en else None,date_kind=next((h['date_kind'] for h in on if h.get('date_kind')),None),date_disputed=dis,
           place=main and main['place_text'],place_id=main and main['place_id'],place_role=main and main['value'],place_affected=aft,place_affected_id=afi,place_disputed=int(far or any(len(s)>1 for s in rp_.values())),reality=rl[0] if len(rl)==1 else 'versions_differ' if rl else b['reality'],
-          speaker_name=None,_sp=R(b['speaker_ref']) if b.get('speaker_ref') else b.get('speaker_id'),status=b.get('status','current'),undermined='source_contested' if all(evs[i].get('source_id') in spoken for i in m) else None,standing=int(ev_ok[c] and not all(evs[i].get('source_id') in contested for i in m)),n_versions=len(m),_m=m,sort_date=middle(a,z)))
+          speaker_name=None,_sp=R(b['speaker_ref']) if b.get('speaker_ref') else b.get('speaker_id'),status=b.get('status','current'),undermined='source_contested' if all(evs[i].get('source_id') in spoken for i in m) else None,standing=int(ev_ok[c] and not all(evs[i].get('source_id') in contested for i in m)),n_versions=len(m),_m=m,sort_date=midway(tx or b['date'],a,z)))
     E2={e['id']:e for e in ev2}
     pred=[(h['object'],h['subject']) for h in claims.values() if h['standing'] and h['predicate'] in('follows','responds_to','carries_out','revokes') and h.get('object') in E2 and h['subject'] in E2]+[(h['subject'],h['object']) for h in claims.values() if h['standing'] and h['predicate']=='cause_of' and h.get('object') in E2 and h['subject'] in E2]
     for _ in range(12):
@@ -480,10 +487,12 @@ def compute(batches,today,known_ledger,public,av):
         col2.append(dict(b,id=c,description_en=one('description_en',cols,m),type=b.get('type') if b.get('type') in ty else ty[0] if ty else None,type_disputed=int(len(ty)>1),sex=sx[0] if len(sx)==1 else 'mixed' if sx else None,place=one('place',cols,m),place_id=geo(one('place',cols,m)),date_text=' / '.join(dict.fromkeys(cols[i]['date'] for i in m if cols[i].get('date'))) or None,date_from=min(x[0] or MIN for x in ds) if ds else None,date_to=max(x[1] or MAX for x in ds) if ds else None,standing=int(col_ok[c]),_m=m))
         for k,z in(('date_from',MIN),('date_to',MAX)): col2[-1][k]=None if col2[-1][k]==z else col2[-1][k]
     def place_in_order(h):   # "before December 1677" goes at the start of that December
-        if h.get('date_from') or not h.get('date_to'): return middle(h.get('date_from'),h.get('date_to'))
+        if h.get('date_from') or not h.get('date_to'): return midway(h.get('date_text'),h.get('date_from'),h.get('date_to'))
         t=h['date_text'].lstrip('.').strip()
         try: return parse_date(t)[0] or h['date_to']
         except Exception: return h['date_to']
+    for h in claims.values():   # the place of a punishment is ordered on the day of its sentence
+        if h['made_by']=='builder' and h.get('presence') in('sent_to','barred_from') and h.get('said_in') in E2 and not h.get('date_text') and ' / ' not in (E2[h['said_in']].get('date_text') or ' / '): h.update({k:E2[h['said_in']].get(k) for k in('date_text','date_from','date_to','date_end_to','date_kind')})
     for h in claims.values(): h['sort_date']=E2[h['object']]['sort_date'] if h['predicate']=='takes_part_in' and not h.get('date_text') else place_in_order(h) if h.get('date_text') else None
     told=DD(list); [told[h['subject'],h['source_id'],h['batch']].append(h) for h in claims.values() if h.get('sequence') is not None and h['sort_date']]
     for L in told.values():   # where the speaker gives the order, dates that allow it follow it
@@ -670,8 +679,18 @@ def compute(batches,today,known_ledger,public,av):
         if t in wq and wq[t]['truth']=='fiction': stop(f'{o["batch"]}: {c or e} cannot rest on {t}: it is the words of a work that presents itself as invented'); continue
         if t not in say_ or c and c not in claims or e and e not in evs: stop(f'{o["batch"]}: a link joins {o["passage"]} and {c or e}, and one of them does not exist (or the passage was not accepted)'); continue
         plinks.append(dict(passage_id=t,claim_id=c,event_id=e and emap[e],impact=0,relation=o['relation'],words=o.get('words'),words_en=o.get('words_en'),page=o.get('page'),decided_by='reader',reason=o['reason']))
+    # a link whose words were found on another image than the one the statement cites goes to the passage of the cited image, when there is one: the same words, such as a signature, stand on many
+    pgs=DD(set); [pgs[o['passage_id']].add(o.get('page')) for o in locs]; at_=DD(list); [at_[x['source_id']].append(x) for x in psg.values()]; here=DD(set); moved=[]; spare=[]
+    stray=[x for x in plinks if x.get('claim_id') in claims and x['passage_id'] in psg and x['relation']!='contradicts' and PS.elsewhere(claims[x['claim_id']].get('page'),pgs[x['passage_id']])]; sid={id(x) for x in stray}
+    [here[x['claim_id']].add(x['passage_id']) for x in plinks if x.get('claim_id') in claims and id(x) not in sid and x['relation']=='supports' and PS.images(claims[x['claim_id']].get('page'))]
+    for x in stray:
+        h=claims[x['claim_id']]; w=x.get('words'); im=PS.images(h['page']); y=min((y for y in at_[h['source_id']] if w and w in y['text'] and any(im&PS.images(p) for p in pgs[y['id']])),key=lambda y:(len(y['text']),y['id']),default=None)
+        if y: x.update(passage_id=y['id'],page=h['page']); moved.append(h['id'])
+        elif here[h['id']]: spare.append(x)   # the cited image has a passage that may support it: decided below, once each link has been judged
     at=lambda x:(x['passage_id'],x.get('claim_id'),x.get('event_id')); read={at(x) for x in plinks if x['decided_by']=='reader' and x['relation'] in('supports','contradicts')}
     plinks=[x for x in plinks if not(x['decided_by']=='reader' and x['relation']=='not_judged' and at(x) in read)]   # "nobody has judged it" ends when a reader does
+    moved_off={(c['about'],t) for c in corr if c['what']=='passage_links' for t in set(re.findall(r'T-[0-9a-f]{12}',str(c.get('before') or '')))-set(re.findall(r'T-[0-9a-f]{12}',str(c.get('after') or '')))}   # a reader moved the statement to another passage, and the correction says from which: the rule does not bring it back
+    plinks=[x for x in plinks if not(x['decided_by']=='rule' and (x.get('claim_id'),x['passage_id']) in moved_off)]
     low={at(x) for x in plinks if x['decided_by']=='reader' and x['relation']!='supports'}   # a reader who says that these words do not say it prevails over the rule, and over an earlier link
     plinks=[x for x in plinks if x['decided_by']=='reader' and x['relation']!='supports' or at(x) not in low]
     for o in prim:
@@ -701,6 +720,8 @@ def compute(batches,today,known_ledger,public,av):
     lab={e['id']:e['title_es'] for e in ev2}; lab.update({p['id']:p['name'] or '' for p in pers}); lab.update({c['id']:c['description_es'] for c in col2}); lb=lambda i:lab.get(i,'')
     for x in plinks:
         if x.get('decided_by')=='rule' and x.get('claim_id') and x['claim_id'] in claims and not SU.said(x['words'],dict(claims[x['claim_id']],offences=claims[x['claim_id']].get('offences')),lb): x['relation']='not_judged'
+    sp_={id(x) for x in spare}; held={x['claim_id'] for x in plinks if x.get('claim_id') and x['relation']=='supports' and id(x) not in sp_}; n_=len(plinks); plinks=[x for x in plinks if not(id(x) in sp_ and x['claim_id'] in held)]   # a link to another image goes only when one that supports the statement remains: no statement loses its words
+    print(f'   {len(moved)} links moved to the image that their statement cites, {n_-len(plinks)} to another image left out; {len(stray)-len(moved)-n_+len(plinks)} stay where the words were read')
     unver=[dict({k:v for k,v in x.items() if k!='where'},claim_id=x['where'].get('claim_id'),event_id=x['where'].get('event_id')) for x in unver]; plinks=[json.loads(x) for x in sorted({json.dumps({k:v for k,v in x.items() if k!='_v'},sort_keys=True,ensure_ascii=False) for x in plinks})]
     NW=DD(list); [NW[x['person_id']].append(x['wording']) for x in names]; pn={p['id']:p['name'] for p in pers}
     for x in plinks: g=x.get('claim_id') and claims[x['claim_id']]['subject'] if x.get('claim_id') in claims else None; x['names_person']=SU.names_whom(x['words'],say_[x['passage_id']]['text'],[pn[g],*NW[g]]) if g in pn else None
@@ -769,7 +790,7 @@ def compute(batches,today,known_ledger,public,av):
                 if t:
                     o[f+'_en']=t['text_en']
                     if status and (t['status']=='machine' or not o.get('translation_status')): o['translation_status']=t['status']
-    in_english(pers,1,'summary','life_story'); in_english(ev2,1,'title','description'); in_english(col2,0,'description'); in_english(inst,0,'note')
+    in_english(pers,1,'summary','life_story'); in_english(ev2,1,'title','description'); in_english(col2,0,'description','life_story'); in_english(inst,0,'note')
     for o,es,en in[(p,p['label'],None) for p in pers]+[(k,k['description_es'],k.get('description_en')) for k in col2]:   # the label in English, and who made it if we know: only the very text of data/translations says it
         x=tra.get(es); x=x if x and x.get('kind')!='quotation' else None; o['label_en']=en or (x['text_en'] if x and x['text_en']!=es else None); o['label_status']=x['status'] if x and x['text_en']==o['label_en'] else None
     # --- hypotheses, searches, objections
@@ -939,7 +960,18 @@ def lock():
     try: fd=os.open(p,os.O_CREAT|os.O_EXCL|os.O_WRONLY); os.write(fd,datetime.datetime.now().isoformat().encode()); os.close(fd)
     except FileExistsError: raise Stop(f'another build is working since {open(p).read()} (data/.lock). If you are sure that it died, delete that file')
     return p
+def one_english():
+    """before the long work: a Spanish text with two English ones stops the build, so say it in the first seconds"""
+    T={}; bad=[]
+    for f in files('data/translations'):
+        kind='quotation' if os.path.basename(f).startswith('quotes-') else 'ours'
+        for x in read_json(f):
+            k=(x['es'],kind,x.get('status','machine'))
+            if T.setdefault(k,x['en'])!=x['en']: bad.append(x['es'])
+    return bad
 def main(args):
+    two=one_english()
+    if two: print('NOTHING WAS CHANGED: two English texts for',len(two),'texts in data/translations:'); [print('  ',t[:80]) for t in two[:20]]; return 1
     today=datetime.date.today().isoformat(); now=datetime.datetime.now().isoformat(timespec='seconds'); av=[]; L=BASE+'data/batches/'; [os.makedirs(BASE+x,exist_ok=True) for x in('data/batches','data/decisions','data/ledger','audit','incoming')]
     dry='--check' in args; lk=None if dry else lock(); tmp=None
     try:
