@@ -15,6 +15,7 @@ CODES={
  'read':('whole','part','not_opened'),
  'edition_kind':('first','later','collected','facsimile','modern','unknown'),
  'read_from':('image','ocr'),
+ 'source_role':tuple(V_.VOCAB['source_role']),
  'character.kind':('fictional','real_person_in_fiction','presented_as_real','unclear'),
  'sex':('male','female','unknown','group'),
  'place_kind':('real','invented','not_located'),
@@ -24,7 +25,7 @@ CODES={
 # (required, optional)
 FIELDS={
  'works':(('key','title','author','form','language','truth','discourse','read','read_note_es','groups','summary_es','summary_en'),('part_of','written','first_printed','dates_note_es','refers_to')),
- 'editions':(('key','work','title','place','printer','year','edition_kind','url','page_images_es','opened_on','read_from','reuse'),('holder','note_es')),
+ 'editions':(('key','work','title','place','printer','year','edition_kind','url','page_images_es','opened_on','read_from','reuse'),('holder','role','note_es')),
  'passages':(('key','edition','page','image','text','read_from'),()),
  'characters':(('key','work','name','kind','sex','summary_es','summary_en','pages'),('other_names','age','groups','turns_out_es','turns_out_en','real_person','real_person_basis_es')),
  'episodes':(('key','work','order','title_es','title_en','what_es','what_en','place','place_kind','place_role','pages'),('by','to','acts','place_id','story_time','passages')),
@@ -33,7 +34,7 @@ FIELDS={
 ATTRIBUTE=('what_es','what_en','words','stance','of_whom','note_es')
 BASIS=('basis','words','told','use','sure','note_es')
 TOP={'schema','batch','created_by','created_on','model','reports','notes','corrections'}|set(FIELDS)
-CODE_OF={('works','discourse'):'discourse',('works','truth'):'truth',('works','form'):'form',('works','read'):'read',('editions','edition_kind'):'edition_kind',('editions','read_from'):'read_from',('passages','read_from'):'read_from',
+CODE_OF={('works','discourse'):'discourse',('works','truth'):'truth',('works','form'):'form',('works','read'):'read',('editions','edition_kind'):'edition_kind',('editions','read_from'):'read_from',('editions','role'):'source_role',('passages','read_from'):'read_from',
  ('characters','kind'):'character.kind',('characters','sex'):'sex',('episodes','place_kind'):'place_kind',('episodes','place_role'):'place_role',('portrayals','voice_in_work'):'voice_in_work',('portrayals','name_use'):'name_use'}
 # what the words must say for "blood" and "race", in the languages of the works: Spanish, French, Catalan, Portuguese, Italian, English and German
 _B=r'sangre|\b(?:sangs?|sangues?|blood|blut)\b'
