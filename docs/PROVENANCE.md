@@ -1,4 +1,4 @@
-# Where the data comes from: release 6.0.96
+# Where the data comes from: release 6.0.97
 
 *Made by `python3 tools/provenance.py`, which counts the public database and nothing else. Do not edit by hand. The same figures are in `releases/<release>/provenance.json`. [En español](PROVENANCE.es.md).*
 
@@ -103,11 +103,11 @@ One list holds documents of every kind, from lawsuits to novels. What each is to
 
 | Role | Documents |
 |---|---|
-| `of_the_time` | 5,236 |
+| `of_the_time` | 5,240 |
 | `study` | 279 |
 | `literature` | 133 |
 | `finding_aid` | 17 |
-| `not_judged` | 15 |
+| `not_judged` | 11 |
 | `ours` | 4 |
 
 And what sort of thing it is (`type`):
@@ -179,13 +179,13 @@ The words of a modern edition or study belong to somebody else: only the referen
 
 ## Corrections
 
-9,832 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
+9,833 corrections are kept in the table `corrections`, with the value before, the value after and the reason.
 
 | Cause | Corrections |
 |---|---|
 | `omitted_context` | 4,346 |
 | `wrong_inference` | 3,783 |
-| `entry` | 808 |
+| `entry` | 809 |
 | `misreading` | 772 |
 | `catalogue` | 77 |
 | `already_published` | 27 |

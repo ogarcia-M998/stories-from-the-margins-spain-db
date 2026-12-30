@@ -1,5 +1,48 @@
 {
  "tables": {
+  "actors": [
+   "id",
+   "kind",
+   "form",
+   "label",
+   "label_en",
+   "label_status",
+   "name",
+   "sex",
+   "level",
+   "study",
+   "groups",
+   "active_from",
+   "active_to",
+   "verification",
+   "n_sources",
+   "disputed",
+   "summary_es",
+   "summary_en",
+   "life_story_es",
+   "life_story_en",
+   "translation_status",
+   "not_to_confuse_with",
+   "birth_from",
+   "birth_to",
+   "birth_basis",
+   "death_from",
+   "death_to",
+   "death_basis",
+   "life_id",
+   "type",
+   "place",
+   "place_id",
+   "date_text",
+   "date_from",
+   "date_to",
+   "source_id",
+   "standing",
+   "institution_kind",
+   "institution_unit",
+   "institution_note_es",
+   "institution_note_en"
+  ],
   "argument_links": [
    "id",
    "from_id",
@@ -135,6 +178,7 @@
    "pages",
    "turns_out_es",
    "turns_out_en",
+   "real_actor_id",
    "real_person_id",
    "real_person_basis_es"
   ],
@@ -214,21 +258,6 @@
    "voice",
    "why",
    "heard_from"
-  ],
-  "collectives": [
-   "id",
-   "description_es",
-   "description_en",
-   "type",
-   "sex",
-   "place",
-   "place_id",
-   "date_text",
-   "date_from",
-   "date_to",
-   "level",
-   "source_id",
-   "standing"
   ],
   "corrections": [
    "about",
@@ -455,11 +484,6 @@
    "record_id",
    "words"
   ],
-  "institution_names": [
-   "collective_id",
-   "name",
-   "search_key"
-  ],
   "institution_powers": [
    "id",
    "institution_id",
@@ -501,12 +525,6 @@
    "words",
    "our_words",
    "sure",
-   "note"
-  ],
-  "institutions": [
-   "collective_id",
-   "kind",
-   "unit",
    "note"
   ],
   "interpretations": [
@@ -695,6 +713,7 @@
    "our_words"
   ],
   "names": [
+   "actor_id",
    "person_id",
    "wording",
    "type",
@@ -797,33 +816,6 @@
    "words",
    "our_words",
    "derived"
-  ],
-  "persons": [
-   "id",
-   "name",
-   "label",
-   "sex",
-   "level",
-   "study",
-   "birth_from",
-   "birth_to",
-   "birth_basis",
-   "death_from",
-   "death_to",
-   "death_basis",
-   "active_from",
-   "active_to",
-   "groups",
-   "summary_es",
-   "summary_en",
-   "life_story_es",
-   "life_story_en",
-   "translation_status",
-   "not_to_confuse_with",
-   "verification",
-   "n_sources",
-   "disputed",
-   "life_id"
   ],
   "phrase_groups": [
    "id",
@@ -1334,6 +1326,10 @@
   ]
  },
  "views": [
+  "collectives",
+  "institution_names",
+  "institutions",
+  "persons",
   "v_answers_to_rules",
   "v_basis_name_consequence",
   "v_basis_readings",
@@ -1407,6 +1403,14 @@
   "act_basis:from_the_seat",
   "act_basis:from_the_shelfmark",
   "act_basis:in_the_words",
+  "actor_form:institution",
+  "actor_form:lasting_group",
+  "actor_form:not_sorted",
+  "actor_form:people_together",
+  "actor_form:person",
+  "actor_form:site",
+  "actor_kind:collective",
+  "actor_kind:person",
   "agent_kind:army_or_police",
   "agent_kind:church",
   "agent_kind:court",
@@ -2127,6 +2131,7 @@
   "name_type:alias",
   "name_type:before_baptism",
   "name_type:false_name",
+  "name_type:in_our_records",
   "name_type:main",
   "name_type:married_name",
   "name_type:nickname",
