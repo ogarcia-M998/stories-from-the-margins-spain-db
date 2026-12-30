@@ -709,6 +709,54 @@
    "words": "la v(er)dadera enfermedad / que tenia, que heran Vubas",
    "page": "img 3",
    "reason": "Es la acusación de Sancho Ortiz: dice lo contrario de lo que ella responde."
+  },
+  {
+   "claim": "H-634099904af6",
+   "passage": "firmas",
+   "relation": "supports",
+   "words": "gasca licenti(atu)s",
+   "page": "img 17",
+   "reason": "Es su firma al pie de la sentencia."
+  },
+  {
+   "claim": "H-e65651199ce0",
+   "passage": "firmas",
+   "relation": "supports",
+   "words": "gasca licenti(atu)s",
+   "page": "img 17",
+   "reason": "Es su firma al pie de la sentencia."
+  },
+  {
+   "claim": "H-4c4f680b9c28",
+   "passage": "firmas",
+   "relation": "supports",
+   "words": "doctor vaguer",
+   "page": "img 17",
+   "reason": "Es su firma al pie de la sentencia."
+  },
+  {
+   "claim": "H-c2e3762d25c9",
+   "passage": "firmas",
+   "relation": "supports",
+   "words": "doctor vaguer",
+   "page": "img 17",
+   "reason": "Es su firma al pie de la sentencia."
+  },
+  {
+   "claim": "H-2820f2f9b23f",
+   "passage": "firmas",
+   "relation": "supports",
+   "words": "medina",
+   "page": "img 17",
+   "reason": "Es su firma al pie de la sentencia."
+  },
+  {
+   "claim": "H-d8cfdf09183e",
+   "passage": "firmas",
+   "relation": "supports",
+   "words": "medina",
+   "page": "img 17",
+   "reason": "Es su firma al pie de la sentencia."
   }
  ],
  "corrections": [
@@ -1303,6 +1351,14 @@
    "after": "T-321e01fe16be contradicts; T-73c06302550b supports",
    "cause": "wrong_inference",
    "reason": "La afirmación es que ella niega tener bubas, y se mostraban las palabras del que la acusa. Las de su negativa están en la misma imagen, más abajo."
+  },
+  {
+   "about": "T-039943cad4ad",
+   "what": "text",
+   "before": "doctor vaguer — Blasco[?] licenti(atu)s — medina",
+   "after": "doctor vaguer — gasca licenti(atu)s — medina",
+   "cause": "misreading",
+   "reason": "El 28 de diciembre se leyó «Blasco», con duda. La misma firma en los otros dos procesos de los mismos jueces, vista junto a esta, dice «gasca»."
   }
  ],
  "claims": [],
@@ -1329,6 +1385,40 @@
    "value": "El archivo describe el pleito como contagio de «la viruela». El documento dice «Vubas». La viruela sale una vez: el padre cuenta que al principio pensaron «que eran Virruelas [...] o sarna».",
    "words": "pensando que eran Virruelas [...] o sarna",
    "reason": "Son dos enfermedades distintas, y quien busque por la descripción del archivo no encontrará las bubas."
+  }
+ ],
+ "passages": [
+  {
+   "key": "firmas",
+   "source": "s9",
+   "page": "img 17",
+   "image_from": 17,
+   "image_to": 17,
+   "position": "body",
+   "text": "doctor vaguer — gasca licenti(atu)s — medina",
+   "languages": [
+    "spa"
+   ],
+   "words_by": "document",
+   "read_from": "image",
+   "reader": "ai_model",
+   "read_on": "2026-12-30",
+   "transcription_rules": [
+    "as_written"
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "passage": "T-039943cad4ad",
+   "second_passage": "firmas",
+   "blind": false,
+   "result": "differs",
+   "differing_words": "Blasco[?] / gasca",
+   "preferred": "firmas",
+   "reason": "Comparada con las firmas de los otros dos procesos de 1538 (AHN, Inquisición, 24, Exp.20, img 14, y 23, Exp.5, img 11): es la misma mano y dice «gasca».",
+   "reader": "ai_model",
+   "checked_on": "2026-12-30"
   }
  ]
 }

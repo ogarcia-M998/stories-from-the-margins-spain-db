@@ -6,7 +6,7 @@ Six visitors tried the website, and Óscar approved the points marked "Do" in th
 
 The visitors saw two faults in the trial of Julia and her companions (AHN, Inquisición, 191, Exp.24). The passage on the «alcurcuçu» stood under Cristóbal de Vanares (img 3) and also under Catalina (img 6). The closing words of the sentence, of 15 September (img 17), hung on the interrogation of 2 August (img 10).
 
-**It is one fault, and it is ours.** Vanares's declaration on img 3 and Catalina's on img 6 both end «yo g(ar)cia de salinas not(ari)o». A program looked for the words of each statement in the whole document and could stop at another image with the same words. A later reading (`toledo-palabras-ya-copiadas-01`) accepted some of those links without looking at the image number. The passage on the couscous is Catalina's: she says «conbido a esta t(estig)o. y a vn gaspar [...] y a xpo(b)al de vanares». The transcription of the passages themselves was right.
+**It is one fault, and it is ours.** Vanares's declaration on img 3 and Catalina's on img 6 both end «yo g(ar)cia de salinas not(ari)o». A program looked for the words of each statement in the whole document and could stop at another image with the same words. A later reading (`toledo-palabras-ya-copiadas-01`) accepted some of those links without looking at the image number. The passage on the couscous is Catalina's: she says «conbido a esta t(estig)o. y a vn gaspar [...] y a xpo(b)al de vanares». The images were looked at again on 30 December 2026. Img 3 has only Vanares and the hat, img 6 has the couscous, img 10 has María and Diego, and img 17 has the end of the sentence. The transcription of the passages was right.
 
 **The same fault elsewhere.** We searched the whole database for links to a passage of another image of the same document, where the statement cites one image and the passage was copied from another. There are 261 statements. In 73 the right image is already copied and has the same words, and each one is joined here to its own passage. 20 already had a right link beside the stray one. In 168 the words of the cited image are not copied as a passage of their own, mostly a signature that repeats, so they are left as they are and handed to whoever builds the database.
 
@@ -351,7 +351,7 @@ Source F-6eae45f0d2d2, <https://pares.cultura.gob.es/ParesBusquedas20/catalogo/d
 
 Source F-c49892555733, ARCHV, Registro de Ejecutorias, caja 1113,19, img 3.
 
-Statement `H-1b7014ff5f9e` says that she denies having bubas. Under it stood the words of the man who accuses her: «la v(er)dadera enfermedad / que tenia, que heran Vubas». Her answer is on the same image: «Y porque tanpoco se allaria que al tienpo que ella entrara en / su casa del d(ic)ho Sancho Ortiz de M° tubiese enfermedad / alg(un)a, menos de Vubas, antes estava muy lienpia y libre de / la d(ic)ha enfermedad». Her words now support the statement, and his contradict it. Both stay.
+Statement `H-1b7014ff5f9e` says that she denies having bubas. Under it stood the words of the man who accuses her: «la v(er)dadera enfermedad / que tenia, que heran Vubas». Her answer is on the same image: «Y porque tanpoco se allaria que al tienpo que ella entrara en / su casa del d(ic)ho Sancho Ortiz de M° tubiese enfermedad / alg(un)a, menos de Vubas, antes estava muy lienpia y libre de / la d(ic)ha enfermedad». Her words now support the statement, and his contradict it. Both stay. Looked at again on the image on 30 December 2026: her words are on the right-hand page.
 
 The archive describes the case as «la viruela», and the document says «Vubas». Smallpox comes up once, in the father's account: «pensando que eran Virruelas [...] o sarna». The difference is now noted on the source.
 
@@ -361,7 +361,7 @@ AHN, Inquisición, 191, Exp.24, img 9, looked at again on 30 December 2026. The 
 
 ## 4. Gasca's signature
 
-In AHN, Inquisición, 191, Exp.24, img 17, the second signature was read «Blasco[?] licenti(atu)s». In the two other files of the same judges and year it was read «gasca» (F-dac4ed5e0dca img 14, F-baf04509f413 img 11). The three images have still to be compared. Nothing is changed until then.
+Three images were put side by side on 30 December 2026: AHN, Inquisición, 191, Exp.24, img 17 (Julia, PARES 4545078), 24, Exp.20, img 14 (Cecilia Fernández, PARES 4324856) and 23, Exp.5, img 11 (Antonia de Ango, PARES 4320271). It is the same signature in all three: the same tall first letter, the long loop to the left, and «licent» below it. It reads «gasca». The three signatures of img 17 are «doctor vaguer — gasca licenti(atu)s — medina». On 28 December the first was read «Blasco[?]», with a doubt. The new reading is a passage of its own, compared with the old one, and the old one stays on record. The database already had him as one person in the three trials.
 
 ## 5. Leads, not looked for
 
@@ -372,4 +372,4 @@ Reading is stopped, so neither was looked for.
 
 ## What was not done
 
-The images of parts 1, 2 and 4 have not been looked at again yet. The changes in 1 and 2 rest on the transcriptions made earlier from the images.
+The images of 191, Exp.24 (img 3, 6, 9, 10, 17) and of the ejecutoria (img 3) were looked at again. The images of the other twelve documents in part 1 were not: there the change only moves a link to words already copied from the image that the statement cites.
