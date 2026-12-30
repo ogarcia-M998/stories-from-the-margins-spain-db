@@ -6833,7 +6833,7 @@
      "object": "villano",
      "ideas": [
       {
-       "idea": "rustic",
+       "idea": "low_born",
        "word": "villano"
       }
      ]
@@ -7522,7 +7522,13 @@
      "kind": "classed",
      "holds": "not_said",
      "subject": "the woman whom they want him to marry",
-     "object": "ugly, foolish and base-born"
+     "object": "ugly, foolish and base-born",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "mal nacida"
+      }
+     ]
     },
     {
      "key": "s2",
@@ -7533,7 +7539,13 @@
      "subject_ids": [
       "CH-f35936d8234a"
      ],
-     "object": "the great dowry"
+     "object": "the great dowry",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "mal nacida"
+      }
+     ]
     },
     {
      "key": "s3",
@@ -7609,7 +7621,14 @@
      "kind": "classed",
      "holds": "not_said",
      "subject": "the matches offered",
-     "object": "of quality"
+     "object": "of quality",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "no ser de calidad",
+       "against": true
+      }
+     ]
     },
     {
      "key": "l2",
@@ -7685,6 +7704,10 @@
       {
        "idea": "despised",
        "word": "baxo"
+      },
+      {
+       "idea": "low_born",
+       "word": "tan baxo"
       }
      ]
     },
@@ -7818,6 +7841,10 @@
      "ideas": [
       {
        "idea": "despised",
+       "word": "mal nacidos"
+      },
+      {
+       "idea": "low_born",
        "word": "mal nacidos"
       }
      ]
@@ -12801,6 +12828,19 @@
    "words": "vistiome de nueuo de sus colores",
    "group": "OCC.SEX_SELLER",
    "about": "person"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "judia-y-hebreo",
+   "record": "judia-y-hebreo",
+   "field": "statements.s9.ideas",
+   "before": "rustic:villano",
+   "after": "low_born:villano",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

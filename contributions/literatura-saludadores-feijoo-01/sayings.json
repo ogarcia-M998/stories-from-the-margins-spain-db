@@ -1275,9 +1275,8 @@
      "subject_group": "OCC.SALUDADOR",
      "ideas": [
       {
-       "idea": "despised",
-       "word": "gente baxa",
-       "against": false
+       "idea": "low_born",
+       "word": "gente baxa"
       }
      ]
     },
@@ -5898,6 +5897,19 @@
    "record": "PO-cbb5f7decaa8",
    "words": "todos patarateros",
    "idea": "liar"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "always-low-people",
+   "record": "always-low-people",
+   "field": "statements.s2.ideas",
+   "before": "despised:gente baxa",
+   "after": "low_born:gente baxa",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

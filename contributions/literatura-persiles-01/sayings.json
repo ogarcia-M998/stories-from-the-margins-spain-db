@@ -23783,7 +23783,7 @@
      "object": "sceptres with shepherds' crooks and greatness with lowliness",
      "ideas": [
       {
-       "idea": "unworthy",
+       "idea": "low_born",
        "word": "baxeza"
       }
      ]
@@ -24262,7 +24262,13 @@
      "kind": "becomes",
      "holds": "not_said",
      "subject": "a prince who limps in the blood",
-     "object": "the respect that is due to him"
+     "object": "the respect that is due to him",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "coxear en la sangre"
+      }
+     ]
     },
     {
      "key": "s4",
@@ -24270,7 +24276,14 @@
      "kind": "acts",
      "holds": "not_said",
      "subject": "the greatness of a king",
-     "object": "the lowness of the woman that he chooses"
+     "object": "the lowness of the woman that he chooses",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "baxeza",
+       "against": true
+      }
+     ]
     },
     {
      "key": "s5",
@@ -24290,6 +24303,10 @@
      "ideas": [
       {
        "idea": "unworthy",
+       "word": "baxa estirpe"
+      },
+      {
+       "idea": "low_born",
        "word": "baxa estirpe"
       }
      ]
@@ -25527,7 +25544,14 @@
      "kind": "becomes",
      "holds": "often",
      "subject": "those born of humble parents",
-     "object": "often to where people point at them"
+     "object": "often to where people point at them",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "padres humildes",
+       "against": true
+      }
+     ]
     },
     {
      "key": "s7",
@@ -25863,6 +25887,10 @@
       {
        "idea": "unworthy",
        "word": "baxo"
+      },
+      {
+       "idea": "low_born",
+       "word": "baxo y humilde"
       }
      ]
     },
@@ -33974,6 +34002,11 @@
       {
        "idea": "unworthy",
        "word": "ni me admira",
+       "against": true
+      },
+      {
+       "idea": "low_born",
+       "word": "plebeyo",
        "against": true
       }
      ]
@@ -53895,7 +53928,14 @@
      "kind": "like",
      "holds": "often",
      "subject": "great virtues",
-     "object": "lowly people"
+     "object": "lowly people",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humildes sugetos",
+       "against": true
+      }
+     ]
     },
     {
      "key": "s4",
@@ -53914,7 +53954,13 @@
      "subject_ids": [
       "CH-5a148bcba90d"
      ],
-     "object": "whether of heaven's lineage or of the lowest of the earth"
+     "object": "whether of heaven's lineage or of the lowest of the earth",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "infimos de la tierra"
+      }
+     ]
     },
     {
      "key": "l1",
@@ -75821,7 +75867,7 @@
   {
    "record": "PO-b64d650d896f",
    "words": "baxeza",
-   "idea": "unworthy"
+   "idea": "low_born"
   },
   {
    "record": "PO-b64d650d896f",
@@ -77267,6 +77313,28 @@
    "cause": "wrong_inference",
    "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 29 de diciembre de 2026. Las palabras tratan a la persona como propiedad (se da, se devuelve, se vende, se tasa o se cuenta entre bienes). Nadie la compara con un animal ni con una cosa.",
    "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "all-who-row-go-naked",
+   "record": "all-who-row-go-naked",
+   "field": "statements.s5.ideas",
+   "before": "unworthy:baxeza",
+   "after": "low_born:baxeza",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-b64d650d896f",
+   "words": "baxeza",
+   "field": "idea",
+   "before": "unworthy",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

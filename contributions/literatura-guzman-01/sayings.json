@@ -3970,6 +3970,10 @@
       {
        "idea": "rustic",
        "word": "padres labradores"
+      },
+      {
+       "idea": "low_born",
+       "word": "humildes"
       }
      ]
     },
@@ -3994,7 +3998,13 @@
      "kind": "acts",
      "holds": "not_said",
      "subject": "Daraxa and hers",
-     "object": "were they not to know his parents"
+     "object": "were they not to know his parents",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humildes"
+      }
+     ]
     },
     {
      "key": "s16",
@@ -4891,6 +4901,10 @@
       {
        "idea": "bad",
        "word": "odio natural"
+      },
+      {
+       "idea": "low_born",
+       "word": "gente villana"
       }
      ]
     },
@@ -5031,6 +5045,10 @@
       {
        "idea": "bad",
        "word": "cosa fea y torpe"
+      },
+      {
+       "idea": "low_born",
+       "word": "villanos"
       }
      ]
     },
@@ -5048,6 +5066,10 @@
       {
        "idea": "harmful",
        "word": "Libreos Dios"
+      },
+      {
+       "idea": "low_born",
+       "word": "villanos"
       }
      ]
     },
@@ -7182,6 +7204,10 @@
       {
        "idea": "despised",
        "word": "vileza de mi abatimiento"
+      },
+      {
+       "idea": "low_born",
+       "word": "vileza de mi abatimiento"
       }
      ]
     },
@@ -8422,7 +8448,7 @@
      "object": "low in rank",
      "ideas": [
       {
-       "idea": "despised",
+       "idea": "low_born",
        "word": "baxos en calidad"
       }
      ]
@@ -8433,7 +8459,14 @@
      "kind": "like",
      "holds": "lasting",
      "subject": "the pícaros",
-     "object": "the truth"
+     "object": "the truth",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "baxos en calidad",
+       "against": true
+      }
+     ]
     },
     {
      "key": "s12",
@@ -16876,6 +16909,19 @@
    "words": "gracioso, dezia muchas y muy buenas cosas",
    "group": "HEA.DISABILITY",
    "about": "person"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "no-ay-estado-mas-dilatado",
+   "record": "no-ay-estado-mas-dilatado",
+   "field": "statements.s10.ideas",
+   "before": "despised:baxos en calidad",
+   "after": "low_born:baxos en calidad",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

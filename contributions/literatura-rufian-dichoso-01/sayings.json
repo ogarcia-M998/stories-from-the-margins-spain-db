@@ -1655,7 +1655,13 @@
      "kind": "acts",
      "holds": "not_said",
      "subject": "her desire",
-     "object": "because of his lowness"
+     "object": "because of his lowness",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "baxeza"
+      }
+     ]
     },
     {
      "key": "s4",
@@ -1670,7 +1676,7 @@
      "subject_group": "OCC.SERVANT",
      "ideas": [
       {
-       "idea": "unworthy",
+       "idea": "low_born",
        "word": "baxeza"
       }
      ]
@@ -4692,6 +4698,12 @@
      "object": "humble",
      "subject_ids": [
       "CH-7d5aea248ed7"
+     ],
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humilde nacimiento"
+      }
      ]
     },
     {
@@ -4703,7 +4715,13 @@
      "subject_ids": [
       "CH-7d5aea248ed7"
      ],
-     "object": "for his humble birth to gain a new seat in him"
+     "object": "for his humble birth to gain a new seat in him",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humilde nacimiento"
+      }
+     ]
     }
    ],
    "stances": [
@@ -10405,7 +10423,13 @@
      "subject_ids": [
       "CH-85389ef844f1"
      ],
-     "object": "of the lowness of his lineage"
+     "object": "of the lowness of his lineage",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "baxeza"
+      }
+     ]
     },
     {
      "key": "s3",
@@ -10416,6 +10440,12 @@
      "object": "low",
      "subject_ids": [
       "CH-7d5aea248ed7"
+     ],
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "baxeza"
+      }
      ]
     },
     {
@@ -13682,7 +13712,7 @@
   {
    "record": "PO-6f50b6af6dd5",
    "words": "baxeza",
-   "idea": "unworthy"
+   "idea": "low_born"
   },
   {
    "record": "PO-45dd94ca863a",
@@ -14056,6 +14086,28 @@
    "cause": "entry",
    "reason_es": "Las palabras copiadas empezaban después de «no», y así parecían afirmar lo que el texto niega. Ahora incluyen la negación.",
    "on": "2026-12-29"
+  },
+  {
+   "table": "text",
+   "text": "a-poor-servant-of-an-inquisitor",
+   "record": "a-poor-servant-of-an-inquisitor",
+   "field": "statements.s4.ideas",
+   "before": "unworthy:baxeza",
+   "after": "low_born:baxeza",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-6f50b6af6dd5",
+   "words": "baxeza",
+   "field": "idea",
+   "before": "unworthy",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }

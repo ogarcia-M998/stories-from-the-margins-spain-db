@@ -4388,6 +4388,10 @@
        "idea": "despised",
        "word": "Abysmo",
        "against": false
+      },
+      {
+       "idea": "low_born",
+       "word": "baxeza"
       }
      ]
     },
@@ -4414,9 +4418,8 @@
      "object": "a humble woman",
      "ideas": [
       {
-       "idea": "despised",
-       "word": "humilde",
-       "against": false
+       "idea": "low_born",
+       "word": "humilde"
       }
      ]
     },
@@ -6128,9 +6131,8 @@
      "object": "lowness",
      "ideas": [
       {
-       "idea": "despised",
-       "word": "baxeza",
-       "against": false
+       "idea": "low_born",
+       "word": "baxeza"
       }
      ]
     },
@@ -6574,6 +6576,10 @@
        "idea": "despised",
        "word": "villana",
        "against": false
+      },
+      {
+       "idea": "low_born",
+       "word": "villana"
       }
      ]
     },
@@ -6604,9 +6610,8 @@
      "object": "humble",
      "ideas": [
       {
-       "idea": "despised",
-       "word": "humilde",
-       "against": false
+       "idea": "low_born",
+       "word": "humilde"
       }
      ]
     },
@@ -7151,7 +7156,14 @@
      "kind": "classed",
      "holds": "not_said",
      "subject": "the government",
-     "object": "decent when it comes down to the precepts of a humble woman"
+     "object": "decent when it comes down to the precepts of a humble woman",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humilde",
+       "against": true
+      }
+     ]
     },
     {
      "key": "s2",
@@ -7165,9 +7177,8 @@
      "object": "a humble woman",
      "ideas": [
       {
-       "idea": "unworthy",
-       "word": "humilde",
-       "against": false
+       "idea": "low_born",
+       "word": "humilde"
       }
      ]
     },
@@ -7367,6 +7378,10 @@
        "idea": "despised",
        "word": "humildad",
        "against": false
+      },
+      {
+       "idea": "low_born",
+       "word": "humildad"
       }
      ]
     }
@@ -7496,7 +7511,13 @@
      "subject_ids": [
       "CH-84a0115e92ca"
      ],
-     "object": "her from humble to reigning"
+     "object": "her from humble to reigning",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humilde"
+      }
+     ]
     },
     {
      "key": "s2",
@@ -7510,9 +7531,8 @@
      "object": "humble",
      "ideas": [
       {
-       "idea": "despised",
-       "word": "humilde",
-       "against": false
+       "idea": "low_born",
+       "word": "humilde"
       }
      ]
     },
@@ -8829,7 +8849,13 @@
      "subject_ids": [
       "CH-666fdf7228d6"
      ],
-     "object": "a humble woman"
+     "object": "a humble woman",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humilde"
+      }
+     ]
     },
     {
      "key": "s2",
@@ -8848,9 +8874,8 @@
        "against": false
       },
       {
-       "idea": "despised",
-       "word": "baxa",
-       "against": false
+       "idea": "low_born",
+       "word": "baxa suerte"
       }
      ]
     },
@@ -8863,7 +8888,13 @@
      "subject_ids": [
       "CH-84a0115e92ca"
      ],
-     "object": "to match her lowness with her own estate"
+     "object": "to match her lowness with her own estate",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "baxeza"
+      }
+     ]
     },
     {
      "key": "s4",
@@ -9074,7 +9105,13 @@
      "subject_ids": [
       "CH-666fdf7228d6"
      ],
-     "object": "a humble woman"
+     "object": "a humble woman",
+     "ideas": [
+      {
+       "idea": "low_born",
+       "word": "humilde"
+      }
+     ]
     },
     {
      "key": "s5",
@@ -12456,7 +12493,7 @@
   {
    "record": "PO-9c9d68e555a9",
    "words": "humilde",
-   "idea": "despised"
+   "idea": "low_born"
   },
   {
    "record": "PO-ac101f809bb5",
@@ -12512,7 +12549,7 @@
   {
    "record": "PO-b2efce20e828",
    "words": "baxeza",
-   "idea": "despised"
+   "idea": "low_born"
   },
   {
    "record": "PO-b5da44d65e94",
@@ -12527,7 +12564,7 @@
   {
    "record": "PO-50862944d989",
    "words": "humilde",
-   "idea": "despised"
+   "idea": "low_born"
   },
   {
    "record": "PO-bd72106f60cf",
@@ -12547,7 +12584,7 @@
   {
    "record": "PO-298d13c3ba02",
    "words": "humilde",
-   "idea": "unworthy"
+   "idea": "low_born"
   },
   {
    "record": "PO-708a3882aca2",
@@ -12557,7 +12594,7 @@
   {
    "record": "PO-62153b4de8de",
    "words": "humilde",
-   "idea": "despised"
+   "idea": "low_born"
   },
   {
    "record": "PO-dafc901406db",
@@ -12607,7 +12644,7 @@
   {
    "record": "PO-aae19f31a43b",
    "words": "baxa suerte",
-   "idea": "despised"
+   "idea": "low_born"
   },
   {
    "record": "PO-a9f130de8a96",
@@ -12721,6 +12758,140 @@
    "group": "POV.POOR",
    "stands": "own",
    "why_en": "She says that she was born poor"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "text",
+   "text": "the-abyss-of-lowness",
+   "record": "the-abyss-of-lowness",
+   "field": "statements.s3.ideas",
+   "before": "despised:humilde",
+   "after": "low_born:humilde",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-9c9d68e555a9",
+   "words": "humilde",
+   "field": "idea",
+   "before": "despised",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "text",
+   "text": "grant-them-yourself-for-you-are-me",
+   "record": "grant-them-yourself-for-you-are-me",
+   "field": "statements.s3.ideas",
+   "before": "despised:baxeza",
+   "after": "low_born:baxeza",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-b2efce20e828",
+   "words": "baxeza",
+   "field": "idea",
+   "before": "despised",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "text",
+   "text": "i-am-humble-you-are-noble",
+   "record": "i-am-humble-you-are-noble",
+   "field": "statements.s4.ideas",
+   "before": "despised:humilde",
+   "after": "low_born:humilde",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-50862944d989",
+   "words": "humilde",
+   "field": "idea",
+   "before": "despised",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "text",
+   "text": "of-a-humble-woman",
+   "record": "of-a-humble-woman",
+   "field": "statements.s2.ideas",
+   "before": "unworthy:humilde",
+   "after": "low_born:humilde",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-298d13c3ba02",
+   "words": "humilde",
+   "field": "idea",
+   "before": "unworthy",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "text",
+   "text": "from-humble-i-raised-you",
+   "record": "from-humble-i-raised-you",
+   "field": "statements.s2.ideas",
+   "before": "despised:humilde",
+   "after": "low_born:humilde",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-62153b4de8de",
+   "words": "humilde",
+   "field": "idea",
+   "before": "despised",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "text",
+   "text": "of-unhappy-and-low-lot",
+   "record": "of-unhappy-and-low-lot",
+   "field": "statements.s2.ideas",
+   "before": "despised:baxa",
+   "after": "low_born:baxa suerte",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "trait",
+   "id": "PO-aae19f31a43b",
+   "words": "baxa suerte",
+   "field": "idea",
+   "before": "despised",
+   "after": "low_born",
+   "cause": "wrong_inference",
+   "reason_es": "Dos lectores, sin ver el uno lo del otro, lo releyeron el 30 de diciembre de 2026. Las palabras solo nombran el nacimiento o la condición baja de la persona. Desde hoy eso tiene su propia idea, «de baja condición».",
+   "on": "2026-12-30"
   }
  ]
 }
