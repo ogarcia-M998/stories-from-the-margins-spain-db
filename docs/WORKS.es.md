@@ -12,7 +12,7 @@ Una novela, una comedia o una canción puede hablar de gitanos, judíos o chueta
 2. **Una obra prueba lo que se escribió, no lo que pasó.** Una novela de 1613 muestra lo que se podía imprimir sobre los gitanos en 1613. No muestra lo que hacían los gitanos.
 3. **Primero, las palabras exactas.** Cada cita está letra por letra en un pasaje, y cada pasaje en el informe, con su página, su imagen y su edición.
 4. **Hay que decir quién habla.** El autor, el narrador y un personaje son tres voces. Lo que dice un personaje no es lo que pensaba el autor.
-5. **Una persona real dentro de una ficción va aparte.** Se escribe `real_person` con su identificador, y se dice quién la identifica y con qué seguridad. Lo que la obra cuenta de ella nunca pasa a su ficha.
+5. **Una persona real dentro de una ficción va aparte.** Se escribe `real_person` con su identificador, `P-…` o, si el personaje es un grupo, el `C-…` de un colectivo concreto, solo si el texto lo hace seguro, y se dice quién la identifica y con qué seguridad. Lo que la obra cuenta de ella nunca pasa a su ficha, y señalar un colectivo no dice nada de quienes lo forman. Un pueblo entero no es un colectivo: va en `groups`.
 6. **El número de citas no mide nada.** Estas obras se escogieron porque hablan de un grupo.
 7. **Derechos.** Una obra de dominio público se puede citar por extenso. De una obra con derechos se toman la referencia, los datos y citas breves con su página. No se copian las notas de una edición moderna.
 
@@ -49,7 +49,7 @@ Es el ámbito de las palabras. No es el oficio de quien habla ni el tipo de libr
 
 El ejemplar que se abrió: lugar, imprenta, año, enlace y cómo se encuentra una página entre las imágenes. `edition_kind` es `first`, `later`, `collected`, `facsimile`, `modern` o `unknown`. Un pasaje da la página (`page`), la imagen (`image`) y el texto (`text`). `read_from` es `image` u `ocr`, y `ocr` quiere decir que nadie ha mirado todavía la imagen. Si de una edición solo se usó el texto, `image` es 0.
 
-El programa hace un documento de cada edición, por su enlace: una fila de `sources`, con el `type` que da `form` y con `role` = `literature`. Los pasajes van a `passages`, con todos los demás. Así un libro cuenta una vez, aunque se lean en él varias obras, y una obra leída en dos libros es una obra en dos documentos. No hay que hacer nada para esto: las obras se entregan como dice esta página. En las tablas públicas la edición es `work_editions`, con `source_id` para su libro, y `work_passages` es una vista.
+El programa hace un documento de cada edición, por su enlace: una fila de `sources`, con el `type` que da `form` y con `role` = `literature`. Si `discourse` no es ni `literary` ni `oral`, ninguna regla sabe qué es: se escribe `role` en la edición (`of_the_time`, `study`…), como en los `sources` de un lote. Los pasajes van a `passages`, con todos los demás. Así un libro cuenta una vez, aunque se lean en él varias obras, y una obra leída en dos libros es una obra en dos documentos. No hay que hacer nada para esto: las obras se entregan como dice esta página. En las tablas públicas la edición es `work_editions`, con `source_id` para su libro, y `work_passages` es una vista.
 
 **Un libro también puede ser fuente de hechos**, como las notas de quien recogió las canciones. Entonces se nombra en los `sources` de un lote, con el mismo enlace, y esas palabras se copian allí como `passages`. Si la obra se presenta como inventada, ninguna afirmación puede apoyarse en sus palabras, y la construcción se detiene. Si es `presented_as_true` o `mixed`, quien lee puede unir una afirmación a uno de sus pasajes (`WP-…`) con un `link` que dé la razón.
 
@@ -111,7 +111,7 @@ Cada entrada lleva `basis` (un código de `grounds`), `words` (exactas, dentro d
 
 ## En la base de datos
 
-Cada archivo llena `works`, `work_editions`, `characters`, `episodes` y `portrayals`, y pone sus libros en `sources` y sus palabras en `passages` y `passage_locations`. Los campos se llaman como en esta página, con estas diferencias: una clave pasa a ser un identificador (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_person_id`), una lista de claves pasa a ser una lista de identificadores (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), y `order` es `story_order`. `leads` se queda en el archivo. Si un personaje tiene `real_person_id`, en la ficha de esa persona no cambia nada.
+Cada archivo llena `works`, `work_editions`, `characters`, `episodes` y `portrayals`, y pone sus libros en `sources` y sus palabras en `passages` y `passage_locations`. Los campos se llaman como en esta página, con estas diferencias: una clave pasa a ser un identificador (`work_id`, `edition_id`, `passage_id`, `speaker_id`, `real_actor_id`, y también `real_person_id` si es una persona), una lista de claves pasa a ser una lista de identificadores (`by_ids`, `to_ids`, `about_ids`, `passage_ids`), y `order` es `story_order`. `leads` se queda en el archivo. Si un personaje tiene `real_person_id`, en la ficha de esa persona no cambia nada.
 
 ## Cómo se añade un archivo
 

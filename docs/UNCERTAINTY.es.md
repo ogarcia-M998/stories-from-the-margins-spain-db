@@ -1,4 +1,4 @@
-# Hasta dónde es seguro: versión 6.0.96
+# Hasta dónde es seguro: versión 6.0.97
 
 *Lo hace `python3 tools/uncertainty.py` a partir de la base pública. No se edita a mano. Las mismas cifras, y todos los casos encontrados, están en `releases/<versión>/uncertainty.json`. [In English](UNCERTAINTY.md).*
 
@@ -75,9 +75,9 @@ Para una afirmación, una persona o un suceso: `python3 tools/uncertainty.py sho
 
 | Respuesta | Código | Afirmaciones | Parte |
 |---|---|---|---|
-| Comparado con un nomenclátor | `gazetteer` | 16 798 | 11 % |
+| Comparado con un nomenclátor | `gazetteer` | 16 799 | 11 % |
 | De la memoria de un modelo de IA | `estimated` | 5862 | 4 % |
-| No tiene lugar | `no_place` | 127 546 | 85 % |
+| No tiene lugar | `no_place` | 127 545 | 85 % |
 
 ## Personas, familias, lugares y fechas
 

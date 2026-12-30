@@ -1,0 +1,18 @@
+[
+ {
+  "loss": "data/tables/collectives.jsonl is gone",
+  "reason": "Its rows are in actors.jsonl, with kind collective and the same identifiers. description_es and description_en are label and label_en. collectives is a view with the same columns."
+ },
+ {
+  "loss": "data/tables/institution_names.jsonl is gone",
+  "reason": "Its rows are in names.jsonl, with actor_id. institution_names is a view with the same columns."
+ },
+ {
+  "loss": "data/tables/institutions.jsonl is gone",
+  "reason": "Its rows are in actors.jsonl, in institution_kind, institution_unit and the notes. institutions is a view with the same columns."
+ },
+ {
+  "loss": "data/tables/persons.jsonl is gone",
+  "reason": "Its rows are in actors.jsonl, with kind person and the same identifiers. persons is a view with the same columns."
+ }
+]

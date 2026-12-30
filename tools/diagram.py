@@ -17,10 +17,10 @@ import schema_def as D, export_public as X, vocabulary as V
 THEME=dict(
  sources=('#2f6f8f','Documents and the words copied from them','Los documentos y las palabras copiadas de ellos','sources source_read_in source_remarks primary_sources readings searches page_numbers passages passage_locations passage_checks passage_links unverified_quotes support_gaps'),
  claims=('#8a4b2a','What a source says: the claims','Lo que dice una fuente: las afirmaciones','claims claim_links claim_codes claim_trades place_readings offences outcomes penalties harms money measures cases corrections'),
- people=('#6b4c9a','People, collectives and joined lives','Personas, colectivos y vidas unidas','entities persons names redirects lives life_persons life_clashes collectives'),
+ people=('#6b4c9a','People, collectives and joined lives','Personas, colectivos y vidas unidas','entities actors names redirects lives life_persons life_clashes'),
  events=('#a33b4a','Events and what they did','Los hechos y lo que hicieron','events event_groups event_impacts event_sizes'),
  places=('#3d7a4a','Places and routes','Lugares y recorridos','places place_names place_relations stops route_steps life_stops life_route_steps'),
- institutions=('#7a5230','Institutions: courts, councils, tribunals, parishes','Las instituciones: juzgados, consejos, tribunales, parroquias','institutions institution_names institution_relations institution_powers institution_acts institution_mentions source_makers'),
+ institutions=('#7a5230','Institutions: courts, councils, tribunals, parishes','Las instituciones: juzgados, consejos, tribunales, parroquias','institution_relations institution_powers institution_acts institution_mentions source_makers'),
  groups=('#9a7a1c','Names of groups, and the reasons given for them','Los nombres de los grupos y las razones que se dan','groups group_bases basis_readings group_consequences group_attributes trait_ideas rules_invoked'),
  sayings=('#1f7a78','Who says what, and whether they affirm it','Quién dice qué, y si lo afirma','saying_texts sayings saying_roles statements stances stance_records stance_markers idea_words interpretations question_replies voices voice_sides voice_people profiles judgements phrase_groups unknowns reading_pass passages_left_out'),
  arguments=('#4a5fa5','Arguments','Los argumentos','argument_texts arguments argument_links argument_readings'),
@@ -29,16 +29,16 @@ THEME=dict(
  working=('#8d8d8d','Working files: described here, not published','Archivos de trabajo: se describen aquí y no se publican','records versions batches decisions withdrawn discarded novelty leads hypotheses hypothesis_evidence objections place_wordings'))
 # joins that no declaration holds: lists of identifiers, fields that may point to several tables, and the tables saved from a view
 E=['entities']; EC=['entities','characters']
-SOFT={'institution_mentions.record_id':['claims','event_impacts'],'redirects.record_id':['records','versions'],'redirects.person_id':['persons'],'redirects.entity_id':['entities','places'],'claim_links.other_id':['claims'],'claims.on_behalf_of':E,'claims.decided_by':E,'claims.heard_from':E,'claims.subject_record':['records'],'claims.object_record':['records'],
- 'persons.groups':['groups'],'works.groups':['groups'],'characters.groups':['groups'],'portrayals.groups':['groups'],'searches.groups':['groups'],'leads.groups':['groups'],'event_impacts.version_id':['versions'],
- 'argument_texts.speaker_persons':['persons'],'argument_texts.answers':['argument_texts'],'argument_readings.argument_ids':['arguments'],
+SOFT={'institution_mentions.record_id':['claims','event_impacts'],'redirects.record_id':['records','versions'],'redirects.person_id':['actors'],'redirects.entity_id':['entities','places'],'claim_links.other_id':['claims'],'claims.on_behalf_of':E,'claims.decided_by':E,'claims.heard_from':E,'claims.subject_record':['records'],'claims.object_record':['records'],
+ 'actors.groups':['groups'],'works.groups':['groups'],'characters.groups':['groups'],'portrayals.groups':['groups'],'searches.groups':['groups'],'leads.groups':['groups'],'event_impacts.version_id':['versions'],
+ 'argument_texts.speaker_persons':['actors'],'argument_texts.answers':['argument_texts'],'argument_readings.argument_ids':['arguments'],
  'episodes.by_ids':['characters'],'episodes.to_ids':['characters'],'episodes.passage_ids':['passages'],'portrayals.about_ids':['characters'],
  'passages_left_out.passage_id':['passages'],'passages_left_out.like_id':['passages'],'saying_texts.passage_ids':['passages'],'saying_texts.work_passage_ids':['passages'],'saying_roles.who_id':EC,'voice_people.who_id':EC,'profiles.about_id':['characters','voices'],'judgements.record_id':['stances','portrayals','claims','events','arguments','characters'],'question_replies.asked_who_id':EC,'statements.subject_ids':EC,'statements.object_ids':EC,'stance_records.record_id':['arguments','portrayals','events'],
  'interpretations.about_id':['saying_texts','sayings','statements','stances'],'unknowns.about_id':['saying_texts','sayings','statements','stances'],'trait_ideas.record_id':['claims','events','arguments','portrayals'],'phrase_groups.record_id':['stances','claims','events','arguments','portrayals'],
  'corrections.about':['entities','sources','claims','passages','argument_texts','arguments','works','characters','portrayals','saying_texts','interpretations'],'objections.about':E,'hypothesis_evidence.target_id':['claims','events'],'withdrawn.by_decision':['decisions'],
  'cases.who_id':E,'cases.event_id':['events'],'cases.claim_id':['claims'],'cases.source_id':['sources'],'event_sizes.event_id':['events'],
- **{f'{p}stops.{k}':v for p in('','life_') for k,v in dict(who_id=['lives'] if p else E,place_id=['places'],event_id=['events'],claim_id=['claims'],source_id=['sources']).items()},'life_stops.person_id':['persons'],
- **{f'{p}route_steps.{k}':v for p in('','life_') for k,v in dict(who_id=['lives'] if p else E,from_place_id=['places'],to_place_id=['places'],from_claim_id=['claims'],to_claim_id=['claims']).items()},'life_route_steps.from_person_id':['persons'],'life_route_steps.to_person_id':['persons']}
+ **{f'{p}stops.{k}':v for p in('','life_') for k,v in dict(who_id=['lives'] if p else E,place_id=['places'],event_id=['events'],claim_id=['claims'],source_id=['sources']).items()},'life_stops.person_id':['actors'],
+ **{f'{p}route_steps.{k}':v for p in('','life_') for k,v in dict(who_id=['lives'] if p else E,from_place_id=['places'],to_place_id=['places'],from_claim_id=['claims'],to_claim_id=['claims']).items()},'life_route_steps.from_person_id':['actors'],'life_route_steps.to_person_id':['actors']}
 OR_WORDS={'claims.on_behalf_of','claims.decided_by','claims.heard_from'}   # an identifier, or plain words
 ANY={'corrections.about'}   # whatever has an identifier; SOFT gives the tables met so far
 TY=dict(T='text',I='int',R='number',J='json',B='bool',D='date')

@@ -35,7 +35,10 @@ def rows(base,today):
                     if f in ONE: r[ONE[f][0]]=at(ONE[f][1],v)
                     elif f in MANY: r[MANY[f][0]]=[at(MANY[f][1],k) for k in v]
                     elif f=='order': r['story_order']=v
-                    elif f=='real_person': r['real_person_id']=real(v)
+                    elif f=='real_person': 
+                        if v[:2] not in('P-','C-'): E.append(f'{w}: real_person is a person or a collective, and {v} is neither')
+                        y=r['real_actor_id']=real(v)
+                        if y and y[:2]=='P-': r['real_person_id']=y
                     elif f=='place_id': r[f]=real(v)
                     elif f=='refers_to': r[f]=[dict(y,id=real(y['id'])) for y in v]
                     elif z=='characters' and f=='groups': r[f]=[dict({k:q for k,q in g.items() if k!='passage'},passage_id=at('passages',g['passage'])) for g in v]
@@ -62,6 +65,7 @@ def documents(T,srcs,known=()):
     """The books of the works, as documents. T: the tables of rows(). srcs: the documents that batches bring. A book that is there already is that one.
     known: identifiers given before. -> (new sources, {edition: document}, passages, locations, errors)"""
     E=[]; by=collections.defaultdict(list); work={x['id']:x for x in T['works']}; there=collections.defaultdict(set); new=[]; home={}
+    said={e['id']:e.pop('role') for e in T['work_editions'] if 'role' in e}   # what a reader says that the book is to us, when the rule cannot tell
     for i,q in srcs.items():
         if q.get('url'): there[address(q['url'])].add(i)
     for e in T['work_editions']: by[address(e['url'])].append(e)
@@ -75,7 +79,11 @@ def documents(T,srcs,known=()):
             forms={x['form'] for x in W}; y={e['year'] for e in L}; year=min(y) if len(y)==1 else None; ru={e['reuse'] for e in L}; f=parse_date(year)
             t=title_of([e['title'] for e in L]); m=re.search(r'\s*[:,]?\s*«([^«»]+)»$',t); t=t[:m.start()] if m and len(W)==1 and norm(m[1]) in norm(W[0]['title']) and m.start()>=15 else t   # the piece that was read is the title of the work, not that of the book
             new.append(dict(id=i,title=t,type=next(iter(forms)) if len(forms)==1 and forms!={'other'} else 'book',date=year,date_from=f[0],date_to=f[1],url=min(e['url'] for e in L),reuse=next(iter(ru)) if len(ru)==1 else 'unknown',shelfmark=None,pares_id=None,credit=None,found_by=None,variants=[]))
-        home.update({e['id']:i for e in L})
+        home.update({e['id']:i for e in L}); r={said[e['id']] for e in L if e['id'] in said}
+        if r:
+            q=srcs[i] if i in srcs else new[-1]; r|={q['_role']} if q.get('_role') else set()
+            if len(r)>1: E.append(f'works: readers do not agree on the role of the book {L[0]["url"]}: {", ".join(sorted(r))}')
+            else: q['_role']=min(r)
     ed={e['id']:e for e in T['work_editions']}; P=[]; O=[]
     for x in T['work_passages']:
         e=ed[x['edition_id']]; w=work[e['work_id']]

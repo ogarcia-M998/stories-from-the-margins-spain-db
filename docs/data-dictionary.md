@@ -4,15 +4,15 @@
 
 *Generated from the code by `tools/document.py`. Do not edit by hand.*
 
-95 tables and 64 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
+92 tables and 68 views, in `generated/marginalia.sqlite`. The same tables are in `generated/tables/` as JSON Lines.
 
 ## How to read it
 
 - The centre is **`claims`**: one row says that one source says one thing about a person, an event or a collective. Read it as *subject, predicate, object or value*.
 - **The sources are kept apart from everything we say about them.** `sources` lists the documents and `passages` holds words copied from them, never altered. What we say is in `claims` and the tables around it, and `passage_links` ties each statement to its words. `v_claim_evidence` shows a claim beside its words; `v_to_transcribe` lists what still lacks them.
-- `persons`, `events` and `collectives` are the things claims are about. `entities` lists all three, so that a claim can point to any of them.
+- `actors` (people and collectives) and `events` are the things claims are about. `entities` lists them all, so that a claim can point to any of them. The old tables `persons`, `collectives` and `institutions` are views of `actors`.
 - `money`, `measures`, `claim_codes`, `offences`, `outcomes`, `penalties` and `harms` hold the detail of a claim in columns that can be counted.
-- **An empty field, or no row, means "not recorded". It never means "no" or zero.**
+- **An empty field, or no row, means "not recorded". It never means "no" or zero.** Where a field is only for people, or only for collectives, its description says so, and there empty means that it does not apply.
 - Names of tables, fields and codes are in English. Texts that end in `_es` are the Spanish original; `_en` holds a translation, when there is one, with its status. Quotations keep their own language.
 - Counts say what has been read, not how common something was. Always look at the number of sources beside a count.
 
@@ -31,7 +31,7 @@
 **Statements.** What we say that the sources say, each one tied to its source.
 
 - [`records`](#records): One person as found in one batch of reading, before joining.
-- [`names`](#names): Every form of a name, for searching.
+- [`names`](#names): Every form of a name, for searching: of people, and of the institutions that our records mention.
 - [`versions`](#versions): One event or collective as told in one batch, before joining.
 - [`event_impacts`](#event_impacts): What an event changed, for whom, and by what means.
 - [`claims`](#claims): The centre of the database.
@@ -84,13 +84,12 @@
 **Analysis.** What we add: joining, summaries, links, judgements, hypotheses.
 
 - [`entities`](#entities): Every person, event and collective in one list, so that any claim can point to any of them.
-- [`persons`](#persons): One row per person, after joining the records judged to be the same person.
+- [`actors`](#actors): Everybody and every body that a claim can speak of, in one list: people, and collectives of every kind, from the women of a street to a royal council.
 - [`lives`](#lives): A joined life: two or more persons that are probably one human being, below the 95 that merges records.
 - [`life_persons`](#life_persons): Which persons a joined life holds.
 - [`life_clashes`](#life_clashes): What does not fit between the persons of one joined life.
 - [`events`](#events): One event, after joining versions judged to be the same event.
 - [`event_groups`](#event_groups): Index of the groups that an event touches, for finding events.
-- [`collectives`](#collectives): A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town".
 - [`source_read_in`](#source_read_in): The study, edition or other work through which we know a document that we have not read ourselves.
 - [`source_remarks`](#source_remarks): What somebody, or we, say about a document: that it is forged, misdated, a copy of another; notes from reading it.
 - [`primary_sources`](#primary_sources): The document behind what we read, when we read a study, a web page or a catalogue entry that cites it: which document it is, and who says so.
@@ -99,8 +98,6 @@
 - [`support_gaps`](#support_gaps): Why a statement has no words that support it, for those that somebody sorted when the search for pages stopped (28 December 2026).
 - [`withdrawn`](#withdrawn): Everything taken out, with the reason.
 - [`claim_trades`](#claim_trades): Trades that can be counted.
-- [`institutions`](#institutions): What a collective is as an institution: a court, a council, a tribunal, a parish.
-- [`institution_names`](#institution_names): The names under which our records mention an institution, so that the same body is found under all of them.
 - [`institution_mentions`](#institution_mentions): Where our records already named an institution in words or by its identifier: the speaker of a claim, who decided, who caused an effect.
 - [`page_numbers`](#page_numbers): What each page number counts: the page printed on the paper, the order of the page inside the file, an image, a leaf.
 - [`corrections`](#corrections): Errors found and corrected, with their cause.
@@ -220,7 +217,7 @@ Layer: statements. One person as found in one batch of reading, before joining. 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `id` 🔑 | text | yes | Identifier P-… of the record. Never changes |  | 100% | P-554828e4c84b |
-| `person_id` | text | yes | Person it belongs to today | → [`persons`](#persons).`id` | 100% | P-5317868b1f26 |
+| `person_id` | text | yes | Person it belongs to today | → [`actors`](#actors).`id` | 100% | P-5317868b1f26 |
 | `batch` | text | yes | Batch it came in | → [`batches`](#batches).`batch` | 100% | gaceta-1880 |
 | `local_key` | text | yes | Key inside the batch |  | 100% | el |
 | `name` | text |  | Name in this record. A decision never writes over it |  | 94% | María Miró |
@@ -235,12 +232,13 @@ Layer: statements. One person as found in one batch of reading, before joining. 
 
 ### names
 
-Layer: statements. Every form of a name, for searching. Rows today: 42,391.
+Layer: statements. Every form of a name, for searching: of people, and of the institutions that our records mention. Rows today: 42,498.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `record_id` | text | yes | Record that gives this form | → [`records`](#records).`id` | 100% | P-559346c90543 |
-| `person_id` | text | yes | Person | → [`persons`](#persons).`id` | 100% | P-539e275a0cd4 |
+| `actor_id` | text | yes | Whose name it is: a person or a collective | → [`actors`](#actors).`id` | 100% | P-532f0d7c6f42 |
+| `person_id` | text |  | The same if it is a person; empty for a collective | → [`actors`](#actors).`id` | 100% | P-539e275a0cd4 |
+| `record_id` | text |  | Record of a person that gives this form | → [`records`](#records).`id` | 100% | P-559346c90543 |
 | `wording` | text | yes | A form of the name. As the document writes it only when source_basis is stated or found_in_passage |  | 100% | María Miró |
 | `type` | text | yes | What kind of name it is | codes: [name_type](#codes-name_type) | 100% | main |
 | `source_id` | text |  | The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so | → [`sources`](#sources).`id` | 93% | F-503e7792a453 |
@@ -249,7 +247,8 @@ Layer: statements. Every form of a name, for searching. Rows today: 42,391.
 | `date_text` | text |  | When it was used, if the source says |  | <1% | ..1504-04-01 |
 | `doubtful` | 0 or 1 | yes | 1 if the reading of the name is doubtful |  | 100% | 0 |
 | `search_key` | text | yes | The same name without accents or capitals |  | 100% | maria miro |
-| `loose_key` | text | yes | A looser key that puts common old spellings together (Joseph and José, x and j, b and v). It finds; it does not prove |  | 100% | fransisko iose primer marido maria iosefa |
+| `loose_key` | text | yes | A looser key that puts common old spellings together (Joseph and José, x and j, b and v). It finds; it does not prove |  | 100% | fransisko itano |
+| `batch` | text |  | Batch that gives the name of an institution | → [`batches`](#batches).`batch` | <1% | instituciones-01 |
 
 ### versions
 
@@ -689,7 +688,7 @@ Layer: statements. What a place was part of, who ruled it, and which court or bi
 | `relation` | text | yes | What it is to the other | codes: [place_relation](#codes-place_relation) | 100% | ruled_by |
 | `other_place_id` | text |  | The larger territory, the earlier site, the other place | → [`places`](#places).`id` | 46% | L-francia-francia |
 | `other_text` | text |  | The other place, as entered |  | 100% | Corona de Aragón |
-| `collective_id` | text |  | Or the court, lord, chapter or other body | → [`collectives`](#collectives).`id` | — | — |
+| `collective_id` | text |  | Or the court, lord, chapter or other body | → [`actors`](#actors).`id` | — | — |
 | `date_text` | text |  | When it was so, as entered. 1659-11-07.. = from that day on; 1512 = it was so in 1512, and nothing more |  | 100% | 1511-05-20 |
 | `date_from` | date |  | Earliest date |  | 100% | 1511-05-20 |
 | `date_to` | date |  | Latest date. Empty with a date_from = nothing here says when it ended |  | 86% | 1511-05-20 |
@@ -712,9 +711,9 @@ Layer: statements. Whom an institution answered to, where its appeals went, what
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `id` 🔑 | text | yes | Identifier IR-… |  | 100% | IR-53c83008fa14 |
-| `institution_id` | text | yes | The institution | → [`institutions`](#institutions).`collective_id` | 100% | C-62deaf6a11b4 |
+| `institution_id` | text | yes | The institution | → [`actors`](#actors).`id` | 100% | C-62deaf6a11b4 |
 | `relation` | text | yes | What it is to the other | codes: [institution_relation](#codes-institution_relation) | 100% | appeals_go_to |
-| `other_id` | text |  | The other institution | → [`institutions`](#institutions).`collective_id` | 93% | C-bd2b692ed72a |
+| `other_id` | text |  | The other institution | → [`actors`](#actors).`id` | 93% | C-bd2b692ed72a |
 | `place_id` | text |  | The town of its seat, or its territory | → [`places`](#places).`id` | 7% | L-valladolid-valladolid |
 | `place_text` | text |  | The place, as entered |  | 7% | Valladolid |
 | `matter` | text |  | The matters or persons it could act on |  | — | — |
@@ -740,7 +739,7 @@ Layer: statements. What an institution could do to somebody, claimed that it cou
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `id` 🔑 | text | yes | Identifier IP-… |  | 100% | IP-58ecb8683c77 |
-| `institution_id` | text | yes | The institution | → [`institutions`](#institutions).`collective_id` | 100% | C-4aff01bc30ba |
+| `institution_id` | text | yes | The institution | → [`actors`](#actors).`id` | 100% | C-4aff01bc30ba |
 | `power` | text | yes | What it could do | codes: [power](#codes-power) | 100% | hold_in_prison |
 | `stance` | text | yes | Whether it has it, claims it or is denied it | codes: [power_stance](#codes-power_stance) | 100% | has |
 | `over_whom` | text |  | To whom |  | 97% | Los bienes de un preso, en secuestro |
@@ -769,10 +768,10 @@ Layer: statements. Which institution, through which office and which person, did
 | `id` 🔑 | text | yes | Identifier IA-… |  | 100% | IA-5618aee058ee |
 | `claim_id` | text |  | The claim it is about | → [`claims`](#claims).`id` | — | — |
 | `event_id` | text |  | Or the event | → [`events`](#events).`id` | 100% | E-51e188a331f3 |
-| `institution_id` | text |  | The institution. Empty if only its officer is named | → [`institutions`](#institutions).`collective_id` | 97% | C-4aff01bc30ba |
+| `institution_id` | text |  | The institution. Empty if only its officer is named | → [`actors`](#actors).`id` | 97% | C-4aff01bc30ba |
 | `body_named` | text |  | The body, as the source writes it |  | 2% | La gobernación de Ocaña |
 | `office` | text |  | The office of whoever acted, as written: juez de instrucción interino |  | 71% | Inquisidor |
-| `person_id` | text |  | Whoever acted for it, if in persons | → [`persons`](#persons).`id` | 40% | P-5dd61a2037a4 |
+| `person_id` | text |  | Whoever acted for it, if in persons | → [`actors`](#actors).`id` | 40% | P-5dd61a2037a4 |
 | `person_named` | text |  | Or the name, as written |  | 31% | Franco |
 | `role` | text | yes | What it did | codes: [institution_role](#codes-institution_role) | 100% | investigated |
 | `basis` | text | yes | How we know that it was this body | codes: [act_basis](#codes-act_basis) | 100% | in_the_words |
@@ -791,7 +790,7 @@ Layer: statements. Which institution made a paper, asked for it, published it or
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `source_id` | text | yes | The paper | → [`sources`](#sources).`id` | 100% | F-59a58b5c63e0 |
-| `institution_id` | text |  | The institution | → [`institutions`](#institutions).`collective_id` | 87% | C-798a201b7039 |
+| `institution_id` | text |  | The institution | → [`actors`](#actors).`id` | 87% | C-798a201b7039 |
 | `kind` | text |  | Only its kind, if we do not know which one | codes: [institution_kind](#codes-institution_kind) | 13% | parish |
 | `role` | text | yes | What it had to do with the paper | codes: [maker_role](#codes-maker_role) | 100% | made |
 | `basis` | text | yes | How we know | codes: [act_basis](#codes-act_basis) | 100% | from_the_shelfmark |
@@ -945,7 +944,8 @@ Layer: statements. Those who appear in a work. Never persons of the database. Ro
 | `pages` | text | yes | Where they appear |  | 100% | pp. 1-32 |
 | `turns_out_es` | text |  | What the work reveals at the end, in Spanish |  | 4% | Es el padre de Carlitos. |
 | `turns_out_en` | text |  | The same, in English |  | 4% | He is not a gitano. |
-| `real_person_id` | text |  | The person of the database they are taken from. Only a pointer: what the work tells never enters that person's record | → [`persons`](#persons).`id` | <1% | P-240e977f3356 |
+| `real_actor_id` | text |  | The person or the one particular collective of the database that they are taken from. Only a pointer: what the work tells never enters that record, and a pointer to a collective says nothing about any of its members. A whole people is not a collective: it goes in groups | → [`actors`](#actors).`id` | <1% | P-240e977f3356 |
+| `real_person_id` | text |  | The same if it is a person; empty for a collective | → [`actors`](#actors).`id` | <1% | P-240e977f3356 |
 | `real_person_basis_es` | text |  | Who makes the identification, and how sure it is |  | <1% | — |
 
 ### episodes
@@ -1275,40 +1275,59 @@ Layer: analysis. Every person, event and collective in one list, so that any cla
 | `kind` | text | yes | person, event or collective |  | 100% | person |
 | `label` | text | yes | Name, title or description to show |  | 100% | María Miró |
 
-### persons
+### actors
 
-Layer: analysis. One row per person, after joining the records judged to be the same person. A summary worked out from the claims. Rows today: 29,695.
+Layer: analysis. Everybody and every body that a claim can speak of, in one list: people, and collectives of every kind, from the women of a street to a royal council. An actor is whoever can do something, suffer something, own something or be spoken of. The word is that of the study of networks, and not the trade of the stage. A summary worked out from the claims. kind and form say what each one is. Some fields are only for people, or only for collectives: there, empty means that it does not apply, and never that it is unknown. Never add the two kinds: a parish is not one more human being Rows today: 32,198.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier P-… | → [`entities`](#entities).`id` | 100% | P-54666a8c5a00 |
-| `name` | text |  | Name as best known; empty if the source gives none |  | 93% | María Miró |
-| `label` | text | yes | Name, or a description in square brackets for people without a name |  | 100% | María Miró |
-| `sex` | text |  | Working index of sex, taken from how sources class the person. "disputed" when claims with predicate sex disagree or say that it changed. Empty = not recorded | codes: [sex](#codes-sex) | 100% | male |
-| `level` | text | yes | Why we follow this person: as a main subject, as somebody connected, or as background. It says nothing about being marginalised | codes: [level](#codes-level) | 100% | connected |
-| `study` | JSON text |  | Reading campaigns through which the person came in. It says what we were reading, never what the person was. Empty for background | codes: [study](#codes-study) | 75% | ["gitanos_quincalleros"] |
-| `birth_from` | date |  | Earliest possible birth date |  | 13% | 1710-01-01 |
-| `birth_to` | date |  | Latest possible birth date |  | 14% | 1703-11-22 |
-| `birth_basis` | text |  | documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism |  | 14% | computed |
-| `death_from` | date |  | Earliest possible date of death |  | 2% | 1661-10-16 |
-| `death_to` | date |  | Latest possible date of death |  | 4% | 1605-03-31 |
-| `death_basis` | text |  | Force of the claim that gives the death: recorded, alleged… | codes: [modality](#codes-modality) | 4% | recorded |
-| `active_from` | date |  | First date at which a source places the person in life |  | 84% | 1590-01-01 |
-| `active_to` | date |  | Last date at which a source places the person in life. Never after death_to |  | 87% | 1591-05-27 |
-| `mentioned_until` | date |  | Last date in any paper about the person, also after death |  | 91% | 1593-08-19 |
-| `groups` | JSON text | yes | Names applied to the person and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it) |  | 49% | {"OCC.QUINCALLERO": "attributed"} |
-| `summary_es` | text |  | Short summary in Spanish (the original). Written by us |  | 93% | Era el familiar más nuevo de Getafe, según Alonso Zapatero. |
-| `summary_en` | text |  | Its English translation |  | 93% | He had Vicente Visiedo as his coachman in Madrid. |
+| `id` 🔑 | text | yes | Identifier: P-… for a person, C-… for a collective | → [`entities`](#entities).`id` | 100% | P-45ec63b2d935 |
+| `kind` | text | yes | person or collective | codes: [actor_kind](#codes-actor_kind) | 100% | person |
+| `form` | text | yes | What sort of actor it is. A program works it out from kind, from type and from whether the body is described as an institution | codes: [actor_form](#codes-actor_form) | 100% | person |
+| `label` | text | yes | What to show. Of a person, the name, or a description in square brackets for people without a name. Of a collective, its description in Spanish, ours |  | 100% | María Miró |
+| `label_en` | text |  | The same in English, if it is not only a name. Empty = show label |  | 21% | House and hospital of the Magdalena of Rentería, for lepers |
+| `label_status` | text |  | How the English label was made: machine or reviewed. Empty = there is none, or we do not know who wrote it |  | 20% | machine |
+| `name` | text |  | Name as best known; empty if the source gives none. Only for people: empty for a collective, because it does not apply |  | 86% | María Miró |
+| `sex` | text |  | Of a person, the working index of sex, taken from how sources class them; "disputed" when claims with predicate sex disagree or say that it changed. Of a collective, male, female or mixed. Empty = not recorded | codes: [sex](#codes-sex) | 94% | male |
+| `level` | text |  | Why we follow it: as a main subject, as somebody connected, or as background. It says nothing about being marginalised | codes: [level](#codes-level) | 97% | connected |
+| `study` | JSON text |  | Reading campaigns through which it came in. It says what we were reading, never what the person or the group was. Empty for background | codes: [study](#codes-study) | 76% | ["gitanos_quincalleros"] |
+| `groups` | JSON text | yes | Names of groups applied to it and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it) |  | 49% | {"OCC.QUINCALLERO": "attributed"} |
+| `active_from` | date |  | First date at which a source places it in life, or shows the collective acting |  | 82% | 1588-01-01 |
+| `active_to` | date |  | Last date at which a source does so. Never after death_to |  | 85% | 1589-03-14 |
+| `mentioned_until` | date |  | Last date in any paper about it, also after a death |  | 89% | 1590-12-31 |
+| `verification` | text | yes | Best reading behind it: reread (a comparison is recorded), image, htr_ocr or indirect |  | 100% | image |
+| `n_sources` | whole number | yes | Different sources behind the claims about it |  | 100% | 1 |
+| `disputed` | 0 or 1 | yes | 1 if some claim about it is disputed |  | 100% | 0 |
+| `summary_es` | text |  | Short summary in Spanish (the original). Written by us |  | 86% | Era el familiar más nuevo de Getafe, según Alonso Zapatero. |
+| `summary_en` | text |  | Its English translation |  | 86% | He died on pilgrimage to Santiago before April 1495. |
 | `life_story_es` | text |  | Life story in Spanish (the original). Written by us from the claims |  | 3% | — |
 | `life_story_en` | text |  | Its English translation |  | 3% | — |
-| `translation_status` | text |  | machine or reviewed; empty if there is no translation |  | 93% | machine |
-| `story_to_check` | 0 or 1 | yes | 1 if something said about the person was refuted, or lost its support, after the texts were written |  | 100% | 0 |
-| `not_to_confuse_with` | text |  | Similar people who are someone else |  | 8% | cantero de Ronda, 1565 |
-| `verification` | text | yes | Best reading behind the person: reread (a comparison is recorded), image, htr_ocr or indirect |  | 100% | image |
-| `n_sources` | whole number | yes | Different sources behind the claims about the person |  | 100% | 1 |
-| `disputed` | 0 or 1 | yes | 1 if some claim about the person is disputed |  | 100% | 0 |
-| `note` | text |  | Free note, ours |  | 10% | El último apellido está abreviado. Puede ser «Pedraza». |
-| `life_id` | text |  | The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id): the records of one life are then one | → [`lives`](#lives).`id` | <1% | V-911d131bd402 |
+| `translation_status` | text |  | Of the summary and the story: machine or reviewed; empty if there is no translation |  | 86% | machine |
+| `not_to_confuse_with` | text |  | Similar people or bodies that are another |  | 8% | cantero de Ronda, 1565 |
+| `note` | text |  | Free note, ours |  | 11% | Ella no sabía quiénes fueron. |
+| `birth_from` | date |  | Earliest possible birth date. Only for people: empty for a collective, because it does not apply |  | 12% | 1710-01-01 |
+| `birth_to` | date |  | Latest possible birth date. Only for people: empty for a collective, because it does not apply |  | 13% | 1703-11-22 |
+| `birth_basis` | text |  | documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism. Only for people: empty for a collective, because it does not apply |  | 13% | computed |
+| `death_from` | date |  | Earliest possible date of death. Only for people: empty for a collective, because it does not apply |  | 2% | 1661-10-16 |
+| `death_to` | date |  | Latest possible date of death. Only for people: empty for a collective, because it does not apply |  | 3% | 1605-03-31 |
+| `death_basis` | text |  | Force of the claim that gives the death: recorded, alleged…. Only for people: empty for a collective, because it does not apply | codes: [modality](#codes-modality) | 3% | recorded |
+| `story_to_check` | 0 or 1 | yes | 1 if something said about the person was refuted, or lost its support, after the texts were written. Only for people: empty for a collective, because it does not apply |  | 92% | 0 |
+| `life_id` | text |  | The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id) where kind is person: the records of one life are then one. Only for people: empty for a collective, because it does not apply | → [`lives`](#lives).`id` | <1% | V-911d131bd402 |
+| `type` | text |  | Kind of collective, as our records class it. Only for collectives: empty for a person, because it does not apply | codes: [collective_type](#codes-collective_type) | 8% | office |
+| `type_disputed` | 0 or 1 | yes | 1 if sources disagree about the kind. Only for collectives: empty for a person, because it does not apply |  | 8% | 0 |
+| `place` | text |  | Where the collective is or was, by its name today. The places of a person are in stops. Only for collectives: empty for a person, because it does not apply |  | 7% | Guinea Ecuatorial |
+| `place_id` | text |  | Place located. Only for collectives: empty for a person, because it does not apply | → [`places`](#places).`id` | 7% | L-granada-granada |
+| `date_text` | text |  | When the collective is described, as entered. When it is seen acting is in active_from and active_to. Only for collectives: empty for a person, because it does not apply |  | 5% | 1548 |
+| `date_from` | date |  | Earliest date of the description. Only for collectives: empty for a person, because it does not apply |  | 5% | 1560-01-01 |
+| `date_to` | date |  | Latest date of the description. Only for collectives: empty for a person, because it does not apply |  | 5% | 1559-06-10 |
+| `source_id` | text |  | Source of the description. Only for collectives: empty for a person, because it does not apply | → [`sources`](#sources).`id` | 8% | F-54715705423b |
+| `standing` | 0 or 1 | yes | 1 if it can be counted. Only for collectives: empty for a person, because it does not apply |  | 8% | 1 |
+| `batch` | text | yes | Batch of the description. Only for collectives: empty for a person, because it does not apply | → [`batches`](#batches).`batch` | 8% | gitanos-catalogo-1650-1833-01 |
+| `institution_kind` | text |  | What kind of institution. Empty = nobody has described it as one. Only for collectives: empty for a person, because it does not apply | codes: [institution_kind](#codes-institution_kind) | 1% | trial_court |
+| `institution_unit` | text | yes | One body, or a whole that we cannot tell apart. Only for institutions: empty for the rest, because it does not apply | codes: [institution_unit](#codes-institution_unit) | 1% | one_body |
+| `institution_note_es` | text |  | Note about the institution, in Spanish. Only for institutions: empty for the rest, because it does not apply |  | <1% | — |
+| `institution_note_en` | text |  | Its English translation. Only for institutions: empty for the rest, because it does not apply |  | — | — |
+| `institution_batch` | text | yes | Batch that describes it as an institution. Only for institutions: empty for the rest, because it does not apply | → [`batches`](#batches).`batch` | 1% | instituciones-01 |
 
 ### lives
 
@@ -1317,7 +1336,7 @@ Layer: analysis. A joined life: two or more persons that are probably one human 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `id` 🔑 | text | yes | Identifier V-… |  | 100% | V-8865f9be2064 |
-| `main_person_id` | text | yes | The person whose name and summary stand for the life | → [`persons`](#persons).`id` | 100% | P-51856120b140 |
+| `main_person_id` | text | yes | The person whose name and summary stand for the life | → [`actors`](#actors).`id` | 100% | P-51856120b140 |
 | `name` | text | yes | Name to show |  | 100% | Jacobo |
 | `probability` | number | yes | From 80 to 100: the chance that ALL its persons are one, and not only each pair |  | 100% | 85.0 |
 | `reason` | text | yes | Why, in Spanish. There is always something beyond the name and the title |  | 100% | — |
@@ -1332,11 +1351,11 @@ Layer: analysis. Which persons a joined life holds. Rows today: 39.
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `life_id` 🔑 | text | yes | The life | → [`lives`](#lives).`id` | 100% | V-911d131bd402 |
-| `person_id` 🔑 | text | yes | The person. In one life at most | → [`persons`](#persons).`id` | 100% | P-33d24c68787d |
+| `person_id` 🔑 | text | yes | The person. In one life at most | → [`actors`](#actors).`id` | 100% | P-33d24c68787d |
 | `position` | whole number | yes | Order in time, by the first date of each |  | 100% | 2 |
 | `is_main` | 0 or 1 | yes | 1 for the person whose name stands for the life |  | 100% | 0 |
 | `probability` | number | yes | The chance that this person is the main person of the life. 100 for the main one |  | 100% | 90.0 |
-| `linked_to` | text |  | The person of the same life with whom the link is argued. Empty for the main one | → [`persons`](#persons).`id` | 67% | P-43c4be265b51 |
+| `linked_to` | text |  | The person of the same life with whom the link is argued. Empty for the main one | → [`actors`](#actors).`id` | 67% | P-43c4be265b51 |
 | `link_probability` | number |  | The chance that these two alone are one person |  | 67% | 88.0 |
 | `arguments` | JSON text |  | For (+) and against (-), in Spanish |  | 67% | — |
 
@@ -1348,8 +1367,8 @@ Layer: analysis. What does not fit between the persons of one joined life. Both 
 |---|---|---|---|---|---|---|
 | `life_id` | text | yes | The life | → [`lives`](#lives).`id` | 100% | V-d4926fc4776a |
 | `kind` | text | yes | What clashes | codes: [life_clash](#codes-life_clash) | 100% | date |
-| `person_id` | text |  | One of the persons | → [`persons`](#persons).`id` | — | — |
-| `other_person_id` | text |  | The other | → [`persons`](#persons).`id` | — | — |
+| `person_id` | text |  | One of the persons | → [`actors`](#actors).`id` | — | — |
+| `other_person_id` | text |  | The other | → [`actors`](#actors).`id` | — | — |
 | `claim_id` | text |  | One statement | → [`claims`](#claims).`id` | — | — |
 | `other_claim_id` | text |  | The other | → [`claims`](#claims).`id` | — | — |
 | `note` | text |  | In words, in Spanish |  | 100% | — |
@@ -1363,7 +1382,7 @@ Layer: analysis. One event, after joining versions judged to be the same event. 
 |---|---|---|---|---|---|---|
 | `id` 🔑 | text | yes | Identifier E-… | → [`entities`](#entities).`id` | 100% | E-55415cb66b7c |
 | `title_es` | text | yes | Title in Spanish. Ours |  | 100% | Llega la noticia de que su marido ha muerto en la guerra |
-| `title_en` | text |  | Title in English |  | 100% | Navia again lists families from the brañas as nobles |
+| `title_en` | text |  | Title in English |  | 100% | Navarre also punishes gitanos who go alone |
 | `type` | text | yes | Kind of event | codes: [event_type](#codes-event_type) | 100% | MEASURE |
 | `subtype` | text |  | Free detail of the kind; "requisitoria" marks a wanted notice in a gazette |  | 31% | prueba y ratificación |
 | `date_text` | text | yes | Date as entered. If versions disagree, all of them, separated by / |  | 100% | 1571..1581 |
@@ -1410,29 +1429,6 @@ Layer: analysis. Index of the groups that an event touches, for finding events. 
 | `group_code` 🔑 | text | yes | Group | → [`groups`](#groups).`code` | 100% | LEG.FREED |
 | `basis` | text | yes | participant (somebody who takes part carries the name), impact (the event is aimed at the group), absence (the source says they were NOT there), our_reading, or named_in_its_papers (nobody put the group on the event: the program took it from a paper of this event that gives the name to somebody it is about; never from a surname, from a scholar, from us, from a name denied or doubted, nor from what another paper calls them) |  | 100% | named_in_its_papers |
 | `named_by` | text | yes | Whose word the name is, at best, for this event: period, period_as_reported, modern, ours, not_recorded, in_the_passage (a passage copied from the document of this event has the word, but nobody has noted who says it nor of whom) or only_in_another_paper (the period does call one of them so, but not in the papers of this event: it may be years later). ours = nobody recorded in this event says it and no copied passage has the word: the code is our reading. Show it beside every count of events by group |  | 100% | period |
-
-### collectives
-
-Layer: analysis. A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town". A SUMMARY: size, kind and make-up are claims (size, nature_is, sex). Rows today: 2,503.
-
-| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
-|---|---|---|---|---|---|---|
-| `id` 🔑 | text | yes | Identifier C-… | → [`entities`](#entities).`id` | 100% | C-5951201e5cf7 |
-| `description_es` | text | yes | Description in Spanish. Ours |  | 100% | Ermita del Santísimo Cristo de Urda en 1779 |
-| `description_en` | text |  | Description in English |  | 100% | Court of first instance of San Sebastián |
-| `type` | text |  | Kind of collective | codes: [collective_type](#codes-collective_type) | 100% | office |
-| `type_disputed` | 0 or 1 | yes | 1 if sources disagree about the kind |  | 100% | 0 |
-| `sex` | text |  | male, female or mixed; empty = not recorded | codes: [sex](#codes-sex) | 28% | male |
-| `place` | text |  | Place, by its name today |  | 89% | Guinea Ecuatorial |
-| `place_id` | text |  | Place located | → [`places`](#places).`id` | 87% | L-granada-granada |
-| `date_text` | text |  | Date as entered |  | 67% | 1548 |
-| `date_from` | date |  | Earliest date |  | 63% | 1560-01-01 |
-| `date_to` | date |  | Latest date |  | 67% | 1559-06-10 |
-| `level` | text |  | Why we follow it | codes: [level](#codes-level) | 56% | background |
-| `source_id` | text |  | Source | → [`sources`](#sources).`id` | 99% | F-54715705423b |
-| `standing` | 0 or 1 | yes | 1 if it can be counted |  | 100% | 1 |
-| `note` | text |  | Free note, ours |  | 20% | Entre ellos iban tres renegados, a los que nombra. |
-| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | gitanos-catalogo-1650-1833-01 |
 
 ### source_read_in
 
@@ -1545,36 +1541,13 @@ Layer: analysis. Trades that can be counted. The wording of the source stays in 
 | `code` 🔑 | text | yes | Kind of trade, ours | codes: [trade](#codes-trade) | 100% | healer_without_licence |
 | `basis` | text | yes | Who sorted it | codes: [trade_basis](#codes-trade_basis) | 100% | rule |
 
-### institutions
-
-Layer: analysis. What a collective is as an institution: a court, a council, a tribunal, a parish. It adds to the row of collectives and has the same identifier, so a body never has two. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers, each with its source. Rows today: 416.
-
-| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
-|---|---|---|---|---|---|---|
-| `collective_id` 🔑 | text | yes | The body, in collectives | → [`collectives`](#collectives).`id` | 100% | C-5580095e191d |
-| `kind` | text | yes | What kind of institution | codes: [institution_kind](#codes-institution_kind) | 100% | trial_court |
-| `unit` | text | yes | One body, or a whole that we cannot tell apart | codes: [institution_unit](#codes-institution_unit) | 100% | one_body |
-| `note` | text |  | Note |  | 2% | — |
-| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | instituciones-01 |
-
-### institution_names
-
-Layer: analysis. The names under which our records mention an institution, so that the same body is found under all of them. Rows today: 107.
-
-| Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
-|---|---|---|---|---|---|---|
-| `collective_id` 🔑 | text | yes | The institution | → [`institutions`](#institutions).`collective_id` | 100% | C-5c9613e9e993 |
-| `name` 🔑 | text | yes | The name, as written |  | 100% | Inquisición de México |
-| `search_key` | text | yes | The name without accents or capitals |  | 100% | inquisicion de cuenca |
-| `batch` | text | yes | Batch | → [`batches`](#batches).`batch` | 100% | instituciones-01 |
-
 ### institution_mentions
 
 Layer: analysis. Where our records already named an institution in words or by its identifier: the speaker of a claim, who decided, who caused an effect. The program writes it, by comparing those words with institution_names, letter by letter without accents. Rows today: 6,295.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `institution_id` 🔑 | text | yes | The institution | → [`institutions`](#institutions).`collective_id` | 100% | C-4aff01bc30ba |
+| `institution_id` 🔑 | text | yes | The institution | → [`actors`](#actors).`id` | 100% | C-4aff01bc30ba |
 | `field` 🔑 | text | yes | In which field | codes: [mention_field](#codes-mention_field) | 100% | speaker |
 | `record_id` 🔑 | text | yes | The claim, or the effect (event_impacts) |  | 100% | H-5b372eae128f |
 | `words` | text |  | The words that named it. Empty if it was the identifier |  | 53% | Inquisición de Mallorca |
@@ -1820,12 +1793,12 @@ Layer: analysis. Reversible decisions: joining, refuting, withdrawing, inferring
 
 ### translations
 
-Layer: book-keeping. English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands. What is not here has not been translated: show the Spanish, marked as Spanish. Titles and summaries have their own columns _en, which win. Rows today: 127,285.
+Layer: book-keeping. English for the free Spanish texts of the tables, by the Spanish text itself, so that it serves wherever that text stands. What is not here has not been translated: show the Spanish, marked as Spanish. Titles and summaries have their own columns _en, which win. Rows today: 127,542.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `text_es` 🔑 | text | yes | Text in Spanish, exactly as in the table |  | 100% | No le embargan los bienes |
-| `text_en` | text | yes | English |  | 100% | Rufina, daughter of Isabel de Umbría |
+| `text_es` 🔑 | text | yes | Text in Spanish, exactly as in the table |  | 100% | No insulteis mi miseria |
+| `text_en` | text | yes | English |  | 100% | Royal prison of Cádiz |
 | `status` | text | yes | Who has read it | codes: [text_status](#codes-text_status) | 100% | machine |
 | `kind` 🔑 | text | yes | Whose words the first column holds: ours, or those of a document, which may be in another language than Spanish. Join by the text and by kind, because the same word may be ours in one place and of a document in another | codes: [translation_kind](#codes-translation_kind) | 100% | ours |
 
@@ -1848,15 +1821,15 @@ Layer: book-keeping. Names that sources apply to people. A name applied, never a
 
 ### vocabulary
 
-Layer: book-keeping. Every controlled code used in the tables, with its label in both languages. Rows today: 1,862.
+Layer: book-keeping. Every controlled code used in the tables, with its label in both languages. Rows today: 1,871.
 
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
-| `vocabulary` 🔑 | text | yes | Name of the list |  | 100% | measure_unit |
-| `code` 🔑 | text | yes | Code |  | 100% | expulsion |
-| `label_en` | text | yes | Label in English |  | 100% | hospital |
-| `label_es` | text | yes | Label in Spanish |  | 100% | discutida |
-| `definition_en` | text |  | Definition, where the label is not enough |  | 60% | No first person in the words |
+| `vocabulary` 🔑 | text | yes | Name of the list |  | 100% | marker_effect |
+| `code` 🔑 | text | yes | Code |  | 100% | extract |
+| `label_en` | text | yes | Label in English |  | 100% | house |
+| `label_es` | text | yes | Label in Spanish |  | 100% | dispensada |
+| `definition_en` | text |  | Definition, where the label is not enough |  | 60% | No document says it: we deduce it |
 | `family` | text |  | The wider heading under which a list shows this code: a code of the list named <vocabulary>_family. Empty if the list has no families |  | 3% | crime |
 
 ### places
@@ -1914,11 +1887,35 @@ Layer: book-keeping. About this build: release, licence, how to cite, and what t
 | Field | Type | Required | Meaning | Allowed values or link | Filled | Example |
 |---|---|---|---|---|---|---|
 | `key` 🔑 | text | yes | Key |  | 100% | release |
-| `value` | text |  | Value |  | 100% | 6.0.96 |
+| `value` | text |  | Value |  | 100% | 6.0.97 |
 
 ## Views
 
 Ready-made questions. They hold no data of their own.
+
+### persons
+
+The people of actors: one row per person. It was a table until people and collectives were put together, and keeps its columns.
+
+Fields: `id`, `name`, `label`, `sex`, `level`, `study`, `birth_from`, `birth_to`, `birth_basis`, `death_from`, `death_to`, `death_basis`, `active_from`, `active_to`, `mentioned_until`, `groups`, `summary_es`, `summary_en`, `life_story_es`, `life_story_en`, `translation_status`, `story_to_check`, `not_to_confuse_with`, `verification`, `n_sources`, `disputed`, `note`, `life_id`.
+
+### collectives
+
+The collectives of actors: a confraternity, a gang, a tribunal, "the women of the town". It was a table until people and collectives were put together, and keeps its columns: description_es and description_en are label and label_en.
+
+Fields: `id`, `description_es`, `description_en`, `type`, `type_disputed`, `sex`, `place`, `place_id`, `date_text`, `date_from`, `date_to`, `level`, `source_id`, `standing`, `note`, `batch`.
+
+### institutions
+
+The collectives of actors that are described as an institution: a court, a council, a tribunal, a parish. It was a table, and keeps its columns. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers.
+
+Fields: `collective_id`, `kind`, `unit`, `note`, `batch`.
+
+### institution_names
+
+The names under which our records mention an institution: the rows of names that belong to a collective. It was a table, and keeps its columns.
+
+Fields: `collective_id`, `name`, `search_key`, `batch`.
 
 ### work_passages
 
@@ -2303,6 +2300,30 @@ Fields: `who_id`, `position`, `who_kind`, `order_from`, `meaning`, `was_there`, 
 SAVED also as the table life_route_steps. The steps between the stops of a joined life, worked out as in v_route_steps. rests_on_join = 1 where the step goes from one person of the life to another: no source tells that stretch, it rests on our joining, so draw it differently.
 
 Fields: `who_id`, `who_kind`, `track`, `from_position`, `to_position`, `from_place`, `to_place`, `from_place_id`, `to_place_id`, `from_lat`, `from_lon`, `to_lat`, `to_lon`, `from_meaning`, `to_meaning`, `from_date`, `to_date`, `from_date_from`, `from_date_to`, `to_date_from`, `to_date_to`, `how`, `draw`, `another_stop_may_fall_between`, `weakest_presence`, `lowest_place_confidence`, `meaning_assumed`, `same_record`, `from_person_id`, `to_person_id`, `rests_on_join`, `from_claim_id`, `to_claim_id`, `from_source_id`, `to_source_id`, `from_modality`, `to_modality`.
+
+### persons
+
+The people of actors: one row per person. It was a table until people and collectives were put together, and keeps its columns.
+
+Only in the public copy: its fields are in `data/DICTIONARY.md`.
+
+### collectives
+
+The collectives of actors: a confraternity, a gang, a tribunal, "the women of the town". It was a table until people and collectives were put together, and keeps its columns: description_es and description_en are label and label_en.
+
+Only in the public copy: its fields are in `data/DICTIONARY.md`.
+
+### institutions
+
+The collectives of actors that are described as an institution: a court, a council, a tribunal, a parish. It was a table, and keeps its columns. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers.
+
+Only in the public copy: its fields are in `data/DICTIONARY.md`.
+
+### institution_names
+
+The names under which our records mention an institution: the rows of names that belong to a collective. It was a table, and keeps its columns.
+
+Only in the public copy: its fields are in `data/DICTIONARY.md`.
 
 ### v_evidence_profile
 
@@ -3370,6 +3391,24 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 | `works_there` | trabaja allí |  |
 | `lives_there` | vive allí |  |
 
+### codes actor_kind
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `person` | persona | One human being |
+| `collective` | colectivo | More than one, or a body: form says which |
+
+### codes actor_form
+
+| Code | Spanish label | Note |
+|---|---|---|
+| `person` | persona | One human being |
+| `people_together` | personas nombradas juntas | People whom a paper names, counts or only mentions together, with their names or without them. No body, and no name of its own |
+| `lasting_group` | grupo que dura | People with something in common that lasts: a community, a family, a household with its servants, slaves and lodgers, a trade, a crew, a gang. It has nothing to do with the names in groups |
+| `site` | sitio con su gente | A place, with whoever was kept, lived or worked there: a galley, a brothel, an enclosure, a private house. Without officers of its own: with them it is an institution. When only the building is meant, it is a place and no collective |
+| `institution` | institución | A body with offices or rules that outlives its members: a court, a council, a convent, a hospital, a prison, a confraternity |
+| `not_sorted` | sin clasificar | A collective whose type is "other", or not said |
+
 ### codes collective_type
 
 | Code | Spanish label | Note |
@@ -4215,6 +4254,7 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 | Code | Spanish label | Note |
 |---|---|---|
 | `main` | principal |  |
+| `in_our_records` | en nuestras fichas | How our records write the name of an institution. Not the spelling of a document |
 | `spelling` | grafía |  |
 | `alias` | alias |  |
 | `before_baptism` | antes del bautismo |  |
@@ -4496,7 +4536,7 @@ Every code has a label in English and in Spanish; the table `vocabulary` holds t
 |---|---|---|
 | `fictional` | inventado | Invented by the work |
 | `real_person_in_fiction` | persona real en una ficción | Somebody who existed, as the work imagines them |
-| `presented_as_real` | la obra dice que existe | The work tells of them as somebody who exists or existed. It is what the work claims, and nobody has checked it: a real person whom we have found goes in real_person_id |
+| `presented_as_real` | la obra dice que existe | The work tells of them as somebody who exists or existed. It is what the work claims, and nobody has checked it: a real person whom we have found goes in real_actor_id |
 | `unclear` | no está claro | The work does not let us know |
 
 ### codes character_sex

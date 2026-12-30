@@ -33,7 +33,7 @@ This repository contains the ongoing work of documenting people, families, event
    - Open, queryable dataset  
    - Clear documentation of uncertainty and source criticism
 
-### The database today: release 6.0.96
+### The database today: release 6.0.97
 
 | | |
 |---|---|
@@ -90,4 +90,4 @@ The design has passed through five rounds of critical review. The data keeps gro
 Words copied from archives and books keep the terms of whoever holds them.
 
 ### Citation
-If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.96. For a single fact, cite its source (archive reference and page) and its identifier `H-…`.
+If you use this work, please cite the repository and acknowledge the project “Stories from the Margins – Spain”, release 6.0.97. For a single fact, cite its source (archive reference and page) and its identifier `H-…`.

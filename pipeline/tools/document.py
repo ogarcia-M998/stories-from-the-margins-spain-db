@@ -11,7 +11,7 @@ esc=lambda s:str(s).replace('|','\\|').replace('\n',' ')
 
 def example(t,c):
     if c['type']=='J' and c['name'] in('data',): return ''
-    if t in('persons','records','names') and c['name'] in('name','label','wording','search_key') or t=='entities' and c['name']=='label': return {'name':'María Miró','label':'María Miró','wording':'María Miró','search_key':'maria miro'}[c['name']]
+    if t in('actors','records','names') and c['name'] in('name','label','wording','search_key') or t=='entities' and c['name']=='label': return {'name':'María Miró','label':'María Miró','wording':'María Miró','search_key':'maria miro'}[c['name']]
     q=f'SELECT "{c["name"]}" FROM "{t}" WHERE "{c["name"]}" IS NOT NULL AND "{c["name"]}"<>\'\''
     cs={x['name'] for x in D.TABLES[t]['columns']}
     r=db.execute(q+(f' AND length("{c["name"]}")<60' if c['type'] in 'TJ' else '')+' ORDER BY 1 LIMIT 1 OFFSET (SELECT COUNT(*)/3 FROM ('+q+(f' AND length("{c["name"]}")<60' if c['type'] in 'TJ' else '')+'))').fetchone()
@@ -21,9 +21,9 @@ o=['# Data dictionary','','*Generated from the code by `tools/document.py`. Do n
 '## How to read it','',
 '- The centre is **`claims`**: one row says that one source says one thing about a person, an event or a collective. Read it as *subject, predicate, object or value*.',
 '- **The sources are kept apart from everything we say about them.** `sources` lists the documents and `passages` holds words copied from them, never altered. What we say is in `claims` and the tables around it, and `passage_links` ties each statement to its words. `v_claim_evidence` shows a claim beside its words; `v_to_transcribe` lists what still lacks them.',
-'- `persons`, `events` and `collectives` are the things claims are about. `entities` lists all three, so that a claim can point to any of them.',
+'- `actors` (people and collectives) and `events` are the things claims are about. `entities` lists them all, so that a claim can point to any of them. The old tables `persons`, `collectives` and `institutions` are views of `actors`.',
 '- `money`, `measures`, `claim_codes`, `offences`, `outcomes`, `penalties` and `harms` hold the detail of a claim in columns that can be counted.',
-'- **An empty field, or no row, means "not recorded". It never means "no" or zero.**',
+'- **An empty field, or no row, means "not recorded". It never means "no" or zero.** Where a field is only for people, or only for collectives, its description says so, and there empty means that it does not apply.',
 '- Names of tables, fields and codes are in English. Texts that end in `_es` are the Spanish original; `_en` holds a translation, when there is one, with its status. Quotations keep their own language.',
 '- Counts say what has been read, not how common something was. Always look at the number of sources beside a count.','','## Contents','']
 o+=sum(([f'**{D.LAYERS[k][0]}.** {D.LAYERS[k][1]}','']+[f'- [`{t}`](#{t}): {d["description"].split(". ")[0].rstrip(".")}.' for t,d in D.TABLES.items() if D.LAYER[t]==k]+[''] for k in(1,2,3,4,0)),[])+['**Ready-made**','']+['- [Views](#views)','- [Codes](#codes)','','## Tables','']
@@ -46,7 +46,7 @@ o+=['### codes groups','','| Code | English | Spanish | What it means here | Wha
 t='\n'.join(o).replace('(#codes-','(#codes-'); os.makedirs(BASE+'schema/internal',exist_ok=True); open(BASE+'schema/data-dictionary.md','w',encoding='utf-8').write(t)
 # diagrams: the core with its main fields, then everything as links only
 ty=dict(T='text',I='int',R='number',J='json',B='bool',D='date')
-CORE=['passages','passage_links','persons','records','names','events','collectives','claims','money','measures','offences','outcomes','penalties','harms','sources','places','entities']
+CORE=['passages','passage_links','actors','records','names','events','claims','money','measures','offences','outcomes','penalties','harms','sources','places','entities']
 def er(tabs,fields):
     s=['```mermaid','erDiagram']
     for t in tabs:

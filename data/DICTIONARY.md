@@ -34,6 +34,52 @@ ii  ->  'i'
 
 For example: "Joseph Cortés" gives `iose kortes`; "Ximénez" gives `imenes`; "Catharina Bonnín" gives `katarina bonin`; "Hernández" gives `ernandes`. It finds candidates; it proves nothing.
 
+## actors
+
+Everybody and every body that a claim can speak of, in one list: people, and collectives of every kind, from the women of a street to a royal council. An actor is whoever can do something, suffer something, own something or be spoken of. The word is that of the study of networks, and not the trade of the stage. A summary worked out from the claims. kind and form say what each one is. Some fields are only for people, or only for collectives: there, empty means that it does not apply, and never that it is unknown. Never add the two kinds: a parish is not one more human being
+
+- `id`: Identifier: P-… for a person, C-… for a collective
+- `kind`: person or collective
+- `form`: What sort of actor it is. A program works it out from kind, from type and from whether the body is described as an institution
+- `label`: What to show. Of a person, the name, or a description in square brackets for people without a name. Of a collective, its description in Spanish, ours
+- `label_en`: The same in English, if it is not only a name. Empty = show label
+- `label_status`: How the English label was made: machine or reviewed. Empty = there is none, or we do not know who wrote it
+- `name`: Name as best known; empty if the source gives none. Only for people: empty for a collective, because it does not apply
+- `sex`: Of a person, the working index of sex, taken from how sources class them; "disputed" when claims with predicate sex disagree or say that it changed. Of a collective, male, female or mixed. Empty = not recorded
+- `level`: Why we follow it: as a main subject, as somebody connected, or as background. It says nothing about being marginalised
+- `study`: Reading campaigns through which it came in. It says what we were reading, never what the person or the group was. Empty for background
+- `groups`: Names of groups applied to it and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it)
+- `active_from`: First date at which a source places it in life, or shows the collective acting
+- `active_to`: Last date at which a source does so. Never after death_to
+- `verification`: Best reading behind it: reread (a comparison is recorded), image, htr_ocr or indirect
+- `n_sources`: Different sources behind the claims about it
+- `disputed`: 1 if some claim about it is disputed
+- `summary_es`: Short summary in Spanish (the original). Written by us
+- `summary_en`: Its English translation
+- `life_story_es`: Life story in Spanish (the original). Written by us from the claims
+- `life_story_en`: Its English translation
+- `translation_status`: Of the summary and the story: machine or reviewed; empty if there is no translation
+- `not_to_confuse_with`: Similar people or bodies that are another
+- `birth_from`: Earliest possible birth date. Only for people: empty for a collective, because it does not apply
+- `birth_to`: Latest possible birth date. Only for people: empty for a collective, because it does not apply
+- `birth_basis`: documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism. Only for people: empty for a collective, because it does not apply
+- `death_from`: Earliest possible date of death. Only for people: empty for a collective, because it does not apply
+- `death_to`: Latest possible date of death. Only for people: empty for a collective, because it does not apply
+- `death_basis`: Force of the claim that gives the death: recorded, alleged…. Only for people: empty for a collective, because it does not apply
+- `life_id`: The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id) where kind is person: the records of one life are then one. Only for people: empty for a collective, because it does not apply
+- `type`: Kind of collective, as our records class it. Only for collectives: empty for a person, because it does not apply
+- `place`: Where the collective is or was, by its name today. The places of a person are in stops. Only for collectives: empty for a person, because it does not apply
+- `place_id`: Place located. Only for collectives: empty for a person, because it does not apply
+- `date_text`: When the collective is described, as entered. When it is seen acting is in active_from and active_to. Only for collectives: empty for a person, because it does not apply
+- `date_from`: Earliest date of the description. Only for collectives: empty for a person, because it does not apply
+- `date_to`: Latest date of the description. Only for collectives: empty for a person, because it does not apply
+- `source_id`: Source of the description. Only for collectives: empty for a person, because it does not apply
+- `standing`: 1 if it can be counted. Only for collectives: empty for a person, because it does not apply
+- `institution_kind`: What kind of institution. Empty = nobody has described it as one. Only for collectives: empty for a person, because it does not apply
+- `institution_unit`: One body, or a whole that we cannot tell apart. Only for institutions: empty for the rest, because it does not apply
+- `institution_note_es`: Note about the institution, in Spanish. Only for institutions: empty for the rest, because it does not apply
+- `institution_note_en`: Its English translation. Only for institutions: empty for the rest, because it does not apply
+
 ## argument_links
 
 Which argument answers, settles or repeats which other.
@@ -190,7 +236,8 @@ Those who appear in a work. Never persons of the database.
 - `pages`: Where they appear
 - `turns_out_es`: What the work reveals at the end, in Spanish
 - `turns_out_en`: The same, in English
-- `real_person_id`: The person of the database they are taken from. Only a pointer: what the work tells never enters that person's record
+- `real_actor_id`: The person or the one particular collective of the database that they are taken from. Only a pointer: what the work tells never enters that record, and a pointer to a collective says nothing about any of its members. A whole people is not a collective: it goes in groups
+- `real_person_id`: The same if it is a person; empty for a collective
 - `real_person_basis_es`: Who makes the identification, and how sure it is
 
 ## claim_codes
@@ -281,24 +328,6 @@ The centre of the database. One row = one source says one thing about a person, 
 - `voice`
 - `why`: Why they moved, stayed or left, according to the speaker of the claim, in our words. Empty = nobody says it, or nobody noted it
 - `heard_from`: From whom the speaker heard it: identifier or words
-
-## collectives
-
-A group of people acting or named together: confraternity, gang, brothel, tribunal, "the women of the town". A SUMMARY: size, kind and make-up are claims (size, nature_is, sex).
-
-- `id`: Identifier C-…
-- `description_es`: Description in Spanish. Ours
-- `description_en`: Description in English
-- `type`: Kind of collective
-- `sex`: male, female or mixed; empty = not recorded
-- `place`: Place, by its name today
-- `place_id`: Place located
-- `date_text`: Date as entered
-- `date_from`: Earliest date
-- `date_to`: Latest date
-- `level`: Why we follow it
-- `source_id`: Source
-- `standing`: 1 if it can be counted
 
 ## corrections
 
@@ -570,14 +599,6 @@ Where our records already named an institution in words or by its identifier: th
 - `record_id`: The claim, or the effect (event_impacts)
 - `words`: The words that named it. Empty if it was the identifier
 
-## institution_names
-
-The names under which our records mention an institution, so that the same body is found under all of them.
-
-- `collective_id`: The institution
-- `name`: The name, as written
-- `search_key`: The name without accents or capitals
-
 ## institution_powers
 
 What an institution could do to somebody, claimed that it could, or was told that it could not, each with its source. It is not a list of what it did: that is in v_institution_effects.
@@ -625,15 +646,6 @@ Whom an institution answered to, where its appeals went, what it was a section o
 - `words`: The words of the source
 - `our_words`: What the source says, in our words
 - `sure`: 3 the source says it outright, 2 it follows from what it says, 1 doubtful
-- `note`: Note
-
-## institutions
-
-What a collective is as an institution: a court, a council, a tribunal, a parish. It adds to the row of collectives and has the same identifier, so a body never has two. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers, each with its source.
-
-- `collective_id`: The body, in collectives
-- `kind`: What kind of institution
-- `unit`: One body, or a whole that we cannot tell apart
 - `note`: Note
 
 ## interpretations
@@ -853,9 +865,10 @@ Sums, goods and prices, one row per entry, each the detail of a claim. Rival sum
 
 ## names
 
-Every form of a name, for searching.
+Every form of a name, for searching: of people, and of the institutions that our records mention.
 
-- `person_id`: Person
+- `actor_id`: Whose name it is: a person or a collective
+- `person_id`: The same if it is a person; empty for a collective
 - `wording`: A form of the name. As the document writes it only when source_basis is stated or found_in_passage
 - `type`: What kind of name it is
 - `source_id`: The document the form is taken from. Read it with source_basis: only with stated or found_in_passage is it known that the document writes it so
@@ -984,36 +997,6 @@ Punishments, one row each, so that they can be counted.
 - `words`: Words of the source, found inside a quotation
 - `our_words`: The same in our words: from where they were banished, under what threat
 - `derived`: 1 if a program took it from existing text and nobody has checked it
-
-## persons
-
-One row per person, after joining the records judged to be the same person. A summary worked out from the claims.
-
-- `id`: Identifier P-…
-- `name`: Name as best known; empty if the source gives none
-- `label`: Name, or a description in square brackets for people without a name
-- `sex`: Working index of sex, taken from how sources class the person. "disputed" when claims with predicate sex disagree or say that it changed. Empty = not recorded
-- `level`: Why we follow this person: as a main subject, as somebody connected, or as background. It says nothing about being marginalised
-- `study`: Reading campaigns through which the person came in. It says what we were reading, never what the person was. Empty for background
-- `birth_from`: Earliest possible birth date
-- `birth_to`: Latest possible birth date
-- `birth_basis`: documented, baptism, computed (from stated ages), computed_ages_disagree, before_baptism
-- `death_from`: Earliest possible date of death
-- `death_to`: Latest possible date of death
-- `death_basis`: Force of the claim that gives the death: recorded, alleged…
-- `active_from`: First date at which a source places the person in life
-- `active_to`: Last date at which a source places the person in life. Never after death_to
-- `groups`: Names applied to the person and how: affirmed_by_self, self_under_coercion (only under duress), attributed, reported_only, compared (only likened to them), disputed, overruled, denied, doubted, analytical (only we or modern scholars say it)
-- `summary_es`: Short summary in Spanish (the original). Written by us
-- `summary_en`: Its English translation
-- `life_story_es`: Life story in Spanish (the original). Written by us from the claims
-- `life_story_en`: Its English translation
-- `translation_status`: machine or reviewed; empty if there is no translation
-- `not_to_confuse_with`: Similar people who are someone else
-- `verification`: Best reading behind the person: reread (a comparison is recorded), image, htr_ocr or indirect
-- `n_sources`: Different sources behind the claims about the person
-- `disputed`: 1 if some claim about the person is disputed
-- `life_id`: The joined life this record belongs to, if any. To count human beings, count COALESCE(life_id, id): the records of one life are then one
 
 ## phrase_groups
 
@@ -1641,6 +1624,10 @@ Novels, tales, plays, songs and the like that speak of a group. A work shows wha
 
 ## Views
 
+- `persons`: The people of actors: one row per person. It was a table until people and collectives were put together, and keeps its columns.
+- `collectives`: The collectives of actors: a confraternity, a gang, a tribunal, "the women of the town". It was a table until people and collectives were put together, and keeps its columns: description_es and description_en are label and label_en.
+- `institutions`: The collectives of actors that are described as an institution: a court, a council, a tribunal, a parish. It was a table, and keeps its columns. Whom it answered to, where it sat and what it could do are in institution_relations and institution_powers.
+- `institution_names`: The names under which our records mention an institution: the rows of names that belong to a collective. It was a table, and keeps its columns.
 - `work_passages`: The words copied from literary works, with their page: the rows of passages that have an edition_id. It was a table until all documents were put together, and keeps its columns.
 - `v_life`: One person, everything in order: what, when, where, who says it and from which source. ORDER BY position. Rows with standing = 0 are shown so that nobody is surprised; leave them out to count. (denied) before what means that the speaker says it is NOT so. A place where nobody says they were is named for what it was: barred_from, sent_to, bound_for, sought_in or not_there, never was_in; was_there says it for every place, as in v_stops.
 - `v_stops`: SAVED also as the table stops, the same rows: use that one to count over everybody. EVERY PLACE in the record of a person, a collective or an event, one row each, for drawing it on a map and following it through time. meaning says what the place was for them; was_there says whether that puts them there: stated, implied (nobody says it in so many words, but something shows it: they married or took part in something that happened there, the text of the event shows them there, or we deduce it from what the source tells), origin, legal (a domicile in law), after_death, unknown or no. The seat of a court, the town where a notice was printed, a destination nobody says was reached and a place of banishment are "no"; so are a place somebody denies, an event held after the person had died or in their absence, and any place where another claim says that they were not_there on those dates (a wedding by proxy). The steps of one journey keep their own order, whatever paper tells each of them. The seat of a court is implied only for somebody whom the text brings before it, in an event with no other place. When only a program worked out what the place was (meaning_assumed = 1), was_there is unknown and no line is drawn. ORDER BY position; order_from says where the order comes from. began_by = the latest day on which it can have begun; for somebody who took part in a long event on an unknown day, its last day. A stop that WE deduced has no source_id: place_claim_id leads to the source of the place.

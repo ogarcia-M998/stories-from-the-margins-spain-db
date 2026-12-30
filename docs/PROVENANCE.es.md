@@ -1,4 +1,4 @@
-# De dónde vienen los datos: versión 6.0.96
+# De dónde vienen los datos: versión 6.0.97
 
 *Lo hace `python3 tools/provenance.py --es`, que cuenta la base pública y nada más. No se edita a mano. [In English](PROVENANCE.md).*
 
@@ -103,11 +103,11 @@ Una sola lista reúne documentos de todas clases, de los pleitos a las novelas. 
 
 | Papel que tiene | Documentos |
 |---|---|
-| `of_the_time` | 5236 |
+| `of_the_time` | 5240 |
 | `study` | 279 |
 | `literature` | 133 |
 | `finding_aid` | 17 |
-| `not_judged` | 15 |
+| `not_judged` | 11 |
 | `ours` | 4 |
 
 Y qué clase de cosa es (`type`):
@@ -179,13 +179,13 @@ Las palabras de una edición o un estudio modernos son de otra persona: aquí es
 
 ## Correcciones
 
-La tabla `corrections` guarda 9832 correcciones, con el valor de antes, el de después y la razón.
+La tabla `corrections` guarda 9833 correcciones, con el valor de antes, el de después y la razón.
 
 | Causa | Correcciones |
 |---|---|
 | `omitted_context` | 4346 |
 | `wrong_inference` | 3783 |
-| `entry` | 808 |
+| `entry` | 809 |
 | `misreading` | 772 |
 | `catalogue` | 77 |
 | `already_published` | 27 |

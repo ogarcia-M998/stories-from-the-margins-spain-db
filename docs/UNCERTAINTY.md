@@ -1,4 +1,4 @@
-# How sure this is: release 6.0.96
+# How sure this is: release 6.0.97
 
 *Made by `python3 tools/uncertainty.py` from the public database. Do not edit by hand. The same figures, and every case found, are in `releases/<release>/uncertainty.json`. [En español](UNCERTAINTY.es.md).*
 
@@ -75,9 +75,9 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Compared with a gazetteer | `gazetteer` | 16,798 | 11% |
+| Compared with a gazetteer | `gazetteer` | 16,799 | 11% |
 | From the memory of an AI model | `estimated` | 5,862 | 4% |
-| It has no place | `no_place` | 127,546 | 85% |
+| It has no place | `no_place` | 127,545 | 85% |
 
 ## People, families, places and dates
 

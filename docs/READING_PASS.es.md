@@ -80,7 +80,7 @@ Esta lista se hace a partir de `pipeline/tools/reading_pass.py`, y se cambia all
 | `words` | ¿Qué dice el texto, palabra por palabra? ¿Qué se leyó y qué no? | `sources`, `readings`, `passages`, `passage_locations`, `passage_links` |
 | `paper` | ¿Quién escribió el papel, lo pidió, lo publicó o lo guarda? | `source_makers` |
 | `about_paper` | ¿Dice alguien que el papel es copia, falso o de otra fecha? ¿Qué documentos cita o en cuáles se apoya? | `source_remarks`, `primary_sources` |
-| `people` | ¿Quién aparece, con nombre o descrito, también testigos, escribanos, vecinos o niños, y con qué nombres? | `persons`, `names`, `records`, `entities`, `collectives` |
+| `people` | ¿Quién aparece, con nombre o descrito, también testigos, escribanos, vecinos o niños, y con qué nombres? | `actors`, `names`, `records`, `entities` |
 | `life` | Nacimiento, bautismo, edad, matrimonio, muerte; ¿de dónde vienen y de dónde son vecinos? | `claims` |
 | `journeys` | ¿Dónde vivieron, estuvieron, fueron o pasaron, en qué orden, cuánto tiempo y por qué? | `claims` |
 | `kin` | ¿Quién es padre, madre, cónyuge, hijo, padrino o tutor de quién? ¿Quién vive con quién? | `claims` |
@@ -98,7 +98,7 @@ Esta lista se hace a partir de `pipeline/tools/reading_pass.py`, y se cambia all
 | `case` | ¿Quién lo empezó y qué se jugaba? ¿Cargo, ley aplicada, prueba, amenaza, decisión, final, pena, daño? | `claims`, `offences`, `outcomes`, `penalties`, `harms` |
 | `rules` | ¿En qué leyes, privilegios o costumbres se apoya alguien? | `rules_invoked` |
 | `sizes` | ¿Cuántas personas, casas, lugares o días? | `measures`, `claims` |
-| `institutions` | ¿Qué juzgado, consejo o parroquia hizo qué, por medio de qué oficio? ¿Qué podía hacer y de quién dependía? | `institutions`, `institution_names`, `institution_acts`, `institution_powers`, `institution_relations` |
+| `institutions` | ¿Qué juzgado, consejo o parroquia hizo qué, por medio de qué oficio? ¿Qué podía hacer y de quién dependía? | `actors`, `names`, `institution_acts`, `institution_powers`, `institution_relations` |
 | `places` | ¿Qué otro nombre tiene aquí un lugar, cómo está escrito, y de qué era parte o de quién dependía? | `place_names`, `place_relations`, `claims` |
 | `time` | ¿Cuenta el documento los días o los años de otra manera? ¿Se dijo mucho después del hecho? | `claims` |
 | `links` | ¿Qué suceso o afirmación sigue, responde, revoca, repite o contradice a otro? | `claims`, `claim_links` |
