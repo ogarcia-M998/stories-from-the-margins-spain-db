@@ -1,0 +1,620 @@
+{
+ "manifest": 1,
+ "release": "6.0.95",
+ "schema": "3",
+ "made_on": "2026-12-30T00:25:16+00:00",
+ "title": "Stories from the margins of Spain and its empire: database",
+ "licence": "CC BY-NC 4.0",
+ "how_to_cite": "Stories from the margins of Spain and its empire, database, release 6.0.95. Cite the source of each claim (archive reference and page) together with its identifier H-…",
+ "written_by": "Read, entered and summarised by AI models (Claude, Anthropic) under human direction. Most of it has not been checked by a person: see verification, evidence, assumed and derived.",
+ "warnings": [
+  "This is what we have read, not a sample of the past. No count here says how common anything was, and a rise in one decade may be a rise in our reading: look at the table searches.",
+  "A name such as those in groups is what somebody called somebody. It does not say what the person was. A surname never proves that a person belonged to a group.",
+  "The number of people named beside an event is not its size. Sizes are in measures, each with who says it.",
+  "Coordinates with places.checked = 1 were compared with a gazetteer (GeoNames). The rest come from the memory of an AI model and have not been checked: an exact point can be wrong, above all for a small place.",
+  "Rival sums and figures are rival rows. Never add money of different systems, or units of different kinds."
+ ],
+ "previous": {
+  "release": "6.0.94",
+  "commit": "b10ce03217aec90c91430c4ddfad8ec64872a399",
+  "sha256": "1b198385d83757508e5f0faff98f1cdc5281996ebdb54253d6eadede7d2a7d6f"
+ },
+ "commit": "the one that adds this file: git log --format=%H -1 -- releases/6.0.95/manifest.json",
+ "made_with": {
+  "python": "3.13.18",
+  "sqlite": "3.55.0",
+  "program": "pipeline/tools/build.py and pipeline/tools/export_public.py, in this same commit"
+ },
+ "build_fingerprint": "2f2e3a251a178bc9",
+ "built_twice_with_the_same_bytes": true,
+ "sqlite_sha256": "775f54e40ffad420024fa0dd878a1cac1bb947bfb86e16da88a3a2c5b89a385f",
+ "rows": {
+  "argument_links": 1538,
+  "argument_readings": 18,
+  "argument_texts": 1155,
+  "arguments": 2413,
+  "basis_readings": 6401,
+  "cases": 18809,
+  "characters": 1656,
+  "claim_codes": 2258,
+  "claim_links": 730,
+  "claim_trades": 11366,
+  "claims": 182071,
+  "collectives": 2469,
+  "corrections": 9227,
+  "entities": 40895,
+  "episodes": 1043,
+  "event_groups": 17044,
+  "event_impacts": 4891,
+  "event_sizes": 9447,
+  "events": 9108,
+  "group_attributes": 206,
+  "group_bases": 1228,
+  "group_consequences": 340,
+  "groups": 89,
+  "harms": 2546,
+  "idea_words": 13169,
+  "institution_acts": 2293,
+  "institution_mentions": 5772,
+  "institution_names": 107,
+  "institution_powers": 386,
+  "institution_relations": 42,
+  "institutions": 407,
+  "interpretations": 5222,
+  "judgements": 35816,
+  "life_clashes": 1,
+  "life_persons": 39,
+  "life_route_steps": 5,
+  "life_stops": 65,
+  "lives": 13,
+  "measures": 945,
+  "meta": 13,
+  "money": 2874,
+  "names": 41451,
+  "offences": 8210,
+  "outcomes": 4294,
+  "page_numbers": 17711,
+  "passage_checks": 23,
+  "passage_links": 216106,
+  "passage_locations": 66775,
+  "passages": 63069,
+  "passages_left_out": 3586,
+  "penalties": 3759,
+  "persons": 29318,
+  "phrase_groups": 14006,
+  "place_names": 83,
+  "place_readings": 65,
+  "place_relations": 28,
+  "place_wordings": 4416,
+  "places": 2849,
+  "portrayals": 7143,
+  "primary_sources": 1040,
+  "profiles": 20961,
+  "question_replies": 3541,
+  "reading_pass": 2824,
+  "readings": 4473,
+  "redirects": 30919,
+  "route_steps": 3334,
+  "rules_invoked": 296,
+  "saying_roles": 56382,
+  "saying_texts": 8917,
+  "sayings": 28710,
+  "searches": 61,
+  "source_makers": 4110,
+  "source_read_in": 0,
+  "source_remarks": 2695,
+  "sources": 5671,
+  "stance_markers": 1259,
+  "stance_records": 12444,
+  "stances": 75052,
+  "statements": 65872,
+  "stops": 90184,
+  "support_gaps": 9842,
+  "trait_ideas": 4219,
+  "translations": 125398,
+  "unknowns": 1503,
+  "unverified_quotes": 1949,
+  "vocabulary": 1861,
+  "voice_people": 3331,
+  "voice_sides": 655,
+  "voices": 6883,
+  "work_editions": 139,
+  "works": 131
+ },
+ "rows_added": {
+  "argument_links": 82,
+  "argument_texts": 107,
+  "arguments": 200,
+  "basis_readings": 207,
+  "cases": 348,
+  "characters": 54,
+  "claim_codes": 116,
+  "claim_links": 67,
+  "claim_trades": 1096,
+  "claims": 4670,
+  "collectives": 74,
+  "corrections": 6,
+  "entities": 777,
+  "episodes": 38,
+  "event_groups": 848,
+  "event_impacts": 78,
+  "event_sizes": 263,
+  "events": 262,
+  "group_attributes": 27,
+  "group_bases": 45,
+  "group_consequences": 15,
+  "harms": 48,
+  "idea_words": 996,
+  "institution_acts": 127,
+  "institution_mentions": 160,
+  "institution_powers": 55,
+  "institutions": 3,
+  "interpretations": 183,
+  "judgements": 1722,
+  "measures": 11,
+  "money": 38,
+  "names": 1002,
+  "offences": 201,
+  "outcomes": 36,
+  "page_numbers": 769,
+  "passage_links": 7803,
+  "passage_locations": 3072,
+  "passages": 2850,
+  "passages_left_out": 305,
+  "penalties": 63,
+  "persons": 441,
+  "phrase_groups": 810,
+  "place_wordings": 37,
+  "portrayals": 326,
+  "profiles": 994,
+  "question_replies": 571,
+  "reading_pass": 308,
+  "readings": 8,
+  "redirects": 460,
+  "route_steps": 130,
+  "rules_invoked": 36,
+  "saying_roles": 4801,
+  "saying_texts": 444,
+  "sayings": 2411,
+  "source_makers": 9,
+  "source_remarks": 54,
+  "sources": 10,
+  "stance_markers": 37,
+  "stance_records": 454,
+  "stances": 5202,
+  "statements": 4303,
+  "stops": 2575,
+  "trait_ideas": 197,
+  "translations": 14234,
+  "unknowns": 79,
+  "voice_people": 206,
+  "voice_sides": 75,
+  "voices": 324,
+  "work_editions": 3,
+  "works": 3
+ },
+ "schema_changes": {},
+ "contributions_added": [
+  {
+   "folder": "contributions/toledo-nicolas-de-la-vina-madrid-1643-01",
+   "holds": "Nicolás de la Viña, coachman born a slave, who put on the shackles in the prison of Madrid, 1643-1644"
+  },
+  {
+   "folder": "contributions/toledo-isabel-maria-de-montoya-gitana-1671-01",
+   "holds": "Isabel María de Montoya, gitana of Valencia, who told fortunes in Toledo, 1671"
+  },
+  {
+   "folder": "contributions/toledo-francisco-de-cordoba-berberisco-1593-1597-01",
+   "holds": "Francisco de Córdoba, Berber healer, branded and freed, tried twice, 1593-1597"
+  },
+  {
+   "folder": "contributions/toledo-tome-garcia-mendigo-1671-01",
+   "holds": "Tomé García, shoemaker and beggar from Galicia, 1671"
+  },
+  {
+   "folder": "contributions/toledo-juan-frances-mesonero-1560-01",
+   "holds": "Juan Francés, horse healer from Toulouse, 1560"
+  },
+  {
+   "folder": "contributions/toledo-gregoria-de-alfonso-pata-1779-01",
+   "holds": "Gregoria de Alfonso Pata, accused by a healer of a bewitching, 1779"
+  },
+  {
+   "folder": "contributions/toledo-maria-de-la-cruz-alcala-1631-01",
+   "holds": "María de la Cruz, widow of Alcalá, accused of a bewitching, 1631"
+  },
+  {
+   "folder": "contributions/toledo-isabel-martinez-hechicera-madrid-1598-01",
+   "holds": "Isabel Martínez, widow and healer in Madrid, 1598-1599"
+  }
+ ],
+ "files": {
+  "data/DICTIONARY.md": {
+   "sha256": "40aa50cf911371d783fce6dd1cb3bb24babd80d8746ea962edb7d443992e2647",
+   "bytes": 128233
+  },
+  "data/README.md": {
+   "sha256": "34c5480238576ce5fd6d7b9cf9defdbe5f60c2b32d556e4d571270a60db20e28",
+   "bytes": 1668
+  },
+  "data/SHA256SUMS": {
+   "sha256": "636353298e2701e77bff819b154f579354a35921c515be092bd44faffb2ca5bf",
+   "bytes": 94
+  },
+  "data/marginalia-public.sqlite.xz": {
+   "sha256": "661eb2db56cdcbaee23a79b7ee3ee7b76b136dce63e1179276967793b0664d9c",
+   "bytes": 53353488
+  },
+  "data/graph/edges.csv": {
+   "sha256": "7df2005b838503632fdc6538328e617cf01c9772f50acc31f91d0301b8be5f78",
+   "bytes": 6330518
+  },
+  "data/graph/nodes.csv": {
+   "sha256": "815ffc9cd7afd170ac8498cce591f21ccd0b6ceedc32a1bc1a4a57a7e1eb74ee",
+   "bytes": 2418797
+  },
+  "data/tables/argument_links.jsonl": {
+   "sha256": "7c70516e70b90c1076a0a35bb7a17fcf507a4fe902b4d8cdfdc52fc84d648421",
+   "bytes": 215405
+  },
+  "data/tables/argument_readings.jsonl": {
+   "sha256": "642bba26a49f24e577370a6bddba25bafa4f246a84d914b36e049ea97ed921dc",
+   "bytes": 14623
+  },
+  "data/tables/argument_texts.jsonl": {
+   "sha256": "22e2177cfb02be6045c15eabcee4d7a275fde89adf2a6ab55de82d26456e7c5f",
+   "bytes": 875745
+  },
+  "data/tables/arguments.jsonl": {
+   "sha256": "2f5b7087aa028c7972492b9677b00d94f64e8d8a91a6ef529caf4a777ee93ca1",
+   "bytes": 1169605
+  },
+  "data/tables/basis_readings.jsonl": {
+   "sha256": "46f8b6a13a9be449ff630227f9f3031cda935ac8af54ed45128909cadd1e8596",
+   "bytes": 1146864
+  },
+  "data/tables/cases.jsonl": {
+   "sha256": "cf96358545ff9a1c5338c55a4be498a98df70e626359e07d861ef1c1bb8cd232",
+   "bytes": 9766324
+  },
+  "data/tables/characters.jsonl": {
+   "sha256": "ca7623be071ef3484f74a4162667e48731da96c48cc58dc8ac019464ceb07a06",
+   "bytes": 1015108
+  },
+  "data/tables/claim_codes.jsonl": {
+   "sha256": "0d2e46d4b74f7af64701d91eef29b819a63b2aa3c90bb8ad56c6cd8e398170ab",
+   "bytes": 135984
+  },
+  "data/tables/claim_links.jsonl": {
+   "sha256": "da8b369b74a9aa16a7175badde4527f1dc831a697bbbe8056612fbb47bae9498",
+   "bytes": 62268
+  },
+  "data/tables/claim_trades.jsonl": {
+   "sha256": "16be2dd5c97b04a43c39b13c0f104cba921be624cea8cb511acd9eea8733b138",
+   "bytes": 834261
+  },
+  "data/tables/claims.jsonl": {
+   "sha256": "8174fc78e79d9d7291170fb1407b1fe8a9ef24def2526049368de2dd39e89bb1",
+   "bytes": 85981794
+  },
+  "data/tables/collectives.jsonl": {
+   "sha256": "7b70798efe0e548c42a7d67e7c070f8e3d767b22dede620915df1d96c88bd211",
+   "bytes": 936381
+  },
+  "data/tables/corrections.jsonl": {
+   "sha256": "a573b55acacec36473174b7f4c9bab2de8928111e997c03e103814151f0a7d9f",
+   "bytes": 3211150
+  },
+  "data/tables/episodes.jsonl": {
+   "sha256": "0bef0ad8d2efb22475073853bd85ff8dfe09b7c000d05ea945e5ed89051f0ec0",
+   "bytes": 877733
+  },
+  "data/tables/event_groups.jsonl": {
+   "sha256": "8a58415bed2bbfdc9a7d19a4971b6c642f3bf48cbb3c0a915948b9e9b054e04a",
+   "bytes": 1887847
+  },
+  "data/tables/event_impacts.jsonl": {
+   "sha256": "19e8419730b84792abc5362cb9bce6ba16191fec17bdf12b5f63ca31657161ab",
+   "bytes": 995319
+  },
+  "data/tables/event_sizes.jsonl": {
+   "sha256": "2c4bc4fe672248cd3ffc0034397dcb333b0529e056842b1d8744639737867983",
+   "bytes": 1635442
+  },
+  "data/tables/events.jsonl": {
+   "sha256": "8a9c738d032b452bafcc3c90b12d5350910d3e2efb922ab29695c936c6891e89",
+   "bytes": 10133187
+  },
+  "data/tables/group_attributes.jsonl": {
+   "sha256": "31eaaeddeef3dc0a00310fc73a7c5cd1fb418529c64ad30ef801c76821330e95",
+   "bytes": 104163
+  },
+  "data/tables/group_bases.jsonl": {
+   "sha256": "a8f2f12ec60863d14a9f09239bfc960b705c25d4a9358ff76850fe161e683b20",
+   "bytes": 432814
+  },
+  "data/tables/group_consequences.jsonl": {
+   "sha256": "a935d4d1e7dce2ac71253bedb0e594c834fdce887f2bf39f196a0fbf51048d9a",
+   "bytes": 174107
+  },
+  "data/tables/groups.jsonl": {
+   "sha256": "637eabeb22e86a200a16931049a1203c8be051fdfef60b827ec68dbae896711d",
+   "bytes": 48368
+  },
+  "data/tables/harms.jsonl": {
+   "sha256": "5df7d79c75dfba15b605f83fb4eb30abc2f5c6e7e5a1b9dc0c835556fb52ffb3",
+   "bytes": 211695
+  },
+  "data/tables/idea_words.jsonl": {
+   "sha256": "239b282a0183b18d4223443fdedbdbd60638ac0fe350f9372406c6189d04c2c2",
+   "bytes": 1578445
+  },
+  "data/tables/institution_acts.jsonl": {
+   "sha256": "ab2f6c472b1e57341653b3d133c97e93a65bc4daf2ecd52a29e3428ef06f15ec",
+   "bytes": 822234
+  },
+  "data/tables/institution_mentions.jsonl": {
+   "sha256": "bbc94d790f2a497eb3fe1c84d601afc1c222878c16f62cc41345f9a7e25d72f4",
+   "bytes": 639009
+  },
+  "data/tables/institution_names.jsonl": {
+   "sha256": "241dbd1c5086d1980187c73613b365f0a880d67a22994aceab6b42f4e9f9e195",
+   "bytes": 12884
+  },
+  "data/tables/institution_powers.jsonl": {
+   "sha256": "36226b0b10d3b997b611f561802eb2188f59def3bd831fd13449221b7004420f",
+   "bytes": 142731
+  },
+  "data/tables/institution_relations.jsonl": {
+   "sha256": "5ac41b6ab16ffeb500f7ed000565c89096386bd86903ae6a09c12a17b9313c23",
+   "bytes": 14593
+  },
+  "data/tables/institutions.jsonl": {
+   "sha256": "c53042d5e729d60d44f08cbdfa5015e455b98414018ece5d8734bd00a35ec7d7",
+   "bytes": 33033
+  },
+  "data/tables/interpretations.jsonl": {
+   "sha256": "af9d6b8bffa3ec6a86a032c1802d012d22a50ad7b237674838de81e5972e7733",
+   "bytes": 1804008
+  },
+  "data/tables/judgements.jsonl": {
+   "sha256": "2126cb3bcdd95e8965923bdd220253b21c8e0ec8305c89cae3cd6438ce5a97d4",
+   "bytes": 7222526
+  },
+  "data/tables/life_clashes.jsonl": {
+   "sha256": "f68811115d63cae3403c25cd7735b2af887fafa17c9068128ce0444c42b5276d",
+   "bytes": 220
+  },
+  "data/tables/life_persons.jsonl": {
+   "sha256": "7a7270da57153db502cbcd514ae9b82c286276e12ce416cef8b41cca0d7dbf87",
+   "bytes": 12875
+  },
+  "data/tables/life_route_steps.jsonl": {
+   "sha256": "a07ffc81b7ffb0ed8c95bb5aac7a8d4827659ef92035eb2104f8b1a17e7ea532",
+   "bytes": 3981
+  },
+  "data/tables/life_stops.jsonl": {
+   "sha256": "5508ca1421be0616d5ebc094c99c9a31f5714ad664939c43bc5e8c4ba4669566",
+   "bytes": 43997
+  },
+  "data/tables/lives.jsonl": {
+   "sha256": "8fc57362ea82596307d180314511bfe1b9a7c800b509beaeabed498c6df6ed6b",
+   "bytes": 4574
+  },
+  "data/tables/measures.jsonl": {
+   "sha256": "88f957333a516768b30937bc19c235c3fd425065a044319da1e1d5a2afbd2668",
+   "bytes": 216354
+  },
+  "data/tables/meta.jsonl": {
+   "sha256": "99e505f43ad68ad10c86efc72213b3fa6fc6932fc71fe6337b5146924e4b7fce",
+   "bytes": 1873
+  },
+  "data/tables/money.jsonl": {
+   "sha256": "674a692937b1c00d6edc8e942baeeda3a3671f18b4d381b48973722d97b5e5a4",
+   "bytes": 821978
+  },
+  "data/tables/names.jsonl": {
+   "sha256": "d5df082a9e2c3e73bd7daf6c272296a1dccd4c3a9081164f6ea42b2e8366d18e",
+   "bytes": 9496453
+  },
+  "data/tables/offences.jsonl": {
+   "sha256": "3db2a0847cc4c7f2c49f90e09618249dc8fecb463bb30584e1b868c5eb1bf5bb",
+   "bytes": 869272
+  },
+  "data/tables/outcomes.jsonl": {
+   "sha256": "bbbacbd197db3c5a230536ef8ce07f472d505aae5d374f761d1df9e770502a4a",
+   "bytes": 358224
+  },
+  "data/tables/page_numbers.jsonl": {
+   "sha256": "27239a35e03dff79bc75a9057e14f67b82f7ed8e9fbd9b1faad83ec29d595c79",
+   "bytes": 1570853
+  },
+  "data/tables/passage_checks.jsonl": {
+   "sha256": "2b9dd83f0dda6b6f13355de0bd23bb284e127fb77755622626d985f37c1b9983",
+   "bytes": 4608
+  },
+  "data/tables/passage_links.jsonl": {
+   "sha256": "d56807e92762484412da26f0991ad386d6330a7e7064a5b2f5ae870e1242b317",
+   "bytes": 35714661
+  },
+  "data/tables/passage_locations.jsonl": {
+   "sha256": "af018ea11ea5771484aa2acd37982e8bd5f2017085063ea03247914a388ef700",
+   "bytes": 10640401
+  },
+  "data/tables/passages.jsonl": {
+   "sha256": "9c3cde93fdbecb9a93d4fe75ed058f04843e631b4752b11f0274ebb442439e9c",
+   "bytes": 29787374
+  },
+  "data/tables/passages_left_out.jsonl": {
+   "sha256": "c323c923d5a666b5ff041f6a536678a82d9d65224ab0358e1e7ff097f1fb7db5",
+   "bytes": 403385
+  },
+  "data/tables/penalties.jsonl": {
+   "sha256": "26e73b63e6192d18ac3a1a078ec6487d36b271d8ef93193a2e7f7f2335c47752",
+   "bytes": 599711
+  },
+  "data/tables/persons.jsonl": {
+   "sha256": "99be217b0c7576b75d9d7013eaf55e7507ace8250c8e1a823a030130edd0ac61",
+   "bytes": 18737726
+  },
+  "data/tables/phrase_groups.jsonl": {
+   "sha256": "fece12ba8bdd7ec4748576d05e7ad9a25a4432d4477bd2b50b60b8f1080148fb",
+   "bytes": 2956758
+  },
+  "data/tables/place_names.jsonl": {
+   "sha256": "efb46e3e259ff24b1ef52afeeee4efac98293c240f997d5039824d3a7c993d7c",
+   "bytes": 28280
+  },
+  "data/tables/place_readings.jsonl": {
+   "sha256": "4705d322b1503135ac0d80dfcdae958fb9be51e75907bed9c963b7cc16eb1b11",
+   "bytes": 7779
+  },
+  "data/tables/place_relations.jsonl": {
+   "sha256": "77924687cb86dbbab41723333dd54ca392c1761a579887974a38e76f538e2b32",
+   "bytes": 13632
+  },
+  "data/tables/place_wordings.jsonl": {
+   "sha256": "abd7bdd903705ffbd27617441a6e7701cb9cc6e70b03fcd72a19f001ac699f32",
+   "bytes": 383588
+  },
+  "data/tables/places.jsonl": {
+   "sha256": "772308c60db992216e2080cf0bdaf1687b1a2f8ac90581ccd2d7656b24f0573c",
+   "bytes": 702322
+  },
+  "data/tables/portrayals.jsonl": {
+   "sha256": "a1dadb621b80ced4ca856a17091c9bcc1ee053dba24515e364b2a4b0b61e8f63",
+   "bytes": 5432929
+  },
+  "data/tables/primary_sources.jsonl": {
+   "sha256": "f6b9978bfbf60e18393731e9aa3644ba744d40b1707aafac70479c8fea2dfe3d",
+   "bytes": 215146
+  },
+  "data/tables/profiles.jsonl": {
+   "sha256": "0e013bdc48d32c484b22a02d83620659e7e741e4a177ee7001cf6d7ac614079a",
+   "bytes": 3717680
+  },
+  "data/tables/question_replies.jsonl": {
+   "sha256": "7294d373ac81d51744ade7eb0c3adc5cce0cd9aba91b5281fed7d2f36af9506e",
+   "bytes": 896429
+  },
+  "data/tables/reading_pass.jsonl": {
+   "sha256": "8bf9599bb1e84f9b12159449d66c27810ec7d38934be615d7664ebdc1c9ade7b",
+   "bytes": 437267
+  },
+  "data/tables/readings.jsonl": {
+   "sha256": "4dbd4c20779ebc7d24b9d1df8161d0ebde1d310f3f691df243ba7695e8ed115a",
+   "bytes": 829941
+  },
+  "data/tables/redirects.jsonl": {
+   "sha256": "212f41f0b61b3344876aead01bc58aa1a61c14d6bf9d50c2a1258784240fe056",
+   "bytes": 3460665
+  },
+  "data/tables/route_steps.jsonl": {
+   "sha256": "85c742d45612ffc484b81e04d40f016165bbe7f841b9c5cf6a304f6c551a8add",
+   "bytes": 2418815
+  },
+  "data/tables/rules_invoked.jsonl": {
+   "sha256": "fe31663c3f0738dfef148861e367ec9caffac5105d8e851fe4acad858c579d43",
+   "bytes": 133271
+  },
+  "data/tables/saying_roles.jsonl": {
+   "sha256": "febf6782f3d7d5934786db58ca8e238dd54c624cc1ca81602cbce062b23ce809",
+   "bytes": 6826652
+  },
+  "data/tables/saying_texts.jsonl": {
+   "sha256": "c2b908a5183201a67a519b560f5fc96ce1a117c9601f53b34271da5de224afc3",
+   "bytes": 3541378
+  },
+  "data/tables/sayings.jsonl": {
+   "sha256": "b0a38e7c69673118597a853a4a7533682f8e338aebe8c2cb3bee292b86ba7c67",
+   "bytes": 4924171
+  },
+  "data/tables/searches.jsonl": {
+   "sha256": "b3a28425e0c23d1423317770cc01303526615eeff82bff370b0ee97619f9676a",
+   "bytes": 36338
+  },
+  "data/tables/source_makers.jsonl": {
+   "sha256": "2d77f20678cf180eea48a18ba6a33f61611fea36434903a7fde51f8c12d29e46",
+   "bytes": 539440
+  },
+  "data/tables/source_read_in.jsonl": {
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "bytes": 0
+  },
+  "data/tables/source_remarks.jsonl": {
+   "sha256": "b786047655ee3f342a333ebfaa8ea93ef21433149a0069c6321b6fd1e78c4762",
+   "bytes": 531878
+  },
+  "data/tables/sources.jsonl": {
+   "sha256": "1e05a34cd6da2c008947bdd52c73de4ffe4d03a3327139b13287f10208a8e151",
+   "bytes": 1875399
+  },
+  "data/tables/stance_markers.jsonl": {
+   "sha256": "a4930ef382ff77e184250ea3eae2fde9ec6f247b899760889c896da9b7b28505",
+   "bytes": 194098
+  },
+  "data/tables/stance_records.jsonl": {
+   "sha256": "a75e54267e6014029baa64af1f590e53ab0903c265a1865fdaee6ecfc095c68d",
+   "bytes": 1368840
+  },
+  "data/tables/stances.jsonl": {
+   "sha256": "11160b1ded02378b4b311e7e0b86a566bbf36a6382bc80a49f67ecc8e4dfbd34",
+   "bytes": 16110026
+  },
+  "data/tables/statements.jsonl": {
+   "sha256": "13326ee5bce339655c921a086ef88472f8216ed19b4d016493f6d89426a1396e",
+   "bytes": 16558743
+  },
+  "data/tables/stops.jsonl": {
+   "sha256": "5d1d99b38cda12b6d00e0e7d72098a363514b189452693d9c5f2516991ed55bd",
+   "bytes": 62076895
+  },
+  "data/tables/support_gaps.jsonl": {
+   "sha256": "2fe0fe12c8dc3c2c4f28a50df4eba705cf1093f33bf7a12f7047e0f8a04da101",
+   "bytes": 978909
+  },
+  "data/tables/trait_ideas.jsonl": {
+   "sha256": "6d13c8a59ddc42b5ba0c8b70fdac3ca0fe5d77075285e1b81bf8b94859a9020a",
+   "bytes": 632196
+  },
+  "data/tables/translations.jsonl": {
+   "sha256": "771a47d7805ad792634f8967b374c8c8ae6615e4f0e3b25214d1af5f42ea0ff5",
+   "bytes": 36394615
+  },
+  "data/tables/unknowns.jsonl": {
+   "sha256": "568f8697ebf852154267e9aff5b0825a415dc849d31a2dffba9b5fa58e6ce2aa",
+   "bytes": 299331
+  },
+  "data/tables/unverified_quotes.jsonl": {
+   "sha256": "4e06bdd3a1c5122c8ee325a22cc1a8a124967c6075e50ff456690457ce5b20c7",
+   "bytes": 196269
+  },
+  "data/tables/vocabulary.jsonl": {
+   "sha256": "d7f446ac1202f1d6b19a14ca8ac42a6283be5cdebb6439e823981995b0563f24",
+   "bytes": 290302
+  },
+  "data/tables/voice_people.jsonl": {
+   "sha256": "76019ca5ef8ac26b3fa51ed45e471b0ae60c44c0c38545beb45bf9418e038a46",
+   "bytes": 425896
+  },
+  "data/tables/voice_sides.jsonl": {
+   "sha256": "d2311398e79189255bf220f373c56b5b39f70f656242db0b6f6b7b1d10908f74",
+   "bytes": 150913
+  },
+  "data/tables/voices.jsonl": {
+   "sha256": "cc638b20c76d0cfcef70937d612a592fbacb56e423f62682d516dc63ae74e63d",
+   "bytes": 1996783
+  },
+  "data/tables/work_editions.jsonl": {
+   "sha256": "08eaee98e25ce1b659fd6971670041bdd93c039d79fe38187253ebd3cb4bfaef",
+   "bytes": 111986
+  },
+  "data/tables/works.jsonl": {
+   "sha256": "9adb569daa55773b157e0abdd6652638097a6b3781e8b4c99203f37038088a8c",
+   "bytes": 271454
+  }
+ },
+ "checks": "releases/6.0.95/tests.json",
+ "provenance": "releases/6.0.95/provenance.json",
+ "how_to_verify": "python3 tools/verify_release.py --full"
+}
