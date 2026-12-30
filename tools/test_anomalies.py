@@ -8,8 +8,9 @@ def copy():
     F.db(); c=sqlite3.connect(':memory:'); F.db().backup(c); c.row_factory=sqlite3.Row; return c
 def add(c,table,**x): c.execute(f"INSERT INTO {table} ({','.join(x)}) VALUES ({','.join('?'*len(x))})",list(x.values()))
 def person(c,i,**x):
-    must={r[1]:'' if 'CHAR' in (r[2] or '').upper() or 'TEXT' in (r[2] or '').upper() else 0 for r in c.execute('PRAGMA table_info(persons)') if r[3] and r[4] is None}
-    add(c,'persons',**{**must,'id':i,'name':i,'label':i,**x}); add(c,'entities',id=i,kind='person',label=i)
+    t='actors' if c.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='actors'").fetchone() else 'persons'   # up to 6.0.96 people had a table of their own
+    must={r[1]:'' if 'CHAR' in (r[2] or '').upper() or 'TEXT' in (r[2] or '').upper() else 0 for r in c.execute(f'PRAGMA table_info({t})') if r[3] and r[4] is None}
+    add(c,t,**{**must,**({'kind':'person'} if t=='actors' else {}),'id':i,'name':i,'label':i,**x}); add(c,'entities',id=i,kind='person',label=i)
 def event(c,i,**x):
     must={r[1]:'' if 'TEXT' in (r[2] or '').upper() else 0 for r in c.execute('PRAGMA table_info(events)') if r[3] and r[4] is None}
     add(c,'events',**{**must,'id':i,'title_es':i,'date_text':'x','standing':1,**x}); add(c,'entities',id=i,kind='event',label=i)

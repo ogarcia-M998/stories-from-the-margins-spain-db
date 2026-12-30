@@ -915,6 +915,14 @@ patient|enfermo|
 forced|forzado|galley or forced labour
 works_there|trabaja allí|
 lives_there|vive allí|"""),
+actor_kind=_v('''person|persona|One human being
+collective|colectivo|More than one, or a body: form says which'''),
+actor_form=_v('''person|persona|One human being
+people_together|personas nombradas juntas|People whom a paper names or counts together. No body, and no name of its own
+lasting_group|grupo que dura|People with something in common that lasts: a community, a family, a household, a trade, a crew, a gang. It has nothing to do with the names in groups
+site|sitio con su gente|A place, with whoever was kept, lived or worked there: a galley, a brothel, an enclosure, a private house
+institution|institución|A body with offices or rules that outlives its members: a court, a council, a convent, a hospital, a prison, a confraternity
+not_sorted|sin clasificar|A collective whose type is "other", or not said'''),
 collective_type=_v("""confraternity|cofradía|
 town_council|concejo|
 trade|oficio|
@@ -1300,6 +1308,7 @@ outside_lineage|marginalidades fuera del linaje|
 offices|autoridades|
 several|varios|"""),
 name_type=_v("""main|principal|
+in_our_records|en nuestras fichas|How our records write the name of an institution. Not the spelling of a document
 spelling|grafía|
 alias|alias|
 before_baptism|antes del bautismo|
@@ -1378,6 +1387,8 @@ WOMEN_WORD=r'(?:las )?(?:mujeres|mugeres|mujer|muger|hembras?|women|woman)$'
 CHARGE_LABEL_PLUS=CHARGE_LABEL[:-3]+r'|contrabandistas?|renegad[oa]s?)\b'
 ACT_WORDS=r'(?:hechiceria|brujeria|curaciones?|amancebamiento|bigamia|sodomia|judaismo|mahometismo|herejia|blasfemia|proposiciones|vagancia|rebelion|bandolerismo|condenad|procesad|penitenciad)'
 MODERN={'cataloguer','scholar','researcher'}   # not voices of the period
+FORM_OF={**dict.fromkeys('family household community trade work_crew gang'.split(),'lasting_group'),**dict.fromkeys('galley brothel enclosure private_place'.split(),'site'),**dict.fromkeys('confraternity town_council institution office leper_house religious_order board brotherhood convent aljama refuge hospital prison'.split(),'institution'),'people_named_together':'people_together'}   # from the type of a collective to its form; the rest are not_sorted
+def form(kind,type_=None,institution=None): return 'person' if kind=='person' else 'institution' if institution else FORM_OF.get(type_,'not_sorted')
 TIME_UNITS={'day','week','month','year'}; ASPECT_UNITS={'duration':TIME_UNITS,'repetition':{'occurrence'},'territory':{'place','league','authority'}}
 PARENT_KINDS={'birth','adoptive','foster','step'}
 VOCAB.update(MORE_VOCAB)

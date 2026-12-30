@@ -2,7 +2,7 @@
 
 *Written by `tools/diagram.py` from the definition of the tables. Do not edit by hand.* [En español](DIAGRAM.es.md).
 
-It has 102 tables, 1302 fields and 315 joins. 91 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
+It has 99 tables, 1298 fields and 313 joins. 88 of the tables are published in [`data/`](../data/README.md). The other 11 belong to the working files: they are described here so that anybody can see how the database is made, but their rows are not published.
 
 What each field means is in the [data dictionary](data-dictionary.md), and why the database is built this way in [SCHEMA.md](SCHEMA.md). If a field was added after the last release, it is drawn here already and its data come with the next one.
 
@@ -20,10 +20,10 @@ An arrow goes from the part that holds the field to the part that it leads to. T
 flowchart TB
   sources["<b>Documents and the words copied from them</b><br/>13 tables"]
   claims["<b>What a source says: the claims</b><br/>13 tables"]
-  people["<b>People, collectives and joined lives</b><br/>8 tables"]
+  people["<b>People, collectives and joined lives</b><br/>7 tables"]
   events["<b>Events and what they did</b><br/>4 tables"]
   places["<b>Places and routes</b><br/>7 tables"]
-  institutions["<b>Institutions: courts, councils, tribunals, parishes</b><br/>7 tables"]
+  institutions["<b>Institutions: courts, councils, tribunals, parishes</b><br/>5 tables"]
   groups["<b>Names of groups, and the reasons given for them</b><br/>7 tables"]
   sayings["<b>Who says what, and whether they affirm it</b><br/>19 tables"]
   arguments["<b>Arguments</b><br/>4 tables"]
@@ -41,8 +41,8 @@ flowchart TB
   claims -->|3| works
   claims -->|2| sayings
   people -->|1| groups
-  people -->|2| sources
   people -->|2| places
+  people -->|2| sources
   people -->|2| claims
   events -->|1| people
   events -->|2| places
@@ -52,7 +52,7 @@ flowchart TB
   places -->|8| people
   places -->|3| events
   places -->|6| claims
-  institutions -->|2| people
+  institutions -->|7| people
   institutions -->|1| places
   institutions -->|4| events
   institutions -->|4| sources
@@ -553,72 +553,94 @@ erDiagram
 
 ### People, collectives and joined lives
 
-- [`entities`](data-dictionary.md#entities), [`persons`](data-dictionary.md#persons), [`names`](data-dictionary.md#names), `redirects`, [`lives`](data-dictionary.md#lives), [`life_persons`](data-dictionary.md#life_persons), [`life_clashes`](data-dictionary.md#life_clashes), [`collectives`](data-dictionary.md#collectives).
+- [`entities`](data-dictionary.md#entities), [`actors`](data-dictionary.md#actors), [`names`](data-dictionary.md#names), `redirects`, [`lives`](data-dictionary.md#lives), [`life_persons`](data-dictionary.md#life_persons), [`life_clashes`](data-dictionary.md#life_clashes).
 
 ```mermaid
 erDiagram
-  entities ||--o{ persons : "id"
-  groups |o..o{ persons : "groups"
-  lives |o--o{ persons : "life_id"
-  records ||--o{ names : "record_id"
-  persons ||--o{ names : "person_id"
+  entities ||--o{ actors : "id"
+  groups |o..o{ actors : "groups"
+  lives |o--o{ actors : "life_id"
+  places |o--o{ actors : "place_id"
+  sources |o--o{ actors : "source_id"
+  batches ||--o{ actors : "batch"
+  batches ||--o{ actors : "institution_batch"
+  actors ||--o{ names : "actor_id"
+  actors |o--o{ names : "person_id"
+  records |o--o{ names : "record_id"
   sources |o--o{ names : "source_id"
+  batches |o--o{ names : "batch"
   records |o..o{ redirects : "record_id"
   versions |o..o{ redirects : "record_id"
-  persons |o..o{ redirects : "person_id"
+  actors |o..o{ redirects : "person_id"
   entities |o..o{ redirects : "entity_id"
   places |o..o{ redirects : "entity_id"
-  persons ||--o{ lives : "main_person_id"
+  actors ||--o{ lives : "main_person_id"
   lives ||--o{ life_persons : "life_id"
-  persons ||--o{ life_persons : "person_id"
-  persons |o--o{ life_persons : "linked_to"
+  actors ||--o{ life_persons : "person_id"
+  actors |o--o{ life_persons : "linked_to"
   lives ||--o{ life_clashes : "life_id"
-  persons |o--o{ life_clashes : "person_id"
-  persons |o--o{ life_clashes : "other_person_id"
+  actors |o--o{ life_clashes : "person_id"
+  actors |o--o{ life_clashes : "other_person_id"
   claims |o--o{ life_clashes : "claim_id"
   claims |o--o{ life_clashes : "other_claim_id"
-  entities ||--o{ collectives : "id"
-  places |o--o{ collectives : "place_id"
-  sources |o--o{ collectives : "source_id"
-  batches ||--o{ collectives : "batch"
   entities {
     text id PK
     text kind "required"
     text label "required"
   }
-  persons {
+  actors {
     text id PK, FK
-    text name
+    text kind "required"
+    text form "required"
     text label "required"
+    text label_en
+    text label_status
+    text name
     text sex
-    text level "required"
+    text level
     json study
+    json groups FK "required"
+    date active_from
+    date active_to
+    date mentioned_until "not published"
+    text verification "required"
+    int n_sources "required"
+    bool disputed "required"
+    text summary_es
+    text summary_en
+    text life_story_es
+    text life_story_en
+    text translation_status
+    text not_to_confuse_with
+    text note "not published"
     date birth_from
     date birth_to
     text birth_basis
     date death_from
     date death_to
     text death_basis
-    date active_from
-    date active_to
-    date mentioned_until "not published"
-    json groups FK "required"
-    text summary_es
-    text summary_en
-    text life_story_es
-    text life_story_en
-    text translation_status
     bool story_to_check "not published, required"
-    text not_to_confuse_with
-    text verification "required"
-    int n_sources "required"
-    bool disputed "required"
-    text note "not published"
     text life_id FK
+    text type
+    bool type_disputed "not published, required"
+    text place
+    text place_id FK
+    text date_text
+    date date_from
+    date date_to
+    text source_id FK
+    bool standing "required"
+    text batch FK "not published, required"
+    text institution_kind
+    text institution_unit "required"
+    text institution_note_es
+    text institution_note_en
+    text institution_batch FK "not published, required"
   }
   names {
-    text record_id FK "not published, required"
-    text person_id FK "required"
+    text actor_id FK "required"
+    text person_id FK
+    text record_id FK "not published"
     text wording "required"
     text type "required"
     text source_id FK
@@ -628,6 +650,7 @@ erDiagram
     bool doubtful "required"
     text search_key "required"
     text loose_key "required"
+    text batch FK "not published"
   }
   redirects {
     text record_id PK, FK
@@ -664,24 +687,6 @@ erDiagram
     text other_claim_id FK
     text note
     text found_by "required"
-  }
-  collectives {
-    text id PK, FK
-    text description_es "required"
-    text description_en
-    text type
-    bool type_disputed "not published, required"
-    text sex
-    text place
-    text place_id FK
-    text date_text
-    date date_from
-    date date_to
-    text level
-    text source_id FK
-    bool standing "required"
-    text note "not published"
-    text batch FK "not published, required"
   }
 ```
 
@@ -799,7 +804,7 @@ erDiagram
   batches ||--o{ place_names : "batch"
   places |o--o{ place_relations : "place_id"
   places |o--o{ place_relations : "other_place_id"
-  collectives |o--o{ place_relations : "collective_id"
+  actors |o--o{ place_relations : "collective_id"
   events |o--o{ place_relations : "event_id"
   sources ||--o{ place_relations : "source_id"
   batches ||--o{ place_relations : "batch"
@@ -818,14 +823,14 @@ erDiagram
   events |o..o{ life_stops : "event_id"
   claims |o..o{ life_stops : "claim_id"
   sources |o..o{ life_stops : "source_id"
-  persons |o..o{ life_stops : "person_id"
+  actors |o..o{ life_stops : "person_id"
   lives |o..o{ life_route_steps : "who_id"
   places |o..o{ life_route_steps : "from_place_id"
   places |o..o{ life_route_steps : "to_place_id"
   claims |o..o{ life_route_steps : "from_claim_id"
   claims |o..o{ life_route_steps : "to_claim_id"
-  persons |o..o{ life_route_steps : "from_person_id"
-  persons |o..o{ life_route_steps : "to_person_id"
+  actors |o..o{ life_route_steps : "from_person_id"
+  actors |o..o{ life_route_steps : "to_person_id"
   places {
     text id PK
     text name "required"
@@ -1031,49 +1036,32 @@ erDiagram
 
 ### Institutions: courts, councils, tribunals, parishes
 
-- [`institutions`](data-dictionary.md#institutions), [`institution_names`](data-dictionary.md#institution_names), [`institution_relations`](data-dictionary.md#institution_relations), [`institution_powers`](data-dictionary.md#institution_powers), [`institution_acts`](data-dictionary.md#institution_acts), [`institution_mentions`](data-dictionary.md#institution_mentions), [`source_makers`](data-dictionary.md#source_makers).
+- [`institution_relations`](data-dictionary.md#institution_relations), [`institution_powers`](data-dictionary.md#institution_powers), [`institution_acts`](data-dictionary.md#institution_acts), [`institution_mentions`](data-dictionary.md#institution_mentions), [`source_makers`](data-dictionary.md#source_makers).
 
 ```mermaid
 erDiagram
-  collectives ||--o{ institutions : "collective_id"
-  batches ||--o{ institutions : "batch"
-  institutions ||--o{ institution_names : "collective_id"
-  batches ||--o{ institution_names : "batch"
-  institutions ||--o{ institution_relations : "institution_id"
-  institutions |o--o{ institution_relations : "other_id"
+  actors ||--o{ institution_relations : "institution_id"
+  actors |o--o{ institution_relations : "other_id"
   places |o--o{ institution_relations : "place_id"
   events |o--o{ institution_relations : "event_id"
   sources ||--o{ institution_relations : "source_id"
   batches ||--o{ institution_relations : "batch"
-  institutions ||--o{ institution_powers : "institution_id"
+  actors ||--o{ institution_powers : "institution_id"
   events |o--o{ institution_powers : "rule_event_id"
   sources ||--o{ institution_powers : "source_id"
   batches ||--o{ institution_powers : "batch"
   claims |o--o{ institution_acts : "claim_id"
   events |o--o{ institution_acts : "event_id"
-  institutions |o--o{ institution_acts : "institution_id"
-  persons |o--o{ institution_acts : "person_id"
+  actors |o--o{ institution_acts : "institution_id"
+  actors |o--o{ institution_acts : "person_id"
   sources ||--o{ institution_acts : "source_id"
   batches ||--o{ institution_acts : "batch"
-  institutions ||--o{ institution_mentions : "institution_id"
+  actors ||--o{ institution_mentions : "institution_id"
   claims |o..o{ institution_mentions : "record_id"
   event_impacts |o..o{ institution_mentions : "record_id"
   sources ||--o{ source_makers : "source_id"
-  institutions |o--o{ source_makers : "institution_id"
+  actors |o--o{ source_makers : "institution_id"
   batches ||--o{ source_makers : "batch"
-  institutions {
-    text collective_id PK, FK
-    text kind "required"
-    text unit "required"
-    text note
-    text batch FK "not published, required"
-  }
-  institution_names {
-    text collective_id PK, FK
-    text name PK
-    text search_key "required"
-    text batch FK "not published, required"
-  }
   institution_relations {
     text id PK
     text institution_id FK "required"
@@ -1630,7 +1618,7 @@ erDiagram
 ```mermaid
 erDiagram
   sources ||--o{ argument_texts : "source_id"
-  persons |o..o{ argument_texts : "speaker_persons"
+  actors |o..o{ argument_texts : "speaker_persons"
   places |o--o{ argument_texts : "place_id"
   argument_texts |o..o{ argument_texts : "answers"
   argument_texts ||--o{ arguments : "text_id"
@@ -1727,7 +1715,7 @@ erDiagram
   sources ||--o{ work_editions : "source_id"
   works ||--o{ characters : "work_id"
   groups |o..o{ characters : "groups"
-  persons |o--o{ characters : "real_person_id"
+  actors |o--o{ characters : "real_person_id"
   works ||--o{ episodes : "work_id"
   characters |o..o{ episodes : "by_ids"
   characters |o..o{ episodes : "to_ids"
@@ -1875,7 +1863,7 @@ erDiagram
 
 ```mermaid
 erDiagram
-  persons ||--o{ records : "person_id"
+  actors ||--o{ records : "person_id"
   batches ||--o{ records : "batch"
   entities ||--o{ versions : "entity_id"
   batches ||--o{ versions : "batch"
@@ -2018,7 +2006,7 @@ A field with a list of identifiers, a field that may lead to several tables, and
 |---|---|
 | `institution_mentions.record_id` | `claims`, `event_impacts` |
 | `redirects.record_id` | `records`, `versions` |
-| `redirects.person_id` | `persons` |
+| `redirects.person_id` | `actors` |
 | `redirects.entity_id` | `entities`, `places` |
 | `claim_links.other_id` | `claims` |
 | `claims.on_behalf_of` | `entities`, or plain words |
@@ -2026,14 +2014,14 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `claims.heard_from` | `entities`, or plain words |
 | `claims.subject_record` | `records` |
 | `claims.object_record` | `records` |
-| `persons.groups` | `groups` |
+| `actors.groups` | `groups` |
 | `works.groups` | `groups` |
 | `characters.groups` | `groups` |
 | `portrayals.groups` | `groups` |
 | `searches.groups` | `groups` |
 | `leads.groups` | `groups` |
 | `event_impacts.version_id` | `versions` |
-| `argument_texts.speaker_persons` | `persons` |
+| `argument_texts.speaker_persons` | `actors` |
 | `argument_texts.answers` | `argument_texts` |
 | `argument_readings.argument_ids` | `arguments` |
 | `episodes.by_ids` | `characters` |
@@ -2075,7 +2063,7 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `life_stops.event_id` | `events` |
 | `life_stops.claim_id` | `claims` |
 | `life_stops.source_id` | `sources` |
-| `life_stops.person_id` | `persons` |
+| `life_stops.person_id` | `actors` |
 | `route_steps.who_id` | `entities` |
 | `route_steps.from_place_id` | `places` |
 | `route_steps.to_place_id` | `places` |
@@ -2086,8 +2074,8 @@ A field with a list of identifiers, a field that may lead to several tables, and
 | `life_route_steps.to_place_id` | `places` |
 | `life_route_steps.from_claim_id` | `claims` |
 | `life_route_steps.to_claim_id` | `claims` |
-| `life_route_steps.from_person_id` | `persons` |
-| `life_route_steps.to_person_id` | `persons` |
+| `life_route_steps.from_person_id` | `actors` |
+| `life_route_steps.to_person_id` | `actors` |
 
 Two more joins go by text and not by identifier. A field whose values are codes joins `vocabulary` by the name of the list and the code. A Spanish text of ours joins `translations.text_es` by the text itself, with `kind` = `ours`, and the quoted words of a document with `kind` = `quotation`.
 
@@ -2101,4 +2089,4 @@ Two more joins go by text and not by identifier. A field whose values are codes 
 - `life_stops`: the view `v_life_stops`, saved.
 - `life_route_steps`: the view `v_life_route_steps`, saved.
 
-The 65 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).
+The 73 views hold no data of their own and are not drawn. They are in the [data dictionary](data-dictionary.md#views).

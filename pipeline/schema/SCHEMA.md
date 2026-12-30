@@ -12,7 +12,7 @@ Marginalia records lives, communities and events at the margins of society in Sp
 
 Two papers can disagree about the same person. A plain table of people would have to choose one and lose the other. So the centre of the database is `claims`. **One row says that one source says one thing** about a person, an event or a collective. It reads: *subject, predicate, object or value*. The claim keeps its source, its page and its date, and points to the words it rests on, where we have them.
 
-The rows in `persons`, `events` and `collectives` are summaries worked out from the claims. The date, place, reality and size of an event are claims too, each with its source, so two versions of an event stand side by side whichever was entered first. `date_disputed`, `place_disputed` and `type_disputed` warn that there is more than one.
+The rows in `actors` (people and collectives) and `events` are summaries worked out from the claims. The date, place, reality and size of an event are claims too, each with its source, so two versions of an event stand side by side whichever was entered first. `date_disputed`, `place_disputed` and `type_disputed` warn that there is more than one.
 
 Nothing is deleted when it turns out to be wrong, and three things are kept apart:
 
@@ -106,15 +106,36 @@ Most of these papers were written by courts, officials and priests. We cannot tr
 
 There is no single score of confidence. Whether the text is read correctly, whether it means that, and whether this is the same person are separate questions, with separate fields. They are estimates. None of them measures whether the thing happened. Do not multiply them.
 
+## People and collectives: one list of actors
+
+**A person, the women of a street, a guild and a royal council are all somebody that a claim can speak of.** They act, suffer, own, are named and are judged. So they stand in one table, `actors`, with the same fields: names of groups, dates, sources, summary. `kind` says `person` or `collective`. The word comes from the study of networks and has nothing to do with the stage.
+
+| `form` | What it is | Example |
+|---|---|---|
+| `person` | One human being | |
+| `people_together` | People whom a paper names or counts together, who need not have known each other | "The poor who came to the door" |
+| `lasting_group` | It goes on in time with people who belong to it, and has no office | A family, a gang, a work crew |
+| `site` | A place with whoever was kept, lived or worked there | A galley, a brothel |
+| `institution` | It has offices, rules or powers | A court, a confraternity, an aljama |
+| `not_sorted` | A collective whose type has not been said, or is "other" | |
+
+The program works `form` out from `kind`, `type` and whether the collective is described as an institution. Nobody writes it, and it claims nothing about the past.
+
+- **An empty field that does not apply is not an unknown.** Birth, death and `life_id` are only for people, and `type`, `place` and the fields of institutions only for collectives. The description of each field says so, and the database refuses the wrong one.
+- **Ties of kinship may start or end in a collective**: "the children of Pedro" is one. Those claims stay as they are. What a collective does not have is a birth, a death and a joined life.
+- **Never add the two kinds.** Several hundred collectives are only people whom a paper names together, and some of those people may be here by their name as well. Count people with `kind = 'person'`, and collectives apart. How many people a collective had is in `measures`, if a paper says it.
+- **The groups of a collective come only from claims about the collective itself.** A council that judged conversos does not take that name.
+- **The old tables are still there as views**: `persons`, `collectives`, `institutions` and `institution_names`, with the same rows, columns and identifiers. Batches keep the sections `persons` and `collectives`.
+
 ## Who had the power: institutions
 
-A court, a council or a parish is a collective like any other, so that it can be a party, speak, or have members. What makes it an institution stands in a row of `institutions` **with the same identifier**. There is no second list of bodies, and so nobody has to say that two entries are one.
+A court, a council or a parish is a collective like any other, so that it can be a party, speak, or have members. What makes it an institution stands in the same row of `actors`, in `institution_kind`, `institution_unit` and its note, and `institutions` is a view of those rows. There is no second list of bodies, and so nobody has to say that two entries are one. The names that papers and our records give it are in `names`, with those of people.
 
 Five questions are kept apart, because a source may answer one and be silent about the rest:
 
 | Question | Where | What it needs |
 |---|---|---|
-| What was it? | `institutions`: kind, and whether it is one body or a whole that we cannot tell apart (`system`) | |
+| What was it? | `actors`: `institution_kind`, and whether it is one body or a whole that we cannot tell apart (`system`) | |
 | Whom did it answer to, where did it sit, over what could it act? | `institution_relations` | A source and a date for each step. A seat is a relation, because courts move |
 | What could it do? | `institution_powers`: it has the power, claims it, or is told that it does not have it | The words of the source |
 | What did it do, through which officer? | `institution_acts`, tied to an event or to a claim | `basis`: the words name it, or we know it from the case, from the town, or only from the shelfmark |
@@ -178,7 +199,7 @@ An argument is always somebody's. It is never a fact, it gives nobody a group, a
 
 Every table and every join is drawn in the diagram. These have not been named yet on this page:
 
-- `entities` lists persons, events and collectives together, so that a claim can point to any of them. `redirects` leads from every old identifier, of a person, an event, a collective or a place, to the one in use.
+- `entities` lists actors and events together, so that a claim can point to any of them. `redirects` leads from every old identifier, of a person, an event, a collective or a place, to the one in use.
 - `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one, and `place_wordings` every name that the claims give to a place, with how many times, where we put it and why we could not when we could not.
 - `page_numbers` says what the number in `page` counts: the page printed on the paper, the order of the page inside the file, an image or a leaf. The *Gaceta de Madrid* is entered in both ways, and there "4" may be the fourth page of a file that holds the printed pages 532 to 537. The names of those files give the printed pages, so the program works out one number from the other, and `in_file` opens the page: the link of the document and `#page=4`. Where nothing says which it is, `counts` is `page`. It joins every other table by `source_id` and `page`.
 - `sources` is one list for documents of every kind, and `passages` one list for the words copied from them. `type` says what sort of thing a document is. `role` says what it is to us: a paper of the time, literature, a modern study, a finding aid or a report of ours. A program works the role out where the type leaves no doubt (`role_from` = `rule`). A book may be old or modern, so its role is empty until a reader judges it. Before you count documents, say which roles you count. A new kind of document, such as a map or a recording, is a new `type` and not a new table.
@@ -317,7 +338,7 @@ Some fields exist and are empty in this build, because the papers were read befo
 ## For whoever builds a website on this
 
 - Use the public copy, not `generated/`. `marginalia-public.sqlite` has the views, the example queries that run on it and `DICTIONARY.md`. Its identifiers are the same as here.
-- **A profile**: `persons`, `claims` and `stops`, all by the identifier of the person. **Its route on the map, followed through time**: `stops` in the order of `position`, with dates and coordinates, and `route_steps` for the lines, only where `draw = 1`.
+- **A profile**: `actors`, `claims` and `stops`, all by the identifier of the person or the collective. **Its route on the map, followed through time**: `stops` in the order of `position`, with dates and coordinates, and `route_steps` for the lines, only where `draw = 1`.
 - **An event**: `events`, `event_impacts` and `measures`. **The timeline**: `events.date_from` and `date_to`, never a single invented day. Beside it, `searches`: how much was read.
 - **Spanish and English**: titles, summaries and life stories have `_es` and `_en`. For any other Spanish text of ours, look it up in `translations`, with `kind` = `ours`. Labels of all codes and definitions of the groups are in both. Quotations stay in their language. Where there is no English yet, show the Spanish, marked as Spanish.
 - **Trades**: `claim_trades` sorts about 1,500 wordings into 38 kinds, by rules of ours. Show the wording of the source beside the kind.

@@ -495,6 +495,17 @@ def compute(batches,today,known_ledger,public,av):
     for h in claims.values():
         byP[h['subject']].append(h)
         if h.get('object') and h['object']!=h['subject']: byP[h['object']].append(h)
+    def seen(own,dt=None):
+        """The dates at which sources place somebody, or some body, in life -> (starts, ends, every date in papers)"""
+        ds,de,ment=[],[],[]
+        for h in own:
+            f1,f2=(h['date_from'],h['date_end_to'] or h['date_to']) if h.get('date_text') else (E2[h['object']]['date_from'],E2[h['object']]['date_end_to'] or E2[h['object']]['date_to']) if h['predicate']=='takes_part_in' else (None,None)
+            ment+=[x for x in(f2,parse_date(h['date_said'])[1] if h.get('date_said') else None) if x]
+            if h['predicate']=='native_of' or h.get('stance')=='denies' or h.get('date_kind') in('scope_only','published') or h['modality'] in('ordered','asked') or h['predicate']=='takes_part_in' and h['value']=='mentioned' or dt and f1 and f1>dt: continue
+            if f1: ds.append(f1)
+            if f2: de.append(min(f2,dt) if dt else f2)
+        return ds,de,ment
+    applied=lambda mine:(lambda G_:{g:s for g,q in sorted(G_.items()) if (s:=group_state(q))})(by_value(mine)); by_value=lambda mine:{v:[h for h in mine if h['predicate']=='group' and h['value']==v] for v in {h['value'] for h in mine if h['predicate']=='group'}}
     pers=[]; study=lambda i:batches[records[i]['batch']]['study']; ORD={'main':3,'connected':2,'background':1}; texts=DD(list)
     for x in dec:
         if x['type']=='text':
@@ -511,25 +522,21 @@ def compute(batches,today,known_ledger,public,av):
         if len({f['sex'] for f in fs if f.get('sex')})>1: av.append(['joined_with_different_sex',c,n])
         df=nearer(sorted((h for h in own if h['predicate'] in('death','burial') and h.get('stance')!='denies' and (h['date_from'] or h['date_to'])),key=lambda h:(h['status']!='current',*precision(h)[:2],h['predicate']!='death',h['id'])))
         if any(x['date_to'] and y['date_from'] and x['date_to']<y['date_from'] for x in df for y in df if x['predicate']==y['predicate']): av.append(['deaths_disagree',c,n])
-        dt=df[0]['date_to'] if df else None; ds,de,ment=[],[],[]
-        for h in own:
-            f1,f2=(h['date_from'],h['date_end_to'] or h['date_to']) if h.get('date_text') else (E2[h['object']]['date_from'],E2[h['object']]['date_end_to'] or E2[h['object']]['date_to']) if h['predicate']=='takes_part_in' else (None,None)
-            ment+=[x for x in(f2,parse_date(h['date_said'])[1] if h.get('date_said') else None) if x]
-            if h['predicate']=='native_of' or h.get('stance')=='denies' or h.get('date_kind') in('scope_only','published') or h['modality'] in('ordered','asked') or h['predicate']=='takes_part_in' and h['value']=='mentioned' or dt and f1 and f1>dt: continue
-            if f1: ds.append(f1)
-            if f2: de.append(min(f2,dt) if dt else f2)
+        dt=df[0]['date_to'] if df else None; ds,de,ment=seen(own,dt)
         if dt:
             for h in own:
                 if h['predicate'] in('age','marriage','birth','baptism','resides_in','occupation') and h['date_from'] and h['date_from']>dt: av.append(['claim_after_death',c,n,h['id']])
             if a and dt<a: av.append(['dies_before_birth',c,n])
         mets={h.get('method') for h in own if h.get('method')}; sx=[h for h in own if h['predicate']=='sex']; s0=first('sex')
-        G_=DD(list); [G_[h['value']].append(h) for h in mine if h['predicate']=='group']
         lv=max((f['level'] for f in fs),key=ORD.get)
         pers.append(dict(id=c,name=n,label=n or in_brackets(fs[0].get('descriptor') or 'sin nombre'),sex='disputed' if len({h['value'] for h in sx})>1 or any(h.get('stance') in('denies','doubts') for h in sx) or s0 and any(h['value']!=s0 for h in sx) or len({f['sex'] for f in fs if f.get('sex')})>1 else s0 or (sx[0]['value'] if sx else None),level=lv,study=sorted({s for i in m for s in (records[i].get('study') or [study(i)])}) if lv!='background' else None,reason=first('reason'),
           birth_from=a,birth_to=b,birth_basis=t,death_from=df[0]['date_from'] if df else None,death_to=dt,death_basis=df[0]['modality'] if df else None,active_from=min(ds) if ds else None,active_to=max(de) if de else None,mentioned_until=max(ment) if ment else None,
-          groups={g:s for g,q in sorted(G_.items()) if (s:=group_state(q))},**{k:first(k) for k in('summary_es','summary_en','life_story_en','translation_status')},life_story_es=story,story_to_check=int(any(h['undermined'] in('rests_on_refuted','event_refuted') for h in mine) or any(x['type'] in('refute','change_status') and any(claims[i]['subject']==c or claims[i].get('object')==c for i in x['targets'] if i in claims) and not any(w>x['decided_on'] for w in wrote) for x in dec if x['type'] in('refute','change_status') and (first('summary_es') or story))),
+          groups=applied(mine),**{k:first(k) for k in('summary_es','summary_en','life_story_en','translation_status')},life_story_es=story,story_to_check=int(any(h['undermined'] in('rests_on_refuted','event_refuted') for h in mine) or any(x['type'] in('refute','change_status') and any(claims[i]['subject']==c or claims[i].get('object')==c for i in x['targets'] if i in claims) and not any(w>x['decided_on'] for w in wrote) for x in dec if x['type'] in('refute','change_status') and (first('summary_es') or story))),
           not_to_confuse_with=' | '.join(dict.fromkeys(f['not_to_confuse_with'] for f in fs if f.get('not_to_confuse_with'))) or None,_mets=mets,n_sources=len({h['source_id'] for h in own if h.get('source_id')}),disputed=int(any(h['status']=='disputed' for h in own)),note=' | '.join(dict.fromkeys(f['note'] for f in fs if f.get('note'))) or None))
     PP={p['id']:p for p in pers}
+    for k in col2:   # what is worked out for a person is worked out for a collective too, by the same rule
+        mine=[h for h in byP[k['id']] if h['subject']==k['id']]; own=[h for h in mine if h['standing']]; ds,de,ment=seen(own)
+        k.update(groups=applied(mine),active_from=min(ds) if ds else None,active_to=max(de) if de else None,mentioned_until=max(ment) if ment else None,_mets={h.get('method') for h in own if h.get('method')},n_sources=len({h['source_id'] for h in own if h.get('source_id')}),disputed=int(any(h['status']=='disputed' for h in own)),study=sorted({batches[cols[i]['batch']]['study'] for i in k['_m']}) if k.get('level')!='background' else None)
     # --- joined lives: persons of 80 to 94 that are probably one. Nothing of theirs is moved
     lives=[]; lpers=[]; lcl=[]; inlife={}; apart={frozenset((R(a),R(b))) for x in dec if x['type']=='not_same' for a in x['ids'] for b in x['ids'] if a!=b}
     for x in dec:
@@ -712,7 +719,7 @@ def compute(batches,today,known_ledger,public,av):
         if k=='own_deduction' and h['evidence']!='inferred': k='not_checked'   # one of the two is wrong, and a reader must say which
         gaps.append(dict(claim_id=i,code=k,decided_by='reader' if k=='page_says_otherwise' else 'rule',report=r_ or None))
     again={x[k] for x in checks if x['result'] in('agrees','differs') for k in('passage_id','second_passage_id') if x.get(k)}; rr={claims[i]['subject'] for i,L in list(LK.items())+list(LN.items()) if set(L)&again}
-    for p in pers: m=p['_mets']; p['verification']='reread' if p['id'] in rr else 'image' if m&{'image','blind_rereading'} else 'htr_ocr' if m&{'htr','ocr'} else 'indirect'
+    for p in pers+col2: m=p['_mets']; p['verification']='reread' if p['id'] in rr else 'image' if m&{'image','blind_rereading'} else 'htr_ocr' if m&{'htr','ocr'} else 'indirect'
     # --- the name of a group in a passage copied from the document of the event, when nobody has noted who says it
     pe=DD(set); [pe[x['event_id']].add(x['passage_id']) for x in plinks if x.get('event_id')]; ce={h['id']:h['object'] for h in claims.values() if h['predicate']=='takes_part_in' and h['standing']}
     [pe[ce[x['claim_id']]].add(x['passage_id']) for x in plinks if x.get('claim_id') in ce]
@@ -762,7 +769,9 @@ def compute(batches,today,known_ledger,public,av):
                 if t:
                     o[f+'_en']=t['text_en']
                     if status and (t['status']=='machine' or not o.get('translation_status')): o['translation_status']=t['status']
-    in_english(pers,1,'summary','life_story'); in_english(ev2,1,'title','description'); in_english(col2,0,'description')
+    in_english(pers,1,'summary','life_story'); in_english(ev2,1,'title','description'); in_english(col2,0,'description'); in_english(inst,0,'note')
+    for o,es,en in[(p,p['label'],None) for p in pers]+[(k,k['description_es'],k.get('description_en')) for k in col2]:   # the label in English, and who made it if we know: only the very text of data/translations says it
+        x=tra.get(es); x=x if x and x.get('kind')!='quotation' else None; o['label_en']=en or (x['text_en'] if x and x['text_en']!=es else None); o['label_status']=x['status'] if x and x['text_en']==o['label_en'] else None
     # --- hypotheses, searches, objections
     folder=lambda t:[y for f in files('data/'+t) for y in read_json(f)]; hyp=folder('hypotheses'); hev=[]
     for h in hyp:
@@ -838,10 +847,10 @@ def compute(batches,today,known_ledger,public,av):
             if j: imen.append(dict(institution_id=j,field=f_,record_id=str(h['id']),words=None if v==j else v))
     del WORK['work_passages']; WORK['work_editions']=[dict(x,source_id=home_[x['id']]) for x in WORK['work_editions']]; SAY['saying_texts']=[dict(t,source_id=t['source_id'] or home_[t['edition_id']]) for t in SAY['saying_texts']]
     ROWS=dict(entities=[dict(id=p['id'],kind='person',label=p['label']) for p in pers]+[dict(id=e['id'],kind='event',label=e['title_es']) for e in ev2]+[dict(id=c['id'],kind='collective',label=c['description_es']) for c in col2],
-     persons=pers,**ARG,**WORK,**SAY,**PASS,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=names,events=ev2,
+     actors=actors_(pers,col2,inst),**ARG,**WORK,**SAY,**PASS,lives=lives,life_persons=lpers,life_clashes=lcl,records=[dict(f,id=i,person_id=pmap[i]) for i,f in records.items()],names=[dict(x,actor_id=x['person_id']) for x in names]+[dict(actor_id=x['collective_id'],wording=x['name'],type='in_our_records',source_basis='not_recorded',doubtful=0,search_key=x['search_key'],loose_key=loose(x['name']),batch=x['batch']) for x in inames],events=ev2,
      versions=[dict(o,id=i,entity_id=emap[i],speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in evs.items()]+[dict(o,id=i,entity_id=cmap[i],title_es=o['description_es'],description_es=None,speaker_name=o.get('speaker_id'),status=o.get('status','current')) for i,o in cols.items()],
-     event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,collectives=col2,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
-     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,source_read_in=[dict(source_id=i,read_in_source_id=y,batch=l) for (i,y),l in rdin.items()],primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institutions=inst,institution_names=inames,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values())+wpsg,passage_locations=locs+wloc,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,support_gaps=gaps,
+     event_groups=[dict(event_id=e,group_code=g,basis=b,named_by=en_[e,g]) for (e,g),b in eg.items()],event_impacts=imp,claims=list(claims.values()),claim_links=[dict(claim_id=a,relation=k,other_id=b) for a,k,b in clinks if a in claims],place_readings=preads,
+     money=money,measures=meas,claim_codes=codes,claim_trades=trd,translations=list(tra.values()),offences=offs,outcomes=outs,penalties=pens,harms=harms,sources=list(srcs.values()),source_remarks=remarks,source_read_in=[dict(source_id=i,read_in_source_id=y,batch=l) for (i,y),l in rdin.items()],primary_sources=prim,rules_invoked=ruls,place_names=plnm,place_relations=plrl,institution_relations=irel,institution_powers=ipow,institution_acts=iact,institution_mentions=imen,source_makers=smak,group_bases=gbas,group_consequences=gcon,group_attributes=gatt,basis_readings=brea,passages=list(psg.values())+wpsg,passage_locations=locs+wloc,passage_checks=checks,readings=readings,passage_links=plinks,unverified_quotes=unver,support_gaps=gaps,
      withdrawn=[dict(id=i,kind='reading' if i[1]!='-' else left[i][0][0] if left.get(i) else {'P':'person','E':'event','C':'collective','H':'claim','F':'source','T':'passage'}[i[0]],reason=x['reason'],by_decision=x['id'],withdrawn_on=x['decided_on']) for i,x in gone.items()]+[dict(id=i,kind='passage',code=x['code'],reason=x['reason'],text=disk[0][i]['text'],withdrawn_on=x['withdrawn_on']) for i,x in wd.items() if i not in gone],
      groups=[dict(g,code=k) for k,g in V.GROUPS.items()],vocabulary=[dict(vocabulary=v,code=c,label_en=x[0],label_es=x[1],definition_en=x[2],family=V.FAMILY.get(v,{}).get(c)) for v,L_ in V.VOCAB.items() for c,x in L_.items()],places=pl['places'],place_wordings=[dict(wording=k,n=n,place_id=geo(k),confidence=entry(k).get('confidence'),reason=entry(k).get('reason') or (pl.get('not_located') or {}).get(k)) for k,n in lit.items()],
      corrections=corr,novelty=nov,discarded=disc,searches=sea,leads=leads,hypotheses=hyp,hypothesis_evidence=hev,objections=objs,batches=[{k:v for k,v in batches[l].items() if k in('batch','study','created_on','created_by','model','reports','notes')} for l in names_],
@@ -854,6 +863,13 @@ def compute(batches,today,known_ledger,public,av):
     srt=lambda t:lambda f:json.dumps([f.get(c['name']) for c in D.TABLES[t]['columns']],ensure_ascii=False,default=str)
     ROWS={t:sorted(L,key=srt(t)) if t not in('vocabulary','groups') else L for t,L in ROWS.items()}   # the same data give the same file
     left_out=sorted(k for k in lit if not geo(k)); return ROWS,new,now_,sorted({c for m in(mp,me,mc) for c in m}),left_out
+def actors_(pers,col2,inst):
+    """People, collectives and institutions, as the rows of one table"""
+    of={o['collective_id']:o for o in inst}; L=[dict(p,kind='person',form=V.form('person')) for p in pers]
+    for k in col2:
+        o=of.get(k['id']); L.append(dict({a:b for a,b in k.items() if a not in('description_es','description_en')},kind='collective',label=k['description_es'],form=V.form('collective',k.get('type'),o)))
+        if o: L[-1].update(institution_kind=o['kind'],institution_unit=o['unit'],institution_note_es=o.get('note') or o.get('note_es'),institution_note_en=o.get('note_en'),institution_batch=o['batch'])
+    return L
 def as_l(v): return v if isinstance(v,list) else [v] if v else []
 # ================================================================ writing
 def database(ROWS):
@@ -866,7 +882,7 @@ def database(ROWS):
             r=[cell(f.get(c['name'])) for c in cs]
             r=[json.dumps([x],ensure_ascii=False) if c['type']=='J' and isinstance(x,str) and x[:1] not in '[{"' else x for c,x in zip(cs,r)]   # a batch may give a single reason as a word ("grounds": "document"); the table keeps lists
             for j,c in enumerate(cs):
-                if r[j] is None and c['required']:
+                if r[j] is None and c['required'] and D.applies(c,f):
                     if c['type']=='J': r[j]='{}'
                     else: raise Stop(f'table {t}: "{c["name"]}" is required and empty in {f.get("id") or str(f)[:200]}')
             rows.append(r)
@@ -897,7 +913,7 @@ def graph(ROWS,folder):
     os.makedirs(folder,exist_ok=True)
     with open(folder+'nodes.csv','w',newline='',encoding='utf-8') as f:
         w=csv.writer(f); w.writerow(['id','kind','label','level','date_from','date_to'])
-        for t,k,l,a,b in(('persons','person','label','active_from','active_to'),('events','event','title_es','date_from','date_to'),('collectives','collective','description_es','date_from','date_to')): w.writerows([x['id'],k,x[l],x.get('level'),x.get(a),x.get(b)] for x in ROWS[t])
+        for t,k,l,a,b in(('actors','person','label','active_from','active_to'),('events','event','title_es','date_from','date_to'),('actors','collective','label','date_from','date_to')): w.writerows([x['id'],k,x[l],x.get('level'),x.get(a),x.get(b)] for x in ROWS[t] if t=='events' or x['kind']==k)
     keep=['predicate','value','term','tie_kind','basis','probability','modality','stance','status','speaker','speaker_id','date_text','date_from','date_to','source_id','page','id']
     for f_,test in(('edges.csv',lambda h:h['predicate']!='possibly_same'),('possible_identities.csv',lambda h:h['predicate']=='possibly_same')):
         with open(folder+f_,'w',newline='',encoding='utf-8') as f:
@@ -966,7 +982,7 @@ def main(args):
             with open(LED+'ids.txt','a') as f: f.write(('\n' if os.path.exists(LED+'ids.txt') and not open(LED+'ids.txt').read().endswith('\n') and os.path.getsize(LED+'ids.txt') else '')+''.join(f'{i} {h} {today}\n' for i,h in sorted(now_.items()) if led.get(i)!=h))
             with open(LED+'public.txt','a') as f: s=set(pub); f.write(''.join(i+'\n' for i in public if i not in s))
             write(ROWS,OUT,tmp)
-            dist=lambda q,X:dict(collections.Counter(str(x.get(q)) for x in X).most_common()); pers=ROWS['persons']
+            dist=lambda q,X:dict(collections.Counter(str(x.get(q)) for x in X).most_common()); pers=[p for p in ROWS['actors'] if p['kind']=='person']
             aud=dict(built=now,rows={t:len(r) for t,r in OUT.items()},anonymous=sum(not p['name'] for p in pers),person_level=dist('level',pers),verification=dist('verification',pers),claim_status=dist('status',ROWS['claims']),undermined=dist('undermined',ROWS['claims']),evidence=dist('evidence',ROWS['claims']),unverified=dist('why',ROWS['unverified_quotes']),event_types=dist('type',ROWS['events']),places_not_located=not_located,warning_types=dict(collections.Counter(a[0] for a in av)),warnings=av)
             write_json(BASE+'audit/last.json',aud)
         print(json.dumps(dict(rows={t:len(r) for t,r in OUT.items()},warnings=dict(collections.Counter(a[0] for a in av))),ensure_ascii=False,indent=1))
