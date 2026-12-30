@@ -1,0 +1,223 @@
+{
+ "schema": 1,
+ "batch": "toledo-juan-romo-penalver-1553-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-juan-romo-penalver-1553-01/report.md"
+ ],
+ "notes": "What was said to and by Juan Romo in two days of October 1553. One reader.",
+ "texts": [
+  {
+   "key": "jr-t01",
+   "source": "F-02f21d4da969",
+   "images": [
+    3
+   ],
+   "speaker": "El inquisidor Horozco de Arce",
+   "speaker_persons": [
+    "P-21f7275ea63a"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "retold",
+   "to_whom": "Juan Romo",
+   "kind": "statement",
+   "date": "1553-10-11",
+   "place": "Fuentelencina",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición o ante un juez",
+   "discourse_why_en": "Said to the Inquisition or to a judge",
+   "asks_es": "Que confiese",
+   "asks_en": "That he confess"
+  },
+  {
+   "key": "jr-t02",
+   "source": "F-02f21d4da969",
+   "images": [
+    3,
+    4
+   ],
+   "speaker": "Juan Romo",
+   "speaker_persons": [
+    "P-e237cc9eac28"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el inquisidor Horozco de Arce",
+   "kind": "answer",
+   "date": "1553-10-11",
+   "place": "Fuentelencina",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición o ante un juez",
+   "discourse_why_en": "Said to the Inquisition or to a judge"
+  },
+  {
+   "key": "jr-t03",
+   "source": "F-02f21d4da969",
+   "images": [
+    4
+   ],
+   "speaker": "Juan Romo",
+   "speaker_persons": [
+    "P-e237cc9eac28"
+   ],
+   "composed_by": "party",
+   "reaches_us": "retold",
+   "to_whom": "el inquisidor Horozco de Arce",
+   "kind": "answer",
+   "date": "1553-10-12",
+   "place": "Fuentelencina",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición o ante un juez",
+   "discourse_why_en": "Said to the Inquisition or to a judge",
+   "asks_es": "Una penitencia con misericordia",
+   "asks_en": "A penance with mercy"
+  },
+  {
+   "key": "jr-t04",
+   "source": "F-02f21d4da969",
+   "images": [
+    4
+   ],
+   "speaker": "El inquisidor Horozco de Arce",
+   "speaker_persons": [
+    "P-21f7275ea63a"
+   ],
+   "composed_by": "authority",
+   "reaches_us": "not_stated",
+   "to_whom": "Juan Romo",
+   "kind": "ruling",
+   "date": "1553-10-12",
+   "place": "Fuentelencina",
+   "reasons": "given",
+   "discourse": "legal",
+   "discourse_sure": 3,
+   "discourse_why_es": "Se dijo ante la Inquisición o ante un juez",
+   "discourse_why_en": "Said to the Inquisition or to a judge",
+   "asks_es": "Que oiga una misa de rodillas, rece y pague tres ducados",
+   "asks_en": "That he hear a mass on his knees, pray and pay three ducats"
+  }
+ ],
+ "arguments": [
+  {
+   "key": "jr-a01",
+   "text": "jr-t01",
+   "source": "F-02f21d4da969",
+   "image": 3,
+   "words": "ning(un)o se llama a este s(an)to. off(ici)o sino es por av(er) infor(maci)on",
+   "gist_es": "Si lo han llamado, es porque alguien ha contado algo.",
+   "gist_en": "If he was called, it is because somebody told something.",
+   "kind": "offence",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "jr-a02",
+   "text": "jr-t01",
+   "source": "F-02f21d4da969",
+   "image": 3,
+   "words": "haz(ien)dolo ansi se vsara co(n) el de la mi(sericordi)a",
+   "gist_es": "Si confiesa, tendrán misericordia.",
+   "gist_en": "If he confesses, they will show mercy.",
+   "kind": "measure",
+   "side": "neither",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "jr-a03",
+   "text": "jr-t02",
+   "source": "F-02f21d4da969",
+   "image": 4,
+   "words": "muestre milagro sobre ello",
+   "gist_es": "Que Dios haga un milagro si no dice la verdad.",
+   "gist_en": "Let God work a miracle if he does not tell the truth.",
+   "kind": "offence",
+   "side": "for",
+   "act": "asks",
+   "even_if": false,
+   "sure": 2,
+   "found_by": 1
+  },
+  {
+   "key": "jr-a04",
+   "text": "jr-t03",
+   "source": "F-02f21d4da969",
+   "image": 4,
+   "words": "la mem(ori)a. es deleznable y podria av(er)lo d(ic)ho",
+   "gist_es": "La memoria es frágil: no se acuerda, y pudo decirlo.",
+   "gist_en": "Memory is brittle: he does not remember, and he may have said it.",
+   "kind": "offence",
+   "side": "neither",
+   "act": "doubts",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "jr-a05",
+   "text": "jr-t04",
+   "source": "F-02f21d4da969",
+   "image": 4,
+   "words": "por av(er) d(ic)ho las palabras de q(ue) esta testificado",
+   "gist_es": "Lo dicen los testigos, y eso basta para castigarlo.",
+   "gist_en": "The witnesses say so, and that is enough to punish him.",
+   "kind": "offence",
+   "side": "against",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  },
+  {
+   "key": "jr-a06",
+   "text": "jr-t04",
+   "source": "F-02f21d4da969",
+   "image": 4,
+   "words": "vsando co(n) el de la mi(sericordi)a q(ue) tiene pedida",
+   "gist_es": "Merecía más, pero ha pedido misericordia.",
+   "gist_en": "He deserved more, but he has asked for mercy.",
+   "kind": "measure",
+   "side": "for",
+   "act": "states",
+   "even_if": false,
+   "sure": 3,
+   "found_by": 1
+  }
+ ],
+ "links": [
+  {
+   "from": "jr-a03",
+   "to": "jr-a01",
+   "kind": "answers",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "jr-a05",
+   "to": "jr-a03",
+   "kind": "decides_on",
+   "basis": "inferred",
+   "found_by": 1
+  },
+  {
+   "from": "jr-a06",
+   "to": "jr-a02",
+   "kind": "takes_up",
+   "basis": "inferred",
+   "found_by": 1
+  }
+ ]
+}
