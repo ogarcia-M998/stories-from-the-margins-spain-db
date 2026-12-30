@@ -362,16 +362,27 @@ event_type=_v("""RULE|norma|Pragmatic, general order, ordinance, statute
 MEASURE|medida|Expulsion, levy, distribution, confiscation, registration
 PROSECUTION|causa|Inquisitorial or criminal case, wanted notice, auto de fe
 LAWSUIT|pleito|Suit over freedom, descent, goods, vecindad or honour
-GRACE|gracia|Licence, safe-conduct, pardon, privilege: the legal form of the act. Whether it helped is in the impacts|favour or pardon
+GRACE|gracia|Licence, safe-conduct, pardon, privilege: the legal form of the act. Whether it helped is in the impacts. Not a freedom: that is FREEDOM|favour or pardon
+FREEDOM|libertad|Somebody stops being enslaved or captive, or is said to: a court or a government declares them free, the owner frees them, or a ransom is paid. In what way is in the field freedom. The suit itself stays LAWSUIT, and a licence to beg for a ransom stays GRACE|freedom
 JURISDICTION|competencia|Clash between jurisdictions
 OWN_ACTION|acción propia|What people do for themselves, together or alone, that is not a lawsuit: flight, plea, concealment, revolt. Whether it was resistance is for whoever reads to argue
 VIOLENCE|violencia|Assault, robbery, rape, abduction, lynching
-TRAFFICKING|trata|Capture, sale, ransom, manumission
-CATASTROPHE|catástrofe|Epidemic, earthquake, plague, famine, shipwreck
+TRAFFICKING|trata|Capture, sale, bequest and transfer of people. Ransom and manumission are FREEDOM
+CATASTROPHE|catástrofe|Epidemic, earthquake, plague, famine, shipwreck: what falls on a place or on many at once
+DEATH_IN_CUSTODY|muerte bajo custodia|One person or many die while an authority or an institution holds them or has them in its charge: prison, galleys, fortress, torture, workhouse, foundling home. It does not say whose fault it was: that is a claim, with its source. An execution stays PROSECUTION and a killing stays VIOLENCE|death in custody
+DEATH|muerte|Somebody dies outside custody, of illness, accident, hunger or by their own hand, and the death is what is told. A disaster for a whole place is CATASTROPHE|death
 RELIEF|asistencia|Hospital, alms
 ASSOCIATION|asociación|Confraternity, guild, company
 EXPEDITION|expedición|Voyage, conquest, exploration
 EVERYDAY|cotidiano|Work, trade, food, rite, business"""),
+freedom=_v("""recognised|reconocida|A court, a government or another authority declares that somebody is free. It states a right, and is not a favour. In a lawsuit, how it ends as far as we know
+denied|negada|A court or an owner refuses it. In a lawsuit, how it ends as far as we know
+some_not|a unos sí y a otros no|The same decision frees some and not others, or says nothing of them|some freed and others not
+given|dada por quien los tenía|A letter, a will or the word of whoever held them|given by whoever held them
+on_condition|con condición o para más tarde|After so many years of service, when somebody dies, or if a sum is paid. Nobody says here that the day came|with a condition, or for later
+paid_for|pagada|A price or a ransom is paid, by themselves, their kin, alms or anybody else|paid for
+by_law|por ley|A rule frees everybody of a class|by law
+not_said|no se dice cómo|They come out free, and the source does not say how|not said how"""),
 reality=_v("""established|constatado|
 alleged|alegado|
 ordered|ordenado|Ordered; it may not have been done
@@ -573,7 +584,8 @@ omitted_context|contexto omitido|
 already_published|ya publicado|
 identity|identidad|
 catalogue|catálogo|
-entry|error al introducir|A slip in entering what the report says"""),
+entry|error al introducir|A slip in entering what the report says
+better_code|clase más exacta|The old value was the nearest that the list had. The list has a more exact one now"""),
 sex=_v("""male|hombre|
 female|mujer|
 hermaphrodite|hermafrodita|The word of the source

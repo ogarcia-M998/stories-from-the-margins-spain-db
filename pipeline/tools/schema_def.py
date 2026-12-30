@@ -115,6 +115,7 @@ title_es T! | Title in Spanish. Ours
 title_en T | Title in English
 type T! #event_type | Kind of event
 subtype T | Free detail of the kind; "requisitoria" marks a wanted notice in a gazette
+freedom T #freedom | In what way somebody gets out of slavery or captivity here, or is refused it. Also on a lawsuit, a rule or a sale, whose type stays. Empty if the event decides nothing about that. Being let out of prison or the galleys is not entered here. Since release 6.0.100
 date_text T! | Date as entered. If versions disagree, all of them, separated by /
 date_from D | Earliest date in any standing version
 date_to D | Latest date in any standing version
