@@ -67,12 +67,12 @@ Y lo que no muestra todavía, fuera de esos ocho documentos:
 
 El efecto de una palabra sigue sin campo ahí.
 
-**En la versión 6.0.92 (29 de diciembre de 2026)** ya no son unos pocos textos: hay 7.333 textos descompuestos en 21.178 dichos, y se guardan 1.783 argumentos. El efecto sigue sin campo. Un caso en que lo cuenta el propio papel es el de [Isabel de la Peña](../contributions/toledo-isabel-de-la-pena-1644-01/report.md) (Toledo, 1644): una criada llama a una niña «sobrina de la que estubo presa en la ynquisicion», sigue una bofetada, y después otra detención.
+**En la versión 6.0.92 (29 de diciembre de 2026)** ya no son unos pocos textos: hay 7.333 textos descompuestos en 21.178 dichos, y se guardan 1.783 argumentos. El efecto sigue sin campo. Un caso en que lo cuenta el propio documento es el de [Isabel de la Peña](../contributions/toledo-isabel-de-la-pena-1644-01/report.md) (Toledo, 1644): una criada llama a una niña «sobrina de la que estubo presa en la ynquisicion», sigue una bofetada, y después otra detención.
 
 ## Lo que no hacemos
 
 - **No presentamos como un hecho un efecto que suponemos.**
 - **No dejamos que una IA decida qué significa un texto.** Una IA puede proponer una lectura. Ibáñez sostenía que ningún procedimiento como los que usa un ordenador puede producir la unidad de un discurso: una persona tiene que intuirla, y después ponerla a prueba (1979, p. 320).
-- **No explicamos un silencio solo por la posición de alguien.** Si el papel no lo dice, escribimos que no lo dice.
+- **No explicamos un silencio solo por la posición de alguien.** Si el documento no lo dice, escribimos que no lo dice.
 
 Qué más tomamos de Ibáñez, y qué dejamos, está en [Autores y términos](AUTHORS_AND_TERMS.es.md).

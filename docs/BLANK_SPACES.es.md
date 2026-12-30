@@ -1,6 +1,6 @@
 # Los espacios en blanco
 
-En el mapa hay zonas casi vacías, y hay grupos de los que apenas contamos nada. **Un hueco aquí no significa que allí no pasara nada.** Significa que no hemos leído un papel que lo cuente, y esta página explica por qué.
+En el mapa hay zonas casi vacías, y hay grupos de los que apenas contamos nada. **Un hueco aquí no significa que allí no pasara nada.** Significa que no hemos leído un documento que lo cuente, y esta página explica por qué.
 
 *Cifras de la versión 6.0.28 de la base (25 de diciembre de 2026). La base crece cada pocos días, así que algunos huecos pueden haberse llenado ya.*
 
@@ -12,7 +12,7 @@ Conviene no confundirlas, porque cada una se arregla de otra manera, y alguna no
 
 1. **No está digitalizado.** El documento existe, a menudo está hasta descrito en un catálogo, pero solo se puede ver yendo al archivo.
 2. **Está en línea, pero no para nosotros.** La página pide una cuenta, está restringida o comprueba que quien visita no es un programa. No nos saltamos esos controles.
-3. **Se perdió.** El papel ardió, se vendió o se destruyó.
+3. **Se perdió.** El documento ardió, se vendió o se destruyó.
 4. **Nunca se escribió**, o lo escribió otro. Muchas vidas solo dejaron rastro cuando una autoridad se fijó en ellas.
 5. **Todavía no lo hemos leído.** El documento está en línea y no hemos llegado a él. Este hueco es nuestro, no de los archivos.
 
@@ -22,13 +22,13 @@ Este proyecto lee documentos a través de la pantalla. No va a las salas de los 
 
 El portal de los archivos estatales, PARES, es nuestra vía principal a los manuscritos. En 2019 el Ministerio de Cultura contaba en él [5,3 millones de descripciones y 34 millones de imágenes publicadas](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/cultura/paginas/2019/070619-datos_pares.aspx?mode=Light). Es muchísimo, pero que un documento esté descrito no quiere decir que se pueda ver. El 25 de diciembre de 2026 abrimos [134 fichas de documentos que conocíamos por una sola línea](../contributions/pares-fichas-01/report.md): unas dos terceras partes tenían imágenes, y el resto no.
 
-Lo digitalizado tampoco es una muestra equilibrada. Abundan los papeles de los grandes tribunales y de la Corona, y la prensa oficial. Por eso vemos mejor a quien pasó por un juez, un inquisidor o un secretario real que a quien vivió sin tropezar con ellos.
+Lo digitalizado tampoco es una muestra equilibrada. Abundan los documentos de los grandes tribunales y de la Corona, y la prensa oficial. Por eso vemos mejor a quien pasó por un juez, un inquisidor o un secretario real que a quien vivió sin tropezar con ellos.
 
 ## Tipos de documento que nos faltan
 
 ### Escrituras de notario
 
-**Razón: casi todo sin digitalizar, y en parte perdido.** Ventas de personas esclavizadas, cartas de libertad, contratos de aprendiz, dotes y testamentos se firmaban ante escribano. Son los papeles que mejor cuentan la vida corriente. Las escrituras de más de cien años forman [secciones históricas](https://www.boe.es/buscar/act.php?id=BOE-A-1945-2915) repartidas por toda España, y solo la de Madrid guarda [más de 47.000 tomos](https://www.comunidad.madrid/archivos/images/ACTIVIDADES/PUBLICACIONES/GUIA__AHPM_2024.pdf). Nosotros conocemos casi siempre estas escrituras por estudios que las citan.
+**Razón: casi todo sin digitalizar, y en parte perdido.** Ventas de personas esclavizadas, cartas de libertad, contratos de aprendiz, dotes y testamentos se firmaban ante escribano. Son los documentos que mejor cuentan la vida corriente. Las escrituras de más de cien años forman [secciones históricas](https://www.boe.es/buscar/act.php?id=BOE-A-1945-2915) repartidas por toda España, y solo la de Madrid guarda [más de 47.000 tomos](https://www.comunidad.madrid/archivos/images/ACTIVIDADES/PUBLICACIONES/GUIA__AHPM_2024.pdf). Nosotros conocemos casi siempre estas escrituras por estudios que las citan.
 
 Algunas ya no existen. Unos 2.300 legajos de protocolos del distrito de Alcalá, anteriores a 1832, [ardieron el 11 de agosto de 1939](https://revistas.ucm.es/index.php/CHMO/article/download/63921/4564456549625/4564456564815) con el Archivo General Central (Gozalbo Gimeno, 2019).
 
@@ -48,13 +48,13 @@ Para los demás quedan sobre todo los resúmenes que cada tribunal enviaba a Mad
 
 Los procesos de Cuenca se guardan en el archivo de la diócesis, donde [se consultan en la sala, sin hacer fotos](https://www.diocesisdecuenca.es/wp-content/uploads/2018/07/13_Normativa-para-el-Archivo-Diocesano-1.pdf). No los hemos leído. Los de Toledo sí están en parte en PARES, y nos falta leer la mayoría.
 
-### Papeles de los pueblos
+### Documentos de los pueblos
 
 **Razón: casi todo sin digitalizar, o en muchas webs pequeñas que no hemos recorrido.** Actas del concejo, padrones, cuentas y multas dicen quién podía ser vecino y quién no. Rara vez los hemos podido leer en el original. La excepción es el País Vasco, donde leímos en imágenes libros de Errenteria y Balmaseda.
 
 ### Siglo XX
 
-**Razón: la ley y nuestra propia lectura.** Los papeles con datos policiales, judiciales o médicos que afecten a la intimidad de alguien [no se pueden consultar libremente](https://www.boe.es/buscar/act.php?id=BOE-A-1985-12534) hasta 25 años después de su muerte o, si no se sabe cuándo murió, hasta 50 años después de la fecha del papel (Ley 16/1985, artículo 57). Solo 11 sucesos de la base son de 1940 o posteriores.
+**Razón: la ley y nuestra propia lectura.** Los documentos con datos policiales, judiciales o médicos que afecten a la intimidad de alguien [no se pueden consultar libremente](https://www.boe.es/buscar/act.php?id=BOE-A-1985-12534) hasta 25 años después de su muerte o, si no se sabe cuándo murió, hasta 50 años después de la fecha del documento (Ley 16/1985, artículo 57). Solo 11 sucesos de la base son de 1940 o posteriores.
 
 ## Grupos que quedan en la sombra
 
@@ -71,19 +71,19 @@ Los procesos de Cuenca se guardan en el archivo de la diócesis, donde [se consu
 | **Expósitos y huérfanos** | 7 y 11 sucesos | Los libros de hospicios y parroquias que buscamos están en papel o piden cuenta. **Sin digitalizar o cerrados.** |
 | **Acusados de sodomía o de protestantismo** | 10 y 9 acusaciones | Faltan los procesos perdidos y los de Toledo que aún no hemos abierto. **Perdidos y sin leer.** |
 
-Las mujeres no son un grupo aparte, pero el hueco las cruza a todas: son 2.845 de las 11.259 personas de la base. Muchos papeles nombran al padre, al marido o al amo y a ellas no.
+Las mujeres no son un grupo aparte, pero el hueco las cruza a todas: son 2.845 de las 11.259 personas de la base. Muchos documentos nombran al padre, al marido o al amo y a ellas no.
 
 ## Lugares y épocas
 
 - **Por regiones.** Castilla y León tiene 1.054 sucesos; Canarias, 10; Galicia, 43; La Rioja, 46; Cantabria, 52; la Región de Murcia, 61. La diferencia refleja en buena parte dónde hemos leído. En Valladolid está un gran archivo de tribunal, con mucho en PARES, y Simancas queda al lado.
 - **Granada y el sur.** La otra gran Chancillería, la de Granada, tiene [un catálogo y unas imágenes propias](https://cdn.juntadeandalucia.es/sites/default/files/inline-files/2024/06/Preguntas%20frecuentes.pdf), solo de una parte. No hemos leído ningún pleito suyo en el original. **Sin leer.**
-- **América y Asia.** Solo hay 117 sucesos situados en América, y 6 son de 1650 en adelante. No hay ninguno en Cuba ni en Bolivia. Hemos leído papeles que llegaron a Sevilla, no los archivos de allí. **Sin leer.**
+- **América y Asia.** Solo hay 117 sucesos situados en América, y 6 son de 1650 en adelante. No hay ninguno en Cuba ni en Bolivia. Hemos leído documentos que llegaron a Sevilla, no los archivos de allí. **Sin leer.**
 - **De 1800 a 1849.** Hay 80 sucesos, frente a 1.053 en el medio siglo siguiente. El salto se debe a la Gaceta, que hemos leído sobre todo desde 1850. **Sin leer.**
 - **Antes de 1400.** Hay 14 sucesos. Hemos encontrado pocas imágenes en línea y dependemos de ediciones impresas.
 
 ## Cuando buscar no basta
 
-Aunque un documento esté digitalizado, puede no aparecer. En los manuscritos buscamos con un programa que intenta leer la letra antigua, y ese programa falla: no encuentra la palabra «Tineo» en documentos donde ya la habíamos leído. El texto automático de los periódicos viejos también está lleno de errores. Y la ficha moderna de un archivo puede no usar la palabra que usa el papel.
+Aunque un documento esté digitalizado, puede no aparecer. En los manuscritos buscamos con un programa que intenta leer la letra antigua, y ese programa falla: no encuentra la palabra «Tineo» en documentos donde ya la habíamos leído. El texto automático de los periódicos viejos también está lleno de errores. Y la ficha moderna de un archivo puede no usar la palabra que usa el documento.
 
 Por eso **un cero en una búsqueda no prueba que no haya nada.** Guardamos también las búsquedas que no encontraron nada, con sus límites, en la tabla `searches` de la base.
 

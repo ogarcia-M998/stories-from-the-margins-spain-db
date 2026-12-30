@@ -12,7 +12,7 @@ Marginalia records lives, communities and events at the margins of society in Sp
 
 ## A claim, not a fact
 
-Two papers can disagree about the same person. A plain table of people would have to choose one and lose the other. So the centre of the database is `claims`. **One row says that one source says one thing** about a person, an event or a collective. It reads: *subject, predicate, object or value*. The claim keeps its source, its page and its date, and points to the words it rests on, where we have them.
+Two documents can disagree about the same person. A plain table of people would have to choose one and lose the other. So the centre of the database is `claims`. **One row says that one source says one thing** about a person, an event or a collective. It reads: *subject, predicate, object or value*. The claim keeps its source, its page and its date, and points to the words it rests on, where we have them.
 
 The rows in `actors` (people and collectives) and `events` are summaries worked out from the claims. The date, place, reality and size of an event are claims too, each with its source, so two versions of an event stand side by side whichever was entered first. `date_disputed`, `place_disputed` and `type_disputed` warn that there is more than one.
 
@@ -31,7 +31,7 @@ The table has many columns, and most of them have nothing to say about most clai
 | What is said | `id`, `subject`, `predicate`, `object`, `value` | All. A tie, or a part in an event, has an `object`. An age or a trade has a `value` |
 | In which word of the source | `term`, `term_unconfirmed`, `contrast` | Names, groups and trades. `contrast` only where somebody denies a name and puts another in its place |
 | When it happened | `date_text`, `date_from`, `date_to`, `date_kind`, `date_end`, `date_end_to`, `date_basis`, `sort_date` | Any that has a date. The two ends serve what lasted: a stay, a trade, an event |
-| When it was said | `date_said`, `said_from`, `said_to` | Where the paper is later than the fact: above all `native_of`, and testimonies |
+| When it was said | `date_said`, `said_from`, `said_to` | Where the document is later than the fact: above all `native_of`, and testimonies |
 | How the document counts time | `date_as_written`, `calendar` | Only where the document does not count as we do |
 | Where | `place_text`, `place_id`, `place_confidence`, `place_words` | Stays, origins, homes and the places of events |
 | How somebody moved | `presence`, `sequence`, `journey`, `duration`, `why` | `was_in`, `resides_in`, `stays_in` and `takes_part_in`. `sequence` and `journey` only where the source tells the order |
@@ -39,7 +39,7 @@ The table has many columns, and most of them have nothing to say about most clai
 | Who says it | `speaker`, `speaker_id`, `speaker_name`, `voice` | All where somebody noted it |
 | How freely, and through whom | `coercion`, `on_behalf_of`, `heard_from`, `said_in` | Above all `testimony`, and what comes out of one: names, groups, ties |
 | With what force | `modality`, `stance`, `grounds`, `decided_by` | `modality` on all. `stance` and `grounds` on names, groups and charges. `decided_by` on sentences and what they order |
-| On which paper | `source_id`, `page`, `method`, `evidence`, `made_by`, `assumed` | All, except ties that only we infer |
+| On which document | `source_id`, `page`, `method`, `evidence`, `made_by`, `assumed` | All, except ties that only we infer |
 | How sure the reading is | `reading_confidence`, `interpretation_confidence`, `alternative_reading` | Only where the reader said so |
 | Whether it still stands | `status`, `standing`, `reason`, `undermined` | `status` and `standing` on all. The others only where something changed |
 
@@ -86,7 +86,7 @@ Cases that are already well known enter like any other. `novelty` says how new a
 - **where the order comes from** (`order_from`): a date, the order in which the source tells it, or unknown;
 - its date and kind of date, the certainty of the place, the rival places, and the source.
 
-`v_route_steps` joins one stop to the next and says how: the source tells the journey, the speaker gives the order, or only we join them because one date is earlier. `draw = 0` means that no line may be drawn. **A line is never the road they took.** Nor is a line drawn when only the dates join a place to the larger one that holds it (Menorca and Ciutadella, in Menorca): one paper is more exact than the other, and nobody is said to have travelled. No line is drawn from or to a place whose meaning we only assumed, between two rival birthplaces, or to a trial held when the person was dead or absent.
+`v_route_steps` joins one stop to the next and says how: the source tells the journey, the speaker gives the order, or only we join them because one date is earlier. `draw = 0` means that no line may be drawn. **A line is never the road they took.** Nor is a line drawn when only the dates join a place to the larger one that holds it (Menorca and Ciutadella, in Menorca): one document is more exact than the other, and nobody is said to have travelled. No line is drawn from or to a place whose meaning we only assumed, between two rival birthplaces, or to a trial held when the person was dead or absent.
 
 Both are saved as tables too, `stops` and `route_steps`, for questions about everybody at once.
 
@@ -96,7 +96,7 @@ Two warnings. The meaning of most places of events was settled by reading our ow
 
 ## Who speaks, and with what force
 
-Most of these papers were written by courts, officials and priests. We cannot treat their words as neutral. Each claim can say:
+Most of these documents were written by courts, officials and priests. We cannot treat their words as neutral. Each claim can say:
 
 - `speaker`: the person concerned, a neighbour, a judge, a physician, a modern scholar, ourselves.
 - `speaker_id`: which witness, which court. When the report does not say, the field says so.
@@ -115,7 +115,7 @@ There is no single score of confidence. Whether the text is read correctly, whet
 | `form` | What it is | Example |
 |---|---|---|
 | `person` | One human being | |
-| `people_together` | People whom a paper names, counts or only mentions together, with or without their names. They need not have known each other | "The poor who came to the door", "some gypsies" |
+| `people_together` | People whom a document names, counts or only mentions together, with or without their names. They need not have known each other | "The poor who came to the door", "some gitanos" |
 | `lasting_group` | It goes on in time with people who belong to it, and has no office | A family, a household with its servants and lodgers, a gang, a work crew |
 | `site` | A place with whoever was kept, lived or worked there, without officers of its own | A galley, a brothel |
 | `institution` | It has offices, rules or powers | A court, a convent, a gaol with its warden, a confraternity, an aljama |
@@ -123,17 +123,17 @@ There is no single score of confidence. Whether the text is read correctly, whet
 
 The program works `form` out from `kind`, `type` and whether the collective is described as an institution. Nobody writes it, and it claims nothing about the past.
 
-**A gaol, a convent or a hospital is a building and a body, and the papers use one word for both.** If it acts, owns, judges or is spoken to, it is the collective. If somebody is only held, buried or seen there, it is a place, and goes in `places` through the claim of that person.
+**A gaol, a convent or a hospital is a building and a body, and the documents use one word for both.** If it acts, owns, judges or is spoken to, it is the collective. If somebody is only held, buried or seen there, it is a place, and goes in `places` through the claim of that person.
 
 - **An empty field that does not apply is not an unknown.** Birth, death and `life_id` are only for people, and `type`, `place` and the fields of institutions only for collectives. The description of each field says so, and the database refuses the wrong one.
 - **Ties of kinship may start or end in a collective**: "the children of Pedro" is one. Those claims stay as they are. What a collective does not have is a birth, a death and a joined life.
-- **Never add the two kinds.** Several hundred collectives are only people whom a paper names together, and some of those people may be here by their name as well. Count people with `kind = 'person'`, and collectives apart. How many people a collective had is in `measures`, if a paper says it.
+- **Never add the two kinds.** Several hundred collectives are only people whom a document names together, and some of those people may be here by their name as well. Count people with `kind = 'person'`, and collectives apart. How many people a collective had is in `measures`, if a document says it.
 - **The groups of a collective come only from claims about the collective itself.** A council that judged conversos does not take that name.
 - **The old tables are still there as views**: `persons`, `collectives`, `institutions` and `institution_names`, with the same rows, columns and identifiers. Batches keep the sections `persons` and `collectives`.
 
 ## Who had the power: institutions
 
-A court, a council or a parish is a collective like any other, so that it can be a party, speak, or have members. What makes it an institution stands in the same row of `actors`, in `institution_kind`, `institution_unit` and its note, and `institutions` is a view of those rows. There is no second list of bodies, and so nobody has to say that two entries are one. The names that papers and our records give it are in `names`, with those of people.
+A court, a council or a parish is a collective like any other, so that it can be a party, speak, or have members. What makes it an institution stands in the same row of `actors`, in `institution_kind`, `institution_unit` and its note, and `institutions` is a view of those rows. There is no second list of bodies, and so nobody has to say that two entries are one. The names that documents and our records give it are in `names`, with those of people.
 
 Five questions are kept apart, because a source may answer one and be silent about the rest:
 
@@ -143,7 +143,7 @@ Five questions are kept apart, because a source may answer one and be silent abo
 | Whom did it answer to, where did it sit, over what could it act? | `institution_relations` | A source and a date for each step. A seat is a relation, because courts move |
 | What could it do? | `institution_powers`: it has the power, claims it, or is told that it does not have it | The words of the source |
 | What did it do, through which officer? | `institution_acts`, tied to an event or to a claim | `basis`: the words name it, or we know it from the case, from the town, or only from the shelfmark |
-| Who wrote this paper? | `source_makers` | The same `basis`. **It is not who speaks in it**: the writ of a court carries the words of both sides |
+| Who wrote this document? | `source_makers` | The same `basis`. **It is not who speaks in it**: the writ of a court carries the words of both sides |
 
 - **A guess from the shelfmark is marked as a guess.** `from_the_shelfmark` can never be sure 3.
 - **A kind is enough when the body is not known.** A parish book whose parish nobody has entered gets `source_makers.kind = parish`, and no invented parish.
@@ -167,7 +167,7 @@ So a person tried for sodomy is a person with a charge. The database does not tu
 
 ## Joining people can be undone
 
-The same man may appear in three papers, or two men may share a name. Each appearance is a `record`. A `person` gathers the records that we judge to be the same human being. Each joining is a decision, with a probability and a reason. It can be cancelled, and nothing of it remains. `redirects` in the public copy, and `records` here, lead from every old identifier to the present one. Two events, two collectives or two places found to be one are joined in the same way: the old identifier stays in `redirects`, with the one in use in `entity_id` and what it is in `kind`.
+The same man may appear in three documents, or two men may share a name. Each appearance is a `record`. A `person` gathers the records that we judge to be the same human being. Each joining is a decision, with a probability and a reason. It can be cancelled, and nothing of it remains. `redirects` in the public copy, and `records` here, lead from every old identifier to the present one. Two events, two collectives or two places found to be one are joined in the same way: the old identifier stays in `redirects`, with the one in use in `entity_id` and what it is in `kind`.
 
 Records are joined only at 95 out of 100 or more, and never on a name alone. Lower cases stay apart, linked by `possibly_same`.
 
@@ -206,13 +206,13 @@ Every table and every join is drawn in the diagram. These have not been named ye
 - `entities` lists actors and events together, so that a claim can point to any of them. `redirects` leads from every old identifier, of a person, an event, a collective or a place, to the one in use.
 - `claim_links` says how one claim depends on another. `place_readings` holds the possible places of a claim that could be in more than one, and `place_wordings` every name that the claims give to a place, with how many times, where we put it and why we could not when we could not.
 - `page_numbers` says what the number in `page` counts: the page printed on the paper, the order of the page inside the file, an image or a leaf. The *Gaceta de Madrid* is entered in both ways, and there "4" may be the fourth page of a file that holds the printed pages 532 to 537. The names of those files give the printed pages, so the program works out one number from the other, and `in_file` opens the page: the link of the document and `#page=4`. Where nothing says which it is, `counts` is `page`. It joins every other table by `source_id` and `page`.
-- `sources` is one list for documents of every kind, and `passages` one list for the words copied from them. `type` says what sort of thing a document is. `role` says what it is to us: a paper of the time, literature, a modern study, a finding aid or a report of ours. A program works the role out where the type leaves no doubt (`role_from` = `rule`). A book may be old or modern, so its role is empty until a reader judges it. Before you count documents, say which roles you count. A new kind of document, such as a map or a recording, is a new `type` and not a new table.
+- `sources` is one list for documents of every kind, and `passages` one list for the words copied from them. `type` says what sort of thing a document is. `role` says what it is to us: a document of the time, literature, a modern study, a finding aid or a report of ours. A program works the role out where the type leaves no doubt (`role_from` = `rule`). A book may be old or modern, so its role is empty until a reader judges it. Before you count documents, say which roles you count. A new kind of document, such as a map or a recording, is a new `type` and not a new table.
 - `work_passages` is a view of the passages that belong to works, with the columns that it had when it was a table.
 - `source_read_in` names the study in which we read of a document that we have not opened ourselves. The claims then rest on the document, with `method` = `study`.
 - `primary_sources` names the document behind a study or a catalogue entry that we read instead of it. It is a reference, not a reading. `source_remarks` holds what somebody says about a document: that it is forged, misdated or a copy.
 - `corrections` keeps every error found in the data, with the value before, the value after and the reason.
 - `saying_roles` says who takes part in a saying, and how. `stance_records` joins a stance to what another table already keeps of it: an argument, a passage of a work or an event.
-- `trait_ideas` puts a trait kept in `group_attributes`, or in a portrayal, under one plain idea. The view `v_words_said` then sets those traits beside the words of the texts broken down: who says what of whom, in which words, and whether they affirm it. `against`, there and in `idea_words`, marks an idea that is the contrary of the words, so that whoever denies having had money counts as poor. The ideas are ours and the texts are chosen, so it counts nothing. `voices` gives each speaker of that view a name in both languages, and says whether it is one of those whom the paper sets apart, somebody who speaks for them, or somebody else. That is one value for the whole paper, and `voice_sides` gives the side for one group apart, where a reader has judged it. `voice_people` joins a speaker to the person or the character that it is. `profiles` gives sex, rank and living as the text shows them, one value each, and `judgements` what readers judge: the power of the speaker, whether the words favour those spoken of, and how a work treats a character. `phrase_groups` says under which group a phrase is shown when its words name none, and whether it speaks of the group or of one person. It puts nobody in a group.
+- `trait_ideas` puts a trait kept in `group_attributes`, or in a portrayal, under one plain idea. The view `v_words_said` then sets those traits beside the words of the texts broken down: who says what of whom, in which words, and whether they affirm it. `against`, there and in `idea_words`, marks an idea that is the contrary of the words, so that whoever denies having had money counts as poor. The ideas are ours and the texts are chosen, so it counts nothing. `voices` gives each speaker of that view a name in both languages, and says whether it is one of those whom the document sets apart, somebody who speaks for them, or somebody else. That is one value for the whole document, and `voice_sides` gives the side for one group apart, where a reader has judged it. `voice_people` joins a speaker to the person or the character that it is. `profiles` gives sex, rank and living as the text shows them, one value each, and `judgements` what readers judge: the power of the speaker, whether the words favour those spoken of, and how a work treats a character. `phrase_groups` says under which group a phrase is shown when its words name none, and whether it speaks of the group or of one person. It puts nobody in a group.
 - `cases` puts charges, endings, punishments and harms in one list, and `event_sizes` gives the lowest and the highest figure for each event. They are the views `v_cases` and `v_event_size_range`, saved.
 - `vocabulary` holds every code with its labels, and `meta` the release, the licence and the warnings. Where a list is long, `vocabulary.family` gives the wider heading of each code, which is itself a code of the list `<vocabulary>_family`. Only `idea` has families today: they tell what an idea is about, and not whether it praises or blames.
 
@@ -235,9 +235,9 @@ There are no old borders drawn on a map. We have no source for their lines that 
 
 The database keeps three times that must not be mixed: when something happened (`historical`), when it was said or written down (`documentary`), and when we read or corrected it (`research`). Each stays in the table where it belongs. The view `v_times` puts them all in one shape, one row for each date: what it dates, its two limits, how exact it is (`precision`), how the range is to be read (`date_kind`), and the calendar and the words of the document.
 
-`date_basis` says how the date of a claim is known: the document states it, we took the date of the paper, we worked it out from an age, we placed it before or after something else, or a study gives it. It is empty where whoever entered it did not say.
+`date_basis` says how the date of a claim is known: the document states it, we took the date of the document, we worked it out from an age, we placed it before or after something else, or a study gives it. It is empty where whoever entered it did not say.
 
-`date_from` and `date_to` are always in our reckoning. `calendar` has codes for the ways of counting that the papers use, those of France included: the year from Easter, and the republican calendar.
+`date_from` and `date_to` are always in our reckoning. `calendar` has codes for the ways of counting that the documents use, those of France included: the year from Easter, and the republican calendar.
 
 ## What is general and what belongs to Spain
 
@@ -246,12 +246,12 @@ The database is about Spain and its empire. Its structure is not tied to them: a
 | Part | Would it serve for another country? |
 |---|---|
 | Sources, passages, claims and their details, people and joined lives, events, places and routes, sayings, arguments, literary works | Yes, as it is |
-| Names of groups, their grounds and consequences, and the impact of events | Yes. They describe how somebody is set apart, wherever it happens. The list in `groups` is the one of these papers |
+| Names of groups, their grounds and consequences, and the impact of events | Yes. They describe how somebody is set apart, wherever it happens. The list in `groups` is the one of these documents |
 | Codes of money | One for each kingdom. Those of France are there (`TOURNOIS`, `PARISIS`, `FRANC`). Another country adds its own beside them |
 | Predicates such as `vecino_of` | It names an institution of these kingdoms. Elsewhere `resides_in` and `status` serve |
 | Checks that know a date, such as the years of the Inquisition or the end of slavery | They look at the country of the place, and are silent about others |
 | `claim_trades`, and the program that compares a claim with its words | They know words in Spanish, Catalan and Latin. In another language they judge nothing, so nothing false comes out, and a reader has to look |
-| `sources.pares_id`, and the rules of `names.loose_key` for old spellings | No. They serve the Spanish archives and the languages of these papers |
+| `sources.pares_id`, and the rules of `names.loose_key` for old spellings | No. They serve the Spanish archives and the languages of these documents |
 | `places.province`, `region` and `country` | They are those of today, for any country. Who ruled there at the time is in `place_relations` |
 
 ## Identifiers
@@ -260,7 +260,7 @@ Persons, events, collectives, claims, sources and passages each have an identifi
 
 ## Economic life for its own sake
 
-Papers about trials show people in trouble. A database built only from them would find authority everywhere. So wages, rents, debts, dowries, taxes, prices and property are recorded **whenever a source gives them**. No conflict and no label is needed. `money` holds sums, and `claim_codes` holds household, housing, tax status, literacy and hunger. Each is a statement at a date, by a speaker.
+Documents about trials show people in trouble. A database built only from them would find authority everywhere. So wages, rents, debts, dowries, taxes, prices and property are recorded **whenever a source gives them**. No conflict and no label is needed. `money` holds sums, and `claim_codes` holds household, housing, tax status, literacy and hunger. Each is a statement at a date, by a speaker.
 
 ### Money
 
@@ -291,17 +291,17 @@ Castilian sums in reales or ducados before 1497 are not converted. Sums in reale
 - `money.of_sex` tells what the women, or the men, of a mixed crew were paid.
 - `gender_reading` holds an argument that gender shaped a charge or a diagnosis. It is an argument, not a finding.
 
-Fewer women in the papers does **not** mean that fewer women were affected. Courts and clerks often wrote down the husband, the father or the owner. Read every count next to its number of sources.
+Fewer women in the documents does **not** mean that fewer women were affected. Courts and clerks often wrote down the husband, the father or the owner. Read every count next to its number of sources.
 
 Three questions stay open, and [the queries](../data/DICTIONARY.md) give each one its denominators and its speakers: whether some charges were gendered; whether women were more exposed inside a community already set apart; and how being a woman or a man changed who was given a name. None is answered by a field.
 
 ## What an event did to people
 
-`events.concerns_because` says which reasons put an event under `marginalisation`: a charge, a measure, a name that a source gives, or a name that only we give. The last one is the weakest. `v_six_questions` asks six things of each event and keeps them apart: whether an institution set somebody apart, whether a community did, whether somebody owned the name or refused it, whether they took part or were let in, or none of these. `not_stated` is not a no. `event_impacts.agent_kind` says what kind of body acted. It is new, and empty until somebody reads the answer in the source. `v_group_reading` puts beside each group how many of its sources were opened, because many papers on one group may only mean that we read more of them.
+`events.concerns_because` says which reasons put an event under `marginalisation`: a charge, a measure, a name that a source gives, or a name that only we give. The last one is the weakest. `v_six_questions` asks six things of each event and keeps them apart: whether an institution set somebody apart, whether a community did, whether somebody owned the name or refused it, whether they took part or were let in, or none of these. `not_stated` is not a no. `event_impacts.agent_kind` says what kind of body acted. It is new, and empty until somebody reads the answer in the source. `v_group_reading` puts beside each group how many of its sources were opened, because many documents on one group may only mean that we read more of them.
 
 `event_impacts` says on what side of life an event fell (`domain`), whether it made things worse or better, and by what means (`mechanism`). The means are kept apart because the framework asks for it: to **expel** somebody (`relocate`), to **fix** them in a place (`settle`), to **shut them in** (`confine`), to **count** them (`register`) and to **keep them apart** among the rest (`separate`) are different ways of governing people. A sentence (`punish`) is not the suspicion before it (`accuse`), nor violence without a sentence (`attack`). An insult is not a badge. Plague and drought are `disaster`: nobody decided them. All the effects loaded by December 2026, 1,747 in both builds, were reread one by one with these definitions, by an AI model, against our own descriptions and not against the documents. (An earlier version of this page said so when a third had not been read. That was wrong. They have been read since.)
 
-`event_groups` is an index for finding events. `named_by` says whose word the name is: show it beside every count of events by group. `only_in_another_paper` means that the period does use the name of one of them, but not in the papers of this event. `basis` says how the name got there. With `named_in_its_papers` the program took it from a paper of the event, which gives that name to somebody the event is about. Names that we deduced, that a scholar gives, that were denied or doubted, or that only another paper gives do not enter that way. A state that begins and ends, such as being a prisoner or enslaved, enters only if its dates meet those of the event. An event with no group is one where no paper of ours names one, and not one where nobody was set apart.
+`event_groups` is an index for finding events. `named_by` says whose word the name is: show it beside every count of events by group. `only_in_another_paper` means that the period does use the name of one of them, but not in the documents of this event. `basis` says how the name got there. With `named_in_its_papers` the program took it from a document of the event, which gives that name to somebody the event is about. Names that we deduced, that a scholar gives, that were denied or doubted, or that only another document gives do not enter that way. A state that begins and ends, such as being a prisoner or enslaved, enters only if its dates meet those of the event. An event with no group is one where no document of ours names one, and not one where nobody was set apart.
 
 ## The size of an event
 
@@ -309,7 +309,7 @@ Three questions stay open, and [the queries](../data/DICTIONARY.md) give each on
 
 ## Names and the public copy
 
-Every person appears with the names that the papers give, in every table and in the public copy: accused, victims, witnesses and children alike. This is a rule of the project (Óscar, 24 December 2026). Nothing is covered, and no program looks for names to hide.
+Every person appears with the names that the documents give, in every table and in the public copy: accused, victims, witnesses and children alike. This is a rule of the project (Óscar, 24 December 2026). Nothing is covered, and no program looks for names to hide.
 
 What is published is made by `tools/export_public.py`, from a list of tables and columns. It leaves out how we work (batches, reports, leads, discarded readings) and the text of modern editions and studies, which belongs to somebody else: there only the reference leaves. Every row and every identifier is the same as here.
 
@@ -337,21 +337,22 @@ Some questions of the framework have no field. An empty answer to them means tha
 | Was the ordinary law applied or set aside? | The claim `law_applied`, with its speaker. New and empty |
 | Who gained? | `agent` says who did it. `collected_by`, who took the money. Nothing else |
 
-Some fields exist and are empty in this build, because the papers were read before they existed: `said_in`, `decided_by`, `on_behalf_of`, the modality `asked`, and the claims `proof`, `started_by` and `at_stake`. So **no name is yet tied to the act that produced it**, and who decided is known only through the list of judges.
+Some fields exist and are empty in this build, because the documents were read before they existed: `said_in`, `decided_by`, `on_behalf_of`, the modality `asked`, and the claims `proof`, `started_by` and `at_stake`. So **no name is yet tied to the act that produced it**, and who decided is known only through the list of judges.
 
 ## For whoever builds a website on this
 
 - Use the public copy, not `generated/`. `marginalia-public.sqlite` has the views, the example queries that run on it and `DICTIONARY.md`. Its identifiers are the same as here.
+- **The files of `data/tables/`** hold the same rows, one file for each table. A table of more than 50 MB is in several, `claims.1.jsonl`, `claims.2.jsonl` and so on, because GitHub refuses a file over 100 MB. One after another they are the whole table, and a row stays in the same part in every release. `tools/packed.py` reads them so.
 - **A profile**: `actors`, `claims` and `stops`, all by the identifier of the person or the collective. **Its route on the map, followed through time**: `stops` in the order of `position`, with dates and coordinates, and `route_steps` for the lines, only where `draw = 1`.
 - **An event**: `events`, `event_impacts` and `measures`. **The timeline**: `events.date_from` and `date_to`, never a single invented day. Beside it, `searches`: how much was read.
 - **Spanish and English**: titles, summaries and life stories have `_es` and `_en`. For any other Spanish text of ours, look it up in `translations`, with `kind` = `ours`. Labels of all codes and definitions of the groups are in both. Quotations stay in their language. Where there is no English yet, show the Spanish, marked as Spanish.
 - **Trades**: `claim_trades` sorts about 1,500 wordings into 38 kinds, by rules of ours. Show the wording of the source beside the kind.
-- **Names**: `names` says of each spelling which paper writes it, and `source_basis` how we know. Where it says `not_recorded`, say so.
+- **Names**: `names` says of each spelling which document writes it, and `source_basis` how we know. Where it says `not_recorded`, say so.
 - Show who speaks beside every name. A surname never shows that somebody belonged to a group.
 
 ## Known limits
 
-- **It counts papers read, not people who lived.** Archives of repression keep conflicts, not ordinary days. Some groups look large because one long series was read.
+- **It counts documents read, not people who lived.** Archives of repression keep conflicts, not ordinary days. Some groups look large because one long series was read.
 - An empty field means "not recorded". It never means "no" or zero.
 - Quotations and claims were checked against our reading reports. That does not check the reading against the manuscript.
 - Many people are known only through a catalogue, a study or automatic reading. See `verification`.

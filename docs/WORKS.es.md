@@ -29,7 +29,7 @@ Una novela, una comedia o una canción puede hablar de gitanos, judíos o chueta
 | `press` | Prensa y debate público, también folletos |
 | `literary` | Novelas, cuentos, teatro, poemas, cuadros de costumbres |
 | `oral` | Canciones, dichos y cuentos que pasan de boca en boca |
-| `private` | Cartas y papeles que no eran para otros |
+| `private` | Cartas y documentos que no eran para otros |
 
 Es el ámbito de las palabras. No es el oficio de quien habla ni el tipo de libro donde las leemos. El aviso de un juez en un periódico es `legal`. Si un texto se usó de verdad en dos ámbitos, se registran dos textos.
 

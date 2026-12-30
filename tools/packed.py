@@ -8,12 +8,16 @@ XZ=dict(format=lzma.FORMAT_XZ,check=lzma.CHECK_CRC64,preset=9)   # fixed here, s
 def pack(raw): return lzma.compress(raw,**XZ)
 def unpack(b): return lzma.decompress(b) if b[:6]==b'\xfd7zXZ\0' else gzip.decompress(b)
 def where(R=R): return next((n for n in NAMES if os.path.exists(os.path.join(R,n))),None)
-def build(R=R):
-    """the same file, made again from data/tables/"""
+def tables(R=R):
+    """{table: its rows, as text}, from data/tables/. A long table is in several files, claims.1.jsonl, claims.2.jsonl…: one after another they are the table"""
     d=os.path.join(R,'data/tables'); F={}
     for f in sorted(os.listdir(d)):
         if f.endswith('.jsonl'):
-            with open(os.path.join(d,f),encoding='utf-8') as x: F['tables/'+f]=x.read()
+            with open(os.path.join(d,f),encoding='utf-8') as x: t=f.split('.')[0]; F[t]=F.get(t,'')+x.read()
+    return F
+def build(R=R):
+    """the same file, made again from data/tables/"""
+    F={f'tables/{t}.jsonl':b for t,b in tables(R).items()}
     sys.path.insert(0,os.path.join(R,'pipeline/tools')); sys.dont_write_bytecode=True; import export_public
     t=tempfile.mkdtemp(prefix='packed-')
     try:
