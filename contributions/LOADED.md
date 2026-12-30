@@ -1535,3 +1535,7 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [toledo-juan-mayoral-y-barea-almaden-1760-01](toledo-juan-mayoral-y-barea-almaden-1760-01/report.md) | 6.0.99 | Juan Mayoral y Barea, subdeacon of Almadén who had gone to Geneva, 1760 (place 35) |
 | [correcciones-engano-bigamia-01](correcciones-engano-bigamia-01/report.md) | 6.0.99 | One rule for the deceived husbands and wives of people who married twice |
 | [correcciones-familias-01](correcciones-familias-01/report.md) | 6.0.99 | The husbands, fathers and other relatives that the book of the Inquisition in Catalonia (ACA, reg. 3684) names only in words: 387 new people |
+| [correcciones-visitantes-base-01](correcciones-visitantes-base-01/report.md) | 6.0.100 | What six first-time readers found wrong or unclear: the life of Eleno de Céspedes to the last page, four events in the life of Catalina, the round-up of 1749, headings without a file number, the years of thirteen officials |
+| [correcciones-visitantes-01](correcciones-visitantes-01/report.md) | 6.0.100 | 73 statements tied to the passage of the image they cite, the denial of Mari Pérez with her own words, the signature of Gasca |
+| [correcciones-enlaces-35](correcciones-enlaces-35/report.md) | 6.0.100 | Four denials that were shown with the words of the accuser |
+| [correcciones-clases-de-suceso-01](correcciones-clases-de-suceso-01/report.md) | 6.0.100 | 277 events with a kind of their own: deaths in custody, deaths, and freedoms won, recognised or refused |

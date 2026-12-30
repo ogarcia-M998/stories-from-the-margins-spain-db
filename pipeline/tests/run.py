@@ -803,6 +803,15 @@ def our_english_says_places_as_the_map_does_and_leaves_names_and_quotations():
     reset(); build(); again(lambda d:d['persons']['ines'].update(summary_es='Tejedora de Sevilla.',summary_en='A weaver from Sevilla.')); build()
     assert q("select summary_en from persons where summary_es='Tejedora de Sevilla.'")==[('A weaver from Seville.',)]
 
+@test
+def a_freedom_says_in_what_way_and_a_lawsuit_stays_one():
+    import validate as VA
+    reset(); build(); again(lambda d:next(iter(d['events'].values())).update(freedom='recognised')); build()
+    assert ('recognised',) in q('select freedom from events'),q('select type,freedom from events')
+    d=dict(schema=3,batch='x',study='none',created_on='2026-12-30',created_by='t',reports=['t/r.md'],sources=dict(a=dict(shelfmark='AHN, 1',type='letter',method='image')),events=dict(e=dict(title_es='El rey declara libre a Inés',description_es='La declara libre.',type='FREEDOM',date='1600',reality='established',level='main',source='a')))
+    E=lambda **x:(d['events']['e'].update(x),VA.validate(d))[1]
+    assert any('in what way' in x for x in E()[0]),E(); assert not any('in what way' in x for L in E(freedom='recognised') for x in L),E(); d['events']['e'].pop('freedom'); assert any('say in what way' in x for x in E(type='LAWSUIT')[1]),E()
+
 
 if __name__=='__main__':
     bad=0; a=sys.argv[1] if len(sys.argv)>1 else ''; k,n=map(int,a.split('/')) if '/' in a else (0,0)

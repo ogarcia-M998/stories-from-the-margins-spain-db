@@ -193,6 +193,14 @@ def load(stop):
         a,b=by.get(x['passage_id']),by.get(x.get('second_passage_id'))
         if a and b and a['source_id']!=b['source_id']: stop(f'passages/checks: {a["id"]} and {b["id"]} are of two documents: they cannot be two readings of one text')
     return by,loc,chk,wb,wd
+def images(page):
+    """the images that a page names: 'img 3, 5-7' -> {3,5,6,7}; nothing when it names none"""
+    m=re.fullmatch(r'(?:img?s?|im[aá]gen(?:es)?)\.? *([\d ,;y-]+)',(page or '').strip().lower().replace('–','-'))
+    return {n for a,b in re.findall(r'(\d+)(?: *- *(\d+))?',m[1]) if int(b or a)-int(a)<400 for n in range(int(a),int(b or a)+1)} if m else set()
+def elsewhere(page,pages):
+    """True when both sides name images and none is the same"""
+    a=images(page); L=[images(x) for x in pages]
+    return bool(a and L and all(L) and not any(a&x for x in L))
 def harvest(quotes,given,srcs,disk,today):
     """quotes: [dict(text,source_id,method,page,language,reports,where)]. given: passages written out in batches.
     -> passages in force, locations, links, unverified, new things to write (after the build succeeds)"""
@@ -261,7 +269,11 @@ def harvest(quotes,given,srcs,disk,today):
     # says it, one from the statement's own report; then the shortest. Otherwise a new batch with the same signature draws the statement away
     def near(x,q): here=bool(q['page'] and q['page'] in paged[x['id']]); return(not here,not here and x.get('report') not in q['reports'],len(x['text']),x['id'])
     for q,t,place in good:
-        x=min((x for x in bysrc[q['source_id']] if t in x['text']),key=lambda x:near(x,q)); put(x['id'],place)
+        x=min((x for x in bysrc[q['source_id']] if t in x['text']),key=lambda x:near(x,q))
+        if len(x['text'])>len(t) and elsewhere(q['page'],paged[x['id']]):   # the same words stand on another page of the document, inside a longer text: that text is not on the page cited, so the words themselves become a passage of that page
+            r=locate(t,q['reports'],srcs[q['source_id']].get('shelfmark'),q['source_id']); rf=READ.get(q['method'])
+            if r[0]=='ok': x=add(dict(source_id=q['source_id'],text=t,languages=[q['language']] if q.get('language') else None,read_from=rf,words_by=words_by(rf,srcs[q['source_id']].get('type')),words_by_basis='rule',report=r[2],report_hash=r[3]),{}) or x
+        put(x['id'],place)
         links.append(dict(q['where'],passage_id=x['id'],relation='supports',words=t,words_en=q.get('en'),page=q['page'],decided_by='rule'))
     last={x['passage_id']:x for x in wb}   # the last decision of a reader prevails over the rule
     live={i:dict(x,**({'words_by':last[i]['words_by'],'words_by_basis':'reader'} if i in last else {})) for i,x in sorted(by.items()) if i not in wd}

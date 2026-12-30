@@ -118,6 +118,8 @@ Goes in: `collectives`, an object.
 | `id` | text |  |
 | `description_es` | text | yes |
 | `description_en` | text |  |
+| `life_story_es` | text |  |
+| `life_story_en` | text |  |
 | `type` | code [collective_type](data-dictionary.md#codes-collective_type) |  |
 | `sex` | code [sex](data-dictionary.md#codes-sex) |  |
 | `place` | text |  |
@@ -141,6 +143,7 @@ Goes in: `events`, an object.
 | `title_en` | text |  |
 | `type` | code [event_type](data-dictionary.md#codes-event_type) | yes |
 | `subtype` | text |  |
+| `freedom` | code [freedom](data-dictionary.md#codes-freedom) |  |
 | `date` | date | yes |
 | `date_end` | date |  |
 | `date_kind` | code [date_kind](data-dictionary.md#codes-date_kind) |  |

@@ -1,0 +1,723 @@
+{
+ "schema": 3,
+ "batch": "correcciones-visitantes-base-01",
+ "study": "several",
+ "created_on": "2026-12-30",
+ "created_by": "claude",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "correcciones-visitantes-base-01/report.md"
+ ],
+ "notes": "Lo que seis lectores que entraban por primera vez encontraron mal en los datos. Cada punto se comprobó con el documento ya leído. No se ha leído nada nuevo.",
+ "sources": {
+  "e79": {
+   "id": "F-73117fc6cbda",
+   "shelfmark": "Gaceta de Madrid, 1879/108",
+   "type": "gazette",
+   "date": "1879-04-18",
+   "url": "https://www.boe.es/datos/pdfs/BOE//1879/108/A00163-00164.pdf",
+   "method": "image"
+  },
+  "cg": {
+   "id": "F-4716e9012f39",
+   "type": "case_file",
+   "shelfmark": "ARCHV, Registro de Ejecutorias, caja 2574,20",
+   "url": "https://pares.cultura.gob.es/ParesBusquedas20/catalogo/description/5759494",
+   "method": "catalogue"
+  }
+ },
+ "events": {
+  "viaje": {
+   "title_es": "Catalina se embarca hacia España con su ama y sirve 18 meses en Málaga",
+   "type": "EVERYDAY",
+   "date": "1844..1846",
+   "place": "Málaga",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "speaker": "administration",
+   "description_es": "Salió en 1844. El ama le prometió darle la libertad cuando volvieran a La Habana. La Gaceta calla el nombre del ama.",
+   "quote": "en el año de 1844 se embarcó para la Península la mencionada Catalina, y residió 18 meses en la ciudad de Málaga al servicio de su ama",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "reading_confidence": 95,
+   "interpretation_confidence": 92,
+   "date_kind": "within"
+  },
+  "venta": {
+   "title_es": "El ama de Catalina vuelve a La Habana y la vende, después de prometerle la libertad",
+   "type": "EVERYDAY",
+   "date": "1845..1856",
+   "place": "La Habana",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "speaker": "administration",
+   "description_es": "Del primer comprador pasó a otros tres. La Gaceta calla los nombres. El día no consta: fue a la vuelta de Málaga.",
+   "quote": "léjos de cumplir dicha señora la promesa empeñada, vendió la esclava á D.....",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "reading_confidence": 95,
+   "interpretation_confidence": 92,
+   "date_kind": "within",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "enslave",
+     "basis": "text",
+     "group_code": "LEG.ENSLAVED",
+     "scope_documented": "person",
+     "quote": "léjos de cumplir dicha señora la promesa empeñada, vendió la esclava"
+    }
+   ]
+  },
+  "pleito": {
+   "title_es": "Catalina pleitea por su libertad y pierde: en 1856 la Audiencia no admite su recurso",
+   "type": "LAWSUIT",
+   "date": "..1856",
+   "place": "La Habana",
+   "place_role": "unknown",
+   "reality": "established",
+   "level": "main",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "speaker": "administration",
+   "description_es": "El juzgado rechazó la demanda y le hizo pagar los gastos. La Audiencia lo revocó en una primera vista y lo confirmó en la segunda. Después denegó el recurso de casación.",
+   "quote": "corriendo el año de 1856, fué este denegado por el mismo Tribunal",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "reading_confidence": 95,
+   "interpretation_confidence": 92,
+   "date_kind": "within",
+   "impacts": [
+    {
+     "domain": "liberty",
+     "direction": "worsens",
+     "mechanism": "refuse",
+     "basis": "text",
+     "group_code": "LEG.ENSLAVED",
+     "scope_documented": "person",
+     "quote": "el Juzgado declaró no haber lugar á la demanda, y condenó en las costas á la demandante"
+    }
+   ]
+  },
+  "peticion": {
+   "title_es": "Catalina pide en La Habana que la declaren libre a ella y a sus dos hijos",
+   "type": "OWN_ACTION",
+   "date": "1875-11-25",
+   "place": "La Habana",
+   "place_role": "happened",
+   "reality": "established",
+   "level": "main",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "speaker": "administration",
+   "description_es": "Lo pide ante la Sindicatura tercera de la ciudad. Llevaba cuatro años pagando a su amo a cuenta de su libertad. La respuesta tardó más de tres años.",
+   "quote": "pretension deducida en 25 de Noviembre de 1875 por la esclava Catalina..... ante la Sindicatura tercera de la ciudad de la Habana",
+   "groups": [
+    "LEG.ENSLAVED"
+   ],
+   "reading_confidence": 95,
+   "interpretation_confidence": 92
+  }
+ },
+ "claims": [
+  {
+   "key": "k01",
+   "subject": "P-db6ffc33fdf6",
+   "predicate": "takes_part_in",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "en el año de 1844 se embarcó para la Península la mencionada Catalina, y residió 18 meses en la ciudad de Málaga al servicio de su ama",
+   "object": "viaje",
+   "value": "affected",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k02",
+   "subject": "P-db6ffc33fdf6",
+   "predicate": "takes_part_in",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "léjos de cumplir dicha señora la promesa empeñada, vendió la esclava á D.....",
+   "object": "venta",
+   "value": "victim",
+   "speaker": "administration",
+   "modality": "recorded",
+   "harms": [
+    {
+     "code": "enslavement",
+     "our_words": "la vende como esclava después de prometerle la libertad"
+    }
+   ]
+  },
+  {
+   "key": "k03",
+   "subject": "P-db6ffc33fdf6",
+   "predicate": "takes_part_in",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "corriendo el año de 1856, fué este denegado por el mismo Tribunal",
+   "object": "pleito",
+   "value": "claimant",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k04",
+   "subject": "P-db6ffc33fdf6",
+   "predicate": "takes_part_in",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "pretension deducida en 25 de Noviembre de 1875 por la esclava Catalina..... ante la Sindicatura tercera de la ciudad de la Habana",
+   "object": "peticion",
+   "value": "petitioner",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k05",
+   "subject": "P-a6b0dfc4218a",
+   "predicate": "takes_part_in",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "se declarase su libertad y la de sus dos hijos José..... y Federico....., tambien esclavos",
+   "object": "peticion",
+   "value": "affected",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k06",
+   "subject": "P-ad023f281e60",
+   "predicate": "takes_part_in",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "se declarase su libertad y la de sus dos hijos José..... y Federico....., tambien esclavos",
+   "object": "peticion",
+   "value": "affected",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k07",
+   "subject": "E-e65b687c0c0a",
+   "predicate": "responds_to",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "En vista del expediente instruido á consecuencia de la pretension deducida en 25 de Noviembre de 1875 por la esclava Catalina",
+   "object": "peticion",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k08",
+   "subject": "peticion",
+   "predicate": "follows",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "se siguió pleito sobre su libertad, en el que el Juzgado declaró no haber lugar á la demanda",
+   "object": "pleito",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k09",
+   "subject": "pleito",
+   "predicate": "follows",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "hallándose la reclamante en poder de D..... se siguió pleito sobre su libertad",
+   "object": "venta",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k10",
+   "subject": "venta",
+   "predicate": "follows",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "una vez en esta última poblacion, léjos de cumplir dicha señora la promesa empeñada, vendió la esclava",
+   "object": "viaje",
+   "speaker": "administration",
+   "modality": "recorded"
+  },
+  {
+   "key": "k11",
+   "subject": "P-db6ffc33fdf6",
+   "predicate": "property",
+   "source": "e79",
+   "page": "pp. 163-164",
+   "quote": "abonándose á su poseedor actual el importe del precio en que está coartada, con rebaja de las cantidades que la propia Catalina tiene entregadas á cuenta de su coartacion, y que deberán devolverse á la interesada",
+   "value": "El Gobierno manda pagar a su amo el precio de su libertad, sin contar lo que ella había dado, y devolverle a ella ese dinero",
+   "date": "1879-04-16",
+   "speaker": "administration",
+   "modality": "ordered"
+  },
+  {
+   "key": "k12",
+   "subject": "P-056670d69fc6",
+   "predicate": "tied_to",
+   "source": "cg",
+   "page": "im. 3-4",
+   "quote": "la saco por engaño de su patria",
+   "object": "P-33037a8564e6",
+   "value": "Dice que él la sacó con engaño de su tierra",
+   "date": "1602~",
+   "speaker": "lawyer",
+   "on_behalf_of": "P-056670d69fc6",
+   "modality": "alleged"
+  }
+ ],
+ "corrections": [
+  {
+   "about": "P-eb3bcc0ee05f",
+   "what": "life_story_es",
+   "before": "Nació en Alhama de Granada, en casa de Benito de Medina, amo de su madre, Francisca de Medina. Lleva el nombre de la mujer del amo, Elena de Céspedes. Su padre, Pero Hernández, era labrador y tenía un molino.\n\nCon ocho o diez años fue a Vélez-Málaga a servir a la hija del amo. Volvió, y un maestro le enseñó a tejer. A los dieciséis la casaron con Cristóbal Lombardo, albañil de Jaén. A los tres meses él se fue. Nació un hijo, Cristóbal, que quedó en Sevilla.\n\nEn Granada aprendió a hacer calzas. En Sanlúcar de Barrameda cosía para la calle. Cuenta que allí besó a Ana de Albánchez, mujer de un mercader, y que un cirujano le cortó un pellejo y le salió un miembro de hombre. Estuvieron juntos cuatro o cinco meses. El corregidor le mandó salir de la ciudad.\n\nEn Jerez riñó con un rufián y acabó en la cárcel. Al salir se puso hábito de hombre, para que no le conocieran, y se llamó solo Céspedes. En Arcos fue mozo de labranza y pastor. Lo prendieron por monfí. Un vecino de Alhama dijo quién era, y el corregidor le mandó vestir de mujer. Sirvió así a un cura. Al alzarse los moriscos volvió al hábito de hombre y fue dos veces a la guerra de Granada, la segunda en lugar de otro, que le pagó.\n\nFue sastre en Arcos, Marchena, Vélez, Alhama, Archidona y Osuna. En Madrid un cirujano valenciano le enseñó a curar. Pasó tres años en el hospital de la Corte, curó en El Escorial a un criado del rey, y sacó dos títulos después de que le acusaran por curar sin examen. Curó en Cuenca, La Guardia y Valdemoro.\n\nEn Ciempozuelos cayó en enfermedad en casa de Francisco del Caño, y quiso casarse con su hija María. El vicario de Madrid preguntó si era capón. Lo miraron tres veces: unos hombres en Madrid, diez en Yepes, y dos médicos de la corte. Todos dijeron que era hombre. Se casaron en Yepes hacia la primavera de 1586.\n\nEn junio de 1587 prendieron a Eleno en Ocaña, por una carta de alguien que le había conocido en la guerra. De allí pasó a la Inquisición de Toledo. Dijo que había tenido dos naturas, y que la de hombre se le cayó en la cárcel. Los médicos dijeron que siempre había sido mujer. Se defendió por escrito el 3 de septiembre: se casó por estar en servicio de Dios, y no por burla del sacramento.\n\nLo que falta por leer del proceso contará cómo acabó.",
+   "after": "Nació en Alhama de Granada, en casa de Benito de Medina, amo de su madre, Francisca de Medina. Lleva el nombre de la mujer del amo, Elena de Céspedes. Su padre, Pero Hernández, era labrador y tenía un molino.\n\nCon ocho o diez años fue a Vélez-Málaga a servir a la hija del amo. Volvió, y un maestro le enseñó a tejer. A los dieciséis la casaron con Cristóbal Lombardo, albañil de Jaén. A los tres meses él se fue. Nació un hijo, Cristóbal, que quedó en Sevilla.\n\nEn Granada aprendió a hacer calzas. En Sanlúcar de Barrameda cosía para la calle. Cuenta que allí besó a Ana de Albánchez, mujer de un mercader, y que un cirujano le cortó un pellejo y le salió un miembro de hombre. Estuvieron juntos cuatro o cinco meses. El corregidor le mandó salir de la ciudad.\n\nEn Jerez riñó con un rufián y acabó en la cárcel. Al salir se puso hábito de hombre, para que no le conocieran, y se llamó solo Céspedes. En Arcos fue mozo de labranza y pastor. Lo prendieron por monfí. Un vecino de Alhama dijo quién era, y el corregidor le mandó vestir de mujer. Sirvió así a un cura. Al alzarse los moriscos volvió al hábito de hombre y fue dos veces a la guerra de Granada, la segunda en lugar de otro, que le pagó.\n\nFue sastre en Arcos, Marchena, Vélez, Alhama, Archidona y Osuna. En Madrid un cirujano valenciano le enseñó a curar. Pasó tres años en el hospital de la Corte, curó en El Escorial a un criado del rey, y sacó dos títulos después de que le acusaran por curar sin examen. Curó en Cuenca, La Guardia y Valdemoro.\n\nEn Ciempozuelos cayó en enfermedad en casa de Francisco del Caño, y quiso casarse con su hija María. El vicario de Madrid preguntó si era capón. Lo miraron tres veces: unos hombres en Madrid, diez en Yepes, y dos médicos de la corte. Todos dijeron que era hombre. Se casaron en Yepes hacia la primavera de 1586.\n\nEn junio de 1587 prendieron a Eleno en Ocaña, por una carta de alguien que le había conocido en la guerra. De allí pasó a la Inquisición de Toledo. Dijo que había tenido dos naturas, y que la de hombre se le cayó en la cárcel. Los médicos dijeron que siempre había sido mujer. Se defendió por escrito el 3 de septiembre: se casó por estar en servicio de Dios, y no por burla del sacramento.\n\nSiete vecinos de Yepes y su tierra declararon que le habían visto y tentado, y que era hombre. El doctor Francisco Díaz y el licenciado Casas, que antes lo habían dicho también, se desdijeron: era mujer, y los había engañado el demonio o ella. El fiscal acusó a Eleno de pacto con el demonio y pidió que le dieran tormento. Eleno lo negó. El 17 de noviembre presentó otra defensa por escrito: había sido hermafrodito, y los hermafroditas no van contra la naturaleza.\n\nEl 19 de noviembre de 1587 los inquisidores y diez consultores votaron la pena, todos lo mismo. Eleno siguió en la cárcel más de un año. El 18 de diciembre de 1588 salió con coroza al auto de fe de Zocodover, le leyeron la sentencia y abjuró de levi. Al día siguiente le dieron cien azotes por las calles de Toledo. El 28 le leyeron la sentencia en la iglesia de Ciempozuelos, y el 29 le dieron allí otros cien.\n\nLa sentencia mandaba también diez años de encierro en un hospital, sirviendo en las enfermerías sin sueldo. El 3 de enero de 1589 entró en el Hospital del Rey de Toledo. Acudía tanta gente a verle y a curarse que el mayordomo pidió que le sacaran, y le pasaron al de San Lázaro. El 20 de marzo mandaron a Eleno al hospital de El Puente del Arzobispo, para que curara a los pobres. El proceso acaba ahí. No dice si cumplió los diez años, ni dónde ni cuándo murió.",
+   "cause": "entry",
+   "reason": "La vida se escribió con la primera parte del proceso y decía que faltaba leer el final. Las imágenes 247 a 376 están leídas y sus hechos ya estaban en la base: la vida los cuenta ahora hasta la última página.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "H-82c3168e0be1",
+   "what": "predicate",
+   "before": "spouse_of",
+   "after": "tied_to",
+   "cause": "entry",
+   "reason": "El documento dice que ella decía estar casada con Eleno y tener su palabra de casamiento, y que ante el vicario se apartó de ello. No consta ninguna boda, así que no se pone como matrimonio.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "H-82c3168e0be1",
+   "what": "value",
+   "after": "Decía que estaba casada con Eleno y que tenía su palabra de casamiento. Ante el vicario se apartó de ello",
+   "cause": "entry",
+   "reason": "Va con el cambio de clase: se dice lo que ella decía.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-48f656d8bc69",
+   "what": "descriptor",
+   "before": "[Heredia, rufián de Jerez]",
+   "after": "[Heredia, a quien Eleno de Céspedes llama rufián, Jerez]",
+   "cause": "entry",
+   "reason": "«Rufián» es palabra de Eleno de Céspedes, que riñó con él, y no un hecho: el nombre de la ficha dice ahora quién lo llama así.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-48f656d8bc69",
+   "what": "summary_es",
+   "before": "Riñó en Jerez con Eleno de Céspedes, que le tiró un puñal. Sus amenazas fueron la causa de que Eleno se vistiera de hombre. Fue antes de 1568.",
+   "after": "Solo lo conocemos por lo que contó Eleno de Céspedes, que lo llama rufián. Riñeron en Jerez, y Eleno le tiró un puñal. Sus amenazas fueron la causa de que Eleno se vistiera de hombre. Fue antes de 1568.",
+   "cause": "entry",
+   "reason": "El resumen no decía que todo viene de una sola voz, la de quien riñó con él.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-f1c45265311c",
+   "what": "name",
+   "before": "Francisco Girón de Loaysa, secretario de la Inquisición de Toledo en 1616",
+   "after": "Francisco Girón de Loaysa, secretario de la Inquisición de Toledo en 1616-1636",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-162f66532d13",
+   "what": "name",
+   "before": "Pedro Ortiz, fiscal de la Inquisición de Toledo en 1548",
+   "after": "Pedro Ortiz, fiscal de la Inquisición de Toledo en 1548-1551",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-1e903c1f33f6",
+   "what": "name",
+   "before": "Pedro de Argüello, receptor de la Inquisición de Toledo en 1560",
+   "after": "Pedro de Argüello, receptor de la Inquisición de Toledo en 1553-1560",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-0c27c0ebe47d",
+   "what": "name",
+   "before": "Gonzalo Chacón, inquisidor de Toledo en 1616",
+   "after": "Gonzalo Chacón, inquisidor de Toledo en 1616-1620",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-6aebe37dd0d5",
+   "what": "name",
+   "before": "Diego Ramírez, inquisidor de Toledo en 1559",
+   "after": "Diego Ramírez, inquisidor de Toledo en 1559-1560",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-65d90180c5bc",
+   "what": "name",
+   "before": "Cristóbal de Briones, notario de la Inquisición de Toledo en 1616",
+   "after": "Cristóbal de Briones, notario de la Inquisición de Toledo en 1613-1616",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-83bc477c06c8",
+   "what": "name",
+   "before": "[…] Egas, abogado de presos de Toledo en 1569",
+   "after": "[…] Egas, abogado de presos de Toledo en 1569-1573",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-b752bd50868d",
+   "what": "name",
+   "before": "Beltrán de Guevara, inquisidor en 1544",
+   "after": "Beltrán de Guevara, inquisidor en 1544-1546",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-65bb5b0c7299",
+   "what": "name",
+   "before": "Bartolomé Cabello, alcaide de la Inquisición de Toledo en 1551",
+   "after": "Bartolomé Cabello, alcaide de la Inquisición de Toledo en 1539-1551",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-22b5d9f6ed61",
+   "what": "name",
+   "before": "Gaspar de Peralta, inquisidor de Toledo en 1616",
+   "after": "Gaspar de Peralta, inquisidor de Toledo en 1616-1620",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-0c63d4b4470a",
+   "what": "name",
+   "before": "Bautista Vélez, consultor de Toledo en 1569",
+   "after": "Bautista Vélez, consultor de Toledo en 1569-1571",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene dicho su cargo también en los otros años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-25121dbdb36e",
+   "what": "name",
+   "before": "[…] Sotocameno, fiscal de la Inquisición de Toledo en 1596-1598",
+   "after": "[…] Sotocameno, fiscal de la Inquisición de Toledo en 1585-1605",
+   "cause": "entry",
+   "reason": "La ficha llevaba solo los años de la primera causa en que apareció. La base tiene actos suyos en ese cargo en los demás años.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-66be7f3da06d",
+   "what": "name",
+   "before": "Sotocameno, fiscal de la Inquisición de Toledo en 1605",
+   "after": "[…] Sotocameno, fiscal de la Inquisición de Toledo en 1585-1605",
+   "cause": "entry",
+   "reason": "Es la misma persona que en las demás causas: la ficha lleva ahora todos los años en que se le ve en el cargo.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-07b11fe0ddd4",
+   "what": "descriptor",
+   "before": "esclava lora, Talavera de la Reina (Toledo), 1550 (RE 701,25)",
+   "after": "esclava lora sin nombre conocido, Talavera de la Reina (Toledo), 1550",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 701,25), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-153cdae59bad",
+   "what": "descriptor",
+   "before": "El negro, Francia, 1562 (RE 1015,1)",
+   "after": "hombre al que el pleito llama solo «el negro», Francia, 1562",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 1015,1), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-37bd66b17aab",
+   "what": "descriptor",
+   "before": "esclavo negro, Guadalajara, 1524 (RE 368,57)",
+   "after": "esclavo negro sin nombre conocido, Guadalajara, 1524",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 368,57), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-3ad1e90522ce",
+   "what": "descriptor",
+   "before": "esclava negra, Palencia, 1550 (RE 712,21)",
+   "after": "esclava negra sin nombre conocido, Palencia, 1550",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 712,21), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-3eb62800ff62",
+   "what": "descriptor",
+   "before": "esclavo negro, Toledo, 1539 (LA 1597,3)",
+   "after": "esclavo negro sin nombre conocido, Toledo, 1539",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (LA 1597,3), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-4615b49631f1",
+   "what": "descriptor",
+   "before": "madre de Ana Ximénez (AHN,INQUISICIÓN,3734,Exp.25)",
+   "after": "madre de Ana Ximénez, sin nombre en el documento",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (AHN,INQUISICIÓN,3734,Exp.25), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-48ba873e4456",
+   "what": "descriptor",
+   "before": "esclavo loro, Torrijos (Toledo), 1556 (RE 871,34)",
+   "after": "esclavo loro sin nombre conocido, Torrijos (Toledo), 1556",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 871,34), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-4dca7490f999",
+   "what": "descriptor",
+   "before": "esclavo loro, Zamora, 1553 (RE 778,47)",
+   "after": "esclavo loro sin nombre conocido, Zamora, 1553",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 778,47), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-53ef3ec9dceb",
+   "what": "descriptor",
+   "before": "esclavo negro, Badajoz, 1516 (RE 309,16)",
+   "after": "esclavo negro sin nombre conocido, Badajoz, 1516",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 309,16), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-5e3a05873cc6",
+   "what": "descriptor",
+   "before": "esclavo negro, Salamanca, 1549 (RE 679,55)",
+   "after": "esclavo negro sin nombre conocido, Salamanca, 1549",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 679,55), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-729d6438e5da",
+   "what": "descriptor",
+   "before": "esclava negra, Valladolid, 1517 (RE 316,11)",
+   "after": "esclava negra sin nombre conocido, Valladolid, 1517",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 316,11), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-75644d7272d3",
+   "what": "descriptor",
+   "before": "esclavo negro, Segovia, 1519 (RE 338,68)",
+   "after": "esclavo negro sin nombre conocido, Segovia, 1519",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 338,68), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-75d0ea7203f9",
+   "what": "descriptor",
+   "before": "esclavo negro, Valladolid, 1587 (MO 251,2)",
+   "after": "esclavo negro sin nombre conocido, Valladolid, 1587",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (MO 251,2), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-7c7fc5957637",
+   "what": "descriptor",
+   "before": "padre de Ana Ximénez (AHN,INQUISICIÓN,3734,Exp.25)",
+   "after": "padre de Ana Ximénez, sin nombre en el documento",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (AHN,INQUISICIÓN,3734,Exp.25), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-8c2c1acb8bb0",
+   "what": "descriptor",
+   "before": "esclava negra, Medina del Campo (Valladolid), 1516 (RE 307,41)",
+   "after": "mujer negra esclavizada cuyo nombre no se escribió, Medina del Campo (Valladolid), 1516",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 307,41), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-a2c1912244f2",
+   "what": "descriptor",
+   "before": "esclavo negro, Medina del Campo (Valladolid), 1518 (RE 332,8)",
+   "after": "esclavo negro sin nombre conocido, Medina del Campo (Valladolid), 1518",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 332,8), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-b8c2bb3cdf1c",
+   "what": "descriptor",
+   "before": "mulata, Toledo, 1555 (RE 843,44)",
+   "after": "mulata sin nombre conocido, Toledo, 1555",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 843,44), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-c98ad86a3a5b",
+   "what": "descriptor",
+   "before": "esclavo negro, Valladolid, 1609 (PA 1794,2)",
+   "after": "esclavo negro sin nombre conocido, Valladolid, 1609",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (PA 1794,2), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-cb54e38ca520",
+   "what": "descriptor",
+   "before": "esclavo negro, Ciudad Rodrigo (Salamanca), 1559 (RE 948,8)",
+   "after": "esclavo negro sin nombre conocido, Ciudad Rodrigo (Salamanca), 1559",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 948,8), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-cd29f8a8f4ec",
+   "what": "descriptor",
+   "before": "esclavo negro, Salamanca, 1545 (RE 602,52)",
+   "after": "esclavo negro sin nombre conocido, Salamanca, 1545",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 602,52), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-ce3b549ec3bf",
+   "what": "descriptor",
+   "before": "esclava prieta, Toledo, 1517 (RE 324,46)",
+   "after": "esclava prieta sin nombre conocido, Toledo, 1517",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 324,46), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-d538adbf71f6",
+   "what": "descriptor",
+   "before": "Mulatos, Málaga, 1534 (MO 126,7)",
+   "after": "mulatos sin nombre conocido, Málaga, 1534",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (MO 126,7), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-de62e671c85c",
+   "what": "descriptor",
+   "before": "esclava negra, Fontanillas de Castro (Zamora), 1523 (RE 360,49)",
+   "after": "esclava negra sin nombre conocido, Fontanillas de Castro (Zamora), 1523",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 360,49), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-ecd56ec429ca",
+   "what": "descriptor",
+   "before": "esclavo de Guinea, Medina de Rioseco (Valladolid), 1523 (LA 348,5)",
+   "after": "esclavo de Guinea sin nombre conocido, Medina de Rioseco (Valladolid), 1523",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (LA 348,5), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-f34724dd941c",
+   "what": "descriptor",
+   "before": "esclava negra, Somiedo (Asturias), 1521 (RE 352,37)",
+   "after": "esclava negra sin nombre conocido, Somiedo (Asturias), 1521",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 352,37), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-f95e06d5714a",
+   "what": "descriptor",
+   "before": "esclavo negro, Valladolid, 1521 (RE 349,13)",
+   "after": "esclavo negro sin nombre conocido, Valladolid, 1521",
+   "cause": "entry",
+   "reason": "El título llevaba el número del expediente (RE 349,13), que no dice nada a quien lee y ya está en la fuente. Dice ahora que no conocemos el nombre.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-8c2c1acb8bb0",
+   "what": "summary_es",
+   "before": "Esclava negra. El médico Francisco Cardoso la vendió por doce mil maravedís a Diego de Ribera, boticario de Medina del Campo, que quiso devolverla porque bebía. Durante el pleito la tuvo un depositario en Salamanca. El 1516-01-16 la Chancillería de Valladolid mandó que volviera con el médico. El documento no dice su nombre.",
+   "after": "Esclava negra. El médico Francisco Cardoso la vendió por doce mil maravedís a Diego de Ribera, boticario de Medina del Campo, que quiso devolverla. El comprador decía que bebía y que tenía otros defectos ocultos, y el vendedor lo negaba: decía que era muy buena. Durante el pleito la tuvo un depositario en Salamanca. El 1516-01-16 la Chancillería de Valladolid mandó que volviera con el médico. El documento no dice su nombre.",
+   "cause": "entry",
+   "reason": "«Bebía» es lo que alegaba el comprador, y el vendedor lo negaba. El resumen lo daba como un hecho.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "P-db6ffc33fdf6",
+   "what": "life_story_es",
+   "before": "En 1844 fue con su ama de La Habana a Málaga y sirvió allí 18 meses. El ama le prometió la libertad cuando volvieran, pero al llegar la vendió. Pasó por cuatro dueños. Tuvo dos hijos, José y Federico, que también fueron esclavos, cada uno de un amo. Reclamó en los tribunales y en 1856 perdió. Después pagaba parte de lo que ganaba a cuenta de su libertad: le habían puesto un precio de 350 pesos y ya había dado 96. En noviembre de 1875 reclamó otra vez, por ella y por sus hijos. El 16 de abril de 1879 el Gobierno los declaró libres a los tres. Habían pasado 35 años. La Gaceta calla los nombres de los amos y los apellidos de ellos.",
+   "after": "En 1844 fue con su ama de La Habana a Málaga y sirvió allí 18 meses. El ama le prometió la libertad cuando volvieran, pero al llegar la vendió. Pasó por cuatro dueños. Tuvo dos hijos después del viaje, José y Federico. En 1875 los tenían por esclavos dos amos distintos, uno en La Habana y otro en Matanzas. La orden dice que el juzgado rechazó su demanda de libertad y le hizo pagar los gastos, y que en 1856 la Audiencia no admitió su recurso. Después pagaba parte de lo que ganaba a cuenta de su libertad: le habían puesto un precio de 350 pesos y ya había dado 96. En noviembre de 1875 reclamó otra vez, por ella y por sus hijos. El 16 de abril de 1879 el Gobierno la declaró libre a ella, y dijo que sus dos hijos habían nacido libres. Mandó pagar a los amos, y devolverle a ella lo que había dado a cuenta. Habían pasado 35 años. La Gaceta calla los nombres de los amos y los apellidos de ellos.",
+   "cause": "entry",
+   "reason": "La vida decía que sus hijos fueron esclavos y que los declararon libres a los tres. La orden dice las dos cosas de otra manera: en 1875 los tenían por esclavos, y habían nacido libres. Añade el pago a los amos y la devolución, que están en la misma orden.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "H-94f53ba74046",
+   "what": "value",
+   "after": "La sacó con engaño de su tierra y se sirvió de ella quince años como de persona libre, según la demanda",
+   "cause": "entry",
+   "reason": "La relación decía solo que le dio trabajo. La demanda dice que «la saco por engaño de su patria» y que después se sirvió de ella «como de persona libre».",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "E-6bb9b75411e7",
+   "what": "date",
+   "before": "..1749-09-14",
+   "after": "..1749-07-30",
+   "cause": "entry",
+   "reason": "El 14 de septiembre era solo el primer día en que el documento de Ayala muestra que la orden ya se cumplía. En El Puerto de Santa María prendieron a 216 personas el 30 de julio (F-15a276b3f475): la orden es anterior a ese día.",
+   "corrected_on": "2026-12-30"
+  },
+  {
+   "about": "E-6bb9b75411e7",
+   "what": "description_es",
+   "before": "La orden general fue a todas las justicias, y cada una la cumplió a su modo. Prendieron a familias enteras, les embargaron los bienes y mandaron a otros a los puertos. Muchos se quejaron de que vivían de su trabajo, casados y como buenos vecinos. El documento no da la fecha de la orden, y ya se cumplía el 14 de septiembre de 1749.",
+   "after": "Antes del 30 de julio de 1749 el rey mandó recoger a todos los que vivían en España con el nombre de gitanos. No hemos visto esa orden: la cuenta otra, impresa el 28 de octubre, que no dice su fecha. Fue a todas las justicias, y cada una la cumplió a su modo. Prendieron a familias enteras, les embargaron los bienes y mandaron a otros a los puertos. Muchos se quejaron de que vivían de su trabajo, casados y como buenos vecinos.\n\nEl 30 de julio ya prendían en El Puerto de Santa María a 216 personas (L. Suárez Ávila, 2023, sobre los autos de la prisión), y el 14 de septiembre en la tierra de Ayala, en Álava (ficha del archivo). De El Puerto llevaron a los hombres y a los niños mayores de siete años al arsenal de La Carraca, y a las mujeres y los niños pequeños a Málaga. El 12 de agosto había en Málaga más de cuatrocientas personas encerradas, y en Sevilla juntaron a 472 mujeres (Archivo de Simancas, Guerra Moderna, leg. 5059, leído en un estudio). El 7 de septiembre los presos de La Carraca se amotinaron para huir (M. Martínez Martínez, 2018).\n\nEl 28 de octubre el rey mandó soltar a los que vivieran según la ley y castigar a los demás. En Málaga soltaron a 2.153 personas, y se quedaron presas las más pobres (Guerra Moderna, leg. 5061, leído en un estudio). A los que seguían presos los perdonó Carlos III el 16 de junio de 1765 (A. Gómez Alfaro, 2009).",
+   "cause": "entry",
+   "reason": "El suceso no contaba qué fue la redada ni cómo siguió. Se juntan aquí hechos que la base ya tenía en otros sucesos, cada uno con su fuente, y se conserva todo lo que decía el texto anterior.",
+   "corrected_on": "2026-12-30"
+  }
+ ]
+}

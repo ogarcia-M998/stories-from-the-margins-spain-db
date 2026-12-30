@@ -1,4 +1,4 @@
-# How sure this is: release 6.0.99
+# How sure this is: release 6.0.100
 
 *Made by `python3 tools/uncertainty.py` from the public database. Do not edit by hand. The same figures, and every case found, are in `releases/<release>/uncertainty.json`. [En español](UNCERTAINTY.es.md).*
 
@@ -15,7 +15,7 @@
 
 ## What the claims rest on
 
-The 170,967 claims that stand and were entered from a reading. 86% were read in the document itself, on its image or in machine text. 68% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
+The 170,979 claims that stand and were entered from a reading. 86% were read in the document itself, on its image or in machine text. 68% were read on the image and also have words judged to say it. Each claim has one answer to each of six questions. There is no single score, because a good reading of a doubtful statement and a doubtful reading of a good one are different things.
 
 For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
@@ -23,10 +23,10 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| A model looked at the image of the page | `image` | 122,586 | 72% |
+| A model looked at the image of the page | `image` | 122,597 | 72% |
 | Text that a machine recognised, with its errors | `machine_text` | 24,387 | 14% |
 | A modern study or edition. The database does not tell them apart yet | `study` | 19,286 | 11% |
-| The archive's own description | `catalogue` | 3,639 | 2% |
+| The archive's own description | `catalogue` | 3,640 | 2% |
 | An index | `index` | 1,064 | under 1% |
 | What a search engine showed | `search` | 5 | under 1% |
 | Not noted | `not_stated` | 0 | 0% |
@@ -36,7 +36,7 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 | Answer | Code | Claims | Share |
 |---|---|---|---|
 | Copied, and compared with a second reading | `copied_and_compared` | 192 | under 1% |
-| Copied once | `copied` | 161,760 | 95% |
+| Copied once | `copied` | 161,772 | 95% |
 | Read twice according to the report, but the words are not here | `read_twice_not_copied` | 499 | under 1% |
 | A quotation that our report does not show word for word | `quotation_not_confirmed` | 141 | under 1% |
 | Not copied: go to the page | `not_copied` | 8,375 | 5% |
@@ -45,17 +45,17 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 158,825 | 93% |
-| They say otherwise | `contradicts` | 4 | under 1% |
-| Linked, and nobody has judged it | `not_judged` | 3,123 | 2% |
+| Judged to say it, by a model or because the words of the claim stand in them | `supports` | 158,852 | 93% |
+| They say otherwise | `contradicts` | 9 | under 1% |
+| Linked, and nobody has judged it | `not_judged` | 3,103 | 2% |
 | There are no words to judge | `no_words` | 9,015 | 5% |
 
 ### What kind of statement it is (`statement`)
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| The source, or an authority in it, states, rules or orders it | `stated` | 46,460 | 27% |
-| Somebody alleges it, charges it or repeats it | `reported` | 53,696 | 31% |
+| The source, or an authority in it, states, rules or orders it | `stated` | 46,471 | 27% |
+| Somebody alleges it, charges it or repeats it | `reported` | 53,697 | 31% |
 | A modern author or cataloguer says it | `modern_author` | 11,319 | 7% |
 | We deduce it | `our_inference` | 5,227 | 3% |
 | It is disputed, doubted or denied | `contested` | 970 | under 1% |
@@ -65,11 +65,11 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 
 | Answer | Code | Claims | Share |
 |---|---|---|---|
-| One record, under the name the source gives | `one_record` | 124,472 | 73% |
+| One record, under the name the source gives | `one_record` | 124,480 | 73% |
 | Somebody whose name the source does not give | `without_a_name` | 6,427 | 4% |
 | We joined several records into one person | `joined_by_us` | 11,227 | 7% |
 | Another record may be the same person, and it is not settled | `perhaps_also_another_record` | 15,791 | 9% |
-| It is about an event or a collective | `not_a_person` | 13,050 | 8% |
+| It is about an event or a collective | `not_a_person` | 13,054 | 8% |
 
 ### Where its place on the map comes from (`coordinates`)
 
@@ -77,24 +77,24 @@ For one claim, person or event: `python3 tools/uncertainty.py show H-…`.
 |---|---|---|---|
 | Compared with a gazetteer | `gazetteer` | 19,114 | 11% |
 | From the memory of an AI model | `estimated` | 5,965 | 3% |
-| It has no place | `no_place` | 145,888 | 85% |
+| It has no place | `no_place` | 145,900 | 85% |
 
 ## People, families, places and dates
 
 - **People:** 33,121. For 6,573 nobody here has read the document: only a catalogue, an index or a study. 837 have no claim with words judged to support it. 1,130 are several records that we joined, and 2,681 may be the same as another record.
 - **Names of groups:** of 23,076 times that somebody is given one, 1,677 are our deduction, 2,793 come from a modern author or cataloguer and 546 are contested.
-- **Family ties:** 12,900 entered as written in a source and 1,281 proposed by us. For 6,239 the reader did not say which, and the program took them as written. The percentages on proposed ties are estimates that nobody has tested. They serve to order and to choose, and are not probabilities to calculate with.
+- **Family ties:** 12,899 entered as written in a source and 1,281 proposed by us. For 6,238 the reader did not say which, and the program took them as written. The percentages on proposed ties are estimates that nobody has tested. They serve to order and to choose, and are not probabilities to calculate with.
 - **Places:** 1,657 of 2,856 were compared with a gazetteer. The rest are where an AI model remembers them.
 
 How exact the dates of the events are:
 
 | Date | Events | Share |
 |---|---|---|
-| To the day | 6,103 | 58% |
+| To the day | 6,104 | 58% |
 | Within one year | 2,140 | 20% |
-| Within ten years | 1,111 | 11% |
-| Wider than ten years | 250 | 2% |
-| Only before or after a date | 843 | 8% |
+| Within ten years | 1,112 | 11% |
+| Wider than ten years | 251 | 2% |
+| Only before or after a date | 844 | 8% |
 | No date | 0 | 0% |
 
 Why one stop of a life is joined to the next. No line is the road that somebody took:
@@ -104,9 +104,9 @@ Why one stop of a life is joined to the next. No line is the road that somebody 
 | A source tells the journey | 243 | 170 |
 | The speaker gives the order of the places | 97 | 22 |
 | We join the birthplace or home to the next stop | 976 | 123 |
-| We join two stops because one date is earlier | 690 | 98 |
+| We join two stops because one date is earlier | 691 | 99 |
 | Joined to a place that may not come first | 0 | 182 |
-| The order is not known | 0 | 1,331 |
+| The order is not known | 0 | 1,328 |
 
 ## Two readings compared
 
@@ -119,7 +119,7 @@ A second reading by an AI model finds mistakes. It does not prove that the rest 
 | [Name, date, sex and trade of people in notices of the Gaceta, 1873-1908, in two files that are not in the database](../contributions/lecturas-gaceta-comprobacion-01/report.md) | 2026-12-26 | no | the image | 62 | 62 | 62 | 0 | 0 |
 | [Statements of the first version, compared with our own reading reports and not with the documents](PROVENANCE.md) | 2026-12-23 | no | our own report | 257 | 257 | 232 | 19 | 6 |
 
-Besides, 23 copied passages were read a second time: 15 agree and 8 differ. To draw a new sample: `python3 tools/blind_sample.py`.
+Besides, 24 copied passages were read a second time: 15 agree and 9 differ. To draw a new sample: `python3 tools/blind_sample.py`.
 
 ## Contradictions, and claims that say more than their evidence allows
 
@@ -149,7 +149,7 @@ A program goes over the whole database looking for them. **A case here is not an
 | Somebody gives a person or a collective the name of a group, and somebody else denies it | `name_given_and_denied` | 138 | 0 |
 | The sources give more than one date, place or kind for an event | `event_versions_differ` | 70 | 0 |
 
-### Something stands on less than it seems to: 2,957
+### Something stands on less than it seems to: 2,959
 
 | What was looked for | Kind | Cases | Looked at |
 |---|---|---|---|
@@ -160,7 +160,7 @@ A program goes over the whole database looking for them. **A case here is not an
 | An event is given as established, and nobody here has read its document: only a catalogue, an index or a study | `established_second_hand` | 910 | 0 |
 | The death of a person is given, and the only ground is a charge, an order, a sentence, a rumour or a deduction | `death_not_stated` | 510 | 0 |
 | A claim that rests only on what a search engine showed | `only_a_search_result` | 5 | 0 |
-| A claim marked as supported by the words of its document, and those words are not marked as the document's | `words_not_of_the_document` | 58 | 0 |
+| A claim marked as supported by the words of its document, and those words are not marked as the document's | `words_not_of_the_document` | 60 | 0 |
 | A quotation that our report shows under the reference of another document | `quotation_of_another_document` | 0 | 0 |
 
 What came of the cases looked at:
