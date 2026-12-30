@@ -1,11 +1,14 @@
 """Shared helpers: identifiers, dates, ages, shelfmarks, amounts, figures."""
-import hashlib,json,re,unicodedata,calendar,os,datetime
+import functools,hashlib,json,re,unicodedata,calendar,os,datetime
 BASE=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; ROOT=(os.environ.get('PROJECT_ROOT') or os.path.dirname(BASE[:-1])).rstrip('/')+'/'   # the reports live beside the database folder
 def hid(pref,*partes): return pref+'-'+hashlib.sha256('/'.join(str(p) for p in partes).encode()).hexdigest()[:12]
 JOINED_PLACES={'L-salvatierra-alava':'L-agurain-alava','L-el-puente-del-arzobispo-toledo':'L-puente-del-arzobispo-toledo','L-la-rochelle-francia':'L-la-rochela-francia'}   # two records of one place: the identifier that is no longer used, and the one that is
 def norm(s):
-    s=unicodedata.normalize('NFD',str(s or ''));s=''.join(c for c in s if unicodedata.category(c)!='Mn').lower()
+    s=str(s or ''); return _norm(s) if len(s)>4000 else _short(s)   # the same short words are asked for millions of times in a build: they are worked out once
+def _norm(s):
+    s=unicodedata.normalize('NFD',s);s=''.join(c for c in s if unicodedata.category(c)!='Mn').lower()
     return re.sub(r'\s+',' ',re.sub(r'[^a-z0-9]+',' ',s)).strip()
+_short=functools.lru_cache(maxsize=600000)(_norm)
 _SIG=[(re.compile(r'\b(?:'+a+r')\b'),b) for a,b in(
  ('archivo historico nacional','ahn'),('archivo general de simancas','ags'),('archivo (?:general )?de la corona de aragon','aca'),('archivo general de indias','agi'),
  ('archivo de la (?:real )?chancilleria de valladolid','archv'),('archivo de la (?:real )?chancilleria de granada','archgr'),
@@ -160,11 +163,13 @@ def new_id(pre,taken,*parts):
         if i not in taken: return i
         n+=1
 LOOSE_RULES=((r'ph\b',''),(r'ph','f'),(r'th','t'),(r'ss','s'),(r'll','l'),(r'nn|ny','n'),(r'rr','r'),(r'qu(?=[ei])','k'),(r'q','k'),(r'c(?=[ei])|z|ç','s'),(r'c(?!h)','k'),(r'x|g(?=[ei])|j','i'),(r'y','i'),(r'v|u(?=[aeio])','b'),(r'(?<!c)h',''),(r'ii','i'),(r'\b(de|del|la|las|los|el|y|i|dit|dicho)\b',''))   # pattern, what it becomes
-def loose(s):
+@functools.lru_cache(maxsize=600000)
+def _loose(s):
     """Key that puts common old spellings together. It finds, it does not prove."""
     s=norm(str(s or '').replace('ç','z').replace('Ç','Z'))
     for a,b in LOOSE_RULES: s=re.sub(a,b,s)
     return re.sub(r'\s+',' ',re.sub(r'(.)\1',r'\1',s)).strip()
+def loose(s): return _loose(str(s or ''))
 def sha(o): return hashlib.sha256((o if isinstance(o,str) else json.dumps(o,ensure_ascii=False,sort_keys=True)).encode()).hexdigest()[:16]
 def files(folder): 
     import glob

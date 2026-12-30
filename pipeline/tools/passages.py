@@ -11,7 +11,7 @@ Files:  <any>.json          passages: id, source_id, text, words_by…          
         checks/*.json       second readings that were compared                    (rows are only added)
         words-by/*.json     a reader's decision on whose words they are           (rows are only added)
         withdrawn/*.json    passages taken out, with the reason                   (rows are only added)"""
-import csv,io,json,re,os,glob,collections
+import functools,csv,io,json,re,os,glob,collections
 from lib import *
 P=BASE+'data/passages/'; FROZEN=BASE+'data/frozen-reports/'
 READ={'image':'image','blind_rereading':'image','htr':'htr','ocr':'ocr','catalogue':'catalogue','index':'index','study':'edition_or_study','search':'search_result'}
@@ -119,22 +119,29 @@ def naming(srcs):
         n=re.findall(r'\d+',str(o.get('shelfmark') or '')); k=[] if n else [x for x in norm(str(o.get('shelfmark') or o.get('title') or '')).split() if len(x)>4][:3]
         n=[x.lstrip('0') or '0' for x in n]; j=str(o.get('pares_id') or '').lstrip('0')
         P_.append((s,j,n,re.compile(r'(?<!\d)'+r'\D{1,25}'.join('0*'+x for x in n)+r'(?!\d)') if n else None,k if len(k)>1 else []))
+    by_number=collections.defaultdict(list); no_number=[]   # only the sources with a number of the text are looked at: each stands under its longest one
+    for x in P_:
+        if x[1]: by_number[x[1]].append(x)
+        if x[2]: by_number[max(x[2],key=len)].append(x)
+        if x[4]: no_number.append(x)
     def who(t):
         d={x.lstrip('0') or '0' for x in re.findall(r'\d+',t)}; f=None; o=set()
-        for s,j,n,r,k in P_:
+        for s,j,n,r,k in [x for y in d for x in by_number.get(y,())]+no_number:
             if j and j in d or n and all(x in d for x in n) and r.search(t): o.add(s)
             elif k:
                 f=f or norm(t)
                 if all(x in f for x in k): o.add(s)
         return o
     return who
-flat_=lambda s:' '+norm(re.sub(r'\[[^\]]*\]|…',' ',str(s or '')))+' '
+flat_=functools.lru_cache(maxsize=600000)(lambda s:' '+norm(re.sub(r'\[[^\]]*\]|…',' ',str(s or '')))+' ')
 def said_of(path,srcs):
     """[(keys of the sources a part of the report speaks of, [its words between marks])]. A part is a row of a table, or a section; a section
     that gives no reference goes on speaking of the last one named. path: a file. srcs: {key: source}"""
     k=('of',path,id(srcs))   # srcs is kept with the answer, so that its id is not used again for another
     if k in _C: return _C[k][0]
-    t=open(path,encoding='utf-8',errors='replace').read(); L=[]; last=set(); who=naming(srcs)
+    t=open(path,encoding='utf-8',errors='replace').read(); L=[]; last=set(); w_=('who',id(srcs))
+    if w_ not in _C: _C[w_]=(naming(srcs),srcs)
+    who=_C[w_][0]
     if not path.endswith('.md') or t.lstrip()[:1]=='{':
         R=[json.loads(l) for l in t.splitlines() if l.strip()[:1]=='{'] if t.lstrip()[:1]=='{' else list(csv.DictReader(io.StringIO(t)))
         L=[(who(' '.join(str(v) for v in r.values())),[flat_(r[c]) for c in LITERAL if r.get(c)]) for r in R if any(r.get(c) for c in LITERAL)]
@@ -204,7 +211,8 @@ def harvest(quotes,given,srcs,disk,today):
         q=dict(dict(passage_id=i,**where_in(place.get('page'))),**{k:v for k,v in place.items() if k in PLACE and v not in(None,'',[])})
         if lk(q) in have or paged[i] and not q.get('page') or q.get('page') in paged[i] and not any(q.get(k) for k in('position','hand','image_hash','read_on')): return
         q['added_on']=today; have.add(lk(q)); paged[i].add(q.get('page')); loc.append(q); new['locations'].append(q)
-    def freeze(r,t): h=sha(t); new['frozen'].setdefault(h,(r,t)) if not os.path.exists(FROZEN+h+'.md') else None; return h
+    hashes={}
+    def freeze(r,t): h=hashes[r]=hashes.get(r) or sha(t); new['frozen'].setdefault(h,(r,t)) if not os.path.exists(FROZEN+h+'.md') else None; return h
     def locate(q,reports,shelf='',key=None):
         """-> ('ok', whole quotation or None, report, frozen hash, basis) or (why,)"""
         lit=blk=dirty=other=False; amb=None
