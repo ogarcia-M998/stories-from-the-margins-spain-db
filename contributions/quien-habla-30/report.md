@@ -1,19 +1,19 @@
-# Quién habla bien o mal, y bajo qué grupo va cada frase: 20 procesos de Toledo
+# Quién habla bien o mal, y bajo qué grupo va cada frase: 21 procesos de Toledo
 
 - **Hecho por:** claude-opus-5-6, 30 de diciembre de 2026
-- **De dónde sale:** de 20 procesos ya descompuestos: [Alonso Cano](../toledo-alonso-cano-valladolid-1554-01/report.md) (24 frases), [Alonso de Aguirre](../toledo-alonso-de-aguirre-toledo-1585-01/report.md) (16 frases), [Alonso de Zúñiga](../toledo-alonso-de-zuniga-argamasilla-1567-01/report.md) (56 frases), [Alonso Rodríguez](../toledo-alonso-rodrigo-argamasilla-1553-01/report.md) (9 frases), [Cristóbal López](../toledo-cristobal-lopez-illana-1613-01/report.md) (1 frases), [Domingo Hernández de Solís](../toledo-domingo-hernandez-de-solis-1551-01/report.md) (43 frases), [Francisco Gascón](../toledo-francisco-gascon-daimiel-1530-01/report.md) (2 frases), [Fray Alfonso de Toledo](../toledo-fray-alfonso-de-toledo-sisla-1487-01/report.md) (56 frases), [Gonzalo de Rueda](../toledo-gonzalo-de-rueda-madrid-1564-01/report.md) (99 frases), [Isabel Rodríguez, la Moñoza](../toledo-isabel-rodriguez-san-martin-de-valdeiglesias-1506-01/report.md) (165 frases), [Juan Martínez](../toledo-juan-martinez-pioz-1564-01/report.md) (2 frases), [Juan Mayoral y Barea](../toledo-juan-mayoral-y-barea-almaden-1760-01/report.md) (16 frases), [Juan Romo](../toledo-juan-romo-penalver-1553-01/report.md) (1 frases), [Juana Rodríguez](../toledo-juana-rodriguez-san-martin-de-valdeiglesias-1562-01/report.md) (28 frases), [Leonor de Barzana](../toledo-leonor-barzana-toledo-1530-01/report.md) (79 frases), [Leonor Gómez](../toledo-leonor-gomez-ocana-1487-01/report.md) (6 frases), [Luis Alfonso](../toledo-luis-alfonso-madrid-1616-01/report.md) (139 frases), [María González, la Panpana](../toledo-maria-gonzalez-panpana-ciudad-real-1483-01/report.md) (14 frases), [Mateo de Arratia](../toledo-mateo-de-arratia-valladolid-1554-01/report.md) (130 frases), [Tello García](../toledo-tello-garcia-albalate-1534-01/report.md) (3 frases). No se abrió ningún documento nuevo. Las voces ya venían en esos lotes
+- **De dónde sale:** de 21 procesos ya descompuestos: [Alonso Cano](../toledo-alonso-cano-valladolid-1554-01/report.md) (24 frases), [Alonso de Aguirre](../toledo-alonso-de-aguirre-toledo-1585-01/report.md) (16 frases), [Alonso de Zúñiga](../toledo-alonso-de-zuniga-argamasilla-1567-01/report.md) (56 frases), [Alonso Rodríguez](../toledo-alonso-rodrigo-argamasilla-1553-01/report.md) (9 frases), [Cristóbal López](../toledo-cristobal-lopez-illana-1613-01/report.md) (1 frases), [Domingo Hernández de Solís](../toledo-domingo-hernandez-de-solis-1551-01/report.md) (43 frases), [Francisco Gascón](../toledo-francisco-gascon-daimiel-1530-01/report.md) (2 frases), [Fray Alfonso de Toledo](../toledo-fray-alfonso-de-toledo-sisla-1487-01/report.md) (56 frases), [Gonzalo de Rueda](../toledo-gonzalo-de-rueda-madrid-1564-01/report.md) (99 frases), [Isabel Rodríguez, la Moñoza](../toledo-isabel-rodriguez-san-martin-de-valdeiglesias-1506-01/report.md) (165 frases), [Juan Martínez](../toledo-juan-martinez-pioz-1564-01/report.md) (2 frases), [Juan Mayoral y Barea](../toledo-juan-mayoral-y-barea-almaden-1760-01/report.md) (16 frases), [Juan Romo](../toledo-juan-romo-penalver-1553-01/report.md) (1 frases), [Juana Rodríguez](../toledo-juana-rodriguez-san-martin-de-valdeiglesias-1562-01/report.md) (28 frases), [Leonor de Barzana](../toledo-leonor-barzana-toledo-1530-01/report.md) (79 frases), [Leonor Gómez](../toledo-leonor-gomez-ocana-1487-01/report.md) (6 frases), [Luis Alfonso](../toledo-luis-alfonso-madrid-1616-01/report.md) (139 frases), [María González, la Panpana](../toledo-maria-gonzalez-panpana-ciudad-real-1483-01/report.md) (14 frases), [Mateo de Arratia](../toledo-mateo-de-arratia-valladolid-1554-01/report.md) (130 frases), [Tello García](../toledo-tello-garcia-albalate-1534-01/report.md) (3 frases), [Antonio de Bolívar](../toledo-antonio-de-bolivar-alcala-1640-01/report.md) (257 frases). No se abrió ningún documento nuevo. Las voces ya venían en esos lotes
 - **Las reglas** son las de [quien-habla-19](../quien-habla-19/report.md), [quien-habla-20](../quien-habla-20/report.md), [quien-habla-25](../quien-habla-25/report.md), [quien-habla-28](../quien-habla-28/report.md) y [quien-habla-29](../quien-habla-29/report.md)
 
 ## Lo que hay
 
-- **889 frases juzgadas,** cada una por dos lecturas de inteligencia artificial, sin que una viera la otra. Coinciden en el poder en 857 y en bien o mal en 870. En 27 frases no pusieron los mismos nombres. Las dos son del mismo modelo, y por eso coinciden más de lo que coincidirían dos personas.
-- **546 frases colocadas** bajo un grupo, en 626 filas. Las otras 343 hablan de testigos, amos, vecinos u oficiales, a quienes el papel no aparta.
+- **1146 frases juzgadas,** cada una por dos lecturas de inteligencia artificial, sin que una viera la otra. Coinciden en el poder en 1112 y en bien o mal en 1127. En 31 frases no pusieron los mismos nombres. Las dos son del mismo modelo, y por eso coinciden más de lo que coincidirían dos personas.
+- **748 frases colocadas** bajo un grupo, en 832 filas. Las otras 398 hablan de testigos, amos, vecinos u oficiales, a quienes el papel no aparta.
 
 ## Lo que queda
 
-- **Desde dónde hablan:** `asks_power` 429, `self` 219, `beside` 151, `decides` 61, `tells` 28, `under` 1.
-- **Bien o mal:** `bad` 467, `good` 256, `neither` 166.
-- **Bajo qué grupo:** `DIS.BLASPHEMY` 263, `REL.HERETIC` 111, `REL.CONVERSO` 48, `DIS.SORCERY` 42, `GEN.BIGAMY` 35, `REL.BEATA` 25, `REL.JEW` 21, `MOV.FUGITIVE` 16, `REL.PENANCED` 14, `POV.POOR` 10, `LEG.PRISONER` 8, `REL.DESCENDANT_OF_PENANCED` 6, `REL.JUDAIZER` 6, `HEA.SIMPLE` 3, `OCC.HEALER` 3, `OCC.SEX_SELLER` 3, `GEN.PROCURESS` 2, `OCC.SERVANT` 2, `OCC.SHEPHERD` 2, `GEN.CONCUBINAGE` 1, `HEA.DISABILITY` 1, `HEA.MADNESS` 1, `POV.ORPHAN` 1, `HEA.BUBAS` 1, `GEN.SODOMY` 1.
+- **Desde dónde hablan:** `asks_power` 581, `self` 252, `beside` 199, `decides` 80, `tells` 33, `under` 1.
+- **Bien o mal:** `bad` 595, `good` 345, `neither` 206.
+- **Bajo qué grupo:** `DIS.BLASPHEMY` 263, `DIS.ALUMBRADO` 199, `REL.HERETIC` 112, `REL.CONVERSO` 48, `DIS.SORCERY` 42, `GEN.BIGAMY` 35, `REL.BEATA` 25, `REL.JEW` 21, `MOV.FUGITIVE` 16, `REL.PENANCED` 14, `POV.POOR` 11, `LEG.PRISONER` 10, `REL.DESCENDANT_OF_PENANCED` 6, `REL.JUDAIZER` 6, `HEA.SIMPLE` 3, `OCC.HEALER` 3, `OCC.SEX_SELLER` 3, `GEN.CONCUBINAGE` 3, `GEN.PROCURESS` 2, `OCC.SERVANT` 2, `OCC.SHEPHERD` 2, `HEA.MADNESS` 2, `HEA.DISABILITY` 1, `POV.ORPHAN` 1, `HEA.BUBAS` 1, `GEN.SODOMY` 1.
 
 ## Cómo se decidió el grupo
 
@@ -25,6 +25,8 @@
 - El hermano de fray Alfonso que huyó va bajo los huidos y no bajo los conversos: la frase habla de la huida, no del linaje.
 - «Puta», gritado a testigos, va bajo el grupo que se usa de insulto, como grupo entero. «Manceba de Mexía», dicho de una testigo, queda sin grupo: es un hecho que se le atribuye, no un insulto.
 - «Hija de judío», dicho de Leonor de Barzana, va bajo los descendientes de penitenciados y bajo los judíos, que es la palabra del papel.
+- Eugenia de la Torre y Antonio de Bolívar van bajo los alumbrados, que es el nombre de su causa, también donde se habla de demonios o de visiones. «El padre espiritual», «la mujer» y otros de las doctrinas acusadas van bajo los alumbrados como grupo entero.
+- El testigo falso del que hablan los calificadores en general queda sin grupo.
 - Dios, los santos, el demonio, el Santo Oficio, los testigos, los vecinos, los oficiales y las cosas quedan sin grupo.
 
 ## De qué lado está cada voz
@@ -54,12 +56,13 @@ Los lotes daban un solo lado a cada voz. En 16 casos la voz habla de un grupo qu
 - **Lo que un testigo de la defensa dice de otro testigo** es `beside`, y lo que escribe el abogado contra ese testigo, `asks_power`.
 - **La bebida** es mala cuando se la reprochan, y buena cuando se da como excusa de un juramento.
 - **Que los inquisidores quemaban a los ricos** por su hacienda se juzga como dicho de los inquisidores. Queda sin grupo.
+- **Lo que Eugenia confiesa haber fingido** es malo donde lo llama mentira o embeleco, y `neither` donde solo dice que fingió.
 - **La huida** de la Inquisición es un hecho (`neither`), salvo donde se cuenta como sospecha.
 - **Una misma frase puede venir varias veces:** el testigo la declara, la ratifica y se lee después sin su nombre. Al contar, es el mismo testimonio.
-- **Lo que se dice de una persona no se dice de su grupo.** Solo 8 frases hablan de un grupo entero.
+- **Lo que se dice de una persona no se dice de su grupo.** Solo 51 frases hablan de un grupo entero.
 - **El linaje de cristianos viejos,** dicho al responder a la pregunta de costumbre, es `neither`.
 
-## Las 51 respuestas en que no coinciden
+## Las 53 respuestas en que no coinciden
 
 | De quién y qué | Palabras | Lista | Lector 1 | Lector 2 | Queda | Por qué |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -114,8 +117,10 @@ Los lotes daban un solo lado a cada voz. En 16 casos la voz habla de un grupo qu
 | Mateo de Arratia has honour | «no tenia honrra» | Bien o mal | neither | bad | neither | A lament |
 | Claude del Bosque wept not to be left behind | «llo raua sobre ello» | Poder | beside | asks_power | asks_power | He tells the judges of a prisoner who fled with him |
 | Claude del Bosque knows the country, or how to walk it | «ni sabia la tierra» | Poder | beside | asks_power | asks_power | He tells the judges of a prisoner who fled with him |
+| Eugenia de la Torre is called bitch | «Lee bien perra» | Poder | decides | beside | beside | A priest with no office over her throws the insult at her |
+| a friar was held for incontinent | «tenido por incontinente» | Poder | decides | asks_power | decides | A question of the commissioner that repeats the charge |
 
-## Las 343 frases sin grupo
+## Las 398 frases sin grupo
 
 | De quién hablan | Palabras | Frase |
 | --- | --- | --- |
@@ -462,3 +467,58 @@ Los lotes daban un solo lado a cada voz. En 16 casos la voz habla de un grupo qu
 | the other young man | «hera vn vellaco casta de gosques» | `SC-a69c6079cc3e` |
 | a son of fran(cis)co de la vallesta | «el vellaco Rapaz mala ven turado» | `SC-41260e0ba3c4` |
 | tello garçia | «sy ha dicho otras blasfemias» | `SC-ef6b688ec70e` |
+| the devil | «si era autor de Unos Enrredos» | `SC-2c6f7650b2ef` |
+| the devil | «para des honrrarla» | `SC-1573cd82b761` |
+| Ana de Pinilla, mother of Eugenia | «labradores Mal intensionados» | `SC-cccbeacefa5c` |
+| the devil | «de sus deshonrras auia de ser su pregonero» | `SC-a31ab287012a` |
+| the devil | «a lebantado que estaba amancebada» | `SC-9f96b2fff3f9` |
+| the people at the exorcisms | «tambien iban engaña dos» | `SC-da4cff6cd907` |
+| Gabriel de Celada, priest of Los Santos | «no Por odio ni ene mistad» | `SC-a394dcf01feb` |
+| the common people | «haciendo el vulgo (ignorante mente) misterio» | `SC-d572b73115dc` |
+| the parents who persisted | «preguntados por el sancto officio La de per Juros» | `SC-02d4f0d190c2` |
+| whoever swears falsely to an officer of the Inquisition | «es sospechosso En la fee» | `SC-22e698752358` |
+| clerics who do wrong | «son mas dignos de castigo» | `SC-b2e9d1b8e583` |
+| the false witness | «testigo falso que delinque» | `SC-2cf6f7d88090` |
+| Doctor Pedro Fernández de Torrejón | «se le ha dado credito» | `SC-8f429ad034dc` |
+| doña Ana Gudiel de Vargas | «la modestia de la consultante» | `SC-57ba9c7c16e8` |
+| a young woman of Villalbilla | «moca y hermossa» | `SC-418a2a0eafc1` |
+| doña María Truchado | «tenerla por buena y virtuossa» | `SC-aa2b7b9b3a08` |
+| doña María Truchado | «de su mesma torpeça» | `SC-1315989f02fc` |
+| don Juan Hurtado, commissioner | «christiandad y yntelijençia» | `SC-350b8fd6265d` |
+| the devil | «demonio y Best(ia) maligna» | `SC-4588021a2c9a` |
+| the devil | «perro(?) Maldito» | `SC-ce57e77cd2d0` |
+| the devil | «traydor delante de mi» | `SC-ec8cece2a2e4` |
+| Sebastiana del Bado | «bebe bino, [m]as de lo» | `SC-81b4c5697975` |
+| the devil | «bellaco mala bestia» | `SC-538f68d41b4f` |
+| María de Doñana | «se espanto y escandaliço» | `SC-07543460d26e` |
+| the devil | «bellaco traydor» | `SC-71082848a2d1` |
+| the Clérigos Menores | «muy muchas beces bueno y santo» | `SC-33824bffbf77` |
+| Diego de Amores and Fray Alonso Manrique | «Limpios y cristianos biexos» | `SC-ba71a5470c0e` |
+| Ana de Pinilla, mother of Eugenia | «La mal trataua» | `SC-68f58556bb6d` |
+| the woman confessing | «questaua bonita» | `SC-263f7ce9e3f6` |
+| María González, the dying woman | «era buena christiana» | `SC-05cfc568e8a2` |
+| witness 19 | «enfermo de tavardillo» | `SC-d011ddf00cea` |
+| that woman | «era convencida de torpe» | `SC-78ab6b97fde3` |
+| the devil | «monio y Bestia maligna» | `SC-f4ba064ca01c` |
+| the devil | «aqui estas Bellaco mala Bestia» | `SC-660376f32c92` |
+| María González, the dying woman | «havia sido mui buena mujer» | `SC-8890590f9254` |
+| don Francisco Colodro | «iba a inquietar a su mujer» | `SC-79e0ab17a5ca` |
+| don Francisco Colodro | «rotura de costunbres» | `SC-ab8ba07c627d` |
+| don Francisco Colodro | «quan maldiciente es» | `SC-996a020a2b3c` |
+| the women whom Colodro sought | «mugeres perdidas y sin Dios» | `SC-e3fb8c61af12` |
+| don Francisco Colodro | «con quien estava amancebado» | `SC-26daa9dc4dcd` |
+| doña Merencia de Espinosa | «el rigor q(ue) merezia[n] sus liviandades» | `SC-a25e5f180665` |
+| doña Merencia de Espinosa | «ser falsaria la d(ic)ha» | `SC-6b925eab69bf` |
+| Juan Gordo and Domingo López, sacristan and doctor Bolea and the wife of doctor Bolea | «pers(on)as poco temerosas de N(uestr)o S(eño)r» | `SC-1bd05a5ce758` |
+| doña María Truchado | «siempre la ha tenido por muger mui Virtuosa» | `SC-c70b3745e08b` |
+| padre Lorenzo de Aponte | «hombre de tan gran Virtud» | `SC-d7a1e4ac1558` |
+| doña María Truchado | «de mui grande honestidad» | `SC-fd90932a6738` |
+| doña María Truchado | «mucha Virtud porque esta testificante la ha tratado» | `SC-d438a506a016` |
+| doña Antonia Gracián | «eres una tonta» | `SC-a3b6855c96bb` |
+| don Francisco Colodro | «es un desalmado» | `SC-60923fcc4ae0` |
+| padre Lorenzo de Aponte | «hombre tan luçido de tanta birtud» | `SC-48bf8916a1ba` |
+| suspecting such a thing of a man like him | «bellaqueria que de un hombre de sus prendas» | `SC-b10caf574411` |
+| those who were scandalized | «por ser unos ignorantes» | `SC-939d023b8ad4` |
+| brother Manuel Téllez | «mui buena persona mas de mui po ca capaçidad» | `SC-cc09557249b5` |
+| padre Lorenzo de Aponte | «de tanta Virtud y tantas» | `SC-2776846c7c27` |
+| María de León | «no soy yo tan neçia» | `SC-8e1ca18fbf78` |
