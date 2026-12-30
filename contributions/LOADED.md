@@ -1488,3 +1488,11 @@ These folders stay here as a record of what was read and by whom. Do not edit th
 | [correcciones-enlaces-32](correcciones-enlaces-32/report.md) | 6.0.94 | Corrections: two harms that had no name |
 | [correcciones-enlaces-33](correcciones-enlaces-33/report.md) | 6.0.94 | Corrections: what a sum was for, and sums shared by several people |
 | [correcciones-enlaces-34](correcciones-enlaces-34/report.md) | 6.0.94 | Corrections: the life of Julia, told for somebody who does not know the case |
+| [toledo-nicolas-de-la-vina-madrid-1643-01](toledo-nicolas-de-la-vina-madrid-1643-01/report.md) | 6.0.95 | Nicolás de la Viña, coachman born a slave, who put on the shackles in the prison of Madrid, 1643-1644 |
+| [toledo-isabel-maria-de-montoya-gitana-1671-01](toledo-isabel-maria-de-montoya-gitana-1671-01/report.md) | 6.0.95 | Isabel María de Montoya, gitana of Valencia, who told fortunes in Toledo, 1671 |
+| [toledo-francisco-de-cordoba-berberisco-1593-1597-01](toledo-francisco-de-cordoba-berberisco-1593-1597-01/report.md) | 6.0.95 | Francisco de Córdoba, Berber healer, branded and freed, tried twice, 1593-1597 |
+| [toledo-tome-garcia-mendigo-1671-01](toledo-tome-garcia-mendigo-1671-01/report.md) | 6.0.95 | Tomé García, shoemaker and beggar from Galicia, 1671 |
+| [toledo-juan-frances-mesonero-1560-01](toledo-juan-frances-mesonero-1560-01/report.md) | 6.0.95 | Juan Francés, horse healer from Toulouse, 1560 |
+| [toledo-gregoria-de-alfonso-pata-1779-01](toledo-gregoria-de-alfonso-pata-1779-01/report.md) | 6.0.95 | Gregoria de Alfonso Pata, accused by a healer of a bewitching, 1779 |
+| [toledo-maria-de-la-cruz-alcala-1631-01](toledo-maria-de-la-cruz-alcala-1631-01/report.md) | 6.0.95 | María de la Cruz, widow of Alcalá, accused of a bewitching, 1631 |
+| [toledo-isabel-martinez-hechicera-madrid-1598-01](toledo-isabel-martinez-hechicera-madrid-1598-01/report.md) | 6.0.95 | Isabel Martínez, widow and healer in Madrid, 1598-1599 |
