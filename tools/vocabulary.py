@@ -918,9 +918,9 @@ lives_there|vive allí|"""),
 actor_kind=_v('''person|persona|One human being
 collective|colectivo|More than one, or a body: form says which'''),
 actor_form=_v('''person|persona|One human being
-people_together|personas nombradas juntas|People whom a paper names or counts together. No body, and no name of its own
-lasting_group|grupo que dura|People with something in common that lasts: a community, a family, a household, a trade, a crew, a gang. It has nothing to do with the names in groups
-site|sitio con su gente|A place, with whoever was kept, lived or worked there: a galley, a brothel, an enclosure, a private house
+people_together|personas nombradas juntas|People whom a paper names, counts or only mentions together, with their names or without them. No body, and no name of its own
+lasting_group|grupo que dura|People with something in common that lasts: a community, a family, a household with its servants, slaves and lodgers, a trade, a crew, a gang. It has nothing to do with the names in groups
+site|sitio con su gente|A place, with whoever was kept, lived or worked there: a galley, a brothel, an enclosure, a private house. Without officers of its own: with them it is an institution. When only the building is meant, it is a place and no collective
 institution|institución|A body with offices or rules that outlives its members: a court, a council, a convent, a hospital, a prison, a confraternity
 not_sorted|sin clasificar|A collective whose type is "other", or not said'''),
 collective_type=_v("""confraternity|cofradía|

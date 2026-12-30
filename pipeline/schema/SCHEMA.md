@@ -113,13 +113,15 @@ There is no single score of confidence. Whether the text is read correctly, whet
 | `form` | What it is | Example |
 |---|---|---|
 | `person` | One human being | |
-| `people_together` | People whom a paper names or counts together, who need not have known each other | "The poor who came to the door" |
-| `lasting_group` | It goes on in time with people who belong to it, and has no office | A family, a gang, a work crew |
-| `site` | A place with whoever was kept, lived or worked there | A galley, a brothel |
-| `institution` | It has offices, rules or powers | A court, a confraternity, an aljama |
+| `people_together` | People whom a paper names, counts or only mentions together, with or without their names. They need not have known each other | "The poor who came to the door", "some gypsies" |
+| `lasting_group` | It goes on in time with people who belong to it, and has no office | A family, a household with its servants and lodgers, a gang, a work crew |
+| `site` | A place with whoever was kept, lived or worked there, without officers of its own | A galley, a brothel |
+| `institution` | It has offices, rules or powers | A court, a convent, a gaol with its warden, a confraternity, an aljama |
 | `not_sorted` | A collective whose type has not been said, or is "other" | |
 
 The program works `form` out from `kind`, `type` and whether the collective is described as an institution. Nobody writes it, and it claims nothing about the past.
+
+**A gaol, a convent or a hospital is a building and a body, and the papers use one word for both.** If it acts, owns, judges or is spoken to, it is the collective. If somebody is only held, buried or seen there, it is a place, and goes in `places` through the claim of that person.
 
 - **An empty field that does not apply is not an unknown.** Birth, death and `life_id` are only for people, and `type`, `place` and the fields of institutions only for collectives. The description of each field says so, and the database refuses the wrong one.
 - **Ties of kinship may start or end in a collective**: "the children of Pedro" is one. Those claims stay as they are. What a collective does not have is a birth, a death and a joined life.
