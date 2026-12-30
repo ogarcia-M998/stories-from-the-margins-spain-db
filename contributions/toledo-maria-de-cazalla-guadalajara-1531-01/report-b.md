@@ -830,7 +830,7 @@ Guadalajara (home, parish, tachas; parishes of Santiago, San Gil, Santesteban, S
 
 «q(ue) a quien scribia tovar a hurtadillas con el çumo de limas / fol. x q(ue). diga. como scribia(n) en la camara de tovar lo q(ue) le dezia desd'su camara catalina de figuere do / y como hablava(n) en lengua portuguesa y en palabras oscuras q(ue) no se podia(n) bie(n) ente(n)der / fol. Liiijº q(ue) diga qua(n)tas cartas llevo a p(er)o. luys y qua(n) tas vezes le hablo fol xcj mari ferrnandes. criada de catalina de figueredo q(ue) llevaba a tobar perdizes y se las daba y otras cosas. q(ue) diga lo q(ue) pasa fol. Lij q(ue). diga q(ue) le ma(n)do tovar q(ue) hiziesse pues dize q(ue) en el corral dixo a tobar por la ventanylla (feci Jussa tua que tu ma(n)dasti puero tuo) fol. xLj»
 
-«[di](eg)º de aguilar /»
+«[di]\(eg)º de aguilar /»
 
 «m(ari)a. ferrnandes»
 
