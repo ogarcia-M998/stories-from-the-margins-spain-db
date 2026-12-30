@@ -121,6 +121,22 @@ def database(path,F):
     for part,title,why,s in works: o+=[f'### {title}','',why,'','```sql',s,'```','']
     o+=['## Not in the public copy','','These need columns about how we work, which only matter to whoever works on the database:','']+[f'- {x}' for x,_ in left]
     return '\n'.join(o)+'\n',len(V),len(works),left
+BIG=50_000_000   # GitHub warns at 50 MB and refuses a file over 100
+def parts(F,big=BIG):
+    """The files as they are written: a table that is too long for one goes in several, tables/claims.1.jsonl, claims.2.jsonl… A row is always in the same part, by the first figure of the identifier it begins with, so a new
+    release does not move the rows about. Put one after another, the parts are the table: tools/packed.py reads them so."""
+    O={}
+    for f,b in F.items():
+        size=len(b.encode())
+        if not f.endswith('.jsonl') or size<=big: O[f]=b; continue
+        n=4 if size<3*big else 16; P=[[] for _ in range(n)]; L=[(re.match(r'\{"\w+": ?"([A-Z]+)-([0-9a-f])',x),x+'\n') for x in b.split('\n')[:-1]]   # not splitlines: it also cuts at signs that a text may hold
+        most=collections.Counter(m[1] for m,_ in L if m).most_common(1)[0][0] if L[0][0] else ''   # stops holds people, events and collectives: people are divided, and the few others go in the part beside them
+        for m,l in L:
+            if not m: raise SystemExit(f'{f} is too long for one file, and its rows do not begin with an identifier: say in parts() how to divide it')
+            P[int(m[2],16)*n//16 if m[1]==most else 0 if m[1]<most else n-1].append(l)
+        if ''.join(l for p in P for l in p)!=b: raise SystemExit(f'{f}: the parts do not give the table again')
+        O.update({f'{f[:-6]}.{i:0{len(str(n))}d}.jsonl':''.join(p) for i,p in enumerate(P,1)})
+    return O
 def main(a):
     if not a or a[0].startswith('--'): sys.exit(__doc__)
     out=os.path.abspath(a[0]); db=BASE+'generated/marginalia.sqlite'
@@ -129,8 +145,9 @@ def main(a):
     if has!=want: sys.exit(f'NOTHING WAS WRITTEN: the database was built as release {has} and schema/release.json says {want}. Run build.py first.')
     F,n=make(db); print(json.dumps(n,indent=1,ensure_ascii=False))
     tmp=out+'.part'; shutil.rmtree(tmp,ignore_errors=True)
-    for f,b in F.items(): os.makedirs(os.path.dirname(f'{tmp}/{f}'),exist_ok=True); open(f'{tmp}/{f}','w',encoding='utf-8').write(b)
+    W=parts(F)
+    for f,b in W.items(): os.makedirs(os.path.dirname(f'{tmp}/{f}'),exist_ok=True); open(f'{tmp}/{f}','w',encoding='utf-8').write(b)
     text,nv,nq,left=database(tmp+'/marginalia-public.sqlite',F); open(tmp+'/DICTIONARY.md','w',encoding='utf-8').write(text); print(f'SQLite file: {nv} views and {nq} example queries work; left out: '+'; '.join(f'{x} ({y})' for x,y in left))
     if os.path.isdir(out): os.rmdir(out)
-    os.replace(tmp,out); print('written',len(F),'files'); return 0
+    os.replace(tmp,out); print('written',len(W),'files'); return 0
 if __name__=='__main__': sys.exit(main(sys.argv[1:]))

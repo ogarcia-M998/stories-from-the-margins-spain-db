@@ -430,6 +430,8 @@ def the_public_copy_is_a_database_and_names_everybody():
     d=sqlite3.connect(o+'/marginalia-public.sqlite'); V={x for x, in d.execute("select name from sqlite_master where type='view'")}
     assert {'v_life','v_stops','v_route_steps','v_ties','v_cases','v_money','v_group_claims','v_by_sex_and_group','v_claim_evidence','v_sex_as_reason'}<=V,V
     for v in V: d.execute(f'select * from {v}').fetchall()
+    import export_public as X_; big=''.join(json.dumps(dict(id=f'H-{k:012x}',n=k))+'\n' for k in range(0,16**12,16**12//997)); W=X_.parts({'tables/claims.jsonl':big,'graph/x.csv':'a'},9000)   # a table too long for one file
+    assert sorted(W)==['graph/x.csv']+[f'tables/claims.{i:02d}.jsonl' for i in range(1,17)] and ''.join(W[f] for f in sorted(W)[1:])==big and len(X_.parts({'tables/claims.jsonl':big},len(big)//2))==4 and list(X_.parts({'tables/claims.jsonl':big}))==['tables/claims.jsonl']
     for f in os.listdir(o+'/tables'): assert d.execute(f'select count(*) from "{f[:-6]}"').fetchone()[0]==sum(1 for _ in open(f'{o}/tables/{f}',encoding='utf-8')),f
     assert set(d.execute('select id,name from persons'))==set(q('select id,name from persons')),'somebody lost their name'
     for x in('claims','events','stops','route_steps','names','cases'): assert d.execute(f'select count(*) from {x}').fetchone()==q(f'select count(*) from {x}')[0],x

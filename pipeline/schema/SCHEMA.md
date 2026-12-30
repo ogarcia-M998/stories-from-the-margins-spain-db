@@ -340,6 +340,7 @@ Some fields exist and are empty in this build, because the papers were read befo
 ## For whoever builds a website on this
 
 - Use the public copy, not `generated/`. `marginalia-public.sqlite` has the views, the example queries that run on it and `DICTIONARY.md`. Its identifiers are the same as here.
+- **The files of `data/tables/`** hold the same rows, one file for each table. A table of more than 50 MB is in several, `claims.1.jsonl`, `claims.2.jsonl` and so on, because GitHub refuses a file over 100 MB. One after another they are the whole table, and a row stays in the same part in every release. `tools/packed.py` reads them so.
 - **A profile**: `actors`, `claims` and `stops`, all by the identifier of the person or the collective. **Its route on the map, followed through time**: `stops` in the order of `position`, with dates and coordinates, and `route_steps` for the lines, only where `draw = 1`.
 - **An event**: `events`, `event_impacts` and `measures`. **The timeline**: `events.date_from` and `date_to`, never a single invented day. Beside it, `searches`: how much was read.
 - **Spanish and English**: titles, summaries and life stories have `_es` and `_en`. For any other Spanish text of ours, look it up in `translations`, with `kind` = `ours`. Labels of all codes and definitions of the groups are in both. Quotations stay in their language. Where there is no English yet, show the Spanish, marked as Spanish.

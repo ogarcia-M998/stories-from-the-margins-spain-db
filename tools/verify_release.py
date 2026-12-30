@@ -22,13 +22,12 @@ def main(full):
         c=sqlite3.connect(tmp+'/a.sqlite'); say('SQLite finds the file whole',[r[0] for r in c.execute('PRAGMA integrity_check') if r[0]!='ok'],'ok')
         n={t:c.execute(f'SELECT COUNT(*) FROM "{t}"').fetchone()[0] for t, in c.execute("SELECT name FROM sqlite_master WHERE type='table' AND name NOT LIKE 'sqlite_%'")}
         say('rows of each table',{t:(n.get(t),x) for t,x in m['rows'].items() if n.get(t)!=x},f'{len(n)} tables, {sum(n.values()):,} rows')
-        wrong=[]; F={}
+        wrong=[]; F={}; files=packed.tables(R)
         for t in n:
-            p=f'data/tables/{t}.jsonl'
-            if not os.path.exists(R+p):
+            if t not in files:
                 if t!='entities': wrong.append(t+' has no file')
                 continue
-            F[f'tables/{t}.jsonl']=text=read(p).decode(); col=[r[1] for r in c.execute(f'PRAGMA table_info("{t}")')]; f=lambda v:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v
+            F[f'tables/{t}.jsonl']=text=files[t]; col=[r[1] for r in c.execute(f'PRAGMA table_info("{t}")')]; f=lambda v:json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else v
             A=sorted(repr([f(x.get(k)) for k in col]) for x in map(json.loads,text.splitlines())); B=sorted(repr(list(r)) for r in c.execute(f'SELECT * FROM "{t}"'))
             if {k for x in map(json.loads,text.splitlines()) for k in x}-set(col): wrong.append(f'{t}: the file has fields that the SQLite file does not')
             if A!=B: wrong.append(f'{t}: {len(set(A)^set(B))} rows differ')

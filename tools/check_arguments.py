@@ -7,7 +7,7 @@ A file can name a text or an argument of another file as <batch>/<key>."""
 import sys,os,glob,json,re,copy
 HERE=os.path.dirname(os.path.abspath(__file__)); BASE=os.path.dirname(HERE); sys.path.insert(0,HERE)
 from lib import hid,parse_date,source_key
-import find,vocabulary as V_,stamp as ST
+import find,packed,vocabulary as V_,stamp as ST
 CODES={
  'discourse':tuple(V_.VOCAB['discourse']),   # the list that literary works use too
  'text.kind':('petition','claim','answer','reply','appeal','ruling','order','letter','report','statement','deed','testament','power_of_attorney'),
@@ -39,7 +39,7 @@ def passages():
             o=S.get(x.get('source')) or {}; s=o.get('id') or (o and hid('F',source_key(o))); a=x.get('image_from'); b=x.get('image_to') or a
             if s and a is not None:
                 for i in range(a,b+1): P.setdefault((s,i),[]).append(x.get('text') or '')
-    for l in open(os.path.join(BASE,'data','tables','passages.jsonl'),encoding='utf-8'):
+    for l in filter(None,packed.tables(BASE)['passages'].split('\n')):
         r=json.loads(l); D.setdefault(r.get('source_id'),[]).append(r.get('text') or '')
     return P,D
 
