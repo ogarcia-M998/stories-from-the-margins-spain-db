@@ -21921,6 +21921,12 @@
    "speaker": "Francisco Felices; don Ángel, student",
    "id": "P-3ce3a4b7b025",
    "how": "one_of"
+  },
+  {
+   "source": "F-036646ec4fe1",
+   "speaker": "the Council of the Inquisition",
+   "id": "C-7abdb9e07a96",
+   "how": "is"
   }
  ],
  "profiles": [
@@ -22221,8 +22227,8 @@
   {
    "source": "F-036646ec4fe1",
    "speaker": "the Council of the Inquisition",
-   "sex": "male",
-   "rank": "not_stated",
+   "sex": "group",
+   "rank": "clergy",
    "living": "office"
   },
   {
@@ -22399,6 +22405,28 @@
    "sex": "male",
    "rank": "not_stated",
    "living": "not_stated"
+  }
+ ],
+ "corrections": [
+  {
+   "table": "profile",
+   "id": "PF-dde5a8696d37",
+   "field": "value",
+   "before": "male",
+   "after": "group",
+   "cause": "entry",
+   "reason_es": "Es un consejo, no un hombre. La lectura de 1649 del mismo proceso ya lo daba como grupo.",
+   "on": "2026-12-30"
+  },
+  {
+   "table": "profile",
+   "id": "PF-82d64ea14a11",
+   "field": "value",
+   "before": "not_stated",
+   "after": "clergy",
+   "cause": "entry",
+   "reason_es": "La lectura de 1649 del mismo proceso lo da como clero, y esta no decía nada.",
+   "on": "2026-12-30"
   }
  ]
 }
