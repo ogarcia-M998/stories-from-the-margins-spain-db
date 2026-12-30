@@ -1,0 +1,4258 @@
+{
+ "schema": 1,
+ "batch": "toledo-leonor-gomez-ocana-1487-01",
+ "created_by": "claude-opus-5-6",
+ "created_on": "2026-12-30",
+ "model": "claude-opus-5-6",
+ "reports": [
+  "toledo-leonor-gomez-ocana-1487-01/report.md"
+ ],
+ "notes": "The accusation of a dead woman, the short statements of her witnesses and the sentence, taken apart as they were read.",
+ "texts": [
+  {
+   "key": "cubierta-de-la-bolsera-1488",
+   "passages": [
+    "T-9fd3da8a2d7e"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The cover of the time. It is the only place that says that she was burned.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the cover"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Juan gomes bolsero",
+     "object_ids": [
+      "P-05eaf728f9f3"
+     ]
+    },
+    {
+     "key": "s2",
+     "relation": "is dead",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "burned, being dead"
+    },
+    {
+     "key": "s4",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "handed over to the secular justice, being dead"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "muger de Juan gomes bolsero",
+     "claim": "H-502c235cb122"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "Relaxada def(unta)"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "q(uema)da"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "Relaxada"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "When and where her bones were burned",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "audiencia-del-11-octubre-1487",
+   "passages": [
+    "T-a07c32060f24",
+    "T-059309c839cc"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The prosecutor tells of the edict and hands in the accusation. Her son comes and asks for a copy.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "don vasco Ramires de Ribera",
+       "id": "P-00354bd79ac3"
+      }
+     ],
+     "words": "el entendia de acusar sobrel crimen de la heregia e apostasia"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "a(lons)o gomes",
+       "id": "P-9860f86ddf41"
+      },
+      {
+       "role": "addressee",
+       "who": "don vasco Ramires de Ribera",
+       "id": "P-00354bd79ac3"
+      }
+     ],
+     "words": "su fijo q(ue) se dixo ser de la d(ic)ha leonor gomes"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don vasco Ramires de Ribera",
+       "id": "P-00354bd79ac3"
+      },
+      {
+       "role": "addressee",
+       "who": "a(lons)o gomes",
+       "id": "P-9860f86ddf41"
+      }
+     ],
+     "words": "le asigno termi(n)o de ix dias"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "called",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "don vasco Ramires de Ribera",
+     "subject_ids": [
+      "P-00354bd79ac3"
+     ],
+     "object": "hjs, at the asking of the prosecutor"
+    },
+    {
+     "key": "s2",
+     "relation": "wants to accuse",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "fernand Rodrigues del barco",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "leo of heresy"
+    },
+    {
+     "key": "s3",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the children, grandchildren and heirs of leonor gomes",
+     "subject_ids": [
+      "C-15da4a21d867"
+     ],
+     "object": "within the twelve days"
+    },
+    {
+     "key": "s4",
+     "relation": "was read in",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the edict",
+     "object": "San Pedro of Ocaña and nailed to a door, on 30 September"
+    },
+    {
+     "key": "s5",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Juan gomes bolsero",
+     "object_ids": [
+      "P-05eaf728f9f3"
+     ]
+    },
+    {
+     "key": "s6",
+     "relation": "was vezina of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Ocaña"
+    },
+    {
+     "key": "s7",
+     "relation": "is dead",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ]
+    },
+    {
+     "key": "s8",
+     "relation": "is",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "don vasco Ramires de Ribera",
+     "subject_ids": [
+      "P-00354bd79ac3"
+     ],
+     "object": "inquisitor, and vicar general for the cardinal"
+    },
+    {
+     "key": "s9",
+     "relation": "is a son of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "a(lons)o gomes",
+     "subject_ids": [
+      "P-9860f86ddf41"
+     ],
+     "object": "leonor gomes",
+     "object_ids": [
+      "P-802b5c99e981"
+     ]
+    },
+    {
+     "key": "s10",
+     "relation": "has",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "a(lons)o gomes",
+     "subject_ids": [
+      "P-9860f86ddf41"
+     ],
+     "object": "a copy of the accusation, and time to answer"
+    },
+    {
+     "key": "s11",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a(lons)o gomes",
+     "subject_ids": [
+      "P-9860f86ddf41"
+     ],
+     "object": "within nine days"
+    },
+    {
+     "key": "s12",
+     "relation": "is the attorney of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "diego telles",
+     "subject_ids": [
+      "P-5afc01d8d893"
+     ],
+     "object": "a(lons)o gomes",
+     "object_ids": [
+      "P-9860f86ddf41"
+     ]
+    },
+    {
+     "key": "s13",
+     "relation": "is the lawyer of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "a bachiller, lawyer",
+     "subject_ids": [
+      "P-39f08819d0b7"
+     ],
+     "object": "a(lons)o gomes",
+     "object_ids": [
+      "P-9860f86ddf41"
+     ]
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "su señoria ovo dado su carta de llamami(ent)o çitaçion e hedicto"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "el entendia de acusar sobrel crimen de la heregia"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "denies",
+     "words": "en su ab sençia e Rebeldia"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "fue disçernida e dada por su señoria a pedimi(ent)o del d(ic)ho p(ro)motor fiscal"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "fue leyda y publicada en la yglesia de sant pedro"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "leonor gomes muger de Juan gomes bolsero",
+     "claim": "H-502c235cb122"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "v(ecin)a q(ue) fue de la villa de ocaña"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "villa de ocaña defunta"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "Jues ordinario e vicario gen(er)al en la d(ic)ha çibdad",
+     "claim": "H-aad0192ff818"
+    },
+    {
+     "key": "c10",
+     "saying": "w2",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "su fijo q(ue) se dixo ser de la d(ic)ha leonor gomes"
+    },
+    {
+     "key": "c11",
+     "saying": "w2",
+     "statement": "s10",
+     "stance": "calls_for",
+     "words": "pidio treslado de la d(ic)ha acusaçion e termi(n)o p(ar)a Responder"
+    },
+    {
+     "key": "c12",
+     "saying": "w3",
+     "statement": "s11",
+     "stance": "calls_for",
+     "words": "q(ue) dentro dellos Responda"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "fizo su p(ro)curador a diego telles"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "letrado el bachiller"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "The surname of the lawyer",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "acusacion-contra-la-bolsera-11-octubre-1487",
+   "passages": [
+    "T-f612d2c155bf"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The prosecutor accuses a dead woman of keeping the law of Moses.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "don vasco Ramires de Ribera",
+       "id": "P-00354bd79ac3"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "many people"
+      }
+     ],
+     "words": "guardaua muy bien la d(ic)ha ley de moysen mejor q(ue) las otras Judias",
+     "obtained": "examination"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "public repute"
+      }
+     ],
+     "words": "publica boz e fama era q(ue) era Judia",
+     "obtained": "examination"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was vezina of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Ocaña"
+    },
+    {
+     "key": "s2",
+     "relation": "is the wife of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Juan gomes bolsero",
+     "object_ids": [
+      "P-05eaf728f9f3"
+     ]
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "baptised"
+    },
+    {
+     "key": "s4",
+     "relation": "feared",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "God little",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "con poco temor de dios"
+      }
+     ]
+    },
+    {
+     "key": "s5",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the law of Moses"
+    },
+    {
+     "key": "s6",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "candles on Fridays"
+    },
+    {
+     "key": "s7",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Friday nights"
+    },
+    {
+     "key": "s8",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s9",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "oil for xin"
+    },
+    {
+     "key": "s10",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the synagogue"
+    },
+    {
+     "key": "s11",
+     "relation": "listens to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the prayers of the Jews"
+    },
+    {
+     "key": "s12",
+     "relation": "take out",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "the Jews of Ocaña",
+     "subject_ids": [
+      "C-26491e32667c"
+     ],
+     "object": "the Torah on Saturdays, Mondays and Thursdays"
+    },
+    {
+     "key": "s13",
+     "relation": "bows to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the Torah"
+    },
+    {
+     "key": "s14",
+     "relation": "sat among",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the Jews of Ocaña",
+     "object_ids": [
+      "C-26491e32667c"
+     ]
+    },
+    {
+     "key": "s15",
+     "relation": "is under",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the greater excommunication"
+    },
+    {
+     "key": "s16",
+     "relation": "died",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "a heretic and excommunicated",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "hereje"
+      }
+     ]
+    },
+    {
+     "key": "s17",
+     "relation": "boasts that she keeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the law of Moses better than the other Jewish women"
+    },
+    {
+     "key": "s18",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "a Jew"
+    },
+    {
+     "key": "s19",
+     "relation": "declares",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "leo a heretic and apostate",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "ereje e aposta ta"
+      }
+     ]
+    },
+    {
+     "key": "s20",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "all her goods"
+    },
+    {
+     "key": "s21",
+     "relation": "are dug up and burned",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the bones of leo"
+    },
+    {
+     "key": "s22",
+     "relation": "accuses",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "fernand Rodrigues del barco",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "out of malice",
+     "ideas": [
+      {
+       "idea": "bad",
+       "word": "maliçiosa mente",
+       "against": false
+      }
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "was told",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "fernand Rodrigues del barco",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "these things by others"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "v(ecin)a q(ue) fue de ocaña"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "mug(er) de Juan gomes bolsero",
+     "claim": "H-502c235cb122"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "aviendo Resçebido el s(an)to sacramento del baptismo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "con poco temor de dios"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "guardan do e siguiendo la ley de moysen"
+    },
+    {
+     "key": "c6",
+     "saying": "n0",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "Ençendiendo candiles el viernes tenp(ra)no"
+    },
+    {
+     "key": "c7",
+     "saying": "n0",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "guardaua los viernes en las noches"
+    },
+    {
+     "key": "c8",
+     "saying": "n0",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "ayunando el ayuno mayor de los Judios"
+    },
+    {
+     "key": "c9",
+     "saying": "n0",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "dando azeyte p(ar)a la sinoga"
+    },
+    {
+     "key": "c10",
+     "saying": "n0",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "yva muchas veses a la sinoga"
+    },
+    {
+     "key": "c11",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "a oyr las oraçiones de los Judios"
+    },
+    {
+     "key": "c12",
+     "saying": "n0",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "en estos dias sacan los Judios las toras"
+    },
+    {
+     "key": "c13",
+     "saying": "n0",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "se omyllaua a ellas"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "se asentaua entre los Judios"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "incurrio en s(enten)çia de ex(comuni)on mayor"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "hereje e exco(mul)gada murio"
+    },
+    {
+     "key": "c17",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "guardaua muy bien la d(ic)ha ley de moysen"
+    },
+    {
+     "key": "c18",
+     "saying": "w1",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "mejor q(ue) las otras Judias"
+    },
+    {
+     "key": "c19",
+     "saying": "w2",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "publica boz e fama era q(ue) era Judia"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "calls_for",
+     "words": "declareys e p(ro)nunçieys por ereje e aposta ta"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "calls_for",
+     "words": "confiscaçion de todos sus bienes e en las otras penas"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "calls_for",
+     "words": "mandando desenterrar su cuerpo e huesos e q(ue)marlos"
+    },
+    {
+     "key": "c23",
+     "saying": "n0",
+     "statement": "s22",
+     "stance": "denies",
+     "words": "la no p(ro)pongo maliçiosa mente"
+    },
+    {
+     "key": "c24",
+     "saying": "n0",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "ansi soy informado e me es denunçiado"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Who denounced her",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "rebeldia-del-hijo-20-octubre-1487",
+   "passages": [
+    "T-62c17fcebd84",
+    "T-cde74a2a1d29"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The son does not come back. The inquisitors close the case.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "acusava e acuso la Rebeldia al d(ic)ho a(lons)o gomes"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "en su absençia e Rebeldia ellos concluyan e concluyeron"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "a(lons)o gomes",
+     "subject_ids": [
+      "P-9860f86ddf41"
+     ],
+     "object": "to answer within the term"
+    },
+    {
+     "key": "s2",
+     "relation": "came",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "anybody else",
+     "object": "to speak for leo"
+    },
+    {
+     "key": "s3",
+     "relation": "is closed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "el d(ic)ho a(lons)o gomes non paresçia"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "denies",
+     "words": "nin otra p(er)sona alguna q(ue) su bos tomase"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "ayan este p(ro)çeso por concluso e ençerrado"
+    },
+    {
+     "key": "c4",
+     "saying": "w2",
+     "statement": "s1",
+     "stance": "denies",
+     "words": "el d(ic)ho a(lons)o gomes non paresçia q(ue) en su absençia"
+    },
+    {
+     "key": "c5",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "ovieron este d(ic)ho p(ro)çeso por concluso e çerrado"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Why Alonso Gómez did not come back",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "recepcion-a-prueba-22-octubre-1487",
+   "passages": [
+    "T-3d76ddc43599",
+    "T-eeebacb543d3",
+    "T-89b8c515a6b1"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The inquisitors do not sentence yet: both sides may prove what they say. The term is made longer once.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "les pedia e pidio q(ue) la den aq(ue)lla"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "fallavan e fallaron q(ue) devian Resçebir e Resçibieron amas las partes juntamente a la prueva"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso suares",
+       "id": "P-39813b4c7134"
+      }
+     ],
+     "words": "pidio q(ua)rto plazo"
+    },
+    {
+     "key": "w4",
+     "inside": "n0",
+     "force": "orders",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso suares",
+       "id": "P-39813b4c7134"
+      }
+     ],
+     "words": "mando q(ue) amas las d(ic)has partes gozen del d(ic)ho plazo"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the sentence today"
+    },
+    {
+     "key": "s2",
+     "relation": "prove",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "both sides",
+     "object": "what they say, before Christmas"
+    },
+    {
+     "key": "s3",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "a(lons)o gomes",
+     "subject_ids": [
+      "P-9860f86ddf41"
+     ],
+     "object": "absent and in default"
+    },
+    {
+     "key": "s4",
+     "relation": "is made longer",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the term"
+    },
+    {
+     "key": "s5",
+     "relation": "have",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "both sides",
+     "object": "until the end of January"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "calls_for",
+     "words": "les pedia e pidio q(ue) la den aq(ue)lla"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "asignaron termi(n)o desde oy d(ic)ho dia fasta el dia de nabidad"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "la contumaçia e Rebeldia del d(ic)ho a(lons)o gomes"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "calls_for",
+     "words": "pidio q(ua)rto plazo"
+    },
+    {
+     "key": "c5",
+     "saying": "w4",
+     "statement": "s5",
+     "stance": "calls_for",
+     "words": "gelo otorgo fasta en fin del mes de enero"
+    }
+   ]
+  },
+  {
+   "key": "presentacion-de-testigos-enero-1488",
+   "passages": [
+    "T-84ffa88d70e5"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The list of the witnesses, day by day.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "brought",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "fernand Rodrigues del barco",
+     "subject_ids": [
+      "P-9cb409e1e9f8"
+     ],
+     "object": "twenty-three witnesses and the statement of a dead man"
+    },
+    {
+     "key": "s2",
+     "relation": "are vezinos of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "Jamila and beatris de paredes and p(er)o de atiença and Symuel cachalon and paloma muger de yuço cardenel and huda mayr fisico and lediçia and Amira muger q(ue) fue de don Jaco nabos and paloma hija del manzillo and Jamila muger de don mose abenamias and dona muger de Symuel de arevalo and alJohar and cat(alin)a la tella and theresa dias and çidbona and Amira muger de mayr abenamias and leon […] and salamon p(ar)do and huda abenadamyd and çimha and don veniste cohen and mose abenamias and a mira muger de don huda abena damyd",
+     "subject_ids": [
+      "P-92f141b7fb99",
+      "P-c56d50398b8b",
+      "P-1307fd941765",
+      "P-c91a6b69ae3a",
+      "P-ac09b3a29d97",
+      "P-a916254ace6a",
+      "P-178bd5798e57",
+      "P-9899f8e6fe17",
+      "P-38515079e2cf",
+      "P-4c7cde26253e",
+      "P-ce0819086eb3",
+      "P-48d913884e7b",
+      "P-70c91e9ae463",
+      "P-2e64c58c7c88",
+      "P-a051dfb9c4e9",
+      "P-9472e6a83cb3",
+      "P-c0c66a2e2e13",
+      "P-f00599453d98",
+      "P-ea853e30c336",
+      "P-adf7028ef75b",
+      "P-281d5910dd36",
+      "P-6187c74fdf04",
+      "P-43c30f20f1c1"
+     ],
+     "object": "Ocaña"
+    },
+    {
+     "key": "s3",
+     "relation": "was",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "p(er)o g(onçale)s el blanco",
+     "subject_ids": [
+      "P-e5d34701a3f9"
+     ],
+     "object": "burned"
+    },
+    {
+     "key": "s4",
+     "relation": "was kept",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "the statement of bla",
+     "object": "for lasting memory"
+    },
+    {
+     "key": "s5",
+     "relation": "swore before",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the witnesses",
+     "object": "the archpriest of Ocaña and a cleric"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "el p(ro)m(otor) fiscal p(re)sento por t(estig)os"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "v(ecin)os de ocaña"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "el d(ic)ho de p(er)o g(onçale)s el blanco q(ue)mado"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "q(ue) avia p(re)sentado ad perpetuam rey memoriam"
+    },
+    {
+     "key": "c5",
+     "saying": "n0",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "juraron p(re)sentes el arçip(re)ste de ocaña"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "n0",
+     "what_en": "Where they swore",
+     "mark": "not_stated"
+    }
+   ]
+  },
+  {
+   "key": "declaraciones-contra-la-bolsera-enero-1488",
+   "passages": [
+    "T-5412bc77d01f",
+    "T-99b561b952f7",
+    "T-9c705c10b7c8",
+    "T-00c4b118a5b3",
+    "T-47a6c96740c4",
+    "T-34bf2b1fb99e",
+    "T-89794cf5872b",
+    "T-51b3636fa899",
+    "T-a2559228830f",
+    "T-3f9dd6aeaeef",
+    "T-93459c011e62",
+    "T-d753d257ec8a",
+    "T-092c42f7d3f6",
+    "T-abeb4ac54ae2",
+    "T-b67a3b554f36",
+    "T-5fd4c3efc608",
+    "T-64684a0014c8",
+    "T-524912614deb",
+    "T-9d2c7d744377",
+    "T-d0b264f1fc66",
+    "T-5b6ed07cafff",
+    "T-8820fc23ca2e",
+    "T-4b8854f31d9c"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "Twenty-three short statements, written one after another. The clerk writes them in the third person.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "paloma muger de yuço cardenel",
+       "id": "P-ac09b3a29d97"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "estaua vn [dia] de q(ui)pur en la xinoga"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "asks",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "paloma muger de yuço cardenel",
+       "id": "P-ac09b3a29d97"
+      }
+     ],
+     "words": "le demando vna torta de pan çençeño"
+    },
+    {
+     "key": "w3",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "don veniste cohen",
+       "id": "P-281d5910dd36"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dio a este t(estig)o alg(un)as veses limosna"
+    },
+    {
+     "key": "w4",
+     "inside": "w3",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "don veniste cohen",
+       "id": "P-281d5910dd36"
+      }
+     ],
+     "words": "dezia q(ue) ayunaua el ayuno m(ay)or"
+    },
+    {
+     "key": "w5",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "huda mayr fisico",
+       "id": "P-a916254ace6a"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "le dio la de Ju(an) gomes bolsero vn m(a)r(avedi) o dos"
+    },
+    {
+     "key": "w6",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "lediçia",
+       "id": "P-178bd5798e57"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "en la xinoga entre las Judias sentada"
+    },
+    {
+     "key": "w7",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Amira muger q(ue) fue de don Jaco nabos",
+       "id": "P-9899f8e6fe17"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "dio a este t(estig)o vna alcuza de azeyte p(ar)a la xinoga"
+    },
+    {
+     "key": "w8",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jamila",
+       "id": "P-92f141b7fb99"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "estaua con las Judias en la xinoga"
+    },
+    {
+     "key": "w9",
+     "inside": "w8",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "Jamila",
+       "id": "P-92f141b7fb99"
+      }
+     ],
+     "words": "dixole q(ue) ayunaua"
+    },
+    {
+     "key": "w10",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "paloma hija del manzillo",
+       "id": "P-38515079e2cf"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "estouo oyendo las oraçiones de los Judios"
+    },
+    {
+     "key": "w11",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "dona muger de Symuel de arevalo",
+       "id": "P-ce0819086eb3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "estaua myrando el çefer tora"
+    },
+    {
+     "key": "w12",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "çimha",
+       "id": "P-adf7028ef75b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "le dixo la muger de Ju(an) gomes bolsero"
+    },
+    {
+     "key": "w13",
+     "inside": "w12",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "çimha",
+       "id": "P-adf7028ef75b"
+      }
+     ],
+     "words": "ayunaua los lunes e jueves a modo judayco"
+    },
+    {
+     "key": "w14",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "alJohar",
+       "id": "P-48d913884e7b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "yva a ver el çefer tora a la xinoga"
+    },
+    {
+     "key": "w15",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "beatris de paredes",
+       "id": "P-c56d50398b8b"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "estaua entre las Judias Resando"
+    },
+    {
+     "key": "w16",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(er)o de atiença",
+       "id": "P-1307fd941765"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "la vido en la xinoga"
+    },
+    {
+     "key": "w17",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Symuel cachalon",
+       "id": "P-c91a6b69ae3a"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "por vna ventana escuchaua las oraçiones de los Judios"
+    },
+    {
+     "key": "w18",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "cat(alin)a la tella",
+       "id": "P-70c91e9ae463"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "tomo vn vaso con vn poco de vino e Rezo sobre el"
+    },
+    {
+     "key": "w19",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "theresa dias",
+       "id": "P-2e64c58c7c88"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "Rezaron sobre el e bevyeron a sorvillos"
+    },
+    {
+     "key": "w20",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Jamila muger de don mose abenamias",
+       "id": "P-4c7cde26253e"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "le dixo la de Ju(an) gomes bolsero defunta"
+    },
+    {
+     "key": "w21",
+     "inside": "w20",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "Jamila muger de don mose abenamias",
+       "id": "P-4c7cde26253e"
+      }
+     ],
+     "words": "ayunaua el ayuno m(ay)or e lunes e jueves"
+    },
+    {
+     "key": "w22",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "çidbona",
+       "id": "P-a051dfb9c4e9"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "entre las Judias en la xinoga"
+    },
+    {
+     "key": "w23",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "clara muger de ysaq q(ui)rios",
+       "id": "P-2afa1b411dd9"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "los lunes e Jueves se venya a casa deste t(estig)o"
+    },
+    {
+     "key": "w24",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "mose abenamias",
+       "id": "P-6187c74fdf04"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "le dio dos veses cada vez vn m(a)r(avedi)"
+    },
+    {
+     "key": "w25",
+     "inside": "w24",
+     "force": "requests",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "mose abenamias",
+       "id": "P-6187c74fdf04"
+      }
+     ],
+     "words": "cada ves q(ue) demandardes por dios me digays"
+    },
+    {
+     "key": "w26",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "Amira muger de mayr abenamias",
+       "id": "P-9472e6a83cb3"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "ayunaua alg(un)as veses lunes e Jueves"
+    },
+    {
+     "key": "w27",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leon […]",
+       "id": "P-c0c66a2e2e13"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "le daua limos na p(ar)a Judios pobres"
+    },
+    {
+     "key": "w28",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "salamon p(ar)do",
+       "id": "P-f00599453d98"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "yva lunes e Jueves a ver el çefer tora"
+    },
+    {
+     "key": "w29",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "huda abenadamyd",
+       "id": "P-ea853e30c336"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "daua limosna"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "was in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the synagogue on a day of Quipur"
+    },
+    {
+     "key": "s2",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "paloma muger de yuço cardenel",
+     "subject_ids": [
+      "P-ac09b3a29d97"
+     ],
+     "object": "leo a cake of unleavened bread"
+    },
+    {
+     "key": "s3",
+     "relation": "is for",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the bread",
+     "object": "a sick girl",
+     "object_ids": [
+      "P-5749e14a0294"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "ven alms"
+    },
+    {
+     "key": "s5",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "oil for xin"
+    },
+    {
+     "key": "s6",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s7",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "hum one maravedí or two"
+    },
+    {
+     "key": "s8",
+     "relation": "asks for",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "huda mayr fisico",
+     "subject_ids": [
+      "P-a916254ace6a"
+     ],
+     "object": "alms"
+    },
+    {
+     "key": "s9",
+     "relation": "was in the synagogue among",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "jus, on the night of the great fast"
+    },
+    {
+     "key": "s10",
+     "relation": "rested on",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the day of the great fast"
+    },
+    {
+     "key": "s11",
+     "relation": "listens to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the prayers of the Jews"
+    },
+    {
+     "key": "s12",
+     "relation": "looks at",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the Torah"
+    },
+    {
+     "key": "s13",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "on Mondays and Thursdays, in the Jewish way"
+    },
+    {
+     "key": "s14",
+     "relation": "answers",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the cadis"
+    },
+    {
+     "key": "s15",
+     "relation": "prayed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "among the Jewish women"
+    },
+    {
+     "key": "s16",
+     "relation": "cleans",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the basins of the synagogue"
+    },
+    {
+     "key": "s17",
+     "relation": "was",
+     "kind": "classed",
+     "holds": "for_now",
+     "subject": "beatris de paredes",
+     "subject_ids": [
+      "P-c56d50398b8b"
+     ],
+     "object": "a Jew"
+    },
+    {
+     "key": "s18",
+     "relation": "was in",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the synagogue"
+    },
+    {
+     "key": "s19",
+     "relation": "reads in",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "a Jew, father of don damyd ferreres",
+     "subject_ids": [
+      "P-79195b566b0c"
+     ],
+     "object": "the house of leo"
+    },
+    {
+     "key": "s20",
+     "relation": "listens to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the reading"
+    },
+    {
+     "key": "s21",
+     "relation": "knows",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "p(er)o de atiença",
+     "subject_ids": [
+      "P-1307fd941765"
+     ],
+     "object": "what jud read"
+    },
+    {
+     "key": "s22",
+     "relation": "is next to",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "the house of sam",
+     "object": "the synagogue of Ocaña",
+     "object_ids": [
+      "C-fc1b55e6148d"
+     ]
+    },
+    {
+     "key": "s23",
+     "relation": "prayed over",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "a cup of wine at supper, and drank"
+    },
+    {
+     "key": "s24",
+     "relation": "understood",
+     "kind": "like",
+     "holds": "not_said",
+     "subject": "cat(alin)a la tella",
+     "subject_ids": [
+      "P-70c91e9ae463"
+     ],
+     "object": "the words"
+    },
+    {
+     "key": "s25",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "her husband and daughters some of the wine"
+    },
+    {
+     "key": "s26",
+     "relation": "prayed over",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "Juan gomes bolsero",
+     "subject_ids": [
+      "P-05eaf728f9f3"
+     ],
+     "object": "the wine with leo"
+    },
+    {
+     "key": "s27",
+     "relation": "comes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the window of cla on Mondays and Thursdays"
+    },
+    {
+     "key": "s28",
+     "relation": "bows to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the Torah"
+    },
+    {
+     "key": "s29",
+     "relation": "weeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "when the Torah is taken out"
+    },
+    {
+     "key": "s30",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "alms to poor Jews"
+    },
+    {
+     "key": "s31",
+     "relation": "collects",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "mose abenamias",
+     "subject_ids": [
+      "P-6187c74fdf04"
+     ],
+     "object": "for poor Jews"
+    },
+    {
+     "key": "s32",
+     "relation": "asks",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "mose abenamias",
+     "subject_ids": [
+      "P-6187c74fdf04"
+     ],
+     "object": "leo for the money in other words"
+    },
+    {
+     "key": "s33",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "alms"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "estaua vn [dia] de q(ui)pur en la xinoga"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "calls_for",
+     "words": "le demando vna torta de pan çençeño"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "p(ar)a vna nyña q(ue) tenya mal"
+    },
+    {
+     "key": "c4",
+     "saying": "w3",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "dio a este t(estig)o alg(un)as veses limosna"
+    },
+    {
+     "key": "c5",
+     "saying": "w3",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "p(ar)a azeyte a la xinoga"
+    },
+    {
+     "key": "c6",
+     "saying": "w4",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ayunaua el ayuno m(ay)or"
+    },
+    {
+     "key": "c7",
+     "saying": "w5",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "vn m(a)r(avedi) o dos"
+    },
+    {
+     "key": "c8",
+     "saying": "w5",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "andando a demandar limosna"
+    },
+    {
+     "key": "c9",
+     "saying": "w6",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "en la xinoga entre las Judias sentada"
+    },
+    {
+     "key": "c10",
+     "saying": "w7",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "vna alcuza de azeyte p(ar)a la xinoga"
+    },
+    {
+     "key": "c11",
+     "saying": "w8",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "estaua con las Judias en la xinoga"
+    },
+    {
+     "key": "c12",
+     "saying": "w9",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "dixole q(ue) ayunaua"
+    },
+    {
+     "key": "c13",
+     "saying": "w10",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "q(ue) folgo aq(ue)l"
+    },
+    {
+     "key": "c14",
+     "saying": "w10",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "oyendo las oraçiones de los Judios desde vna casa çerca de la xinoga"
+    },
+    {
+     "key": "c15",
+     "saying": "w11",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "estaua myrando el çefer tora desde vna casa donde este t(estig)o bivia"
+    },
+    {
+     "key": "c16",
+     "saying": "w13",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "ayunaua los lunes e jueves a modo judayco"
+    },
+    {
+     "key": "c17",
+     "saying": "w14",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "yva a ver el çefer tora a la xinoga"
+    },
+    {
+     "key": "c18",
+     "saying": "w14",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "Respondia a cadis"
+    },
+    {
+     "key": "c19",
+     "saying": "w15",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "fue a la xinoga e estaua entre las Judias"
+    },
+    {
+     "key": "c20",
+     "saying": "w15",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "estaua entre las Judias Resando"
+    },
+    {
+     "key": "c21",
+     "saying": "w15",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "alinpiaua los baçines de la xinoga"
+    },
+    {
+     "key": "c22",
+     "saying": "w15",
+     "statement": "s17",
+     "stance": "affirms",
+     "words": "gelos lleuaua seyendo Judia"
+    },
+    {
+     "key": "c23",
+     "saying": "w16",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "la vido en la xinoga"
+    },
+    {
+     "key": "c24",
+     "saying": "w16",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "venya muchas a su casa vn Judio e leya ende"
+    },
+    {
+     "key": "c25",
+     "saying": "w16",
+     "statement": "s20",
+     "stance": "affirms",
+     "words": "ella lo escuchaua"
+    },
+    {
+     "key": "c26",
+     "saying": "w16",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "non sabe q(ue) se era lo q(ue) leya"
+    },
+    {
+     "key": "c27",
+     "saying": "w17",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "por vna ventana escuchaua las oraçiones de los Judios"
+    },
+    {
+     "key": "c28",
+     "saying": "w17",
+     "statement": "s22",
+     "stance": "affirms",
+     "words": "q(ue) es junto con la xinoga"
+    },
+    {
+     "key": "c29",
+     "saying": "w18",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "Rezo sobre el çiertas palabras"
+    },
+    {
+     "key": "c30",
+     "saying": "w18",
+     "statement": "s24",
+     "stance": "denies",
+     "words": "non las entendio"
+    },
+    {
+     "key": "c31",
+     "saying": "w18",
+     "statement": "s25",
+     "stance": "affirms",
+     "words": "dio a su marido e a sus hijas dello"
+    },
+    {
+     "key": "c32",
+     "saying": "w19",
+     "statement": "s23",
+     "stance": "affirms",
+     "words": "Rezaron sobre el e bevyeron"
+    },
+    {
+     "key": "c33",
+     "saying": "w19",
+     "statement": "s26",
+     "stance": "affirms",
+     "words": "Rezaron sobre el e bevyeron a sorvillos"
+    },
+    {
+     "key": "c34",
+     "saying": "w21",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "ayunaua el ayuno m(ay)or"
+    },
+    {
+     "key": "c35",
+     "saying": "w21",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "lunes e jueves a modo Judayco"
+    },
+    {
+     "key": "c36",
+     "saying": "w22",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "entre las Judias en la xinoga"
+    },
+    {
+     "key": "c37",
+     "saying": "w23",
+     "statement": "s27",
+     "stance": "affirms",
+     "words": "los lunes e Jueves se venya a casa deste t(estig)o"
+    },
+    {
+     "key": "c38",
+     "saying": "w23",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "oya desde alli las oraçiones"
+    },
+    {
+     "key": "c39",
+     "saying": "w23",
+     "statement": "s28",
+     "stance": "affirms",
+     "words": "q(ua)ndo sacavan la tora se vmyllaua a ella"
+    },
+    {
+     "key": "c40",
+     "saying": "w23",
+     "statement": "s29",
+     "stance": "affirms",
+     "words": "se vmyllaua a ella e lloraua"
+    },
+    {
+     "key": "c41",
+     "saying": "w24",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "le dio dos veses cada vez vn m(a)r(avedi)"
+    },
+    {
+     "key": "c42",
+     "saying": "w24",
+     "statement": "s31",
+     "stance": "affirms",
+     "words": "andando a cojer p(ar)a Judios pobres"
+    },
+    {
+     "key": "c43",
+     "saying": "w25",
+     "statement": "s32",
+     "stance": "calls_for",
+     "words": "me digays q(ue) os de el m(a)r(avedi)"
+    },
+    {
+     "key": "c44",
+     "saying": "w26",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "ayunaua alg(un)as veses lunes e Jueves"
+    },
+    {
+     "key": "c45",
+     "saying": "w27",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "limos na p(ar)a Judios pobres"
+    },
+    {
+     "key": "c46",
+     "saying": "w28",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "yva lunes e Jueves a ver el çefer tora"
+    },
+    {
+     "key": "c47",
+     "saying": "w28",
+     "statement": "s30",
+     "stance": "affirms",
+     "words": "daua limosna a Judios"
+    },
+    {
+     "key": "c48",
+     "saying": "w29",
+     "statement": "s33",
+     "stance": "affirms",
+     "words": "daua limosna"
+    }
+   ],
+   "interpretations": [
+    {
+     "key": "i1",
+     "about": "n0",
+     "says_en": "She hid her alms",
+     "why_en": "Mosé Abenamías is asked to say something else when he asks for the money",
+     "sure": 2
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w23",
+     "what_en": "Two words on how she listened",
+     "mark": "illegible"
+    },
+    {
+     "about": "w24",
+     "what_en": "Four or five words before «cada ves», and the word read as «pasastes»",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "declaracion-de-pedro-gonzalez-el-blanco",
+   "passages": [
+    "T-43999c7e638d"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "What a man already burned had said. It was kept to be used later.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "p(er)o g(onçale)s el blanco",
+       "id": "P-e5d34701a3f9"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "ençendia candiles los viernes en las noches"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "p(er)o g(onçale)s el blanco",
+       "id": "P-e5d34701a3f9"
+      }
+     ],
+     "words": "las fizo por se estar alli las pas(cuas)"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "candles on Fridays"
+    },
+    {
+     "key": "s2",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Friday nights"
+    },
+    {
+     "key": "s3",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the Saturdays"
+    },
+    {
+     "key": "s4",
+     "relation": "eats",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "meat from the Jews"
+    },
+    {
+     "key": "s5",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s6",
+     "relation": "lies buried in",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "a chapel that she made"
+    },
+    {
+     "key": "s7",
+     "relation": "built",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "rooms behind her house to hear the prayers of the synagogue"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "ençendia candiles los viernes en las noches"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "g(u)ardaua aq(ue)llas noches"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "g(u)ardaua los sabados"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "comia carne de los Judios"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "ayunaua el ayuno m(ay)or"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "enterrada en vna capilla q(ue) ella hizo"
+    },
+    {
+     "key": "c7",
+     "saying": "w2",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "las fizo por se estar alli las pas(cuas)"
+    }
+   ],
+   "unknowns": [
+    {
+     "about": "w1",
+     "what_en": "About three words after «comía carne de los judíos», and two on where the rooms were",
+     "mark": "illegible"
+    }
+   ]
+  },
+  {
+   "key": "conclusion-del-3-mayo-1488",
+   "passages": [
+    "T-dd7a32f05f44",
+    "T-c6f1780e6632"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The prosecutor rests, and the inquisitor closes the case.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "doctor alonso suares",
+       "id": "P-39813b4c7134"
+      }
+     ],
+     "words": "su R(everenci)a hallaria su entençion bien p(ro)uada"
+    },
+    {
+     "key": "w2",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "doctor alonso suares",
+       "id": "P-39813b4c7134"
+      }
+     ],
+     "words": "el concluya e concluyo con el"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "is proved to be",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "what the prosecutor says"
+    },
+    {
+     "key": "s2",
+     "relation": "is closed",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the case"
+    },
+    {
+     "key": "s3",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "doctor alonso suares",
+     "subject_ids": [
+      "P-39813b4c7134"
+     ],
+     "object": "the sentence when he has thought about it"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "hallaria su entençion bien p(ro)uada"
+    },
+    {
+     "key": "c2",
+     "saying": "w2",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "ovo este pro çeso por concluso"
+    },
+    {
+     "key": "c3",
+     "saying": "w2",
+     "statement": "s3",
+     "stance": "calls_for",
+     "words": "p(ar)a cada e q(ua)ndo q(ue) deliberado touiere"
+    }
+   ]
+  },
+  {
+   "key": "sentencia-contra-la-bolsera-22-julio-1488",
+   "passages": [
+    "T-923859b75eec",
+    "T-3aece59d647f",
+    "T-52b2bcde9489"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The sentence. It tells the accusation again, with a few words more, and condemns her.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ]
+    },
+    {
+     "key": "w1",
+     "inside": "n0",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "fernand Rodrigues del barco",
+       "id": "P-9cb409e1e9f8"
+      },
+      {
+       "role": "addressee",
+       "who": "the Inquisition of Toledo",
+       "id": "C-4aff01bc30ba"
+      }
+     ],
+     "words": "q(ue) heretico e apostato de n(uest)ra s(an)ta fe catolica"
+    },
+    {
+     "key": "w2",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "leonor gomes",
+       "id": "P-802b5c99e981"
+      },
+      {
+       "role": "addressee",
+       "who": "many people"
+      }
+     ],
+     "words": "guardaua muy bien la ley de moysen mejor q(ue) las otras Judias"
+    },
+    {
+     "key": "w3",
+     "inside": "w1",
+     "force": "tells",
+     "roles": [
+      {
+       "role": "speaker",
+       "who": "public repute"
+      }
+     ],
+     "words": "publica boz e fama q(ue) era pura Judia"
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "lived under",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the name of a Christian, with the privileges of Christians"
+    },
+    {
+     "key": "s2",
+     "relation": "kept",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the law of Moses"
+    },
+    {
+     "key": "s3",
+     "relation": "lights",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "candles on Fridays"
+    },
+    {
+     "key": "s4",
+     "relation": "keeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "Friday nights"
+    },
+    {
+     "key": "s5",
+     "relation": "fasts",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the great fast of the Jews"
+    },
+    {
+     "key": "s6",
+     "relation": "gives",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "oil for xin"
+    },
+    {
+     "key": "s7",
+     "relation": "goes to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the synagogue"
+    },
+    {
+     "key": "s8",
+     "relation": "listens to",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the prayers of the Jews"
+    },
+    {
+     "key": "s9",
+     "relation": "bows to",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the Torah"
+    },
+    {
+     "key": "s10",
+     "relation": "sat among",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the Jewish women"
+    },
+    {
+     "key": "s11",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "a heretic and apostate",
+     "ideas": [
+      {
+       "idea": "impious",
+       "word": "hereje e apostata"
+      }
+     ]
+    },
+    {
+     "key": "s12",
+     "relation": "boasts that she keeps",
+     "kind": "acts",
+     "holds": "often",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the law of Moses better than the other Jewish women"
+    },
+    {
+     "key": "s13",
+     "relation": "is",
+     "kind": "classed",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "a Jew"
+    },
+    {
+     "key": "s14",
+     "relation": "called",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "those who could defend leo"
+    },
+    {
+     "key": "s15",
+     "relation": "followed",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the counsel of let"
+    },
+    {
+     "key": "s16",
+     "relation": "is proved to be",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "what the prosecutor says"
+    },
+    {
+     "key": "s17",
+     "relation": "proved",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the side of leo",
+     "object": "anything in her favour"
+    },
+    {
+     "key": "s18",
+     "relation": "is under",
+     "kind": "undergoes",
+     "holds": "not_said",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "the greater excommunication"
+    },
+    {
+     "key": "s19",
+     "relation": "loses",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "leonor gomes",
+     "subject_ids": [
+      "P-802b5c99e981"
+     ],
+     "object": "all her goods"
+    },
+    {
+     "key": "s20",
+     "relation": "are dug up and burned",
+     "kind": "undergoes",
+     "holds": "once",
+     "subject": "the bones of leo"
+    },
+    {
+     "key": "s21",
+     "relation": "may hold",
+     "kind": "acts",
+     "holds": "not_said",
+     "subject": "the children, grandchildren and heirs of leonor gomes",
+     "subject_ids": [
+      "C-15da4a21d867"
+     ],
+     "object": "an office or benefice in the Church",
+     "norm": "may"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "w1",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "gozando de los p(re)uillejos de los xp(ist)ianos"
+    },
+    {
+     "key": "c2",
+     "saying": "w1",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "guardando e siguiendo la ley de moysen"
+    },
+    {
+     "key": "c3",
+     "saying": "w1",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "los viernes tenp(ra)no por honrra del sab(ad)o"
+    },
+    {
+     "key": "c4",
+     "saying": "w1",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "guardando los viernes en las noches"
+    },
+    {
+     "key": "c5",
+     "saying": "w1",
+     "statement": "s5",
+     "stance": "affirms",
+     "words": "Ayunando el ayuno m(ay)or de los Judios"
+    },
+    {
+     "key": "c6",
+     "saying": "w1",
+     "statement": "s6",
+     "stance": "affirms",
+     "words": "dando azeyte p(ar)a la xinoga"
+    },
+    {
+     "key": "c7",
+     "saying": "w1",
+     "statement": "s7",
+     "stance": "affirms",
+     "words": "yva muchas veses a la xinoga"
+    },
+    {
+     "key": "c8",
+     "saying": "w1",
+     "statement": "s8",
+     "stance": "affirms",
+     "words": "a oyr las oraçiones de los Judios"
+    },
+    {
+     "key": "c9",
+     "saying": "w1",
+     "statement": "s9",
+     "stance": "affirms",
+     "words": "se vmyllaua a ellas"
+    },
+    {
+     "key": "c10",
+     "saying": "w1",
+     "statement": "s10",
+     "stance": "affirms",
+     "words": "se sentaua entre las Judias"
+    },
+    {
+     "key": "c11",
+     "saying": "w1",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "fue e murio hereje e apostata"
+    },
+    {
+     "key": "c12",
+     "saying": "w2",
+     "statement": "s12",
+     "stance": "affirms",
+     "words": "mejor q(ue) las otras Judias"
+    },
+    {
+     "key": "c13",
+     "saying": "w3",
+     "statement": "s13",
+     "stance": "affirms",
+     "words": "era pura Judia"
+    },
+    {
+     "key": "c14",
+     "saying": "n0",
+     "statement": "s14",
+     "stance": "affirms",
+     "words": "fueron llamadas e çitadas las p(er)sonas"
+    },
+    {
+     "key": "c15",
+     "saying": "n0",
+     "statement": "s15",
+     "stance": "affirms",
+     "words": "consejo con p(er)sonas letrados e Religiosos"
+    },
+    {
+     "key": "c16",
+     "saying": "n0",
+     "statement": "s16",
+     "stance": "affirms",
+     "words": "la yntençion del d(ic)ho p(ro)m(otor) fiscal por bien prouada"
+    },
+    {
+     "key": "c17",
+     "saying": "n0",
+     "statement": "s17",
+     "stance": "denies",
+     "words": "non se aver p(ro)uado cosa alguna q(ue) aprouechar le pueda"
+    },
+    {
+     "key": "c18",
+     "saying": "n0",
+     "statement": "s11",
+     "stance": "affirms",
+     "words": "a la d(ic)ha leonor gomes por hereje e apostata Judayzada"
+    },
+    {
+     "key": "c19",
+     "saying": "n0",
+     "statement": "s18",
+     "stance": "affirms",
+     "words": "aver incurrido en sent(enci)a descomunio(n) m(ay)or"
+    },
+    {
+     "key": "c20",
+     "saying": "n0",
+     "statement": "s19",
+     "stance": "affirms",
+     "words": "en perdimi(ent)o e confiscaçion de todos sus bienes"
+    },
+    {
+     "key": "c21",
+     "saying": "n0",
+     "statement": "s20",
+     "stance": "calls_for",
+     "words": "sus huesos sean quemados e sacados del logar sagrado donde estan enterrados"
+    },
+    {
+     "key": "c22",
+     "saying": "n0",
+     "statement": "s21",
+     "stance": "denies",
+     "words": "declaramos sus hijos ser ynabiles p(ar)a aver nin tener ofiçio nin benef(iç)io en la ygl(es)ia de dios"
+    }
+   ]
+  },
+  {
+   "key": "pronunciacion-en-la-plaza-de-ocana-1488",
+   "passages": [
+    "T-8f343e6c8c00"
+   ],
+   "readers": 1,
+   "read_on": "2026-12-30",
+   "note_en": "The clerk notes where and before whom the sentence was given.",
+   "sayings": [
+    {
+     "key": "n0",
+     "inside": null,
+     "force": "tells",
+     "roles": [
+      {
+       "role": "writer",
+       "who": "the clerk of the Inquisition of Toledo"
+      }
+     ]
+    }
+   ],
+   "statements": [
+    {
+     "key": "s1",
+     "relation": "gave",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "the Inquisition of Toledo",
+     "subject_ids": [
+      "C-4aff01bc30ba"
+     ],
+     "object": "the sentence in the square of Ocaña"
+    },
+    {
+     "key": "s2",
+     "relation": "were witnesses of",
+     "kind": "acts",
+     "holds": "once",
+     "subject": "g(arçi)a osorio and lope aluares and Juan chacon",
+     "subject_ids": [
+      "P-51dabb898bb9",
+      "P-d4933a03a2f8",
+      "P-2934ca2730eb"
+     ],
+     "object": "the sentence"
+    },
+    {
+     "key": "s3",
+     "relation": "is a son of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "lope aluares",
+     "subject_ids": [
+      "P-d4933a03a2f8"
+     ],
+     "object": "g(arçi)a osorio",
+     "object_ids": [
+      "P-51dabb898bb9"
+     ]
+    },
+    {
+     "key": "s4",
+     "relation": "are vezinos of",
+     "kind": "tied",
+     "holds": "not_said",
+     "subject": "g(arçi)a osorio and lope aluares and Juan chacon",
+     "subject_ids": [
+      "P-51dabb898bb9",
+      "P-d4933a03a2f8",
+      "P-2934ca2730eb"
+     ],
+     "object": "Ocaña"
+    }
+   ],
+   "stances": [
+    {
+     "key": "c1",
+     "saying": "n0",
+     "statement": "s1",
+     "stance": "affirms",
+     "words": "dada fue esta s(ente)nçia por los d(ic)hos señores ynquisidores en la plaça"
+    },
+    {
+     "key": "c2",
+     "saying": "n0",
+     "statement": "s2",
+     "stance": "affirms",
+     "words": "t(estig)os g(arçi)a osorio e lope aluares su hijo"
+    },
+    {
+     "key": "c3",
+     "saying": "n0",
+     "statement": "s3",
+     "stance": "affirms",
+     "words": "lope aluares su hijo"
+    },
+    {
+     "key": "c4",
+     "saying": "n0",
+     "statement": "s4",
+     "stance": "affirms",
+     "words": "v(ecin)os de la dicha villa"
+    }
+   ]
+  }
+ ],
+ "voices": [
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "leonor gomes",
+   "name_es": "Leonor Gómez, la bolsera, por boca de otros",
+   "name_en": "Leonor Gómez, la bolsera, as others tell her words",
+   "stands": "own",
+   "year": 1487,
+   "through_es": "según los testigos y el fiscal",
+   "through_en": "as the witnesses and the prosecutor tell it"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "a(lons)o gomes",
+   "name_es": "Alonso Gómez, su hijo",
+   "name_en": "Alonso Gómez, her son",
+   "stands": "for_them",
+   "year": 1487
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "public repute",
+   "name_es": "La fama pública, según el fiscal",
+   "name_en": "Public repute, as the prosecutor tells it",
+   "stands": "other",
+   "year": 1487,
+   "through_es": "según el fiscal",
+   "through_en": "as the prosecutor tells it"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "don vasco Ramires de Ribera",
+   "name_es": "El inquisidor Vasco Ramírez de Ribera",
+   "name_en": "The inquisitor Vasco Ramírez de Ribera",
+   "stands": "other",
+   "year": 1487
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "doctor alonso suares",
+   "name_es": "El inquisidor Alonso Suárez de Fuentelsaz",
+   "name_en": "The inquisitor Alonso Suárez de Fuentelsaz",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "fernand Rodrigues del barco",
+   "name_es": "El fiscal Fernando Rodríguez del Barco",
+   "name_en": "The prosecutor Fernando Rodríguez del Barco",
+   "stands": "other",
+   "year": 1487
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "the Inquisition of Toledo",
+   "name_es": "Los inquisidores de Toledo",
+   "name_en": "The inquisitors of Toledo",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "the clerk of the Inquisition of Toledo",
+   "name_es": "Los notarios de la Inquisición de Toledo",
+   "name_en": "The notaries of the Inquisition of Toledo",
+   "stands": "other",
+   "year": 1487
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "the clerk of the cover",
+   "name_es": "El notario que escribe la portada",
+   "name_en": "The clerk who writes the cover",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Jamila",
+   "name_es": "Jamila, mujer de Abrahán Azaradiel",
+   "name_en": "Jamila, wife of Abrahán Azaradiel",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "beatris de paredes",
+   "name_es": "Beatriz de Paredes, mujer de Francisco de la Guardia",
+   "name_en": "Beatriz de Paredes, wife of Francisco de la Guardia",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "p(er)o de atiença",
+   "name_es": "Pedro de Atienza, testigo de Ocaña",
+   "name_en": "Pedro de Atienza, witness of Ocaña",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Symuel cachalon",
+   "name_es": "Samuel Cachalón, de Ocaña",
+   "name_en": "Samuel Cachalón, of Ocaña",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "paloma muger de yuço cardenel",
+   "name_es": "Paloma, mujer de Yuço Cardenel",
+   "name_en": "Paloma, wife of Yuço Cardenel",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "huda mayr fisico",
+   "name_es": "Hudá Mayr, físico de Ocaña",
+   "name_en": "Hudá Mayr, physician of Ocaña",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "lediçia",
+   "name_es": "Ledicia, mujer de Abrahán el Gango",
+   "name_en": "Ledicia, wife of Abrahán el Gango",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Amira muger q(ue) fue de don Jaco nabos",
+   "name_es": "Amira, mujer que fue de don Jacó Nabos",
+   "name_en": "Amira, who was the wife of don Jacó Nabos",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "paloma hija del manzillo",
+   "name_es": "Paloma, hija del Manzillo",
+   "name_en": "Paloma, daughter of el Manzillo",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "dona muger de Symuel de arevalo",
+   "name_es": "Dona, mujer de Samuel de Arévalo",
+   "name_en": "Dona, wife of Samuel de Arévalo",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "alJohar",
+   "name_es": "Aljohar, mujer de León Daza",
+   "name_en": "Aljohar, wife of León Daza",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "cat(alin)a la tella",
+   "name_es": "Catalina la Tella, mujer de Rodrigo el Tello",
+   "name_en": "Catalina la Tella, wife of Rodrigo el Tello",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "theresa dias",
+   "name_es": "Teresa Díaz, mujer de Juan de Castronuño",
+   "name_en": "Teresa Díaz, wife of Juan de Castronuño",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "çidbona",
+   "name_es": "Cidbona, mujer de Isaac Azaradiel",
+   "name_en": "Cidbona, wife of Isaac Azaradiel",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Amira muger de mayr abenamias",
+   "name_es": "Amira, mujer de Mayr Abenamías",
+   "name_en": "Amira, wife of Mayr Abenamías",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "leon […]",
+   "name_es": "León […], testigo de Ocaña en 1488",
+   "name_en": "León […], witness of Ocaña in 1488",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "salamon p(ar)do",
+   "name_es": "Salamón Pardo, de Ocaña",
+   "name_en": "Salamón Pardo, of Ocaña",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "huda abenadamyd",
+   "name_es": "Hudá Abenadamyd, mayordomo de García Osorio",
+   "name_en": "Hudá Abenadamyd, steward of García Osorio",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "çimha",
+   "name_es": "Çimha, mujer de don Yuça Caxal",
+   "name_en": "Çimha, wife of don Yuça Caxal",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "don veniste cohen",
+   "name_es": "Benveniste Cohen, de Ocaña",
+   "name_en": "Benveniste Cohen, of Ocaña",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "mose abenamias",
+   "name_es": "Mosé Abenamías, de Ocaña",
+   "name_en": "Mosé Abenamías, of Ocaña",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Jamila muger de don mose abenamias",
+   "name_es": "Jamila o Paloma, mujer de don Mosé Abenamías",
+   "name_en": "Jamila or Paloma, wife of don Mosé Abenamías",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "clara muger de ysaq q(ui)rios",
+   "name_es": "Clara, mujer de Isaac Quirios",
+   "name_en": "Clara, wife of Isaac Quirios",
+   "stands": "other",
+   "year": 1488
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "p(er)o g(onçale)s el blanco",
+   "name_es": "Pedro González el Blanco, a quien ya habían quemado",
+   "name_en": "Pedro González el Blanco, already burned",
+   "stands": "own",
+   "year": 1488
+  }
+ ],
+ "voice_people": [
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "leonor gomes",
+   "id": "P-802b5c99e981",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "a(lons)o gomes",
+   "id": "P-9860f86ddf41",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "don vasco Ramires de Ribera",
+   "id": "P-00354bd79ac3",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "doctor alonso suares",
+   "id": "P-39813b4c7134",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "fernand Rodrigues del barco",
+   "id": "P-9cb409e1e9f8",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "the Inquisition of Toledo",
+   "id": "C-4aff01bc30ba",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Jamila",
+   "id": "P-92f141b7fb99",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "beatris de paredes",
+   "id": "P-c56d50398b8b",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "p(er)o de atiença",
+   "id": "P-1307fd941765",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Symuel cachalon",
+   "id": "P-c91a6b69ae3a",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "paloma muger de yuço cardenel",
+   "id": "P-ac09b3a29d97",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "huda mayr fisico",
+   "id": "P-a916254ace6a",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "lediçia",
+   "id": "P-178bd5798e57",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Amira muger q(ue) fue de don Jaco nabos",
+   "id": "P-9899f8e6fe17",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "paloma hija del manzillo",
+   "id": "P-38515079e2cf",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "dona muger de Symuel de arevalo",
+   "id": "P-ce0819086eb3",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "alJohar",
+   "id": "P-48d913884e7b",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "cat(alin)a la tella",
+   "id": "P-70c91e9ae463",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "theresa dias",
+   "id": "P-2e64c58c7c88",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "çidbona",
+   "id": "P-a051dfb9c4e9",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Amira muger de mayr abenamias",
+   "id": "P-9472e6a83cb3",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "leon […]",
+   "id": "P-c0c66a2e2e13",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "salamon p(ar)do",
+   "id": "P-f00599453d98",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "huda abenadamyd",
+   "id": "P-ea853e30c336",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "çimha",
+   "id": "P-adf7028ef75b",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "don veniste cohen",
+   "id": "P-281d5910dd36",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "mose abenamias",
+   "id": "P-6187c74fdf04",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Jamila muger de don mose abenamias",
+   "id": "P-4c7cde26253e",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "clara muger de ysaq q(ui)rios",
+   "id": "P-2afa1b411dd9",
+   "how": "is"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "p(er)o g(onçale)s el blanco",
+   "id": "P-e5d34701a3f9",
+   "how": "is"
+  }
+ ],
+ "profiles": [
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "leonor gomes",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "a(lons)o gomes",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "public repute",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "don vasco Ramires de Ribera",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "doctor alonso suares",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "fernand Rodrigues del barco",
+   "sex": "male",
+   "rank": "clergy",
+   "living": "office"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "the Inquisition of Toledo",
+   "sex": "not_stated",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "the clerk of the Inquisition of Toledo",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "the clerk of the cover",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "office"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Jamila",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "beatris de paredes",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "p(er)o de atiença",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Symuel cachalon",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "paloma muger de yuço cardenel",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "huda mayr fisico",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "learning"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "lediçia",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Amira muger q(ue) fue de don Jaco nabos",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "paloma hija del manzillo",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "dona muger de Symuel de arevalo",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "alJohar",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "cat(alin)a la tella",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "theresa dias",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "çidbona",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Amira muger de mayr abenamias",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "leon […]",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "salamon p(ar)do",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "huda abenadamyd",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "service"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "çimha",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "don veniste cohen",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "mose abenamias",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "Jamila muger de don mose abenamias",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "clara muger de ysaq q(ui)rios",
+   "sex": "female",
+   "rank": "not_stated",
+   "living": "not_stated"
+  },
+  {
+   "source": "F-823ebedabb44",
+   "speaker": "p(er)o g(onçale)s el blanco",
+   "sex": "male",
+   "rank": "not_stated",
+   "living": "not_stated"
+  }
+ ]
+}
